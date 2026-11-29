@@ -1,35 +1,39 @@
 {
   "sec": {
-    "at": "2026-11-28T15:53:53.537Z",
+    "at": "2026-11-29T16:27:25.108Z",
     "rows": 6976,
     "ok": true
   },
   "history": {
-    "at": "2026-11-28T15:53:53.537Z",
+    "at": "2026-11-29T16:27:25.108Z",
     "files": 5270,
     "expected": 5270,
     "ok": true,
     "error": null
   },
   "dq": {
-    "at": "2026-11-28T15:53:53.538Z",
+    "at": "2026-11-29T16:27:25.109Z",
     "week": "2026-W48",
     "companies": 5270,
-    "flagged": 4667,
+    "flagged": 5045,
     "counts": {
       "gap": 973,
-      "avg_gap": 2056,
-      "rev_restated": 1256,
+      "avg_gap": 2037,
+      "bs_missing": 2953,
+      "rev_restated": 1255,
+      "basis_break": 1557,
       "share_jump": 932,
-      "interest_cash_paid": 2199,
+      "interest_cash_basis": 1495,
+      "restated": 56,
       "bs_gap": 1643,
       "roe_over_100": 407,
-      "missing": 1373,
-      "zero_absent": 776
+      "missing": 1364,
+      "zero_absent": 776,
+      "annualized": 97
     }
   },
   "history_q": {
-    "at": "2026-11-28T15:53:53.537Z",
+    "at": "2026-11-29T16:27:25.108Z",
     "files": 5267,
     "expected": 5267,
     "ok": true,
@@ -46,5 +50,11 @@
     "budget_hit": false,
     "aborted": false,
     "complete": false
+  },
+  "verify": {
+    "at": "2026-11-29T16:27:28.806Z",
+    "ok": false,
+    "error": "verifier failed; verify files are the previous run's",
+    "seconds": 0
   }
 }
