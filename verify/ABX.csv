@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ABX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,20142880656.311291
+meta,fingerprint_rows,,49662232247.772354
+meta,fingerprint_cols,,666010421889.90125
 meta,sha256,,472df107ad66bfb4183b774521008b445cbebc96a08a54f23015394c17ce2c19
 meta,rows,,6
 meta,status,,R
-meta,counts,,360;15;4
+meta,counts,,360;16;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-10
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,,,A,A,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,A,A,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,R,R,A,A,G,G
+gstat,51,,,,,,,,,,,,,,,,A,R,A,A,G,G
 gstat,52,,,,,,,,,,,,,,,,,R,G,G,G,G
 panel,C11,mcap_plus,307221996,,G
 panel,C22,over_ev,101577166,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,0,0,2,R
+family,CT-1,,0,1,1,R
 family,CT-2,,5,0,0,G
 family,CT-3,,12,0,0,G
 family,CT-4,,3,1,0,A
@@ -322,10 +324,10 @@ instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2022,current_liabilities,1302409,14204359,"equals LiabilitiesCurrent 2022-12-31 (10-Q 0001814287-23-000007), not the README selection; the README selection gives 1.42044e+07 (LiabilitiesCurrent 2022-12-31 (10-Q 0001564590-23-007412))"
 finding,IN-3b,A,2023,da,3409928,3427200,"Depreciation 63,033 + AmortizationOfIntangibleAssets 3,364,167 exceed the combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001814287-24-000028))"
-finding,CT-1,R,2021,total_assets,345993643,993643,assets vs liabilities + equity (+ minority interest): 99.71% apart
+finding,CT-1,A,2021,total_assets,345993643,993643,"assets vs liabilities + equity (+ minority interest): 99.71% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-22-023957) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 345,000,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,R,2022,total_assets,99374190,1290291,assets vs liabilities + equity (+ minority interest): 98.70% apart
 finding,CT-4,A,2022,cash,-766558,29199693,CFO + CFI + CFF vs change in cash: 102.63% apart
-finding,CT-5,R,2022,eps,0.63,-0.012776897061407383,EPS vs net income to common / weighted shares: 102.03% apart
+finding,CT-5,R,2022,eps,0.63,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2022,cfo,-2602281,10693254,"four quarters vs the year: 124.34% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,-643564,34229949,"four quarters vs the year: 101.88% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,cfo,-64523149,-64044384,four quarters vs the year: 0.74% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BPRN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,51453882366.640587
+meta,fingerprint_rows,,165278126921.82275
+meta,fingerprint_cols,,1753403093383.8381
 meta,sha256,,e6b561d90e21ac527e7bc6f12d1fc5e3d7e9b1fe2de885ab4bad04d90ebe92ea
 meta,rows,,6
 meta,status,,A
 meta,counts,,326;13;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -329,7 +331,7 @@ finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,2024,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2023,debt,0,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-14), whose comparative balance sheet re-reports 94 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,50175000,66532000,"cash interest paid is used while InterestIncomeExpenseNet 66,532,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,61608000,75816000,"cash interest paid is used while InterestIncomeExpenseNet 75,816,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,49314000,77537000,"cash interest paid is used while InterestIncomeExpenseNet 77,537,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,50175000,66532000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 66,532,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,61608000,75816000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 75,816,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,49314000,77537000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 77,537,000 is reported for the period (not an expense tag the README lists)"
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid

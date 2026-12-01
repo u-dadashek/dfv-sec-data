@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OESX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11640079912.796583
+meta,fingerprint_rows,,120965576935.63274
+meta,fingerprint_cols,,300113258362.04297
 meta,sha256,,b58cb8fd8209173c7ce2a92c1444a2d29e62133209402afe09028fcff9876dfc
 meta,rows,,18
 meta,status,,R
 meta,counts,,1182;50;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,5362000,9495000,6706000,6601000,5054000,4767000,6971000,4092000,9379000,10098000,49000,35000,10020000,10003000,10324000,5972000,8525000
 instat,debt,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-12-270902,LongTermDebt|0001193125-12-347689,LongTermDebt|0001409375-13-000014,LongTermDebt|0001409375-14-000014,LongTermDebt|0001409375-15-000013,LongTermDebt|0001409375-16-000039,LongTermDebt|0001409375-17-000021,LongTermDebt|0001409375-18-000017,LongTermDebt|0001564590-19-021688,LongTermDebt|0001564590-20-028509,LongTermDebt|0001564590-21-031193,LongTermDebt|0001564590-22-022983,LongTermDebt|0000950170-23-027474,LongTermDebt|0000950170-24-072435,LongTermDebt|0000950170-25-090385,LongTermDebt|0001193125-26-257468,LongTermDebt|0001193125-26-449907
+insrc,debt,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-12-270902,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-12-270902,LongTermDebt|0001409375-13-000014,LongTermDebt|0001409375-14-000014,LongTermDebt|0001409375-15-000013,LongTermDebt|0001409375-16-000039,LongTermDebt|0001409375-17-000021,LongTermDebt|0001409375-18-000017,LongTermDebt|0001564590-19-021688,LongTermDebt|0001564590-20-028509,LongTermDebt|0001564590-21-031193,LongTermDebt|0001564590-22-022983,LongTermDebt|0000950170-23-027474,LongTermDebt|0000950170-24-072435,LongTermDebt|0000950170-25-090385,LongTermDebt|0001193125-26-257468,LongTermDebt|0001193125-26-449907
 inexp,preferred_stock,,,,,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 instat,preferred_stock,,,,,G,,G,G,G,G,G,G,A,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,PreferredStockValue|0000950123-11-075162,,PreferredStockValue|0001409375-14-000014,PreferredStockValue|0001409375-14-000014,PreferredStockValue|0001409375-15-000013,PreferredStockValue|0001409375-16-000039,PreferredStockValue|0001409375-17-000021,PreferredStockValue|0001409375-18-000017,PreferredStockValue|0001564590-19-028788,PreferredStockValue|0001564590-20-028509,PreferredStockValue|0001564590-21-031193,PreferredStockValue|0001564590-22-022983,PreferredStockValue|0000950170-23-027474,PreferredStockValue|0000950170-24-072435,PreferredStockValue|0000950170-25-090385,PreferredStockValue|0001193125-26-257468,PreferredStockValue|0001193125-26-449907
@@ -361,8 +363,8 @@ finding,IN-2,A,2019,shares_basic,29429540,2942954,share basis differs from the S
 finding,IN-2,A,2019,shares_diluted,29429540,2942954,share basis differs from the SEC split chain by 10; the README selection gives 2.94295e+06 (WeightedAverageNumberOfDilutedSharesOutstanding 2018-04-01..2019-03-31 (10-K 0001564590-19-021688) x split factor 0.1)
 finding,IN-2,A,2019,shares_outstanding,29600158,2960015.8000000003,share basis differs from the SEC split chain by 10; the README selection gives 2.96002e+06 (CommonStockSharesOutstanding 2019-03-31 (10-Q 0001564590-19-041088) x split factor 0.1)
 finding,IN-3b,A,2026,da,1784000,2517000,"Depreciation 1,784,000 + AmortizationOfIntangibleAssets 733,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2025-04-01..2026-03-31 (10-K 0001193125-26-257468))"
-finding,CT-5,A,2020,eps,4.1,4.139573311039473,EPS vs net income to common / weighted shares: 0.96% apart
-finding,CT-5,A,2022,eps,2,1.9636759601314782,EPS vs net income to common / weighted shares: 1.82% apart
+finding,CT-5,A,2020,eps,4.1,4.139573311039473,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2022,eps,2,1.9636759601314782,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,TTM,net_income,-189000,-190000,four quarters vs the year: 0.53% apart
 finding,CT-7,A,2019,retained_earnings,-6273000,-6674000,retained earnings change vs net income - dividends: 6.01% apart
 finding,SU-1,A,2016,issuance,-2000,,issuance is negative

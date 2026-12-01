@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BIIB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3379294034131.3872
+meta,fingerprint_rows,,28501206057261.395
+meta,fingerprint_cols,,104396491782503.47
 meta,sha256,,cb997f45679312ab51c3ad908431fedd0ee115e6d0f30d75c3b072bfafc9b257
 meta,rows,,20
 meta,status,,A
 meta,counts,,1334;64;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-28
 grid,5,value,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -333,17 +335,17 @@ finding,IN-2,A,2024,long_term_debt,4547200000,6295800000,"equals LongTermDebt, w
 finding,IN-2,A,2024,short_term_debt,1748600000,0,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,7292000000,"blank, but the filing reports it: the README selection gives 7.292e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2007,da,380293000,,"AmortizationOfIntangibleAssets 257,495,000 is reported beside a combined D&A (DepreciationAndAmortization 2007-01-01..2007-12-31 (10-K 0000950123-10-010528)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2008,da,462059000,,"AmortizationOfIntangibleAssets 332,745,000 is reported beside a combined D&A (DepreciationAndAmortization 2008-01-01..2008-12-31 (10-K 0000950123-10-010528)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2009,da,427961000,,"AmortizationOfIntangibleAssets 289,811,000 is reported beside a combined D&A (DepreciationAndAmortization 2009-01-01..2009-12-31 (10-K 0000950123-10-010528)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2010,da,354101000,,"AmortizationOfIntangibleAssets 208,928,000 is reported beside a combined D&A (DepreciationAndAmortization 2010-01-01..2010-12-31 (10-K 0000950123-11-009300)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2010,debt,1035200000,1077700000,"NotesPayable 1,077,700,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2007,da,380293000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 257,495,000 is reported beside a combined D&A (DepreciationAndAmortization 2007-01-01..2007-12-31 (10-K 0000950123-10-010528)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2008,da,462059000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 332,745,000 is reported beside a combined D&A (DepreciationAndAmortization 2008-01-01..2008-12-31 (10-K 0000950123-10-010528)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2009,da,427961000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 289,811,000 is reported beside a combined D&A (DepreciationAndAmortization 2009-01-01..2009-12-31 (10-K 0000950123-10-010528)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,354101000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 208,928,000 is reported beside a combined D&A (DepreciationAndAmortization 2010-01-01..2010-12-31 (10-K 0000950123-11-009300)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,debt,1035200000,1077700000,"NotesPayable 1,077,700,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2010,debt,1035200000,1172353000,"NotesPayableCurrent 137,153,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2011,debt,1023700000,1061900000,"NotesPayable 1,061,900,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2011,debt,1023700000,1061900000,"NotesPayable 1,061,900,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2011,debt,1023700000,1026992000,"NotesPayableCurrent 3,292,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2012,da,365648000,366504000,"Depreciation 164,300,000 + AmortizationOfIntangibleAssets 202,204,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0000875045-14-000004))"
 finding,IN-3b,A,2012,debt,1020900000,1474279000,"DebtCurrent 453,379,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2012,debt,1020900000,1054300000,"NotesPayable 1,054,300,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2012,debt,1020900000,1054300000,"NotesPayable 1,054,300,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2012,debt,1020900000,1474279000,"NotesPayableCurrent 453,379,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2014,da,688150000,688161000,"Depreciation 198,400,000 + AmortizationOfIntangibleAssets 489,761,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0000875045-15-000005))"
 finding,IN-3b,A,2015,da,600400000,600500000,"Depreciation 217,900,000 + AmortizationOfIntangibleAssets 382,600,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0000875045-16-000042))"

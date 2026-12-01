@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LEAT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,5308512875.4594097
+meta,fingerprint_rows,,30725904415.518906
+meta,fingerprint_cols,,133966168121.56537
 meta,sha256,,759fb422034b7249ac586d8c7dfebfbbc03d88d4b666ececd18ff363211ea353
 meta,rows,,16
-meta,status,,R
-meta,counts,,1081;21;1
+meta,status,,A
+meta,counts,,1082;21;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -66,7 +68,7 @@ gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A
-gstat,10,,,,,,,,,R,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,10,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A
 gstat,12,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A
 gstat,13,,,,,,,,G,G,G,G,G,A,A,A,A,A,A,A,A,A
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,600,1,1,R
+family,IN-2,,601,1,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
@@ -317,10 +319,9 @@ insrc,operating_lease_current,,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|000106
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,221191,78108,1074592,811427,545777,301024,33394,0
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001062993-20-001476,OperatingLeaseLiabilityNoncurrent|0001062993-21-002958,OperatingLeaseLiabilityNoncurrent|0001062993-22-007237,OperatingLeaseLiabilityNoncurrent|0001062993-23-007846,OperatingLeaseLiabilityNoncurrent|0001062993-24-006304,OperatingLeaseLiabilityNoncurrent|0001062993-25-006432,OperatingLeaseLiabilityNoncurrent|0001062993-26-001584,
-inexp,assets_avg,,,,,,,,10312978.5,10586728.5,11167108,10990465,11787627.5,12763457,15462513,22212758,37701921.5,50547095,49767371,47048159,49267451.5,54944385
-instat,assets_avg,,,,,,,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,assets_avg,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2012,assets_avg,10649414.5,,not the average of the start and end total assets
+inexp,assets_avg,,,,,,,10649414.5,10312978.5,10586728.5,11167108,10990465,11787627.5,12763457,15462513,22212758,37701921.5,50547095,49767371,47048159,49267451.5,54944385
+instat,assets_avg,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2020,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2020-01-01..2020-12-31 (10-K 0001062993-22-007237))"
 finding,IN-3b,A,2021,debt,1247544,1330814,"NotesPayableCurrent 83,270 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt)"
 finding,IN-3b,A,2022,debt,1280561,1388959,"NotesPayableCurrent 108,398 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt)"

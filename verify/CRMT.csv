@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CRMT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,113938520484.36345
+meta,fingerprint_rows,,760139167844.99634
+meta,fingerprint_cols,,3130224975464.9004
 meta,sha256,,f00e7fa799f3ba3fbad1e25c387aaa48650a345cded17357a9778ed28d755f9a
 meta,rows,,18
 meta,status,,R
 meta,counts,,1122;64;9
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-09
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -361,9 +363,9 @@ finding,IN-2,A,2026,long_term_debt,,722366000,"blank, but the filing reports it:
 finding,IN-2,A,2026,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,623860000,"blank, but the filing reports it: the README selection gives 6.2386e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,2025,interest_expense,70650000,70650000,"cash interest paid is used while InterestExpenseOperating 70,650,000 is reported for the period"
-finding,IN-3e,A,2026,interest_expense,78570000,74494000,"cash interest paid is used while InterestExpenseOperating 74,494,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,79700000,76678000,"cash interest paid is used while InterestExpenseOperating 76,678,000 is reported for the period"
+finding,IN-3e,A,2025,interest_expense,70650000,70650000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 70,650,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2026,interest_expense,78570000,74494000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 74,494,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,79700000,76678000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 76,678,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-2,R,2012,gross_profit,163465000,206785000,gross profit vs revenue - cost: 20.95% apart
 finding,CT-2,R,2013,gross_profit,176645000,225581000,gross profit vs revenue - cost: 21.69% apart
 finding,CT-2,R,2014,gross_profit,183185000,237868000,gross profit vs revenue - cost: 22.99% apart

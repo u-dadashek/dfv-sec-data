@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CVSA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,382662210122.68811
+meta,fingerprint_rows,,3221381802976.0894
+meta,fingerprint_cols,,11704704860352.51
 meta,sha256,,4ad4b430fabc6e7526f4304184985713995dd8588e96fc02eb7aa3677b8a82dc
 meta,rows,,19
 meta,status,,R
-meta,counts,,1235;39;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,1235;40;1
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,G,,,,,,,G,G,G,G
 gstat,33,,,,G,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G,G
 gstat,34,,,,,G,G,,,,,G,,,,,,,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,G,G,,,,,A,,,,,,,A,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-8.281688462569633,,G
 panel,C30,over_price,6.6198873961095055,,G
 panel,C31,over_price,-28.42086448806935,,G
 panel,C34,over_ev,441598666.6666667,,A
-panel,C35,over_price,5.68,,G
+panel,C35,over_price,5.68,,A
 panel,C36,over_price,10.963448419672913,,A
 panel,C37,over_price,9.206708570407221,,A
 panel,C38,over_price,9.240916718798097,,A
@@ -172,7 +174,7 @@ family,CT-1,,18,0,0,G
 family,CT-2,,19,0,0,G
 family,CT-3,,50,0,0,G
 family,CT-4,,12,5,0,A
-family,CT-5,,18,0,0,G
+family,CT-5,,18,1,0,A
 family,CT-6,,39,15,0,A
 family,CT-7,,11,5,0,A
 family,SU-1,,,,,N
@@ -325,7 +327,7 @@ finding,IN-2,R,2012,revenue,350503000,350513000,"equals Revenues, the smaller of
 finding,IN-2,A,2020,ebitda,154757000,186950000,"equals operating income + D&A, not the README selection; the README selection gives 1.8695e+08 (operating income + D&A)"
 finding,IN-2,A,2020,operating_income,110067000,142260000,"equals OperatingIncomeLoss 2019-07-01..2020-06-30 (10-K 0001558370-22-013289), not the README selection; the README selection gives 1.4226e+08 (OperatingIncomeLoss 2019-07-01..2020-06-30 (10-K 0001558370-21-011957))"
 finding,IN-2,A,2021,pretax_income,75766000,83419000,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2020-07-01..2021-06-30 (10-K 0001558370-23-014509), not the README selection; the README selection gives 8.3419e+07 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2020-07-01..2021-06-30 (10-K 0001558370-22-013289))"
-finding,IN-3b,A,2019,debt,401094000,407000000,"LineOfCredit 407,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2019,debt,401094000,407000000,"LineOfCredit 407,000,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2020,debt,289115000,294000000,"LineOfCredit 294,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3d,A,2017,debt,125000000,,"LongTermDebt at 2017-06-30 is not reported again by the next 10-K (filed 2019-08-28), whose comparative balance sheet re-reports 27 other balances at that date"
 finding,CT-4,A,2018,cash,204943000,188711000,CFO + CFI + CFF vs change in cash: 7.92% apart
@@ -333,6 +335,7 @@ finding,CT-4,A,2019,cash,-146511000,-131245000,CFO + CFI + CFF vs change in cash
 finding,CT-4,A,2020,cash,234106000,201071000,CFO + CFI + CFF vs change in cash: 14.11% apart
 finding,CT-4,A,2021,cash,811977000,-5903000,CFO + CFI + CFF vs change in cash: 100.73% apart
 finding,CT-4,A,2022,cash,-965679000,-147640000,CFO + CFI + CFF vs change in cash: 84.71% apart
+finding,CT-5,A,2009,eps,2.32,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2011,revenue,269043000,2182371000,"four quarters vs the year: 87.67% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2012,revenue,350503000,2089781000,"four quarters vs the year: 83.23% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2013,revenue,415400000,419635000,four quarters vs the year: 1.01% apart

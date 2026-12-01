@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MOVE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,8123787269.3417053
+meta,fingerprint_rows,,35586770157.445251
+meta,fingerprint_cols,,348451929920.0047
 meta,sha256,,bf79b676190190ad737bec6ba2ace323a2169727b17dde98a817d72e41038a00
 meta,rows,,7
 meta,status,,R
-meta,counts,,376;17;21
+meta,counts,,376;18;20
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,R,R,R,R,,
 gstat,48,,,,,,,,,,,,,,,,,,G,G,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,R,A,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,R,A,A,A,A,G,G
+gstat,51,,,,,,,,,,,,,,,A,A,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,,A,A,A,A,A,G,G
 panel,C11,mcap_plus,205573000,,G
 panel,C22,over_ev,-35966000,,G
 panel,C26,over_price,-0.48179614380367347,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
-family,CT-1,,6,0,1,R
+family,CT-1,,6,1,0,A
 family,CT-2,,2,0,0,G
 family,CT-3,,17,0,0,G
 family,CT-4,,4,0,0,G
@@ -352,7 +354,7 @@ finding,IN-2,A,2025,shares_outstanding,1228272,904486,"equals CommonStockSharesO
 finding,IN-3d,A,2021,debt,747000000,,"ConvertibleNotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-30), whose comparative balance sheet re-reports 60 other balances at that date"
 finding,IN-3d,A,2022,debt,747000,,"ConvertibleNotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-16), whose comparative balance sheet re-reports 55 other balances at that date"
 finding,IN-3d,A,2024,debt,707000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-31), whose comparative balance sheet re-reports 58 other balances at that date"
-finding,CT-1,R,2020,total_assets,7083000,-25735000,assets vs liabilities + equity (+ minority interest): 127.52% apart
+finding,CT-1,A,2020,total_assets,7083000,-25735000,"assets vs liabilities + equity (+ minority interest): 127.52% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-22-016132) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 32,818,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-5,A,2023,eps,-69.58876128,-70.0189129086816,EPS vs net income to common / weighted shares: 0.61% apart
 finding,CT-7,A,2021,retained_earnings,-23887000,-21773000,retained earnings change vs net income - dividends: 8.85% apart
 finding,CP-3,A,2021,total_assets,36265000,7083000,total_assets moved 5.12x from the prior year

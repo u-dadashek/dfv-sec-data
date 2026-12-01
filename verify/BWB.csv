@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BWB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,159819842324.43765
+meta,fingerprint_rows,,695747118125.74426
+meta,fingerprint_cols,,5428014161589.9795
 meta,sha256,,6ae8288cd970386a6194ff5e62b97547deb4055540c39a8d16a5c1d846bb5f8b
 meta,rows,,11
 meta,status,,A
 meta,counts,,625;38;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -334,21 +336,21 @@ finding,IN-2,A,2023,long_term_debt,0,13750000,"NotesPayable 13,750,000 counted o
 finding,IN-2,A,2023,short_term_debt,13750000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,0,13750000,"NotesPayable 13,750,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.375e+07 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,13750000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2016,da,586000,,"AmortizationOfIntangibleAssets 104,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001558370-19-001961)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2017,da,694000,,"AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001558370-19-001961)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2018,da,761000,,"AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001558370-19-001961)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2019,da,1008000,,"AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001558370-20-002468)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2020,da,1206000,,"AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001558370-21-002761)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2021,da,2369000,,"AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001558370-22-003010)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,2565000,,"AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001558370-23-002993)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,2509000,,"AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001558370-24-002663)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,2368000,,"AmortizationOfIntangibleAssets 78,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001558370-25-002317)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,2468000,,"AmortizationOfIntangibleAssets 921,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-020063)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,2528000,,"AmortizationOfIntangibleAssets 910,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3e,A,2016,interest_expense,8444000,42118000,"cash interest paid is used while InterestIncomeExpenseNet 42,118,000 is reported for the period"
-finding,IN-3e,A,2024,interest_expense,144596000,102193000,"cash interest paid is used while InterestIncomeExpenseNet 102,193,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,149789000,132438000,"cash interest paid is used while InterestIncomeExpenseNet 132,438,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,141383000,151558000,"cash interest paid is used while InterestIncomeExpenseNet 151,558,000 is reported for the period"
+finding,IN-3b,A,2016,da,586000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 104,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001558370-19-001961)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2017,da,694000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001558370-19-001961)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2018,da,761000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001558370-19-001961)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,1008000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001558370-20-002468)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,1206000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001558370-21-002761)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,2369000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001558370-22-003010)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,2565000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 191,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001558370-23-002993)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,2509000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001558370-24-002663)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,2368000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 78,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001558370-25-002317)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,2468000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 921,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-020063)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,2528000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 910,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3e,A,2016,interest_expense,8444000,42118000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 42,118,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2024,interest_expense,144596000,102193000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 102,193,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,149789000,132438000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 132,438,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,141383000,151558000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 151,558,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2021,retained_earnings,44516000,45687000,retained earnings change vs net income - dividends: 2.56% apart
 finding,CT-7,A,2022,retained_earnings,49338000,53392000,retained earnings change vs net income - dividends: 7.59% apart
 finding,CT-7,A,2023,retained_earnings,31965000,39960000,retained earnings change vs net income - dividends: 20.01% apart

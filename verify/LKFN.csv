@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LKFN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,381572727212.71252
+meta,fingerprint_rows,,2856536681487.6846
+meta,fingerprint_cols,,13109737890785.865
 meta,sha256,,daea48afd6f7c1ac19659bdfe5925b1e15ec0ccfa1c11feb77587cf294d1d35e
 meta,rows,,18
 meta,status,,A
 meta,counts,,1081;38;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-28
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -345,9 +347,9 @@ finding,IN-3d,A,2018,debt,340000000,,"SecuredDebt at 2018-12-31 is not reported 
 finding,IN-3d,A,2020,debt,150000000,,"OtherShortTermBorrowings at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-23), whose comparative balance sheet re-reports 93 other balances at that date"
 finding,IN-3d,A,2022,debt,572000000,,"OtherShortTermBorrowings at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-21), whose comparative balance sheet re-reports 100 other balances at that date"
 finding,IN-3d,A,2023,debt,50000000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-19), whose comparative balance sheet re-reports 103 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,185256000,196679000,"cash interest paid is used while InterestIncomeExpenseNet 196,679,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,158967000,221017000,"cash interest paid is used while InterestIncomeExpenseNet 221,017,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,144436000,232988000,"cash interest paid is used while InterestIncomeExpenseNet 232,988,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,185256000,196679000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 196,679,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,158967000,221017000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 221,017,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,144436000,232988000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 232,988,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-6,A,2016,revenue,928000,151345000,"four quarters vs the year: 99.39% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,revenue,1006000,41106000,"four quarters vs the year: 97.55% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,revenue,985000,49022000,"four quarters vs the year: 97.99% apart (an older year: quarters may be as first filed, the year restated)"

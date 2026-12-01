@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ACOG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,756262776.7569325
+meta,fingerprint_rows,,1475724275.5735731
+meta,fingerprint_cols,,25839973083.056702
 meta,sha256,,3573512174a50e12b2a4cedebdf363d70e920a9be70fce5f1f4e73d40d78da09
 meta,rows,,4
 meta,status,,R
 meta,counts,,227;12;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -324,8 +326,8 @@ finding,IN-2,A,2023,long_term_debt,0,1211463,"NotesPayable 1,211,463 counted on 
 finding,IN-2,A,2023,short_term_debt,1211463,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,0,911463,"NotesPayable 911,463 counted on the other side; the README does not say which side it is on; the README selection gives 911,463 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,911463,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2025,da,58572,,"AmortizationOfIntangibleAssets 21,546 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001213900-26-037614)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,281008,,"AmortizationOfIntangibleAssets 173,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,58572,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 21,546 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001213900-26-037614)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,281008,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 173,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2024,debt,911463,,"NotesPayable at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-31), whose comparative balance sheet re-reports 46 other balances at that date"
 finding,CT-6,A,2024,net_income,-14636865,-14788727,four quarters vs the year: 1.03% apart
 finding,CT-6,R,TTM,net_income,-28122733,-29204439,four quarters vs the year: 3.70% apart

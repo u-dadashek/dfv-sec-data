@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CADL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3110238685.8248434
+meta,fingerprint_rows,,9098785389.684639
+meta,fingerprint_cols,,119810651019.4968
 meta,sha256,,0bb69a30dd84a740c25b9aca8747062f7d4187f083fe675944615bdea948e01c
 meta,rows,,7
-meta,status,,R
-meta,counts,,396;16;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,396;17;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,G
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,R,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,R,A,A,A,A,G,A
+gstat,51,,,,,,,,,,,,,,,A,G,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,,A,A,A,A,A,G,A
 panel,C11,mcap_plus,-201989000,,G
 panel,C22,over_ev,-81109000,,G
 panel,C26,over_price,-0.8783883861314576,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
-family,CT-1,,6,0,1,R
+family,CT-1,,6,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,17,0,0,G
 family,CT-4,,5,0,0,G
@@ -331,7 +333,7 @@ finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (sho
 finding,IN-3d,A,2021,debt,560000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-30), whose comparative balance sheet re-reports 51 other balances at that date"
 finding,IN-3d,A,2023,debt,20525000,,"LongTermDebtNoncurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-13), whose comparative balance sheet re-reports 55 other balances at that date"
 finding,IN-3d,A,2024,debt,11628000,,"LongTermDebtNoncurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-12), whose comparative balance sheet re-reports 58 other balances at that date"
-finding,CT-1,R,2020,total_assets,38282000,-10778000,assets vs liabilities + equity (+ minority interest): 128.15% apart
+finding,CT-1,A,2020,total_assets,38282000,-10778000,"assets vs liabilities + equity (+ minority interest): 128.15% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-22-004857) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 49,060,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-6,A,2021,revenue,125000,124000,four quarters vs the year: 0.80% apart
 finding,CT-6,A,2022,revenue,125000,124000,four quarters vs the year: 0.80% apart
 finding,CP-3,A,2023,debt,20525000,648000,debt moved 31.7x from the prior year

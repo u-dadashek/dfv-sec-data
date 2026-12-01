@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SOUN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,16017253164.478016
+meta,fingerprint_rows,,41888799838.130692
+meta,fingerprint_cols,,529093469793.45862
 meta,sha256,,b6524eee284be952a05de8ec8a3e125a1990114e5969eddf12e5dbaba14f3bcc
 meta,rows,,6
 meta,status,,R
 meta,counts,,382;23;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -326,8 +328,8 @@ finding,IN-2,R,2021,shares_basic,1103284284,67255538,no reported fact or documen
 finding,IN-2,R,2021,shares_diluted,1103284284,67255538,no reported fact or documented sum of facts equals this value; the README selection gives 6.72555e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-01-01..2021-12-31 (10-K 0001840856-23-000019))
 finding,IN-2,A,2021,shares_outstanding,68258556,4161000,"equals CommonStockSharesOutstanding 2021-12-31 (10-Q 0001213900-22-047615), not the README selection; the README selection gives 4.161e+06 (CommonStockSharesOutstanding 2021-12-31 (10-K 0001213900-22-011342))"
 finding,IN-2,A,2021,short_term_debt,,1301000,"blank, but the filing reports it: the README selection gives 1.301e+06 (short-term debt)"
-finding,IN-3b,A,2024,da,1200000,,"AmortizationOfIntangibleAssets 7,116,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001628280-25-011821)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,1000000,,"AmortizationOfIntangibleAssets 15,872,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001840856-26-000006)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,1200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 7,116,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001628280-25-011821)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,1000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 15,872,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001840856-26-000006)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2022,debt,35255000,,"ConvertibleNotesPayableCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-01), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2022,debt,35255000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-01), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2023,debt,84441000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-11), whose comparative balance sheet re-reports 73 other balances at that date"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SARO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,256316808222.37097
+meta,fingerprint_rows,,640585813755.72461
+meta,fingerprint_cols,,7466725635397.9307
 meta,sha256,,d68c840609227ec135847f9f5ad203dc4fea6081558044bedecc6c1b872e9d2a
 meta,rows,,5
 meta,status,,A
 meta,counts,,310;14;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -328,9 +330,9 @@ finding,IN-2,A,2025,long_term_debt,2209686000,2208909000,another split of the de
 finding,IN-2,A,2025,short_term_debt,23444000,24221000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.4221e+07 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,2465153000,2464333000,another split of the debt total than the README export rule; the README selection gives 2.46433e+09 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,23320000,24140000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.414e+07 (short-term debt)"
-finding,IN-3b,A,2022,da,195223000,,"AmortizationOfIntangibleAssets 93,681,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0000950170-25-037939)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,197104000,,"AmortizationOfIntangibleAssets 93,681,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-25-037939)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,187080000,,"AmortizationOfIntangibleAssets 95,457,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-037939)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,193664000,,"AmortizationOfIntangibleAssets 98,681,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-072618)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,195528000,,"AmortizationOfIntangibleAssets 98,871,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,195223000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 93,681,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0000950170-25-037939)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,197104000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 93,681,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-25-037939)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,187080000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 95,457,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-037939)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,193664000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 98,681,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-072618)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,195528000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 98,871,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-4,A,2023,cash,-59649000,-62083000,CFO + CFI + CFF vs change in cash: 3.92% apart

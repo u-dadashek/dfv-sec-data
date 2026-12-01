@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TCRI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1821551139.944006
+meta,fingerprint_rows,,7421936623.3102999
+meta,fingerprint_cols,,41651486038.156296
 meta,sha256,,366ade2f6047a03728f3506ee5f5270f3a32ac81d5ff853cbb484c37155e62f7
 meta,rows,,9
-meta,status,,R
-meta,counts,,516;3;4
+meta,status,,A
+meta,counts,,516;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,R,R,R,R,G,G,G
+gstat,22,,,,,,,,,,,,,,,A,A,A,A,G,G,G
 gstat,23,,,,,,,,,,,,,,,A,,,,,,
 gstat,24,,,,,,,,,,,,,,,A,,,,,,
 gstat,25,,,,,,,,,,,,,,,G,G,G,G,G,G,G
@@ -175,7 +177,7 @@ family,CT-4,,7,0,0,G
 family,CT-5,,7,0,0,G
 family,CT-6,,26,1,0,A
 family,CT-7,,7,0,0,G
-family,SU-1,,0,1,4,R
+family,SU-1,,0,5,0,A
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -322,8 +324,8 @@ instat,assets_avg,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-3d,A,2020,debt,50000,,"ConvertibleNotesPayableCurrent at 2020-12-31 is not reported again by the next 10-K (filed 2022-04-15), whose comparative balance sheet re-reports 27 other balances at that date"
 finding,CT-6,A,2019,net_income,-118218,-71920,"four quarters vs the year: 39.16% apart (an older year: quarters may be as first filed, the year restated)"
-finding,SU-1,R,2020,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2020,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-21-001145)
 finding,SU-1,A,2021,issuance,-16200,,issuance is negative
-finding,SU-1,R,2021,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2022,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2023,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2021,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-22-002725)
+finding,SU-1,A,2022,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-23-002076)
+finding,SU-1,A,2023,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-24-002392)

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CETI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2275549198.3116951
+meta,fingerprint_rows,,6575503829.6884193
+meta,fingerprint_cols,,55063197432.061493
 meta,sha256,,b0ff69f1430403067778a80d9989675a8feb8c7a12ab49f566a1096ab486369b
 meta,rows,,5
 meta,status,,R
-meta,counts,,284;32;5
+meta,counts,,287;29;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-14
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -103,7 +105,7 @@ gstat,43,,,,,,,,,,,,,,,,,G,A,G,G,
 gstat,44,,,,,,,,,,,,,,,,,,,,,
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
-gstat,47,,,,,,,,,,,,,,,,,G,A,A,A,
+gstat,47,,,,,,,,,,,,,,,,,G,A,G,G,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,145,10,1,R
+family,IN-2,,148,7,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,15,0,A
 family,IN-3c,,,,,N
@@ -233,12 +235,12 @@ insrc,shares_diluted,,,,,,,,,,,,,,,,,WeightedAverageNumberOfDilutedSharesOutstan
 inexp,cfo,,,,,,,,,,,,,,,,,-271369,-1599480,-3496740,-2885340,
 instat,cfo,,,,,,,,,,,,,,,,,G,G,G,G,
 insrc,cfo,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInOperatingActivities|0001079973-24-000443,NetCashProvidedByUsedInOperatingActivities|0001079973-24-000443,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations|0001079973-25-000641,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations|0001079973-26-000703,
-inexp,cfi,,,,,,,,,,,,,,,,,-1394561,-1456275,,,
-instat,cfi,,,,,,,,,,,,,,,,,G,G,A,A,
-insrc,cfi,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001079973-24-000443,NetCashProvidedByUsedInInvestingActivities|0001079973-24-000443,,,
-inexp,cff,,,,,,,,,,,,,,,,,1644500,2997823,2543073,,
-instat,cff,,,,,,,,,,,,,,,,,G,G,G,A,
-insrc,cff,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001079973-24-000443,NetCashProvidedByUsedInFinancingActivities|0001079973-24-000443,NetCashProvidedByUsedInFinancingActivities|0001079973-25-000641,,
+inexp,cfi,,,,,,,,,,,,,,,,,-1394561,-1456275,-308001,-986350,
+instat,cfi,,,,,,,,,,,,,,,,,G,G,G,G,
+insrc,cfi,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001079973-24-000443,NetCashProvidedByUsedInInvestingActivities|0001079973-24-000443,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations|0001079973-25-000641,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations|0001079973-26-000703,
+inexp,cff,,,,,,,,,,,,,,,,,1644500,2997823,2543073,3889289,
+instat,cff,,,,,,,,,,,,,,,,,G,G,G,G,
+insrc,cff,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001079973-24-000443,NetCashProvidedByUsedInFinancingActivities|0001079973-24-000443,NetCashProvidedByUsedInFinancingActivities|0001079973-25-000641,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001079973-26-000703,
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -322,11 +324,8 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2023,long_term_debt,2610063,2273420,another split of the debt total than the README export rule; the README selection gives 2.27342e+06 (debt - short-term debt)
 finding,IN-2,A,2023,short_term_debt,3429739,3766382,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 3.76638e+06 (short-term debt)"
-finding,IN-2,A,2024,cfi,-308001,,"equals NetCashProvidedByUsedInInvestingActivitiesContinuingOperations, which the README does not list for cfi (undocumented tag)"
 finding,IN-2,A,2024,long_term_debt,800565,0,another split of the debt total than the README export rule; the README selection gives 0 (debt - short-term debt)
 finding,IN-2,A,2024,short_term_debt,2626313,3426878,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 3.42688e+06 (short-term debt)"
-finding,IN-2,A,2025,cff,3889289,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
-finding,IN-2,A,2025,cfi,-986350,,"equals NetCashProvidedByUsedInInvestingActivitiesContinuingOperations, which the README does not list for cfi (undocumented tag)"
 finding,IN-2,R,2025,long_term_debt,-537435,2045166,no reported fact or documented sum of facts equals this value; the README selection gives 2.04517e+06 (debt - short-term debt)
 finding,IN-2,A,2025,short_term_debt,3486916,904315,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 904,315 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,-530469,3268618,"equals DebtInstrumentUnamortizedDiscount, which the README does not list for long_term_debt (undocumented tag); the README selection gives 3.26862e+06 (debt - short-term debt)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HTFL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,-2805666816.8807149
-meta,sha256,,0e8fd066cf4dc66fa97b9049b4f68c4c73d338387774eea21c9c63b6bfb8fd01
+meta,fingerprint,,-3557779736.8807149
+meta,fingerprint_rows,,-14506119977.198126
+meta,fingerprint_cols,,-160348297947.57809
+meta,sha256,,3cc94ef61d3dc4d6b3aeac149e27c0a6630555ab845ee0b6245f821932dc7c9c
 meta,rows,,4
 meta,status,,A
-meta,counts,,235;6;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,236;5;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -31,8 +33,8 @@ grid,19,value,,,,,,,,,,,,,,,,,,,-0.4070141752918943,-0.2632422119424332
 grid,20,value,,,,,,,,,,,,,,,,,,,-0.8492450322096867,-0.8952844261196031
 grid,21,value,,,,,,,,,,,,,,,,,17.844396713277224,23.45660943033709,4.776540817277058,2.7185893663350202
 grid,22,value,,,,,,,,,,,,,,,,,,22.132085128280664,9.753440527692792,4.047754202048639
-grid,23,value,,,,,,,,,,,,,,,,,,,,
-grid,24,value,,,,,,,,,,,,,,,,,,,,
+grid,23,value,,,,,,,,,,,,,,,,,,0,,
+grid,24,value,,,,,,,,,,,,,,,,,,20.019088513238252,,
 grid,25,value,,,,,,,,,,,,,,,,,-159.1662707,-160.2487958,8.157814213,3.218448662
 grid,26,value,,,,,,,,,,,,,,,,,-159.1662707,-160.2487958,8.157814213,3.218448662
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
@@ -60,7 +62,7 @@ grid,48,per_adj_share,,,,,,,,,,,,,,,,,,,-149496000,-213665000
 grid,49,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,50,value,,,,,,,,,,,,,,,,,,LAF,3.7446475639826544,3.234869921156012
 grid,51,value,,,,,,,,,,,,,,,,,,-8.179665386170642,-3.0261342265448516,-3.214896197715421
-grid,52,value,,,,,,,,,,,,,,,,,,,,
+grid,52,value,,,,,,,,,,,,,,,,,,0,,
 gstat,5,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,G,G,A,G
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,,G,G
 gstat,20,,,,,,,,,,,,,,,,,,,,G,G
 gstat,21,,,,,,,,,,,,,,,,,,G,G,A,G
 gstat,22,,,,,,,,,,,,,,,,,,,A,A,G
-gstat,23,,,,,,,,,,,,,,,,,,,,,
-gstat,24,,,,,,,,,,,,,,,,,,,,,
+gstat,23,,,,,,,,,,,,,,,,,,,A,,
+gstat,24,,,,,,,,,,,,,,,,,,,A,,
 gstat,25,,,,,,,,,,,,,,,,,,G,G,A,G
 gstat,26,,,,,,,,,,,,,,,,,,G,G,A,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,51,,,,,,,,,,,,,,,,,,,A,G,G
-gstat,52,,,,,,,,,,,,,,,,,,,,,
+gstat,52,,,,,,,,,,,,,,,,,,,A,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-73601000,,G
 panel,C26,over_price,-0.5576470897005086,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,1053.68,,G
-family,IN-2,,124,3,0,A
+family,IN-2,,125,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -288,7 +290,7 @@ inexp,long_term_debt,,,,,,,,,,,,,,,,,,,0,,
 instat,long_term_debt,,,,,,,,,,,,,,,,,,,A,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,,,0,,
-instat,debt,,,,,,,,,,,,,,,,,,,A,,
+instat,debt,,,,,,,,,,,,,,,,,,,G,,
 insrc,debt,,,,,,,,,,,,,,,,,,,ConvertibleDebtNoncurrent|0001464521-25-000012,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,0,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,G,,
@@ -320,7 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncur
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,239078000,359868500
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-2,A,2024,debt,,0,"blank, while the filing reports zero (ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2024,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-1,A,2024,total_assets,118704000,118704000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 768,566,000), which the liabilities and equity leave out"

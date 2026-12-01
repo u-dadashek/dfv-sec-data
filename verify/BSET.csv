@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BSET
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,50367779562.702744
+meta,fingerprint_rows,,426545331044.7359
+meta,fingerprint_cols,,1327022004641.0063
 meta,sha256,,871037fe90de16bff0bca0c412216eedbeffbec266e8156a6da8ff07ec7d034f
 meta,rows,,18
 meta,status,,R
-meta,counts,,1164;43;3
+meta,counts,,1164;47;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-30
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,G,G,G,G,G,G,G,G,G,,,,,
 gstat,33,,,,,G,G,G,G,G,G,G,A,A,A,G,G,G,,,,A
 gstat,34,,,,,,G,G,G,G,G,G,A,A,A,A,A,,,G,G,A
 gstat,35,,,,,,,,,,G,G,A,A,A,A,A,,,,,
-gstat,36,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,
+gstat,36,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,A,A,A,
 gstat,37,,,,,,G,G,G,G,G,G,G,G,G,G,G,,,G,G,G
 gstat,38,,,,,,,,,,G,G,G,G,G,G,G,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,6.17186128286636,,G
 panel,C31,over_price,-1.38047643601972,,G
 panel,C34,over_ev,38966000,,A
-panel,C35,over_price,2.5833333333333335,,G
+panel,C35,over_price,2.5833333333333335,,A
 panel,C36,over_price,4.155184369257046,,A
 panel,C37,over_price,2.1911388662816558,,A
 panel,C38,over_price,4.309765057004712,,A
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,16,0,2,R
 family,CT-3,,41,0,0,G
 family,CT-4,,16,0,0,G
-family,CT-5,,13,0,0,G
+family,CT-5,,13,4,0,A
 family,CT-6,,37,5,0,A
 family,CT-7,,2,13,0,A
 family,SU-1,,,,,N
@@ -330,7 +332,7 @@ finding,IN-2,A,2013,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-3b,A,2017,da,13312000,13909000,"Depreciation 13,587,000 + AmortizationOfIntangibleAssets 322,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2016-11-27..2017-11-25 (10-K 0001437749-18-000767))"
 finding,IN-3b,A,2018,da,13203000,14111000,"Depreciation 13,737,000 + AmortizationOfIntangibleAssets 374,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2017-11-26..2018-11-24 (10-K 0001437749-19-000960))"
 finding,IN-3b,A,2019,da,13500000,14629000,"Depreciation 14,250,000 + AmortizationOfIntangibleAssets 379,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2018-11-25..2019-11-30 (10-K 0001437749-20-001052))"
-finding,IN-3b,A,TTM,da,8922000,,"AmortizationOfIntangibleAssets 58,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-08-29 + FY 2025-11-29 - YTD 2025-08-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,8922000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 58,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-08-29 + FY 2025-11-29 - YTD 2025-08-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2012,debt,3294000,,"LongTermDebt at 2012-11-24 is not reported again by the next 10-K (filed 2014-01-23), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,IN-3d,A,2013,debt,2746000,,"LongTermDebt at 2013-11-30 is not reported again by the next 10-K (filed 2015-01-22), whose comparative balance sheet re-reports 79 other balances at that date"
 finding,IN-3d,A,2014,debt,2218000,,"LongTermDebt at 2014-11-29 is not reported again by the next 10-K (filed 2016-01-21), whose comparative balance sheet re-reports 75 other balances at that date"
@@ -341,6 +343,10 @@ finding,IN-3d,A,2022,debt,642000,,"FinanceLeaseLiabilityNoncurrent at 2022-11-26
 finding,IN-3d,A,2024,debt,275000,,"FinanceLeaseLiability at 2024-11-30 is not reported again by the next 10-K (filed 2026-02-05), whose comparative balance sheet re-reports 80 other balances at that date"
 finding,CT-2,R,2020,gross_profit,174105000,222296000,gross profit vs revenue - cost: 21.68% apart
 finding,CT-2,R,2021,gross_profit,221087000,276735000,gross profit vs revenue - cost: 20.11% apart
+finding,CT-5,A,2009,eps,-1.99,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2023,eps,-0.36,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2024,eps,-1.11,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2025,eps,0.7,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2014,cfo,29961000,30261000,four quarters vs the year: 0.99% apart
 finding,CT-6,A,2015,cfo,32398000,34396000,"four quarters vs the year: 5.81% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,cfo,36384000,37057000,four quarters vs the year: 1.82% apart

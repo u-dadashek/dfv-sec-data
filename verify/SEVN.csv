@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SEVN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,21529026639.145397
+meta,fingerprint_rows,,74333789525.817902
+meta,fingerprint_cols,,704389515313.16199
 meta,sha256,,eb103d6deed85d3de418f7b3d35538651795b028cd2ea387d0c4fa27a78ef450
 meta,rows,,7
 meta,status,,A
 meta,counts,,364;8;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-28
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -320,9 +322,9 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,398024000,673420000,739186000,712166500,756832000,732983000
 instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3e,A,2024,interest_expense,30555000,31769000,"cash interest paid is used while InterestExpenseOperating 31,769,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,27778000,29485000,"cash interest paid is used while InterestExpenseOperating 29,485,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,27496000,28880000,"cash interest paid is used while InterestExpenseOperating 28,880,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,30555000,31769000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 31,769,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,27778000,29485000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 29,485,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,27496000,28880000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 28,880,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2022,retained_earnings,27640000,13004000,retained earnings change vs net income - dividends: 52.95% apart
 finding,CT-7,A,2023,retained_earnings,19370000,5326000,retained earnings change vs net income - dividends: 72.50% apart
 finding,CT-7,A,2024,retained_earnings,17820000,-2952000,retained earnings change vs net income - dividends: 116.57% apart

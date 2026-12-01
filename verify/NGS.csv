@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NGS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,45249968267.1064
+meta,fingerprint_rows,,329094555771.49927
+meta,fingerprint_cols,,1622771822098.2939
 meta,sha256,,f856f644d53cf8d25d066afeab5e19e53bc2f58cca376dcd5e92f4e5a2b7eb78
 meta,rows,,18
 meta,status,,A
 meta,counts,,1125;46;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -347,7 +349,7 @@ finding,IN-2,A,TTM,long_term_debt,570000,340000000,"equals FinanceLeaseLiability
 finding,IN-2,A,TTM,short_term_debt,340000000,570000,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 570,000 (short-term debt)"
 finding,IN-3b,A,2012,da,15707000,15725000,"Depreciation 15,600,000 + AmortizationOfIntangibleAssets 125,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001084991-13-000008))"
 finding,IN-3b,A,2014,da,21507000,21525000,"Depreciation 21,400,000 + AmortizationOfIntangibleAssets 125,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001084991-15-000008))"
-finding,IN-3b,A,2024,da,31347000,,"AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001084991-25-000024)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,31347000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001084991-25-000024)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2011,debt,1017000,,"LinesOfCreditCurrent at 2011-12-31 is not reported again by the next 10-K (filed 2013-03-15), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2011,debt,1017000,,"LongTermDebtCurrent at 2011-12-31 is not reported again by the next 10-K (filed 2013-03-15), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2014,debt,417000,,"LinesOfCreditCurrent at 2014-12-31 is not reported again by the next 10-K (filed 2016-03-11), whose comparative balance sheet re-reports 55 other balances at that date"

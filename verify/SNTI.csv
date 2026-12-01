@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SNTI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-223606697.18540278
+meta,fingerprint_rows,,1081595214.4214127
+meta,fingerprint_cols,,27612981963.751781
 meta,sha256,,cfa7a28ef0ab900d43a7bcc4cf80d04ea6646fb8a7ab36314da6b64fa2199e67
 meta,rows,,6
-meta,status,,R
-meta,counts,,339;15;1
+meta,status,,A
+meta,counts,,340;17;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -69,8 +71,8 @@ gstat,9,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,A
-gstat,13,,,,,,,,,,,,,,,,,,,R,,
-gstat,14,,,,,,,,,,,,,,,,,,,R,,
+gstat,13,,,,,,,,,,,,,,,,,,,A,,
+gstat,14,,,,,,,,,,,,,,,,,,,A,,
 gstat,15,,,,,,,,,,,,,,,,,,,,,
 gstat,16,,,,,,,,,,,,,,,,,,G,,,
 gstat,17,,,,,,,,,,,,,,,,,,A,,A,G
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,G,,G,G
 gstat,20,,,,,,,,,,,,,,,,,,G,,G,G
 gstat,21,,,,,,,,,,,,,,,,G,A,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,,A,A,G,A,G,G
-gstat,23,,,,,,,,,,,,,,,,,R,G,A,,
-gstat,24,,,,,,,,,,,,,,,,,R,G,A,,
+gstat,23,,,,,,,,,,,,,,,,,A,G,A,,
+gstat,24,,,,,,,,,,,,,,,,,A,G,A,,
 gstat,25,,,,,,,,,,,,,,,,A,A,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,,A,A,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,A,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,,A,G,G,A,G,G
-gstat,52,,,,,,,,,,,,,,,,,R,G,A,,
+gstat,52,,,,,,,,,,,,,,,,,A,G,A,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-47165000,,G
 panel,C26,over_price,-1.1344214986551782,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,173,8,1,R
+family,IN-2,,174,10,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,,LiabilitiesCurrent|0001193125-22-067994
 inexp,total_liabilities,,,,,,,,,,,,,,,,10332181,53529000,52571000,47086000,45634000,37963000
 instat,total_liabilities,,,,,,,,,,,,,,,,A,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,Liabilities|0001193125-22-067994,Liabilities|0001854270-23-000033,Liabilities|0001854270-24-000029,Liabilities|0001854270-25-000042,Liabilities|0001628280-26-021580,Liabilities|0001628280-26-074183
-inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,short_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,short_term_debt,,,,,,,,,,,,,,,,,0,,,,
+instat,short_term_debt,,,,,,,,,,,,,,,,,A,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,long_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,long_term_debt,,,,,,,,,,,,,,,,,0,,,,
+instat,long_term_debt,,,,,,,,,,,,,,,,,A,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,,,,,
-instat,debt,,,,,,,,,,,,,,,,,R,G,G,,
-insrc,debt,,,,,,,,,,,,,,,,,,FinanceLeaseLiabilityCurrent|,FinanceLeaseLiabilityCurrent|,,
+inexp,debt,,,,,,,,,,,,,,,,,0,,,,
+instat,debt,,,,,,,,,,,,,,,,,G,G,G,,
+insrc,debt,,,,,,,,,,,,,,,,,FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001854270-23-000105,FinanceLeaseLiabilityCurrent|,FinanceLeaseLiabilityCurrent|,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,0,0,0,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,G,G,G,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,PreferredStockValue|0001193125-22-067994,PreferredStockValue|0001854270-23-000033,PreferredStockValue|0001854270-24-000052,,,
@@ -328,7 +330,8 @@ finding,IN-2,A,2021,retained_earnings,-115076000,-8876165,"equals RetainedEarnin
 finding,IN-2,A,2021,tangible_equity,-111457000,-8875518,"equals equity - goodwill and intangibles, not the README selection; the README selection gives -8.87552e+06 (equity - goodwill and intangibles)"
 finding,IN-2,A,2021,total_assets,96702000,231456663,"equals Assets 2021-12-31 (10-Q 0001854270-22-000019), not the README selection; the README selection gives 2.31457e+08 (Assets 2021-12-31 (10-K 0001193125-22-067994))"
 finding,IN-2,A,2021,total_liabilities,36326000,10332181,"equals Liabilities 2021-12-31 (10-Q 0001854270-22-000019), not the README selection; the README selection gives 1.03322e+07 (Liabilities 2021-12-31 (10-K 0001193125-22-067994))"
-finding,IN-2,R,2022,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2024,debt,103000,,"FinanceLeaseLiabilityCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-27), whose comparative balance sheet re-reports 55 other balances at that date"
 finding,CT-1,A,2021,total_assets,96702000,96702000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 171,833,000), which the liabilities and equity leave out"
 finding,CT-1,A,2024,total_assets,97841000,97841000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 25,106,000), which the liabilities and equity leave out"

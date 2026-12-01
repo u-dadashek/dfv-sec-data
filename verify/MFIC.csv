@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MFIC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,62037913545.5886
+meta,fingerprint_rows,,149226560783.57153
+meta,fingerprint_cols,,2272652117857.8584
 meta,sha256,,e1287bf99d90836bb6dac71d6d58c3d772e15b77dae2c35f2bc2522493e7df65
 meta,rows,,5
 meta,status,,R
-meta,counts,,214;23;3
+meta,counts,,214;23;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -33,13 +35,13 @@ grid,21,value,,,,,,,,,,,,,,,,,,,,
 grid,22,value,,,,,,,,,,,,,,,,40.301623151386636,38.28742690036101,40.9316954104627,35.63940744532708,32.22819356934927
 grid,23,value,,,,,,,,,,,,,,,,,,,,
 grid,24,value,,,,,,,,,,,,,,,,,,,,
-grid,25,value,,,,,,,,,,,,,,,,,,18.01800161,14.01774902,12.860449225924903
-grid,26,value,,,,,,,,,,,,,,,,,,18.01800161,14.01774902,12.860449225924903
+grid,25,value,,,,,,,,,,,,,,,,,,18.01800161,14.01774902,12.86044923
+grid,26,value,,,,,,,,,,,,,,,,,,18.01800161,14.01774902,12.86044923
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,31,value,,,,,,,,,,,,,,,,1.446791940912262,1.890040387048286,1.791004594,1.518214798,1.3865528243192629
+grid,31,value,,,,,,,,,,,,,,,,1.446791940912262,1.890040387048286,1.791004594,1.518214798,1.386552824
 grid,32,value,,,,,,,,,,,,,,,,,,,,
 grid,33,value,,,,,,,,,,,,,,,,,,,,
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,,
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,91,13,3,R
+family,IN-2,,91,13,2,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
@@ -248,9 +250,9 @@ insrc,dividends_paid,,,,,,,,,,,,,,,,,PaymentsOfDividends|0000950170-24-020118,Pa
 inexp,buybacks,,,,,,,,,,,,,,,,,-21100000,-2297000,,-18969000,-120815000
 instat,buybacks,,,,,,,,,,,,,,,,,G,G,,G,G
 insrc,buybacks,,,,,,,,,,,,,,,,,PaymentsForRepurchaseOfCommonStock|0000950170-24-020118,PaymentsForRepurchaseOfCommonStock|0000950170-24-020118,,PaymentsForRepurchaseOfCommonStock|0001193125-26-076499,PaymentsForRepurchaseOfCommonStock|
-inexp,issuance,,,,,,,,,,,,,,,,,0,,,,440140000
-instat,issuance,,,,,,,,,,,,,,,,,A,,,,R
-insrc,issuance,,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0000950170-23-016653,,,,ProceedsFromIssuanceOfCommonStock|
+inexp,issuance,,,,,,,,,,,,,,,,,0,,,,
+instat,issuance,,,,,,,,,,,,,,,,,A,,,,
+insrc,issuance,,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0000950170-23-016653,,,,
 inexp,ebitda,,,,,,,,,,,,,,,,,,,,,
 instat,ebitda,,,,,,,,,,,,,,,,,,,,,
 insrc,ebitda,,,,,,,,,,,,,,,,,,,,,
@@ -333,13 +335,12 @@ finding,IN-2,A,2024,long_term_debt,,1751621000,"blank, but the filing reports it
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,,1995210000,"blank, but the filing reports it: the README selection gives 1.99521e+09 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,R,TTM,issuance,,440140000,"blank, but the filing reports it: the README selection gives 4.4014e+08 (ProceedsFromIssuanceOfCommonStock four quarters to 2026-09-30)"
 finding,IN-2,A,TTM,long_term_debt,,1577719000,"blank, but the filing reports it: the README selection gives 1.57772e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2023,debt,1462267000,1469977000,"SecuredDebt 1,469,977,000 is reported at this date, more than the whole debt total (LongTermDebt)"
-finding,IN-3e,A,2024,interest_expense,110719000,115961000,"cash interest paid is used while InterestExpenseOperating 115,961,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,120240000,127076000,"cash interest paid is used while InterestExpenseOperating 127,076,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,107498000,112591000,"cash interest paid is used while InterestExpenseOperating 112,591,000 is reported for the period"
+finding,IN-3b,A,2023,debt,1462267000,1469977000,"SecuredDebt 1,469,977,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
+finding,IN-3e,A,2024,interest_expense,110719000,115961000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 115,961,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,120240000,127076000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 127,076,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,107498000,112591000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 112,591,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2023,retained_earnings,-24483000,-4717000,retained earnings change vs net income - dividends: 80.73% apart
 finding,CT-7,A,2024,retained_earnings,-155065000,-40804000,retained earnings change vs net income - dividends: 73.69% apart
 finding,CT-7,A,2025,retained_earnings,-92184000,-78416000,retained earnings change vs net income - dividends: 14.94% apart

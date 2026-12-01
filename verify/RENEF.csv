@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RENEF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1646955090.661783
+meta,fingerprint_rows,,6540366573.3089151
+meta,fingerprint_cols,,66289582805.112518
 meta,sha256,,3e1b685a338292fc19d22e3330f9a463060f0c5f1306cb230cbef37dc0312d22
 meta,rows,,5
-meta,status,,R
-meta,counts,,232;8;3
+meta,status,,A
+meta,counts,,232;11;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,R,,,,
+gstat,36,,,,,,,,,,,,,,,,,A,,,,
 gstat,37,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,G,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,,A,R,R,A,A
-gstat,52,,,,,,,,,,,,,,,,,A,R,R,A,A
+gstat,51,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,52,,,,,,,,,,,,,,,,,A,A,A,A,A
 panel,C11,mcap_plus,4183382,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,,,G
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,,,R
+panel,C35,over_price,,,A
 panel,C36,over_price,,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -168,11 +170,11 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,0,3,2,R
+family,CT-1,,0,5,0,A
 family,CT-2,,,,,N
 family,CT-3,,9,0,0,G
 family,CT-4,,3,0,0,G
-family,CT-5,,0,0,1,R
+family,CT-5,,0,1,0,A
 family,CT-6,,9,0,0,G
 family,CT-7,,0,3,0,A
 family,SU-1,,,,,N
@@ -323,11 +325,11 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2022,long_term_debt,,3342932,"blank, but the filing reports it: the README selection gives 3.34293e+06 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-1,A,2022,total_assets,240596307,240596307,"balances with TemporaryEquityCarryingAmountAttributableToParent 239,745,907, but only a filing that does not report these balances carries it (ambiguous vintage)"
-finding,CT-1,R,2023,total_assets,174582232,330034,assets vs liabilities + equity (+ minority interest): 99.81% apart
-finding,CT-1,R,2024,total_assets,85004444,438847,assets vs liabilities + equity (+ minority interest): 99.48% apart
+finding,CT-1,A,2023,total_assets,174582232,330034,"assets vs liabilities + equity (+ minority interest): 99.81% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-24-000235) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 174,252,198 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2024,total_assets,85004444,438847,"assets vs liabilities + equity (+ minority interest): 99.48% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-25-000584) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 84,565,597 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2025,total_assets,38277749,38277749,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 37,914,438), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,6008428,6008428,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 5,966,264), which the liabilities and equity leave out"
-finding,CT-5,R,2022,eps,0.24,0.8986733350315442,EPS vs net income to common / weighted shares: 73.29% apart
+finding,CT-5,A,2022,eps,0.24,0.8986733350315442,"EPS vs net income to common / weighted shares: 73.29% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001193125-23-085522); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2023,retained_earnings,-501813,11441040,retained earnings change vs net income - dividends: 104.39% apart
 finding,CT-7,A,2024,retained_earnings,-1721514,8205527,retained earnings change vs net income - dividends: 120.98% apart
 finding,CT-7,A,2025,retained_earnings,-6081362,-1512540,retained earnings change vs net income - dividends: 75.13% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ALGS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-373309351.58093071
+meta,fingerprint_rows,,7625739644.4763155
+meta,fingerprint_cols,,63092135587.184059
 meta,sha256,,087fd678b390d2519d22c2c2c1c287c898397b3c54cc135d5a9e7438a348960e
 meta,rows,,8
-meta,status,,R
-meta,counts,,458;7;1
+meta,status,,A
+meta,counts,,458;8;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,G,G,G,G,A
 gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,R,A,A,A,A,A,G,G
+gstat,51,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,A,A,A,A,A,A,G,G
 panel,C11,mcap_plus,-31035000,,G
 panel,C22,over_ev,-71414000,,G
 panel,C26,over_price,-10.942251185896,,A
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
-family,CT-1,,7,0,1,R
+family,CT-1,,7,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,16,0,0,G
 family,CT-4,,6,0,0,G
@@ -325,6 +327,6 @@ finding,IN-3d,A,2021,debt,399000,,"FinanceLeaseLiability at 2021-12-31 is not re
 finding,IN-3d,A,2022,debt,338000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-12), whose comparative balance sheet re-reports 51 other balances at that date"
 finding,IN-3d,A,2023,debt,241000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-10), whose comparative balance sheet re-reports 52 other balances at that date"
 finding,IN-3d,A,2024,debt,158000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-05), whose comparative balance sheet re-reports 51 other balances at that date"
-finding,CT-1,R,2019,total_assets,146520000,-35559000,assets vs liabilities + equity (+ minority interest): 124.27% apart
+finding,CT-1,A,2019,total_assets,146520000,-35559000,"assets vs liabilities + equity (+ minority interest): 124.27% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-21-014872) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 182,079,000 between them is redeemable or temporary equity the identity leaves out"
 finding,SU-3,A,TTM,shares_outstanding,6248440,10419907.85,"shares outstanding 6,248,440 is 0.60x the weighted count 10,419,908"
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest

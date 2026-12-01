@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WYTC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-2356974.6789133423
+meta,fingerprint_rows,,-359717341.3924495
+meta,fingerprint_cols,,-1763152962.2045937
 meta,sha256,,69adbf5cb803ffae2d8ef3ecebc405a0fad22ae61d9bb7bc6d5a12fd28f37509
 meta,rows,,10
 meta,status,,A
 meta,counts,,615;21;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2025-11-19
 grid,5,value,,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,TTM
@@ -328,7 +330,7 @@ finding,IN-2,A,2024,long_term_debt,,1345000,"blank, but the filing reports it: t
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,0,2380194,"NotesPayable 2,380,194 counted on the other side; the README does not say which side it is on; the README selection gives 2.38019e+06 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,3691738,1311544,"NotesPayable 2,380,194 counted on the other side; the README does not say which side it is on; the README selection gives 1.31154e+06 (short-term debt)"
-finding,IN-3b,A,2020,debt,669335,702837,"NotesPayable 702,837 is reported at this date, more than the whole debt total (ShortTermBorrowings + OtherLongTermDebtNoncurrent)"
+finding,IN-3b,A,2020,debt,669335,702837,"NotesPayable 702,837 is reported at this date, more than the whole debt total (ShortTermBorrowings + OtherLongTermDebtNoncurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2020,debt,669335,702837,"NotesPayableCurrent 33,502 is reported at this date but not in debt (ShortTermBorrowings + OtherLongTermDebtNoncurrent)"
 finding,IN-3b,A,2021,debt,1593158,1626660,"NotesPayableCurrent 33,502 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt)"
 finding,IN-3b,A,2022,debt,3991110,5964761,"NotesPayableCurrent 1,973,651 is reported at this date but not in debt (NotesAndLoansPayable + LongTermDebt)"

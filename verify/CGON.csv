@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CGON
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,16497728901.054916
+meta,fingerprint_rows,,31384631696.573189
+meta,fingerprint_cols,,621429705378.70532
 meta,sha256,,9a43c5e0d4cae4925bab86608aa5af54c05632176fb83d90bcfbfe423ddcc6f2
 meta,rows,,4
-meta,status,,R
-meta,counts,,243;9;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,244;12;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -78,9 +80,9 @@ gstat,18,,,,,,,,,,,,,,,,,,,,G,G
 gstat,19,,,,,,,,,,,,,,,,,,,,,G
 gstat,20,,,,,,,,,,,,,,,,,,,,G,G
 gstat,21,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,,,R,G,G,G
-gstat,23,,,,,,,,,,,,,,,,,,R,A,A,A
-gstat,24,,,,,,,,,,,,,,,,,,R,A,A,A
+gstat,22,,,,,,,,,,,,,,,,,,A,G,G,G
+gstat,23,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,24,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,25,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,,,R,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,,R,A,A,A
+gstat,51,,,,,,,,,,,,,,,,,,A,G,G,G
+gstat,52,,,,,,,,,,,,,,,,,,A,A,A,A
 panel,C11,mcap_plus,-981458000,,G
 panel,C22,over_ev,-261044000,,G
 panel,C26,over_price,-2.097186591936291,,G
@@ -162,13 +164,13 @@ panel,C15,value,2,,G
 panel,C16,value,3,,G
 panel,C17,value,2665.58625,,G
 panel,C18,value,27480.0402,,G
-family,IN-2,,129,6,1,R
+family,IN-2,,130,8,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,3,0,1,R
+family,CT-1,,3,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,8,0,0,G
 family,CT-4,,2,0,0,G
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,,,,LiabilitiesCurrent|0000950170-25-0463
 inexp,total_liabilities,,,,,,,,,,,,,,,,,,14511000,21420000,38990000,55704000
 instat,total_liabilities,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,Liabilities|0000950170-25-046351,Liabilities|0000950170-25-046351,Liabilities|0001193125-26-079498,Liabilities|0001991792-26-000012
-inexp,short_term_debt,,,,,,,,,,,,,,,,,,,0,0,0
-instat,short_term_debt,,,,,,,,,,,,,,,,,,,A,A,A
+inexp,short_term_debt,,,,,,,,,,,,,,,,,,0,0,0,0
+instat,short_term_debt,,,,,,,,,,,,,,,,,,A,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,,,0,3000000,3000000
-instat,long_term_debt,,,,,,,,,,,,,,,,,,,A,A,A
+inexp,long_term_debt,,,,,,,,,,,,,,,,,,0,0,3000000,3000000
+instat,long_term_debt,,,,,,,,,,,,,,,,,,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,,,0,3000000,3000000
-instat,debt,,,,,,,,,,,,,,,,,,R,G,G,G
-insrc,debt,,,,,,,,,,,,,,,,,,,LongTermDebtNoncurrent+FinanceLeaseLiability|0001193125-25-283000;0000950170-25-046351,LongTermDebtNoncurrent|0001193125-26-079498,LongTermDebtNoncurrent|0001991792-26-000012
+inexp,debt,,,,,,,,,,,,,,,,,,0,0,3000000,3000000
+instat,debt,,,,,,,,,,,,,,,,,,G,G,G,G
+insrc,debt,,,,,,,,,,,,,,,,,,FinanceLeaseLiability|0000950170-25-046351,LongTermDebtNoncurrent+FinanceLeaseLiability|0001193125-25-283000;0000950170-25-046351,LongTermDebtNoncurrent|0001193125-26-079498,LongTermDebtNoncurrent|0001991792-26-000012
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,7 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurr
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,477049000,773194500,888291500
 instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
-finding,IN-2,R,2023,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2023,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,,3000000,"blank, but the filing reports it: the README selection gives 3e+06 (debt - short-term debt)"
@@ -328,6 +331,6 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,3000000,"blank, but the filing reports it: the README selection gives 3e+06 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2024,debt,0,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-27), whose comparative balance sheet re-reports 47 other balances at that date"
-finding,CT-1,R,2023,total_assets,199301000,-108589000,assets vs liabilities + equity (+ minority interest): 154.48% apart
+finding,CT-1,A,2023,total_assets,199301000,-108589000,"assets vs liabilities + equity (+ minority interest): 154.48% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-25-046351) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 307,890,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CP-3,A,2024,cash,257068000,8266000,cash moved 31.1x from the prior year
 finding,CP-3,A,2025,cash,32490000,257068000,cash moved 0.126x from the prior year

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QTI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1044305659.556318
+meta,fingerprint_rows,,4176834739.6771364
+meta,fingerprint_cols,,37407173379.587494
 meta,sha256,,71f7328a27e566771209e7691da77b636b5ff101be70cf67f41f765cc24226e2
 meta,rows,,6
 meta,status,,R
-meta,counts,,358;18;15
+meta,counts,,358;21;12
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,,R,R,R,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,11,,,,,,,,,,,,,,,,,,,,R,G
-gstat,12,,,,,,,,,,,,,,,,,,,,R,G
+gstat,11,,,,,,,,,,,,,,,,,,,,A,G
+gstat,12,,,,,,,,,,,,,,,,,,,,A,G
 gstat,13,,,,,,,,,,,,,,,,,,,,,A
 gstat,14,,,,,,,,,,,,,,,,,,,,,A
 gstat,15,,,,,,,,,,,,,,,,,,,,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,R,R,R,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,A,A,A,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,R,R,R,A,G,G
-gstat,52,,,,,,,,,,,,,,,,,R,R,A,A,A
+gstat,51,,,,,,,,,,,,,,,,A,A,A,A,G,G
+gstat,52,,,,,,,,,,,,,,,,,A,A,A,A,A
 panel,C11,mcap_plus,3273000,,G
 panel,C22,over_ev,-7249000,,G
 panel,C26,over_price,-0.9391997818826255,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,3,0,3,R
+family,CT-1,,3,3,0,A
 family,CT-2,,4,0,0,G
 family,CT-3,,12,0,0,G
 family,CT-4,,4,0,0,G
@@ -341,9 +343,9 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,11397000,"blank, but the filing reports it: the README selection gives 1.1397e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2024,debt,9933392,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-25), whose comparative balance sheet re-reports 68 other balances at that date"
-finding,CT-1,R,2021,total_assets,233632998,1328803,assets vs liabilities + equity (+ minority interest): 99.43% apart
-finding,CT-1,R,2022,total_assets,41945571,338725,assets vs liabilities + equity (+ minority interest): 99.19% apart
-finding,CT-1,R,2023,total_assets,23398562,175608,assets vs liabilities + equity (+ minority interest): 99.25% apart
+finding,CT-1,A,2021,total_assets,233632998,1328803,"assets vs liabilities + equity (+ minority interest): 99.43% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-22-013044) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 232,304,195 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2022,total_assets,41945571,338725,"assets vs liabilities + equity (+ minority interest): 99.19% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-23-005063) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 41,606,846 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2023,total_assets,23398562,175608,"assets vs liabilities + equity (+ minority interest): 99.25% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-24-075608) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 23,222,954 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-6,A,2023,cfo,-1944104,-2651143,"four quarters vs the year: 26.67% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,net_income,-4024591,-6098951,"four quarters vs the year: 34.01% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2022,retained_earnings,-4161236,-2774307,retained earnings change vs net income - dividends: 33.33% apart

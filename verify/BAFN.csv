@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BAFN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,40079843432.512367
+meta,fingerprint_rows,,162367757254.74957
+meta,fingerprint_cols,,1404562473678.3984
 meta,sha256,,993a6e77e46a57c96f811ee08cdc47306dd9979f547bf403114aad922485fdd9
 meta,rows,,7
 meta,status,,R
 meta,counts,,400;36;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -336,8 +338,8 @@ finding,IN-2,A,TTM,long_term_debt,0,1138000,"NotesPayable 1,138,000 counted on t
 finding,IN-2,A,TTM,short_term_debt,1138000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3c,A,2022,debt,2844000,2844000,"LineOfCredit 0 is counted beside NotesPayable 2,844,000, which may already hold it"
 finding,IN-3d,A,2022,debt,2844000,,"LineOfCredit at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-28), whose comparative balance sheet re-reports 118 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,44630000,38026000,"cash interest paid is used while InterestIncomeExpenseNet 38,026,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,39912000,45785000,"cash interest paid is used while InterestIncomeExpenseNet 45,785,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,44630000,38026000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 38,026,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,39912000,45785000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 45,785,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-6,A,2021,cfo,101212000,495388000,"four quarters vs the year: 79.57% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,revenue,157820000,116133000,"four quarters vs the year: 26.41% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,cfo,390534000,393395000,four quarters vs the year: 0.73% apart

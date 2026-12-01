@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PEW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2938547620.7869682
+meta,fingerprint_rows,,5459878420.245573
+meta,fingerprint_cols,,77148148062.379532
 meta,sha256,,baa2d4c556f806719e5ca4ca59056d33d22f7dec158dffd7ad0741352c6e8da2
 meta,rows,,4
 meta,status,,A
-meta,counts,,229;12;0
+meta,counts,,229;13;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,34,,,,,,,,,,,,,,,,,,,,,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,,G,G,G,G
+gstat,36,,,,,,,,,,,,,,,,,,A,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,2.9919249615397856,,A
 panel,C30,over_price,3.2478528874737638,,G
 panel,C31,over_price,2.8413512696859375,,G
 panel,C34,over_ev,,,A
-panel,C35,over_price,0.25666666666666665,,G
+panel,C35,over_price,0.25666666666666665,,A
 panel,C36,over_price,0.06882692338782148,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,4,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,7,0,0,G
 family,CT-4,,2,0,0,G
-family,CT-5,,3,0,0,G
+family,CT-5,,3,1,0,A
 family,CT-6,,7,0,0,G
 family,CT-7,,0,2,0,A
 family,SU-1,,,,,N
@@ -327,6 +329,7 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,7567000,"blank, but the filing reports it: the README selection gives 7.567e+06 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,TTM,debt,7567000,7879000,"OtherLongTermDebt 7,879,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,CT-5,A,2023,eps,0.45,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-7,A,2024,retained_earnings,89000,4509000,retained earnings change vs net income - dividends: 98.03% apart
 finding,CT-7,A,2025,retained_earnings,-6078000,-2507000,retained earnings change vs net income - dividends: 58.75% apart
 finding,CP-3,A,2025,cash,110395000,7887000,cash moved 14x from the prior year

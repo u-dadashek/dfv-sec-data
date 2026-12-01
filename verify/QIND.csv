@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QIND
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,4804955554.7296753
+meta,fingerprint_rows,,18241498803.443504
+meta,fingerprint_cols,,118374982821.4445
 meta,sha256,,5c9af74bc017fc3653e9b1a3817d593cc6278eb58582ea827a73c7777284730b
 meta,rows,,8
 meta,status,,R
-meta,counts,,442;35;5
+meta,counts,,441;37;4
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,A,A
 gstat,21,,,,,,,,,,,,,,,,,G,,A,G,G
 gstat,22,,,,,,,,,,,,,,G,G,G,R,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,G,A,A,R,A,G,G
-gstat,24,,,,,,,,,,,,,,,G,A,A,R,A,G,G
+gstat,23,,,,,,,,,,,,,,,G,A,A,A,A,G,G
+gstat,24,,,,,,,,,,,,,,,G,A,A,A,A,G,G
 gstat,25,,,,,,,,,,,,,,G,G,G,G,G,,,
 gstat,26,,,,,,,,,,,,,,G,G,G,G,G,,,
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,G,,,,
 gstat,33,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,,,,,,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
+gstat,36,,,,,,,,,,,,,,G,G,A,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,,G,G,,,R,R
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,A,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,G,G,G,A,G,G,G,G
 gstat,51,,,,,,,,,,,,,,G,G,G,R,A,A,G,G
-gstat,52,,,,,,,,,,,,,,,G,A,R,R,A,G,G
+gstat,52,,,,,,,,,,,,,,,G,A,R,A,A,G,G
 panel,C11,mcap_plus,2651700,,G
 panel,C22,over_ev,875283,,G
 panel,C26,over_price,-0.0068213741460624935,,G
@@ -117,7 +119,7 @@ panel,C28,over_price,-7.687824806135312e-05,,G
 panel,C30,over_price,0.0009687756185908782,,G
 panel,C31,over_price,-0.05876212536658747,,G
 panel,C34,over_ev,-736188,,G
-panel,C35,over_price,-0.02,,G
+panel,C35,over_price,-0.02,,A
 panel,C36,over_price,0.0018073425204995683,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,-0.010064177435093111,,A
@@ -164,7 +166,7 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,234,4,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,1,R
+family,IN-3b,,0,2,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,6,0,A
 family,IN-3e,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,4,0,1,R
 family,CT-2,,3,0,1,R
 family,CT-3,,16,0,0,G
 family,CT-4,,2,2,0,A
-family,CT-5,,8,0,0,G
+family,CT-5,,7,1,0,A
 family,CT-6,,9,6,2,R
 family,CT-7,,3,3,0,A
 family,SU-1,,,,,N
@@ -325,7 +327,7 @@ finding,IN-2,A,2023,cash,103,2492,"equals Cash 2023-12-31 (10-K 0001641172-25-00
 finding,IN-2,A,2023,long_term_debt,,333133,"blank, but the filing reports it: the README selection gives 333,133 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2023,debt,333133,5712677,"NotesPayableCurrent 5,379,544 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,R,2023,debt,333133,5379554,"NotesPayableCurrent 5,379,554 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2023,debt,333133,5379554,"NotesPayableCurrent 5,379,554 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3c,A,2021,debt,590000,295000,"LineOfCredit and LinesOfCreditCurrent carry the same 295,000 and both are counted"
 finding,IN-3d,A,2021,debt,590000,,"LineOfCredit at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-31), whose comparative balance sheet re-reports 23 other balances at that date"
 finding,IN-3d,A,2021,debt,590000,,"LinesOfCreditCurrent at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-31), whose comparative balance sheet re-reports 23 other balances at that date"
@@ -337,6 +339,7 @@ finding,CT-1,R,2022,total_assets,200692193,28084425,assets vs liabilities + equi
 finding,CT-2,R,2022,gross_profit,21672132,-43931476,gross profit vs revenue - cost: 149.33% apart
 finding,CT-4,A,2022,cash,-87597592,1296906,CFO + CFI + CFF vs change in cash: 101.48% apart
 finding,CT-4,A,2023,cash,-644,-1312462,CFO + CFI + CFF vs change in cash: 99.95% apart
+finding,CT-5,A,2021,eps,-0.05,,missing compatible shares_diluted for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2020,cfo,-168463,-173141,"four quarters vs the year: 2.70% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,cfo,-44447249,-43725246,four quarters vs the year: 1.62% apart
 finding,CT-6,A,2023,cfo,2480985,8899479,"four quarters vs the year: 72.12% apart (an older year: quarters may be as first filed, the year restated)"

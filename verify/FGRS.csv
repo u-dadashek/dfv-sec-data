@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FGRS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,58984731204.124458
+meta,fingerprint_rows,,93689066437.530151
+meta,fingerprint_cols,,1864386893405.5579
 meta,sha256,,5608f03c188980f4e452b10c2747dd49e8702fdea722f102ad6870dea0af371e
 meta,rows,,4
 meta,status,,A
 meta,counts,,219;5;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -320,8 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncur
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,1738550500,3160614500
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-3e,A,2023,interest_expense,44833000,49200000,"cash interest paid is used while InterestExpenseOperating 49,200,000 is reported for the period"
-finding,IN-3e,A,2024,interest_expense,55107000,56415000,"cash interest paid is used while InterestExpenseOperating 56,415,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,49892000,48870000,"cash interest paid is used while InterestExpenseOperating 48,870,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,59798000,79373000,"cash interest paid is used while InterestExpenseOperating 79,373,000 is reported for the period"
+finding,IN-3e,A,2023,interest_expense,44833000,49200000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 49,200,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2024,interest_expense,55107000,56415000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 56,415,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,49892000,48870000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 48,870,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,59798000,79373000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 79,373,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2024,cash,171667000,113890000,CFO + CFI + CFF vs change in cash: 33.66% apart

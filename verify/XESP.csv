@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,XESP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1190792523.1194739
-meta,sha256,,fe974b8202b32bdee0b8a3d8bb50e6a1dbe0b1aebc906d70ed55c7ca0c3bfffb
+meta,fingerprint,,1190792523.1111202
+meta,fingerprint_rows,,4416099737.1543064
+meta,fingerprint_cols,,26896846865.408379
+meta,sha256,,4e99d2928442330189a75cfb5bf524108b93a4d5fa24f48bbbe5a221a996c44c
 meta,rows,,9
 meta,status,,R
-meta,counts,,475;5;9
+meta,counts,,474;5;10
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -44,7 +46,7 @@ grid,32,value,,,,,,,,,,,,,,,,,,-0.017155891375985898,-0.015195638010941292,0.025
 grid,33,value,,,,,,,,,,,,,,,,,,,,
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
-grid,36,value,,,,,,,,,,,,,,,-0.14570435452364106,0,-0.04,-0.01,-0.01,-0.00378571259
+grid,36,value,,,,,,,,,,,,,,,-0.14570435452364106,-0.02088391759040355,-0.04,-0.01,-0.01,-0.00378571259
 grid,37,per_adj_share,,,,,,,,,,,,,,-1109437,-1978508.3333333333,-1979989.6666666667,-1286560.3333333333,-637456,-686317,-477084
 grid,38,per_adj_share,,,,,,,,,,,,,,,,,,-1117501.142857143,-1205960.857142857,-1171689
 grid,39,value,,,,,,,,,,,,,,,,,,,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,R,A,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,R,G,G,G,G,G
+gstat,36,,,,,,,,,,,,,,,,R,R,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-0.045700302141215225,,G
 panel,C30,over_price,0.0004865134406127431,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,-0.016666666666666666,,R
+panel,C35,over_price,-0.02,,R
 panel,C36,over_price,-0.00030793673684716345,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,-0.00030793673684716345,,A
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,225,0,9,R
+family,IN-2,,224,0,10,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -221,9 +223,9 @@ insrc,net_income_common,,,,,,,,,,,,,NetIncomeLoss|0001214659-19-002708,NetIncome
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,,,,,,,,,,,,,-0.14570435452364106,0,-0.04,-0.01,-0.01,-0.003785712589517076
-instat,eps,,,,,,,,,,,,,,,,R,G,G,G,G,G
-insrc,eps,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-24-002022,EarningsPerShareBasic|0001683168-24-002022,EarningsPerShareBasic|0001683168-26-004740,EarningsPerShareBasic|0001683168-26-005287,
+inexp,eps,,,,,,,,,,,,,,,,-0.14570435452364106,-0.02088391759040355,-0.04,-0.01,-0.01,-0.003785712589517076
+instat,eps,,,,,,,,,,,,,,,,R,R,G,G,G,G
+insrc,eps,,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-24-002022,EarningsPerShareBasic|0001683168-26-004740,EarningsPerShareBasic|0001683168-26-005287,
 inexp,shares_basic,,,,,,,,,,,,,,,,,21416001,21612741,52178412,53251837,53597042.88219178
 instat,shares_basic,,,,,,,,,,,,,,,,,R,G,G,G,G
 insrc,shares_basic,,,,,,,,,,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-24-002022,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-24-002022,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-26-004740,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-26-005287,WeightedAverageNumberOfSharesOutstandingBasic|
@@ -326,6 +328,7 @@ finding,IN-2,R,2020,shares_outstanding,46937500,18775000,no reported fact or doc
 finding,IN-2,R,2021,eps,-0.05828174181,-0.14570435452364106,no reported fact or documented sum of facts equals this value; the README selection gives -0.145704 (net income to common / weighted shares)
 finding,IN-2,R,2021,shares_diluted,44299105,17719642,no reported fact or documented sum of facts equals this value; the README selection gives 1.77196e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-01-01..2021-12-31 (10-K 0001214659-23-004363))
 finding,IN-2,R,2021,shares_outstanding,53540002.5,21416001,no reported fact or documented sum of facts equals this value; the README selection gives 2.1416e+07 (CommonStockSharesOutstanding 2021-12-31 (10-K 0001214659-22-005093))
+finding,IN-2,R,2022,eps,-0.008353567036,-0.02088391759040355,no reported fact or documented sum of facts equals this value; the README selection gives -0.0208839 (net income to common / weighted shares)
 finding,IN-2,R,2022,shares_basic,53540002.5,21416001,no reported fact or documented sum of facts equals this value; the README selection gives 2.1416e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2022-01-01..2022-12-31 (10-K 0001683168-24-002022))
 finding,IN-2,R,2022,shares_diluted,53540002.5,21416001,no reported fact or documented sum of facts equals this value; the README selection gives 2.1416e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001214659-23-004363))
 finding,IN-2,R,2022,shares_outstanding,53540002.5,21416001,no reported fact or documented sum of facts equals this value; the README selection gives 2.1416e+07 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001214659-23-004363))

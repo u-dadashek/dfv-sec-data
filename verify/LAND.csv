@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LAND
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,69486259772.625626
+meta,fingerprint_rows,,362087884082.87317
+meta,fingerprint_cols,,2545145610711.0923
 meta,sha256,,0bc71b26741cf7678904d35a1dfa2d9dacb464191d4af91ddf173751e25d9ef3
 meta,rows,,16
-meta,status,,R
-meta,counts,,794;53;4
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,797;54;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,48,,,,,,,,G,G,A,A,A,G,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,A,A,A,A,A,G,G,G,G,G
 gstat,50,,,,,,,,,,,,,,,,,,,,,
-gstat,51,,,,,,,G,G,G,G,R,,,,,,,,,,
+gstat,51,,,,,,,G,G,G,G,A,,,,,,,,,,
 gstat,52,,,,,,,,,,,,,,,,,,,,,
 panel,C11,mcap_plus,486107000,,G
 panel,C22,over_ev,,,G
@@ -143,10 +145,10 @@ panel,AB25,adj_shares,,,A
 panel,AB30,adj_shares,43.292846,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
-panel,AI18,value,2,,G
-panel,AJ18,value,9.6545,,G
-panel,AI19,value,0,,G
-panel,AJ19,value,0,,G
+panel,AI18,value,1,,G
+panel,AJ18,value,3.1845,,G
+panel,AI19,value,1,,G
+panel,AJ19,value,6.47,,G
 panel,AI20,value,2,,G
 panel,AJ20,value,9.6545,,G
 panel,AI21,value,2,,G
@@ -156,19 +158,19 @@ panel,AJ22,value,9.6545,,G
 panel,AI23,value,2,,G
 panel,AJ23,value,9.6545,,G
 panel,C12,value,0,,G
-panel,C13,value,2,,G
-panel,C14,value,0,,G
+panel,C13,value,1,,G
+panel,C14,value,1,,G
 panel,C15,value,2,,G
 panel,C16,value,2,,G
 panel,C17,value,9.6545,,G
 panel,C18,value,9.6545,,G
-family,IN-2,,360,41,3,R
+family,IN-2,,363,41,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,12,2,1,R
+family,CT-1,,12,3,0,A
 family,CT-2,,6,0,0,G
 family,CT-3,,23,0,0,G
 family,CT-4,,14,0,0,G
@@ -192,8 +194,8 @@ inexp,revenue,,,,,,,,,,,,25122000,36687000,40692000,57031000,75318000,89236000,9
 instat,revenue,,,,,,A,A,A,A,A,A,G,G,G,G,G,G,G,G,G,G
 insrc,revenue,,,,,,,,,,,,Revenues|0001495240-19-000004,Revenues|0001495240-19-000004,Revenues|0001495240-20-000002,Revenues|0001495240-21-000008,Revenues|0001495240-22-000004,Revenues|0001495240-23-000005,Revenues|0001495240-24-000004,Revenues|0001495240-25-000005,Revenues|0001495240-26-000007,Revenues|
 inexp,cost_of_revenue,,,,,,,,,,,,,,,,,,0,0,9588000,
-instat,cost_of_revenue,,,,,,,R,R,R,,,,,,,,,G,G,G,
-insrc,cost_of_revenue,,,,,,,,,,,,,,,,,,CostOfGoodsAndServicesSold|0001495240-26-000007,CostOfGoodsAndServicesSold|0001495240-26-000007,CostOfGoodsAndServicesSold|0001495240-26-000007,
+instat,cost_of_revenue,,,,,,,G,G,G,,,,,,,,,G,G,G,
+insrc,cost_of_revenue,,,,,,,CostOfRevenue four quarters to 2012-12-31|,CostOfRevenue four quarters to 2013-12-31|,CostOfRevenue four quarters to 2014-12-31|,,,,,,,,,CostOfGoodsAndServicesSold|0001495240-26-000007,CostOfGoodsAndServicesSold|0001495240-26-000007,CostOfGoodsAndServicesSold|0001495240-26-000007,
 inexp,gross_profit,,,,,,,,,,,,,,,,,,90398000,85216000,78751000,
 instat,gross_profit,,,,,,,G,G,G,,,,,,,,,G,G,G,
 insrc,gross_profit,,,,,,,revenue - cost of revenue|,revenue - cost of revenue|,revenue - cost of revenue|,,,,,,,,,Revenues+CostOfGoodsAndServicesSold|,Revenues+CostOfGoodsAndServicesSold|,Revenues+CostOfGoodsAndServicesSold|,
@@ -321,15 +323,12 @@ inexp,assets_avg,,,,,,,,67329656,122688044,190720435.5,281334522,398131500,51369
 instat,assets_avg,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2011,revenue,2964082,,"equals OperatingLeasesIncomeStatementLeaseRevenue, which the README does not list for revenue (undocumented tag)"
-finding,IN-2,R,2012,cost_of_revenue,1488979,,no reported fact or documented sum of facts equals this value
 finding,IN-2,A,2012,long_term_debt,,30817880,"blank, but the filing reports it: the README selection gives 3.08179e+07 (debt - short-term debt)"
 finding,IN-2,A,2012,revenue,3390594,,"equals OperatingLeasesIncomeStatementLeaseRevenue, which the README does not list for revenue (undocumented tag)"
 finding,IN-2,A,2012,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,R,2013,cost_of_revenue,2680685,,no reported fact or documented sum of facts equals this value
 finding,IN-2,A,2013,long_term_debt,,43154165,"blank, but the filing reports it: the README selection gives 4.31542e+07 (debt - short-term debt)"
 finding,IN-2,A,2013,revenue,4038138,,"equals RealEstateRevenueNet, which the README does not list for revenue (undocumented tag)"
 finding,IN-2,A,2013,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,R,2014,cost_of_revenue,5584950,,no reported fact or documented sum of facts equals this value
 finding,IN-2,A,2014,long_term_debt,,86417361,"blank, but the filing reports it: the README selection gives 8.64174e+07 (debt - short-term debt)"
 finding,IN-2,A,2014,revenue,7184922,,"equals RealEstateRevenueNet, which the README does not list for revenue (undocumented tag)"
 finding,IN-2,A,2014,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
@@ -364,13 +363,13 @@ finding,IN-2,A,2025,long_term_debt,,473635000,"blank, but the filing reports it:
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,491119000,"blank, but the filing reports it: the README selection gives 4.91119e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2011,da,505568,,"AmortizationOfIntangibleAssets 173,527 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-01-01..2011-12-31 (10-K 0001193125-14-065072)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2012,da,474480,,"AmortizationOfIntangibleAssets 62,213 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001193125-14-065072)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2013,da,722455,,"AmortizationOfIntangibleAssets 90,669 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-01-01..2013-12-31 (10-K 0001193125-14-065072)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2011,da,505568,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 173,527 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-01-01..2011-12-31 (10-K 0001193125-14-065072)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2012,da,474480,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 62,213 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001193125-14-065072)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2013,da,722455,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 90,669 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-01-01..2013-12-31 (10-K 0001193125-14-065072)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2017,da,7237000,7300000,"Depreciation 6,200,000 + AmortizationOfIntangibleAssets 1,100,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001495240-18-000004))"
 finding,IN-3b,A,2019,da,12790000,12800000,"Depreciation 11,200,000 + AmortizationOfIntangibleAssets 1,600,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001495240-20-000002))"
 finding,IN-3b,A,2021,da,27183000,27200000,"Depreciation 25,900,000 + AmortizationOfIntangibleAssets 1,300,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001495240-22-000004))"
-finding,CT-1,R,2016,total_assets,333985019,322898190,assets vs liabilities + equity (+ minority interest): 3.32% apart
+finding,CT-1,A,2016,total_assets,333985019,322898190,"assets vs liabilities + equity (+ minority interest): 3.32% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001495240-17-000006) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 11,086,829 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2017,total_assets,462278000,454244000,assets vs liabilities + equity (+ minority interest): 1.74% apart
 finding,CT-1,A,2018,total_assets,565119000,560312000,assets vs liabilities + equity (+ minority interest): 0.85% apart
 finding,CP-3,A,2013,cash,16271282,873474,cash moved 18.6x from the prior year

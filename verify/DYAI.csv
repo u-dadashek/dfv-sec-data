@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DYAI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1035569350.2139632
+meta,fingerprint_rows,,7675534003.2552586
+meta,fingerprint_cols,,31566397704.996849
 meta,sha256,,fbcf84a5b43546844e5c92a2dedb5d13dedacfe6bb64f7402195f382d34a6970
 meta,rows,,10
 meta,status,,A
-meta,counts,,554;4;0
+meta,counts,,552;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,G,G,G,G,G,G
+gstat,36,,,,,,,,,,,,,,,,A,G,G,A,A,G
 gstat,37,,,,,,,,,,,,,,G,G,G,,,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0.11408462849069408,,G
 panel,C31,over_price,-0.06592650761814256,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,-0.22333333333333336,,G
+panel,C35,over_price,-0.22333333333333336,,A
 panel,C36,over_price,-0.09878522062142495,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,0.1363004663807835,,G
@@ -172,7 +174,7 @@ family,CT-1,,10,0,0,G
 family,CT-2,,10,0,0,G
 family,CT-3,,10,0,0,G
 family,CT-4,,7,1,0,A
-family,CT-5,,5,0,0,G
+family,CT-5,,3,3,0,A
 family,CT-6,,26,1,0,A
 family,CT-7,,8,0,0,G
 family,SU-1,,,,,N
@@ -321,6 +323,9 @@ inexp,assets_avg,,,,,,,,,,,,,47022483,40376651.5,33762464,25685777,17505970,1096
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,CT-4,A,2025,cash,-655192,-1884419,CFO + CFI + CFF vs change in cash: 65.23% apart
+finding,CT-5,A,2021,eps,-0.47,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2024,eps,-0.2,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2025,eps,-0.23,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2021,revenue,2403831,462463311,"four quarters vs the year: 99.48% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2022-05-12 0001437749-22-012148 first period 2022-03-31 (recast, 2021-01-01..2021-03-31 460,520 > 460,520,000); 2023-05-10 0001437749-23-013643 first period 2023-03-31 (recast, 2022-01-01..2022-03-31 648,427,000 > 648,427)"

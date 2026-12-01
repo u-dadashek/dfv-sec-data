@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,STLE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,10047059347.092438
+meta,fingerprint_rows,,16975957502.754442
+meta,fingerprint_cols,,292733711260.29633
 meta,sha256,,b35b040407edb49c08fe891e0af89fc614965748831d06ff6387c8b5f9217a5f
 meta,rows,,3
 meta,status,,A
 meta,counts,,163;9;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -324,8 +326,8 @@ finding,IN-2,A,2025,long_term_debt,,0,"blank, while the filing reports zero (deb
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,7374000,"blank, but the filing reports it: the README selection gives 7.374e+06 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,2024,interest_expense,9475000,16674000,"cash interest paid is used while InterestIncomeExpenseNet 16,674,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,14451000,31847000,"cash interest paid is used while InterestIncomeExpenseNet 31,847,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,19281000,50754000,"cash interest paid is used while InterestIncomeExpenseNet 50,754,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,9475000,16674000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 16,674,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,14451000,31847000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 31,847,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,19281000,50754000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 50,754,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-1,A,TTM,total_assets,1275233000,1275233000,"balances only with redeemable or temporary equity (RedeemableNoncontrollingInterestEquityCommonCarryingAmount 7,085,000), which the liabilities and equity leave out"
 finding,SU-1,A,2025,acquisitions,43357000,,"acquisitions is positive (43,357,000); outlays are negative"

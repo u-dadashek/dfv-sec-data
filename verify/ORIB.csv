@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ORIB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,68083798.247346699
-meta,sha256,,f262d83f1e96b56853cb4c77b81622ba62cbb7f7882dd94e386079f11325b8f0
+meta,fingerprint,,68083798.193690971
+meta,fingerprint_rows,,227428985.99793872
+meta,fingerprint_cols,,1554208088.9945292
+meta,sha256,,f1ebadc90ddb5f96d8125a76c5e8b72a90a362dccbcfccfb8ceac7fe135849f8
 meta,rows,,6
-meta,status,,R
-meta,counts,,315;5;3
+meta,status,,A
+meta,counts,,318;5;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-25
 grid,5,value,,,,,,,,,,,,,,,2022,2023,2024,2025,2026,TTM
@@ -44,7 +46,7 @@ grid,32,value,,,,,,,,,,,,,,,,,,-0.006663771671333332,-0.011848255432999999,-0.00
 grid,33,value,,,,,,,,,,,,,,,,,,,,
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
-grid,36,value,,,,,,,,,,,,,,,0,0,0,0,0,-0.01094404213
+grid,36,value,,,,,,,,,,,,,,,-0.013345,-0.009605661619,-0.01723370639,0,-0.01347136274,-0.01094404213
 grid,37,per_adj_share,,,,,,,,,,,,,,,,,-36076,-32080.333333333332,-35995,-29625.666666666668
 grid,38,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,39,value,,,,,,,,,,,,,,,,,,,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,R,G,R,G,R,G
+gstat,36,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,A,A,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-0.012472021066491113,,G
 panel,C30,over_price,0.0025049374588545096,,G
 panel,C31,over_price,-0.05871461487820935,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,0,,R
+panel,C35,over_price,-0.008946456003,,G
 panel,C36,over_price,-0.010060456440640773,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,-0.015342879087118717,,G
@@ -172,7 +174,7 @@ family,CT-1,,4,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,10,0,0,G
 family,CT-4,,0,3,0,A
-family,CT-5,,3,0,3,R
+family,CT-5,,6,0,0,G
 family,CT-6,,16,2,0,A
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
@@ -221,9 +223,9 @@ insrc,net_income_common,,,,,,,,,,,,,,,,NetIncomeLoss|0001683168-22-004683,NetInc
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,,,,,,,,,,,,,0,0,0,0,0,-0.010944042132982225
+inexp,eps,,,,,,,,,,,,,,,,-0.013345,-0.009605661619486503,-0.017233706385780118,0,-0.013471362738643845,-0.010944042132982225
 instat,eps,,,,,,,,,,,,,,,,G,G,G,G,G,G
-insrc,eps,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-23-004416,EarningsPerShareBasic|0001683168-23-004416,EarningsPerShareBasic|0001683168-24-003963,EarningsPerShareBasic|0001683168-25-004973,EarningsPerShareBasic|0001683168-26-005342,
+insrc,eps,,,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-25-004973,,
 inexp,shares_basic,,,,,,,,,,,,,,,,2000000,3038000,3038000,3038000,3038000,3038000
 instat,shares_basic,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,shares_basic,,,,,,,,,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-23-004416,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-23-004416,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-24-003963,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-25-004973,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-26-005342,WeightedAverageNumberOfSharesOutstandingBasic|
@@ -323,8 +325,5 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
 finding,CT-4,A,2024,cash,-6591,0,CFO + CFI + CFF vs change in cash: 100.00% apart
 finding,CT-4,A,2025,cash,18330,0,CFO + CFI + CFF vs change in cash: 100.00% apart
 finding,CT-4,A,2026,cash,-14479,0,CFO + CFI + CFF vs change in cash: 100.00% apart
-finding,CT-5,R,2022,eps,0,-0.013345,EPS vs net income to common / weighted shares: 100.00% apart
-finding,CT-5,R,2024,eps,0,-0.017233706385780118,EPS vs net income to common / weighted shares: 100.00% apart
-finding,CT-5,R,2026,eps,0,-0.013471362738643845,EPS vs net income to common / weighted shares: 100.00% apart
 finding,CT-6,A,2022,net_income,-26690,-28615,"four quarters vs the year: 6.73% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,net_income,-29182,-29785,"four quarters vs the year: 2.02% apart (an older year: quarters may be as first filed, the year restated)"

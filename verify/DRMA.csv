@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DRMA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-237192939.81405768
+meta,fingerprint_rows,,-761812146.10774601
+meta,fingerprint_cols,,-4137594454.40061
 meta,sha256,,8038e5742a90733f5216f1556f87772fcecf0d2b9c397e18d7dc3245bb48208b
 meta,rows,,7
 meta,status,,R
-meta,counts,,333;7;10
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,333;10;8
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,-46.37816312744342,-3.095531721602142,-6.565377893949
 grid,52,value,,,,,,,,,,,,,,0,0.9290142585044314,,,,,
 gstat,5,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,7,,,,,,,,,,,,,,,R,A,,R,R,R,G
+gstat,7,,,,,,,,,,,,,,,R,A,,R,R,A,G
 gstat,8,,,,,,,,,,,,,,,,,,,,,
 gstat,9,,,,,,,,,,,,,,,,,,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -78,11 +80,11 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
-gstat,22,,,,,,,,,,,,,,,R,A,,R,R,R,G
+gstat,22,,,,,,,,,,,,,,,R,A,,R,R,A,G
 gstat,23,,,,,,,,,,,,,,,R,A,,,,,
 gstat,24,,,,,,,,,,,,,,,R,A,,,,,
-gstat,25,,,,,,,,,,,,,,,R,A,,R,R,R,G
-gstat,26,,,,,,,,,,,,,,,R,A,,R,R,R,G
+gstat,25,,,,,,,,,,,,,,,R,A,,R,R,A,G
+gstat,26,,,,,,,,,,,,,,,R,A,,R,R,A,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
@@ -92,11 +94,11 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,R
 gstat,33,,,,,,,,,,,,,,,R,A,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,G,G,G,R,R,G,G
+gstat,36,,,,,,,,,,,,,,,G,G,A,A,R,G,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,R,A,,R,R,R,G
+gstat,40,,,,,,,,,,,,,,,R,A,,R,R,A,G
 gstat,41,,,,,,,,,,,,,,,,,G,G,G,A,A
 gstat,42,,,,,,,,,,,,,,,,,,,,,A
 gstat,43,,,,,,,,,,,,,,,,,,,,,
@@ -172,12 +174,12 @@ family,CT-1,,7,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,11,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,4,0,2,R
+family,CT-5,,4,2,1,R
 family,CT-6,,12,1,0,A
 family,CT-7,,5,0,0,G
 family,SU-1,,,,,N
 family,SU-2,,0,0,4,R
-family,SU-3,,0,1,4,R
+family,SU-3,,0,2,3,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -323,7 +325,8 @@ insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2020,preferred_dividends,230000,2300000,"equals DividendsPreferredStock 2020-01-01..2020-12-31 (10-Q 0001654954-22-015035), not the README selection; the README selection gives 2.3e+06 (DividendsPreferredStock 2020-01-01..2020-12-31 (10-Q 0001654954-22-011375))"
 finding,IN-2,A,2021,preferred_dividends,120000,2300000,"equals DividendsPreferredStock 2021-01-01..2021-12-31 (10-Q 0001654954-22-015035), not the README selection; the README selection gives 2.3e+06 (DividendsPreferredStock 2021-01-01..2021-12-31 (10-Q 0001654954-22-006966))"
 finding,IN-3d,A,2021,debt,0,,"LongTermDebtCurrent at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-21), whose comparative balance sheet re-reports 27 other balances at that date"
-finding,CT-5,R,2023,eps,-400.5,-5998.1300787983255,EPS vs net income to common / weighted shares: 93.32% apart
+finding,CT-5,A,2022,eps,-2088.001356,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2023,eps,-400.5,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2024,eps,-80.3,-803.2385241936538,EPS vs net income to common / weighted shares: 90.00% apart
 finding,CT-6,A,2025,cfo,-7757559,-7800000,four quarters vs the year: 0.54% apart
 finding,SU-2,R,2020,shares,796.253233,,"shares 796 is more than 100x away from the company median 152,977"
@@ -334,6 +337,6 @@ finding,SU-3,A,2021,shares_outstanding,3470.25983,1792.595503,"shares outstandin
 finding,SU-3,R,2023,shares_outstanding,26205.6,1299.52,"shares outstanding 26,206 is 20.17x the weighted count 1,300"
 finding,SU-3,R,2024,shares_diluted,152977.2,,"diluted 152,977 vs basic 15,297: not the same split basis"
 finding,SU-3,R,2024,shares_outstanding,251776.8,15297.4,"shares outstanding 251,777 is 16.46x the weighted count 15,297"
-finding,SU-3,R,2025,shares_outstanding,2660110,926192,"shares outstanding 2,660,110 is 2.87x the weighted count 926,192"
+finding,SU-3,A,2025,shares_outstanding,2660110,926192,"shares outstanding 2,660,110 is 2.87x the weighted count 926,192; ruling X2: both counts are the filing's own facts as filed (0001493152-26-012992)"
 finding,CP-3,A,2021,cash,10798806,530400,cash moved 20.4x from the prior year
 finding,CP-3,A,2021,total_assets,11623940,605453,total_assets moved 19.2x from the prior year

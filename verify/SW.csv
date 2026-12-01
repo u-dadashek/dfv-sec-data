@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1318677561336.6589
+meta,fingerprint_rows,,2942791603990.4883
+meta,fingerprint_cols,,41449064510990.289
 meta,sha256,,29a0c206f3741c49c65a257f08c046dff519983d7b6a44d6dc0360c295e8156c
 meta,rows,,5
 meta,status,,R
 meta,counts,,322;17;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -329,11 +331,11 @@ finding,IN-2,A,2024,long_term_debt,12542000000,13595000000,"equals LongTermDebtA
 finding,IN-2,A,2024,short_term_debt,1053000000,0,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,13427000000,13773000000,"equals LongTermDebtAndCapitalLeaseObligations, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.3773e+10 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,346000000,0,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2022,da,564000000,,"AmortizationOfIntangibleAssets 52,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0002005951-25-000005)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,580000000,,"AmortizationOfIntangibleAssets 52,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0002005951-25-000005)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,1464000000,,"AmortizationOfIntangibleAssets 101,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0002005951-25-000005)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,564000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 52,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0002005951-25-000005)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,580000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 52,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0002005951-25-000005)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,1464000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 101,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0002005951-25-000005)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2024,debt,13595000000,14648000000,"DebtCurrent 1,053,000,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3b,A,2025,da,2550000000,,"AmortizationOfIntangibleAssets 148,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001628280-26-012555)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,2550000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 148,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001628280-26-012555)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2025,debt,13773000000,14119000000,"DebtCurrent 346,000,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3d,A,2024,debt,13595000000,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-27), whose comparative balance sheet re-reports 83 other balances at that date"
 finding,CT-4,A,2024,cash,-24000000,-145000000,CFO + CFI + CFF vs change in cash: 83.45% apart

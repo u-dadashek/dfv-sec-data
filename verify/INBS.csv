@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INBS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-104684066.02624939
+meta,fingerprint_rows,,-1163431.6041713418
+meta,fingerprint_cols,,923139516.34399807
 meta,sha256,,0268f41c1a78bbe2b1a7e767bda45a454111ce9a915f393f763d178209583548
 meta,rows,,8
 meta,status,,R
 meta,counts,,460;26;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -330,7 +332,7 @@ finding,IN-2,A,2022,shares_diluted,36663.15,305.52625,share basis differs from t
 finding,IN-2,A,2022,shares_outstanding,744495.2,6204.126666666667,"share basis differs from the SEC split chain by 120; the README selection gives 6,204.13 (CommonStockSharesOutstanding 2022-06-30 (10-K 0001493152-22-026526) x split factor 0.000416667)"
 finding,IN-3b,A,2023,da,814481,884551,"Depreciation 33,769 + AmortizationOfIntangibleAssets 850,782 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-07-01..2023-06-30 (10-K 0001493152-23-029992))"
 finding,IN-3b,A,2026,da,1163847,1220868,"Depreciation 68,331 + AmortizationOfIntangibleAssets 1,152,537 exceed the combined D&A (DepreciationAndAmortization 2025-07-01..2026-06-30 (10-K 0001493152-26-039136))"
-finding,IN-3b,A,TTM,da,1143007,,"AmortizationOfIntangibleAssets 1,145,542 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2026-06-30 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,1143007,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,145,542 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2026-06-30 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-5,A,2021,eps,-13.6,-13.513899239991682,EPS vs net income to common / weighted shares: 0.63% apart
 finding,CT-5,A,2022,eps,-11.4,-11.327517276710278,EPS vs net income to common / weighted shares: 0.64% apart
 finding,CT-6,A,2020,net_income,-3163776,-3194435,four quarters vs the year: 0.96% apart

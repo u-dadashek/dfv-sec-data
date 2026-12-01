@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PYPL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,5788814916470.6396
+meta,fingerprint_rows,,32247146362094.617
+meta,fingerprint_cols,,180858694563105.22
 meta,sha256,,380f5bb95d978830ad6878e91eaf9c72bc0996cf82a21136df2002cdb50a09a8
 meta,rows,,14
 meta,status,,A
 meta,counts,,881;31;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -332,8 +334,8 @@ finding,IN-2,A,2024,long_term_debt,,9902000000,"blank, but the filing reports it
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,10831000000,10950000000,another split of the debt total than the README export rule; the README selection gives 1.095e+10 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,2533000000,2414000000,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.414e+09 (short-term debt)"
-finding,IN-3b,A,2019,debt,4965000000,5000000000,"NotesPayable 5,000,000,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent)"
-finding,IN-3b,A,TTM,da,969000000,,"AmortizationOfIntangibleAssets 131,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,debt,4965000000,5000000000,"NotesPayable 5,000,000,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
+finding,IN-3b,A,TTM,da,969000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 131,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,debt,13364000000,15897000000,"DebtCurrent 2,533,000,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3d,A,2021,debt,17049000000,,"NotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-10), whose comparative balance sheet re-reports 90 other balances at that date"
 finding,CT-4,A,2018,cash,5061000000,4692000000,CFO + CFI + CFF vs change in cash: 7.29% apart

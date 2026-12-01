@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SRFM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-2779886964.4073944
+meta,fingerprint_rows,,-11227897981.820065
+meta,fingerprint_cols,,-55502818818.310585
 meta,sha256,,a690d108539103ec0a43ec606cddfa0f6a6db6a0a12f97eef1ba7e819df2c530
 meta,rows,,5
 meta,status,,A
 meta,counts,,318;15;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -323,11 +325,11 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2025,preferred_stock,,0,"blank, while the filing reports zero (PreferredStockValue 2025-12-31 (10-Q 0001193125-26-216903))"
 finding,IN-2,A,TTM,long_term_debt,35049000,34769000,another split of the debt total than the README export rule; the README selection gives 3.4769e+07 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,24598000,24878000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.4878e+07 (short-term debt)"
-finding,IN-3b,A,2022,da,1027000,,"AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0000950170-24-038767)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,3762000,,"AmortizationOfIntangibleAssets 1,800,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-24-038767)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,8341000,,"AmortizationOfIntangibleAssets 3,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-043326)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,9294000,,"AmortizationOfIntangibleAssets 3,100,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-104468)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,10140000,,"AmortizationOfIntangibleAssets 3,100,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,1027000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0000950170-24-038767)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,3762000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,800,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-24-038767)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,8341000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-043326)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,9294000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,100,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-104468)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,10140000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,100,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-1,A,2022,total_assets,13697000,13697000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 130,667,000), which the liabilities and equity leave out"
 finding,CT-4,A,2025,cash,1088000,-8435000,CFO + CFI + CFF vs change in cash: 112.90% apart
 finding,SU-3,A,2023,shares_outstanding,10878633.86,5638129.429,"shares outstanding 10,878,634 is 1.93x the weighted count 5,638,129"

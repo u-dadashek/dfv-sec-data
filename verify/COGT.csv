@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,COGT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,10885311119.294689
+meta,fingerprint_rows,,31914451200.286316
+meta,fingerprint_cols,,445393165423.96698
 meta,sha256,,da8821779acd723068bfa90dc011bcc095bbae309866c01ab536e0d8d243dc2f
 meta,rows,,10
-meta,status,,R
-meta,counts,,539;14;2
+meta,status,,A
+meta,counts,,539;16;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,33,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,34,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,36,,,,,,,,,,,,,,,,G,G,G,R,R,G
+gstat,36,,,,,,,,,,,,,,,,G,G,G,A,A,G
 gstat,37,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,3.261167213008017,,G
 panel,C30,over_price,4.547172600673055,,G
 panel,C31,over_price,2.8031358497400554,,G
 panel,C34,over_ev,-30183333.333333332,,G
-panel,C35,over_price,-2.1733333333333333,,R
+panel,C35,over_price,-2.1733333333333333,,A
 panel,C36,over_price,-0.19127843412367412,,G
 panel,C37,over_price,-0.19414077091508394,,G
 panel,C38,over_price,-0.14105151222032833,,G
@@ -172,7 +174,7 @@ family,CT-1,,9,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,20,0,0,G
 family,CT-4,,8,0,0,G
-family,CT-5,,4,0,2,R
+family,CT-5,,4,2,0,A
 family,CT-6,,23,0,0,G
 family,CT-7,,7,1,0,A
 family,SU-1,,,,,N
@@ -328,8 +330,8 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,223744000,"blank, but the filing reports it: the README selection gives 2.23744e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-1,A,2017,total_assets,49115000,49115000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 77,151,000), which the liabilities and equity leave out"
-finding,CT-5,R,2024,eps,-1.94,-2.4635793286187626,EPS vs net income to common / weighted shares: 21.25% apart
-finding,CT-5,R,2025,eps,-2.16,-2.5518891444404463,EPS vs net income to common / weighted shares: 15.36% apart
+finding,CT-5,A,2024,eps,-1.94,-2.4635793286187626,"EPS vs net income to common / weighted shares: 21.25% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0000950170-25-026115); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2025,eps,-2.16,-2.5518891444404463,"EPS vs net income to common / weighted shares: 15.36% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001193125-26-053334); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2018,retained_earnings,-40720000,-34532000,retained earnings change vs net income - dividends: 15.20% apart
 finding,CP-2,A,2017,net_income,-25492000,,"restated: NetIncomeLoss first filed 25,500,000 (2018-05-14), latest -25,492,000 (2019-03-28)"
 finding,CP-3,A,2020,cash,242190000,37424000,cash moved 6.47x from the prior year

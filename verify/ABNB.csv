@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ABNB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1066810553222.5835
+meta,fingerprint_rows,,3619863049766.27
+meta,fingerprint_cols,,30799203774706.266
 meta,sha256,,df78ce633d6853e132d19647afa5155f5004fac6f6267b9aedeaec8fa5aefed8
 meta,rows,,8
 meta,status,,A
 meta,counts,,493;24;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -324,8 +326,8 @@ finding,IN-2,A,2022,long_term_debt,,1987000000,"blank, but the filing reports it
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2023,long_term_debt,,1991000000,"blank, but the filing reports it: the README selection gives 1.991e+09 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2019,da,57200000,,"AmortizationOfIntangibleAssets 46,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001559720-22-000006)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2020,da,67200000,,"AmortizationOfIntangibleAssets 36,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001559720-22-000006)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,57200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 46,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001559720-22-000006)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,67200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 36,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001559720-22-000006)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2021,da,85600000,109600000,"Depreciation 86,000,000 + AmortizationOfIntangibleAssets 23,600,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001559720-22-000006))"
 finding,IN-3b,A,2022,da,42600000,62100000,"Depreciation 43,000,000 + AmortizationOfIntangibleAssets 19,100,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001559720-23-000003))"
 finding,IN-3d,A,2021,debt,2000000000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-17), whose comparative balance sheet re-reports 77 other balances at that date"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MEDS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,35434718.233646244
+meta,fingerprint_rows,,476905014.64608151
+meta,fingerprint_cols,,17681663854.001289
 meta,sha256,,d7367aaddc8e8cc745c53b7a087aad391506d54378d665478fa340b8c977bbe2
 meta,rows,,4
-meta,status,,R
-meta,counts,,241;6;2
+meta,status,,A
+meta,counts,,241;8;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,G
 gstat,33,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,34,,,,,,,,,,,,,,,,,,,,,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,,R,R,G,
+gstat,36,,,,,,,,,,,,,,,,,,A,A,G,
 gstat,37,,,,,,,,,,,,,,,,,,,,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-3.739235854776637,,A
 panel,C30,over_price,0.10075752386606085,,G
 panel,C31,over_price,-7.048857245058717,,G
 panel,C34,over_ev,,,A
-panel,C35,over_price,-27.333333333333332,,R
+panel,C35,over_price,-27.333333333333332,,A
 panel,C36,over_price,-0.8758822486456378,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,4,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,11,0,0,G
 family,CT-4,,2,0,0,G
-family,CT-5,,1,0,2,R
+family,CT-5,,1,2,0,A
 family,CT-6,,8,0,0,G
 family,CT-7,,2,0,0,G
 family,SU-1,,,,,N
@@ -322,8 +324,8 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
 finding,IN-3b,A,TTM,debt,18163737,41886079,"LongTermDebtCurrent 23,722,342 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,TTM,debt,18163737,23722342,"LongTermDebtCurrent 23,722,342 is reported at this date, more than the whole debt total (LongTermDebt)"
-finding,CT-5,R,2023,eps,-3,-3.237571556350626,EPS vs net income to common / weighted shares: 7.34% apart
-finding,CT-5,R,2024,eps,-7.5,-7.254946083750259,EPS vs net income to common / weighted shares: 3.27% apart
+finding,CT-5,A,2023,eps,-3,-3.237571556350626,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2024,eps,-7.5,-7.254946083750259,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CP-3,A,2024,cash,1028336,1364,cash moved 754x from the prior year
 finding,CP-3,A,2024,debt,23382901,350000,debt moved 66.8x from the prior year
 finding,CP-3,A,2024,total_assets,57332650,338364,total_assets moved 169x from the prior year

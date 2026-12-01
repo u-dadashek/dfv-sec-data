@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FMBH
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,272964241791.6156
+meta,fingerprint_rows,,1777143493792.2244
+meta,fingerprint_cols,,8373318070497.4863
 meta,sha256,,33a0dff2fdd880d59ddceaa617fee47340cd8987510bbb7fffeb3a87d446b2fd
 meta,rows,,18
 meta,status,,A
-meta,counts,,1031;36;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,1031;37;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,,
 gstat,34,,,,,,,A,A,G,G,G,G,G,G,G,G,G,G,G,,
 gstat,35,,,,,,,,,,,A,A,G,G,G,G,G,G,G,,
-gstat,36,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,198330333.33333334,,A
-panel,C35,over_price,3.44,,G
+panel,C35,over_price,3.44,,A
 panel,C36,over_price,4.1064937136560316,,G
 panel,C37,over_price,3.9131458209632344,,G
 panel,C38,over_price,6.902494707837613,,G
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,37,0,0,G
 family,CT-4,,10,0,0,G
-family,CT-5,,17,0,0,G
+family,CT-5,,17,1,0,A
 family,CT-6,,48,0,0,G
 family,CT-7,,6,9,0,A
 family,SU-1,,,,,N
@@ -343,9 +345,10 @@ finding,IN-3d,A,2013,debt,40620000,,"LongTermDebt at 2013-12-31 is not reported 
 finding,IN-3d,A,2014,debt,40620000,,"LongTermDebt at 2014-12-31 is not reported again by the next 10-K (filed 2016-03-04), whose comparative balance sheet re-reports 127 other balances at that date"
 finding,IN-3d,A,2016,debt,18063000,,"ShortTermBorrowings at 2016-12-31 is not reported again by the next 10-K (filed 2018-03-02), whose comparative balance sheet re-reports 124 other balances at that date"
 finding,IN-3d,A,2019,debt,0,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-08), whose comparative balance sheet re-reports 118 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,128808000,228728000,"cash interest paid is used while InterestIncomeExpenseNet 228,728,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,116323000,256165000,"cash interest paid is used while InterestIncomeExpenseNet 256,165,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,132655000,296350000,"cash interest paid is used while InterestIncomeExpenseNet 296,350,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,128808000,228728000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 228,728,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,116323000,256165000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 256,165,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,132655000,296350000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 296,350,000 is reported for the period (not an expense tag the README lists)"
+finding,CT-5,A,2009,eps,1.04,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-7,A,2011,retained_earnings,5383000,9675000,retained earnings change vs net income - dividends: 44.36% apart
 finding,CT-7,A,2012,retained_earnings,7247000,11182000,retained earnings change vs net income - dividends: 35.19% apart
 finding,CT-7,A,2013,retained_earnings,7592000,12708000,retained earnings change vs net income - dividends: 40.26% apart

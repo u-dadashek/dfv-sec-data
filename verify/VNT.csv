@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VNT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,328098817638.36572
+meta,fingerprint_rows,,1449849047481.4204
+meta,fingerprint_cols,,10238373377619.1
 meta,sha256,,a778fc8a730f3afbc170b496f7c8725ec853d2e3b57eed0cf7b6b28b69847ee9
 meta,rows,,9
 meta,status,,R
-meta,counts,,606;8;2
+meta,counts,,606;9;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -177,7 +179,7 @@ family,CT-6,,21,0,0,G
 family,CT-7,,5,1,0,A
 family,SU-1,,,,,N
 family,SU-2,,0,0,1,R
-family,SU-3,,0,0,1,R
+family,SU-3,,0,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -326,7 +328,7 @@ finding,CT-4,A,2022,cash,-356600000,-368100000,CFO + CFI + CFF vs change in cash
 finding,CT-4,A,2025,cash,119000000,135800000,CFO + CFI + CFF vs change in cash: 12.37% apart
 finding,CT-7,A,2020,retained_earnings,-13600000,342000000,retained earnings change vs net income - dividends: 103.98% apart
 finding,SU-2,R,2019,shares_outstanding,1000,,"shares_outstanding 1,000 is more than 100x away from the company median 156,000,000"
-finding,SU-3,R,2019,shares_outstanding,1000,168400000,"shares outstanding 1,000 is 0.00x the weighted count 168,400,000"
+finding,SU-3,A,2019,shares_outstanding,1000,168400000,"shares outstanding 1,000 is 0.00x the weighted count 168,400,000; ruling X2: both counts are the filing's own facts as filed (0001786842-21-000013)"
 finding,CP-3,A,2020,debt,1806200000,41400000,debt moved 43.6x from the prior year
 finding,CP-3,A,2020,equity,187800000,1811200000,equity moved 0.104x from the prior year
 finding,CP-4,A,2023,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)

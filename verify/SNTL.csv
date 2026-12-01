@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SNTL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,170713369.50730368
+meta,fingerprint_rows,,669239515.21121693
+meta,fingerprint_cols,,3072741054.0480819
 meta,sha256,,67ea2c183bc669af8f055887ef0c1b3f1b10ea0fe090c2c95ef362c6685633f7
 meta,rows,,6
 meta,status,,R
-meta,counts,,377;25;5
+meta,counts,,377;29;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-20
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,G,,
 gstat,33,,,,,,,,,,,,,,,,G,G,G,G,A,A
 gstat,34,,,,,,,,,,,,,,,,,,G,G,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,R,R,R,G,R,G
+gstat,36,,,,,,,,,,,,,,,,A,A,A,G,A,G
 gstat,37,,,,,,,,,,,,,,,,,,G,G,,
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-0.049747438884907666,,G
 panel,C30,over_price,0,,G
 panel,C31,over_price,-0.4820169687532611,,G
 panel,C34,over_ev,-919209.6666666666,,A
-panel,C35,over_price,-0.15,,R
+panel,C35,over_price,-0.15,,A
 panel,C36,over_price,-0.0024795774292649003,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,5,0,1,R
 family,CT-3,,18,0,0,G
 family,CT-4,,2,1,0,A
-family,CT-5,,2,0,4,R
+family,CT-5,,2,4,0,A
 family,CT-6,,13,2,0,A
 family,CT-7,,1,3,0,A
 family,SU-1,,,,,N
@@ -335,10 +337,10 @@ finding,IN-3b,A,TTM,da,210253,758183,"Depreciation 101,245 + AmortizationOfIntan
 finding,IN-3d,A,2024,debt,924730,,"LongTermNotesPayable at 2024-12-31 is not reported again by the next 10-K (filed 2026-06-05), whose comparative balance sheet re-reports 71 other balances at that date"
 finding,CT-2,R,2024,gross_profit,413460,4605338,gross profit vs revenue - cost: 91.02% apart
 finding,CT-4,A,2025,cash,66011,-25037,CFO + CFI + CFF vs change in cash: 137.93% apart
-finding,CT-5,R,2021,eps,-0.21,-0.1455953356395886,EPS vs net income to common / weighted shares: 30.67% apart
-finding,CT-5,R,2022,eps,0.03,0.014464739607273618,EPS vs net income to common / weighted shares: 51.78% apart
-finding,CT-5,R,2023,eps,-0.27,-0.28951485659979437,EPS vs net income to common / weighted shares: 6.74% apart
-finding,CT-5,R,2025,eps,9390000,0.17613094580019054,EPS vs net income to common / weighted shares: 100.00% apart
+finding,CT-5,A,2021,eps,-0.21,-0.1455953356395886,"EPS vs net income to common / weighted shares: 30.67% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001096906-23-002268); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2022,eps,0.03,0.014464739607273618,"EPS vs net income to common / weighted shares: 51.78% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001096906-23-002268); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2023,eps,-0.27,-0.28951485659979437,"EPS vs net income to common / weighted shares: 6.74% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001096906-24-001296); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2025,eps,9390000,0.17613094580019054,"EPS vs net income to common / weighted shares: 100.00% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001096906-26-000918); two-class or participating-security allocations are not income to common / shares"
 finding,CT-6,A,2025,net_income,1664817,1636463,four quarters vs the year: 1.70% apart
 finding,CT-6,A,TTM,net_income,2313381,2290711,four quarters vs the year: 0.98% apart
 finding,CT-7,A,2022,retained_earnings,204894,113445,retained earnings change vs net income - dividends: 44.63% apart

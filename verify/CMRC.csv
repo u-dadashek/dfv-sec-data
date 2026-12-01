@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CMRC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,19169992479.16328
+meta,fingerprint_rows,,70854667366.901459
+meta,fingerprint_cols,,543019521456.74713
 meta,sha256,,d5e61d31e6f8aa27f60faa57c7ad8df7918555ba875540f45462663b8bdbca2f
 meta,rows,,9
-meta,status,,R
-meta,counts,,548;19;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,548;20;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,A,A,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,11,,,,,,,,,,,,,,,,R,G,G,G,G,G
-gstat,12,,,,,,,,,,,,,,,,R,A,A,A,A,A
+gstat,11,,,,,,,,,,,,,,,,A,G,G,G,G,G
+gstat,12,,,,,,,,,,,,,,,,A,A,A,A,A,A
 gstat,13,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,14,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,15,,,,,,,,,,,,,,,G,G,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,R,A,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,R,,A,G,A,A,A,A
+gstat,51,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,A,,A,G,A,A,A,A
 panel,C11,mcap_plus,-5348000,,G
 panel,C22,over_ev,12163000,,A
 panel,C26,over_price,0.40562587370475506,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
-family,CT-1,,7,0,1,R
+family,CT-1,,7,1,0,A
 family,CT-2,,9,0,0,G
 family,CT-3,,21,0,0,G
 family,CT-4,,6,0,0,G
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,,,,G,,A,G,G,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,40865000,,335537000,337497000,340161000,216466000,157049000,156290000
 instat,debt,,,,,,,,,,,,,,G,,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001564590-21-009501,,LongTermDebtNoncurrent|0001564590-22-008093,LongTermDebt|0000950170-23-038567,LongTermDebt+FinanceLeaseLiability|0000950170-24-022864,LongTermDebt+FinanceLeaseLiability|0000950170-25-029211,LongTermDebt+FinanceLeaseLiability|0001193125-26-085687,LongTermDebt+FinanceLeaseLiability|0001193125-26-448555
+insrc,debt,,,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001564590-21-009501,,LongTermDebtNoncurrent|0001564590-22-008093,DebtCurrent+LongTermDebtNoncurrent|0000950170-23-061112;0000950170-23-005598,LongTermDebt+FinanceLeaseLiability|0000950170-24-022864,LongTermDebt+FinanceLeaseLiability|0000950170-25-029211,LongTermDebt+FinanceLeaseLiability|0001193125-26-085687,LongTermDebt+FinanceLeaseLiability|0001193125-26-448555
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -328,15 +330,15 @@ finding,IN-2,A,2025,long_term_debt,,157049000,"blank, but the filing reports it:
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,156290000,"blank, but the filing reports it: the README selection gives 1.5629e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2021,da,2800000,,"AmortizationOfIntangibleAssets 3,284,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001564590-22-008093)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,3300000,,"AmortizationOfIntangibleAssets 8,078,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0000950170-23-005598)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,4100000,,"AmortizationOfIntangibleAssets 8,422,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-24-022864)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,4000000,,"AmortizationOfIntangibleAssets 9,736,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-029211)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,4000000,,"AmortizationOfIntangibleAssets 8,475,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-085687)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,12079000,,"AmortizationOfIntangibleAssets 6,054,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,2800000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,284,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001564590-22-008093)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,3300000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 8,078,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0000950170-23-005598)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,4100000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 8,422,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-24-022864)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,4000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 9,736,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-029211)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,4000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 8,475,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-085687)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,12079000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,054,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2023,debt,340161000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-27), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2024,debt,216466000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-02), whose comparative balance sheet re-reports 74 other balances at that date"
-finding,CT-1,R,2019,total_assets,56064000,-167690000,assets vs liabilities + equity (+ minority interest): 133.43% apart
+finding,CT-1,A,2019,total_assets,56064000,-167690000,"assets vs liabilities + equity (+ minority interest): 133.43% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-21-009501) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 223,754,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-7,A,2020,retained_earnings,-38842000,-50374000,retained earnings change vs net income - dividends: 22.89% apart
-finding,SU-3,A,2020,shares_outstanding,68528926,39092000,"shares outstanding 68,528,926 is 1.75x the weighted count 39,092,000"
+finding,SU-3,A,2020,shares_outstanding,68528926,39092000,"accepted by exception EX2 (raw A): shares outstanding 68,528,926 is 1.75x the weighted count 39,092,000 (a cover-page count, dated after the period end)"
 finding,CP-3,A,2020,cash,219447000,7795000,cash moved 28.2x from the prior year

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TRFA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,7607579745.3492222
-meta,sha256,,7017f8884fd45ce7c99c0c4376ceca8d5b769561af17498b8e6b8c050fdec453
+meta,fingerprint,,7607579743.3394146
+meta,fingerprint_rows,,37910691621.807526
+meta,fingerprint_cols,,173385235320.65073
+meta,sha256,,edf67db244223ec3be3c75d3119451d4f6e13833034098fc2fd967ccbbceb7d3
 meta,rows,,12
 meta,status,,R
-meta,counts,,534;26;13
+meta,counts,,535;27;11
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-19
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -44,7 +46,7 @@ grid,32,value,,,,,,,,,,,,,,,,,,-2.60944127430078,-1.4980008873132336,-0.17120608
 grid,33,value,,,,,,,,,,,,,,,,,,,,
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
-grid,36,value,,,,,,,,,,,,,,,0,0,0,0,0,
+grid,36,value,,,,,,,,,,,,,,,0,0,0,0,-2.009808675,
 grid,37,per_adj_share,,,,,,,,,,,-266341,-544962.3333333334,,,-1067330.3333333333,-637888,-383632,-242570.33333333334,-233018.33333333334,104923.66666666667
 grid,38,per_adj_share,,,,,,,,,,,,,,,,,,,-608759.1428571428,-255327.85714285713
 grid,39,value,,,,,,,,,,,,,,,,,,,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,R,R,R
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,G,G,G,R,R,
+gstat,36,,,,,,,,,,,,,,,,G,G,G,R,G,
 gstat,37,,,,,,,,,,,,A,A,,,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,10 +174,10 @@ family,CT-1,,11,0,0,G
 family,CT-2,,4,0,0,G
 family,CT-3,,18,0,0,G
 family,CT-4,,1,0,0,G
-family,CT-5,,3,0,2,R
+family,CT-5,,4,0,1,R
 family,CT-6,,18,2,0,A
 family,CT-7,,7,2,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,0,0,10,R
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -221,9 +223,9 @@ insrc,net_income_common,,,,,,,,,,NetIncomeLoss|0001493152-18-005307,NetIncomeLos
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,,,,,,,,,,,,,0,0,0,0,0,
+inexp,eps,,,,,,,,,,,,,,,,0,0,0,0,-2.0098086750773345,
 instat,eps,,,,,,,,,,,,,,,,G,G,G,G,G,
-insrc,eps,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001493152-23-012132,EarningsPerShareBasic|0001493152-23-012132,EarningsPerShareBasic|0001493152-24-012098,EarningsPerShareBasic|0001641172-25-000512,EarningsPerShareBasic|0001493152-26-014210,
+insrc,eps,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001493152-23-012132,EarningsPerShareBasic|0001493152-23-012132,EarningsPerShareBasic|0001493152-24-012098,EarningsPerShareBasic|0001641172-25-000512,,
 inexp,shares_basic,,,,,,,,,,,,,,,,65310.579052701796,78422.25070046698,100754.45443629086,107356.69593062041,164996.80000000002,
 instat,shares_basic,,,,,,,,,,,,,,,,A,A,A,G,G,
 insrc,shares_basic,,,,,,,,,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-23-012132,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-23-012132,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-24-012098,WeightedAverageNumberOfSharesOutstandingBasic|0001641172-25-000512,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-26-014210,
@@ -340,12 +342,11 @@ finding,IN-2,A,2025,debt,263600,435037,"leaves out NotesPayableCurrent 171,437 t
 finding,IN-2,A,2025,short_term_debt,263600,435037,"equals LoansPayableCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 435,037 (short-term debt)"
 finding,IN-3b,A,2025,debt,263600,435037,"NotesPayableCurrent 171,437 is reported at this date but not in debt (LoansPayableCurrent)"
 finding,CT-5,R,2024,eps,0,-1.6682226967958824,EPS vs net income to common / weighted shares: 100.00% apart
-finding,CT-5,R,2025,eps,0,-2.009808675077335,EPS vs net income to common / weighted shares: 100.00% apart
 finding,CT-6,A,2017,cfo,4670,-36315,"four quarters vs the year: 112.86% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,net_income,-793567,-807209,four quarters vs the year: 1.69% apart
 finding,CT-7,A,2018,retained_earnings,63285,-839070,retained earnings change vs net income - dividends: 107.54% apart
 finding,CT-7,A,2019,retained_earnings,-1540168,-1648595,retained earnings change vs net income - dividends: 6.58% apart
-finding,SU-1,R,2016,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2016,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001493152-18-005307)
 finding,SU-2,R,2024,shares,107324.4,,"shares 107,324 is more than 100x away from the company median 39,301,323"
 finding,SU-2,R,2024,shares_basic,107324.4,,"shares_basic 107,324 is more than 100x away from the company median 39,301,323"
 finding,SU-2,R,2024,shares_diluted,107324.4,,"shares_diluted 107,324 is more than 100x away from the company median 39,301,323"

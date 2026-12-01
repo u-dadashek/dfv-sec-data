@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SRRK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,11180471303.826281
-meta,sha256,,b7786a5ee72833faae3ad7a9d3b38c811883c14ffcc0424fe3eaa52cbab1b47e
+meta,fingerprint,,11182394303.826281
+meta,fingerprint_rows,,61458397842.416229
+meta,fingerprint_cols,,538093815656.36224
+meta,sha256,,f76f243986bba11f6368ea6aa10346656f88502183138601ef07b2f7ac639229
 meta,rows,,10
-meta,status,,R
-meta,counts,,580;18;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,579;18;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,50,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,A,G,G,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,R,A,,A,A,A,A,A,A,A
+gstat,52,,,,,,,,,,,,A,A,,A,A,A,A,A,A,A
 panel,C11,mcap_plus,-217387000,,G
 panel,C22,over_ev,-407559000,,G
 panel,C26,over_price,-2.539969598865703,,G
@@ -162,15 +164,15 @@ panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,11999.9223,,G
 panel,C18,value,11999.9223,,G
-family,IN-2,,298,8,1,R
+family,IN-2,,297,10,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,2,1,R
+family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,6,0,A
 family,IN-3e,,,,,N
 family,CT-1,,9,1,0,A
 family,CT-2,,,,,N
-family,CT-3,,26,0,1,R
+family,CT-3,,26,0,0,G
 family,CT-4,,7,1,0,A
 family,CT-5,,7,0,0,G
 family,CT-6,,22,0,0,G
@@ -285,10 +287,10 @@ inexp,short_term_debt,,,,,,,,,,,,398000,862000,,1320000,5155000,1256000,3650000,
 instat,short_term_debt,,,,,,,,,,,,A,G,,G,G,G,G,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,0,24000,,24680000,48422000,49744000,48684000,50146000,99709000,196212000
-instat,long_term_debt,,,,,,,,,,,,R,G,,G,G,G,G,A,A,A
+instat,long_term_debt,,,,,,,,,,,,A,G,,G,G,G,G,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,398000,886000,,26000000,53577000,51000000,52334000,50146000,99709000,196212000
-instat,debt,,,,,,,,,,,,G,G,,G,G,G,G,G,G,G
+instat,debt,,,,,,,,,,,,A,G,,G,G,G,G,G,G,G
 insrc,debt,,,,,,,,,,,,LongTermDebt|0001558370-18-009051,LongTermDebtAndCapitalLeaseObligationsCurrent+LoansPayableCurrent+LongTermDebtAndCapitalLeaseObligations|0001558370-19-002252;0001558370-19-005081,,LongTermDebt|0001558370-21-002641,ShortTermBorrowings+LongTermDebt|0001558370-22-002928,LongTermDebt|0001558370-23-002992,ShortTermBorrowings+LongTermDebt|0001558370-24-003540,LongTermDebtNoncurrent|0001558370-25-001682,LongTermDebtNoncurrent|0001104659-26-022551,LongTermDebtNoncurrent|0001193125-26-454434
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,G,G
@@ -320,7 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,,121486500,188858500,292343000,346375000,331306500,334601500,392978500,439597000,428845000
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2017,long_term_debt,-243000,0,no reported fact or documented sum of facts equals this value; the README selection gives 0 (debt - short-term debt)
+finding,IN-2,A,2017,debt,1039000,398000,"a sum of reported debt balances (LongTermDebt + DebtCurrent), not the README composition; the README selection gives 398,000 (LongTermDebt)"
+finding,IN-2,A,2017,long_term_debt,398000,0,"equals LongTermDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 0 (debt - short-term debt)"
 finding,IN-2,A,2017,short_term_debt,641000,398000,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 398,000 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,50146000,"blank, but the filing reports it: the README selection gives 5.0146e+07 (debt - short-term debt)"
 finding,IN-2,A,2024,pretax_income,-246294000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
@@ -329,9 +332,6 @@ finding,IN-2,A,2025,long_term_debt,,99709000,"blank, but the filing reports it: 
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,196212000,"blank, but the filing reports it: the README selection gives 1.96212e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2017,debt,398000,1039000,"DebtCurrent 641,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,R,2017,debt,398000,641000,"DebtCurrent 641,000 is reported at this date, more than the whole debt total (LongTermDebt)"
-finding,IN-3b,A,2017,debt,398000,1039000,"LongTermDebtAndCapitalLeaseObligationsCurrent 641,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3d,A,2018,debt,886000,,"LongTermDebtAndCapitalLeaseObligations at 2018-12-31 is not reported again by the next 10-K (filed 2020-03-12), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2018,debt,886000,,"LongTermDebtAndCapitalLeaseObligationsCurrent at 2018-12-31 is not reported again by the next 10-K (filed 2020-03-12), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2020,debt,26000000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-07), whose comparative balance sheet re-reports 57 other balances at that date"
@@ -339,5 +339,4 @@ finding,IN-3d,A,2021,debt,53577000,,"LongTermDebt at 2021-12-31 is not reported 
 finding,IN-3d,A,2022,debt,51000000,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-19), whose comparative balance sheet re-reports 56 other balances at that date"
 finding,IN-3d,A,2023,debt,52334000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-27), whose comparative balance sheet re-reports 58 other balances at that date"
 finding,CT-1,A,2017,total_assets,61637000,61637000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 109,232,000), which the liabilities and equity leave out"
-finding,CT-3,R,2017,short_term_debt,641000,398000,short-term debt above total debt
 finding,CT-4,A,2019,cash,-76468000,-78761000,CFO + CFI + CFF vs change in cash: 2.91% apart

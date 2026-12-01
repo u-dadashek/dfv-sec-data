@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SLDE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,58601619394.172409
+meta,fingerprint_rows,,103222078326.88377
+meta,fingerprint_cols,,1772330599235.7048
 meta,sha256,,a8130e90731e34646a56dc22dbdd4160c4a19b971b651ff3f82afd8348ae7cea
 meta,rows,,3
-meta,status,,R
-meta,counts,,169;8;1
+meta,status,,A
+meta,counts,,169;9;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,,,,,0.16004279664811352,0.25806339976665815,0.3413889
 grid,52,value,,,,,,,,,,,,,,,,,,,,
 gstat,5,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,7,,,,,,,,,,,,,,,,,,,R,G,G
+gstat,7,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,8,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,,,A
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -77,33 +79,33 @@ gstat,17,,,,,,,,,,,,,,,,,,,,,G
 gstat,18,,,,,,,,,,,,,,,,,,,,,G
 gstat,19,,,,,,,,,,,,,,,,,,,,,G
 gstat,20,,,,,,,,,,,,,,,,,,,,,G
-gstat,21,,,,,,,,,,,,,,,,,,,R,G,G
-gstat,22,,,,,,,,,,,,,,,,,,,R,G,G
+gstat,21,,,,,,,,,,,,,,,,,,,A,G,G
+gstat,22,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,23,,,,,,,,,,,,,,,,,,,,,
 gstat,24,,,,,,,,,,,,,,,,,,,,,
-gstat,25,,,,,,,,,,,,,,,,,,,R,G,G
-gstat,26,,,,,,,,,,,,,,,,,,,R,G,G
+gstat,25,,,,,,,,,,,,,,,,,,,A,G,G
+gstat,26,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,,,,
-gstat,33,,,,,,,,,,,,,,,,,,,R,G,G
+gstat,33,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,34,,,,,,,,,,,,,,,,,,,,,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
 gstat,36,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,,,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,,,,,R,G,G
+gstat,40,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,41,,,,,,,,,,,,,,,,,,,,,G
 gstat,42,,,,,,,,,,,,,,,,,,,,,
-gstat,43,,,,,,,,,,,,,,,,,,,R,G,G
+gstat,43,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,44,,,,,,,,,,,,,,,,,,,,,G
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
-gstat,47,,,,,,,,,,,,,,,,,,,R,G,G
+gstat,47,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,,,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,,
@@ -177,7 +179,7 @@ family,CT-6,,6,0,0,G
 family,CT-7,,1,0,0,G
 family,SU-1,,,,,N
 family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-3,,0,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -326,6 +328,6 @@ finding,IN-2,A,2025,long_term_debt,,33687000,"blank, but the filing reports it: 
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,27613000,"blank, but the filing reports it: the README selection gives 2.7613e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,TTM,interest_expense,2078000,4255000,"cash interest paid is used while InterestExpenseOperating 4,255,000 is reported for the period"
+finding,IN-3e,A,TTM,interest_expense,2078000,4255000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 4,255,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2025,cash,893126000,707801000,CFO + CFI + CFF vs change in cash: 20.75% apart
-finding,SU-3,R,2024,shares_diluted,121137000,,"diluted 121,137,000 vs basic 56,224,000: not the same split basis"
+finding,SU-3,A,2024,shares_diluted,121137000,,"diluted 121,137,000 vs basic 56,224,000: not the same split basis; ruling X2: both counts are the filing's own facts as filed (0001193125-26-083277)"

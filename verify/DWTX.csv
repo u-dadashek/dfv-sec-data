@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DWTX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,805177208.60238659
+meta,fingerprint_rows,,2417739144.6523075
+meta,fingerprint_cols,,37787138705.542709
 meta,sha256,,a39c0ece4b35291c9d074b7129e7ef560a4081f8c8172290dfcd414932557330
 meta,rows,,7
-meta,status,,R
-meta,counts,,343;16;1
+meta,status,,A
+meta,counts,,343;17;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,-0.8885503136032269,-2.7841949960723693,-6.7114509670
 grid,52,value,,,,,,,,,,,,,,0.9467041801996783,,,,,,
 gstat,5,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,7,,,,,,,,,,,,,,,A,A,A,G,G,R,G
+gstat,7,,,,,,,,,,,,,,,A,A,A,G,G,A,G
 gstat,8,,,,,,,,,,,,,,,,,,,,,
 gstat,9,,,,,,,,,,,,,,,,,,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -78,25 +80,25 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
-gstat,22,,,,,,,,,,,,,,,A,A,A,G,A,R,G
+gstat,22,,,,,,,,,,,,,,,A,A,A,G,A,A,G
 gstat,23,,,,,,,,,,,,,,,A,,,,,,
 gstat,24,,,,,,,,,,,,,,,A,,,,,,
-gstat,25,,,,,,,,,,,,,,,A,A,A,G,G,R,G
-gstat,26,,,,,,,,,,,,,,,A,A,A,G,G,R,G
+gstat,25,,,,,,,,,,,,,,,A,A,A,G,G,A,G
+gstat,26,,,,,,,,,,,,,,,A,A,A,G,G,A,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
-gstat,32,,,,,,,,,,,,,,,,,,A,A,R,R
-gstat,33,,,,,,,,,,,,,,,,,,,G,R,
+gstat,32,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,33,,,,,,,,,,,,,,,,,,,G,A,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
 gstat,36,,,,,,,,,,,,,,,A,A,A,A,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,A,A,A,G,G,R,G
+gstat,40,,,,,,,,,,,,,,,A,A,A,G,G,A,G
 gstat,41,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,42,,,,,,,,,,,,,,,,,,,,,G
 gstat,43,,,,,,,,,,,,,,,,,,,,,
@@ -177,7 +179,7 @@ family,CT-6,,14,0,0,G
 family,CT-7,,5,0,0,G
 family,SU-1,,,,,N
 family,SU-2,,,,,N
-family,SU-3,,0,1,1,R
+family,SU-3,,0,2,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -333,7 +335,7 @@ finding,IN-2,A,2022,shares_basic,11070116,442804.64,"share basis differs from th
 finding,IN-2,A,2022,shares_diluted,11070116,442804.64,"share basis differs from the SEC split chain by 25; the README selection gives 442,805 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001558370-23-003650) x split factor 0.04)"
 finding,IN-2,A,2022,shares_outstanding,18330390,733215.6,"share basis differs from the SEC split chain by 25; the README selection gives 733,216 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001558370-23-003650) x split factor 0.04)"
 finding,CT-1,A,2024,total_assets,94308246,94308246,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 74,405,362), which the liabilities and equity leave out"
-finding,CT-5,A,2023,eps,-7,-7.051278466660169,EPS vs net income to common / weighted shares: 0.73% apart
+finding,CT-5,A,2023,eps,-7,-7.051278466660169,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,SU-3,A,2020,shares_outstanding,8305075,4926985,"shares outstanding 8,305,075 is 1.69x the weighted count 4,926,985"
-finding,SU-3,R,2025,shares_outstanding,29743516,4977446,"shares outstanding 29,743,516 is 5.98x the weighted count 4,977,446"
+finding,SU-3,A,2025,shares_outstanding,29743516,4977446,"shares outstanding 29,743,516 is 5.98x the weighted count 4,977,446; ruling X2: both counts are the filing's own facts as filed (0001104659-26-031061)"
 finding,CP-3,A,2024,total_assets,94308246,4165442,total_assets moved 22.6x from the prior year

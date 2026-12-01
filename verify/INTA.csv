@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INTA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,28532380371.465199
+meta,fingerprint_rows,,102607930243.00528
+meta,fingerprint_cols,,762558724099.63696
 meta,sha256,,a6a069bf487b6b14a7fc46beec51bb8e269eeeba8483c0983a4e7a6cb4046ec8
 meta,rows,,8
-meta,status,,R
-meta,counts,,493;10;1
+meta,status,,A
+meta,counts,,493;11;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,A,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,11,,,,,,,,,,,,,,,,,R,A,A,A,A
-gstat,12,,,,,,,,,,,,,,,,,R,A,,,
+gstat,11,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,12,,,,,,,,,,,,,,,,,A,A,,,
 gstat,13,,,,,,,,,,,,,,,,,,,,,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,,G,G,G,G,G,G
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,19,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,20,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,21,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,R,G,G,G,G,G,G
+gstat,22,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,A,,,,,,
 gstat,24,,,,,,,,,,,,,,,A,,,,,,
 gstat,25,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,R,G,G,G,G,A,G
-gstat,52,,,,,,,,,,,,,,,R,,,,,,
+gstat,51,,,,,,,,,,,,,,,A,G,G,G,G,A,G
+gstat,52,,,,,,,,,,,,,,,A,,,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-9613000,,A
 panel,C26,over_price,2.1070962522183945,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,6,0,1,R
+family,CT-1,,6,1,0,A
 family,CT-2,,8,0,0,G
 family,CT-3,,16,0,0,G
 family,CT-4,,2,4,0,A
@@ -323,8 +325,8 @@ insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2021,long_term_debt,,275593000,"blank, but the filing reports it: the README selection gives 2.75593e+08 (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2022,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2021-07-01..2022-06-30 (10-K 0000950170-23-047051))"
-finding,IN-3b,A,TTM,da,17091000,,"AmortizationOfIntangibleAssets 9,574,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2026-06-30 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
-finding,CT-1,R,2021,total_assets,459827000,315679000,assets vs liabilities + equity (+ minority interest): 31.35% apart
+finding,IN-3b,A,TTM,da,17091000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 9,574,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2026-06-30 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,CT-1,A,2021,total_assets,459827000,315679000,"assets vs liabilities + equity (+ minority interest): 31.35% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-22-031398) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 144,148,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2021,cash,-2949000,-4416000,CFO + CFI + CFF vs change in cash: 33.22% apart
 finding,CT-4,A,2022,cash,13596000,13147000,CFO + CFI + CFF vs change in cash: 3.30% apart
 finding,CT-4,A,2023,cash,77247000,79594000,CFO + CFI + CFF vs change in cash: 2.95% apart

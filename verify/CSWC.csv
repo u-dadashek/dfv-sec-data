@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CSWC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,65297709916.079689
+meta,fingerprint_rows,,231328943628.08255
+meta,fingerprint_cols,,2345362765278.5322
 meta,sha256,,f7467d29fbc323cf771efc2290707946e07c4e7f7984b905cb363cb334f03c57
 meta,rows,,11
 meta,status,,R
-meta,counts,,475;27;4
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,475;29;2
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-02
 grid,5,value,,,,,,,,,,2010,2011,2012,2013,2021,2022,2023,2024,2025,2026,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,R,G,R,R,R,G,G
+gstat,36,,,,,,,,,,,,,,,A,G,R,R,A,G,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,7 +174,7 @@ family,CT-1,,6,2,0,A
 family,CT-2,,,,,N
 family,CT-3,,9,0,0,G
 family,CT-4,,5,1,0,A
-family,CT-5,,3,0,4,R
+family,CT-5,,3,2,2,R
 family,CT-6,,17,0,0,G
 family,CT-7,,0,4,0,A
 family,SU-1,,,,,N
@@ -334,16 +336,16 @@ finding,IN-2,A,2026,long_term_debt,,1131225000,"blank, but the filing reports it
 finding,IN-2,A,2026,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,1384501000,"blank, but the filing reports it: the README selection gives 1.3845e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,2025,interest_expense,46586000,54959000,"cash interest paid is used while InterestExpenseOperating 54,959,000 is reported for the period"
-finding,IN-3e,A,2026,interest_expense,63787000,66617000,"cash interest paid is used while InterestExpenseOperating 66,617,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,69959000,74813000,"cash interest paid is used while InterestExpenseOperating 74,813,000 is reported for the period"
+finding,IN-3e,A,2025,interest_expense,46586000,54959000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 54,959,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2026,interest_expense,63787000,66617000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 66,617,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,69959000,74813000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 74,813,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-1,A,2012,total_assets,632989000,637272000,assets vs liabilities + equity (+ minority interest): 0.67% apart
 finding,CT-1,A,2013,total_assets,667672000,675567000,assets vs liabilities + equity (+ minority interest): 1.17% apart
 finding,CT-4,A,2021,cash,17869000,-50154000,CFO + CFI + CFF vs change in cash: 135.63% apart
-finding,CT-5,R,2021,eps,1.66,2.6696038972659735,EPS vs net income to common / weighted shares: 37.82% apart
+finding,CT-5,A,2021,eps,1.66,2.6696038972659735,"EPS vs net income to common / weighted shares: 37.82% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0000017313-23-000025); two-class or participating-security allocations are not income to common / shares"
 finding,CT-5,R,2023,eps,2.29,1.1025291471585728,EPS vs net income to common / weighted shares: 51.85% apart
 finding,CT-5,R,2024,eps,2.7,2.047504792443897,EPS vs net income to common / weighted shares: 24.17% apart
-finding,CT-5,R,2025,eps,2.46,1.4723247149258454,EPS vs net income to common / weighted shares: 40.15% apart
+finding,CT-5,A,2025,eps,2.46,1.4723247149258454,"EPS vs net income to common / weighted shares: 40.15% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0000017313-25-000042); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2023,retained_earnings,-31589000,-38009000,retained earnings change vs net income - dividends: 16.89% apart
 finding,CT-7,A,2024,retained_earnings,-10687000,-19536000,retained earnings change vs net income - dividends: 45.30% apart
 finding,CT-7,A,2025,retained_earnings,-36186000,-54719000,retained earnings change vs net income - dividends: 33.87% apart

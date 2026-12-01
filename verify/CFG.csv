@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CFG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11510628659314.225
+meta,fingerprint_rows,,76261914849481.047
+meta,fingerprint_cols,,400558901291619.75
 meta,sha256,,c1bf8a14de6c92bd094e6e2d8784c021a6006a7b1fd5ef3829717172cedba336
 meta,rows,,15
 meta,status,,A
 meta,counts,,910;12;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-28
 grid,5,value,,,,,,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -320,8 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,127505500000,135532500000,143864000000,150928000000,156427000000,163125500000,174541000000,185879000000,207571000000,224348500000,219742500000,221936000000,228605500000
 instat,assets_avg,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3e,A,2024,interest_expense,4375000000,5633000000,"cash interest paid is used while InterestIncomeExpenseNet 5,633,000,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,4040000000,5853000000,"cash interest paid is used while InterestIncomeExpenseNet 5,853,000,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,4375000000,5633000000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 5,633,000,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,4040000000,5853000000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 5,853,000,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2017,retained_earnings,1461000000,1330000000,retained earnings change vs net income - dividends: 8.97% apart
 finding,CT-7,A,2019,retained_earnings,1113000000,1174000000,retained earnings change vs net income - dividends: 5.20% apart
 finding,CT-7,A,2020,retained_earnings,-53000000,385000000,retained earnings change vs net income - dividends: 113.77% apart

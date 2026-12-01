@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NNI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1968286293026.2334
+meta,fingerprint_rows,,17943782373862.008
+meta,fingerprint_cols,,69456716522473.359
 meta,sha256,,174d45538d944b25ad89ba8597992479d96611dbc062fc04fbba8a16ab2d8611
 meta,rows,,18
 meta,status,,A
 meta,counts,,1015;52;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -336,10 +338,10 @@ finding,IN-2,A,2025,long_term_debt,,7780927000,"blank, but the filing reports it
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,6768987000,"blank, but the filing reports it: the README selection gives 6.76899e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,TTM,da,86810000,,"AmortizationOfIntangibleAssets 16,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3e,A,2024,interest_expense,651471000,292862000,"cash interest paid is used while InterestIncomeExpenseNet 292,862,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,472257000,354509000,"cash interest paid is used while InterestIncomeExpenseNet 354,509,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,432923000,406160000,"cash interest paid is used while InterestIncomeExpenseNet 406,160,000 is reported for the period"
+finding,IN-3b,A,TTM,da,86810000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 16,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3e,A,2024,interest_expense,651471000,292862000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 292,862,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,472257000,354509000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 354,509,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,432923000,406160000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 406,160,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2018,cash,250325000,54595000,CFO + CFI + CFF vs change in cash: 78.19% apart
 finding,CT-4,A,2020,cash,-264206000,-12657000,CFO + CFI + CFF vs change in cash: 95.21% apart
 finding,CT-4,A,2021,cash,235915000,4314000,CFO + CFI + CFF vs change in cash: 98.17% apart

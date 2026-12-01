@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BZAI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1866202828.0050006
+meta,fingerprint_rows,,8403159488.044611
+meta,fingerprint_cols,,81853428928.842102
 meta,sha256,,ad4c1fa0b11aa319f6c54129c8bffce98ad9282434554aa29b13188fb02e408a
 meta,rows,,5
 meta,status,,R
-meta,counts,,267;11;4
+meta,counts,,267;14;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-13
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -67,7 +69,7 @@ gstat,7,,,,,,,,,,,,,,,,,,,R,G,G
 gstat,8,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,,,A
 gstat,10,,,,,,,,,,,,,,,,,,,,,G
-gstat,11,,,,,,,,,,,,,,,,,,,,,R
+gstat,11,,,,,,,,,,,,,,,,,,,,,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
 gstat,13,,,,,,,,,,,,,,,,,,,,,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,,R,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,,A,A
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,,R,R,R,A,G
-gstat,52,,,,,,,,,,,,,,,,,,R,R,,
+gstat,51,,,,,,,,,,,,,,,,,A,A,A,A,G
+gstat,52,,,,,,,,,,,,,,,,,,A,A,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,-0.5790454872010286,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,2,0,3,R
+family,CT-1,,2,3,0,A
 family,CT-2,,3,0,0,G
 family,CT-3,,7,0,0,G
 family,CT-4,,1,2,0,A
@@ -321,9 +323,9 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,294876300.5,184302918,60455666,90353000,6667100
 instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-3d,A,2024,debt,150129000,,"NotesPayableCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-24), whose comparative balance sheet re-reports 68 other balances at that date"
-finding,CT-1,R,2022,total_assets,296011458,1214540,assets vs liabilities + equity (+ minority interest): 99.59% apart
-finding,CT-1,R,2023,total_assets,72594378,25602446,assets vs liabilities + equity (+ minority interest): 64.73% apart
-finding,CT-1,R,2024,total_assets,48316954,718685,assets vs liabilities + equity (+ minority interest): 98.51% apart
+finding,CT-1,A,2022,total_assets,296011458,1214540,"assets vs liabilities + equity (+ minority interest): 99.59% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-23-000752) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 294,796,918 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2023,total_assets,72594378,25602446,"assets vs liabilities + equity (+ minority interest): 64.73% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-24-000607) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 46,991,932 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2024,total_assets,48316954,718685,"assets vs liabilities + equity (+ minority interest): 98.51% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-25-053870) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 47,598,269 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2024,cash,-84471,1506,CFO + CFI + CFF vs change in cash: 101.78% apart
 finding,CT-4,A,2025,cash,-4438000,45779494,CFO + CFI + CFF vs change in cash: 109.69% apart
 finding,CT-6,A,2024,cfo,-2770927,-53532000,"four quarters vs the year: 94.82% apart (an older year: quarters may be as first filed, the year restated)"

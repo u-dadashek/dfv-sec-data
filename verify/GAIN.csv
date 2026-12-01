@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GAIN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,38980492827.49662
+meta,fingerprint_rows,,121700106044.97495
+meta,fingerprint_cols,,1414895168111.5891
 meta,sha256,,19e9050fa19027aea00648fa22275c17c44c9d0e1e5504cb3acd6c3e2c83449e
 meta,rows,,7
-meta,status,,R
-meta,counts,,316;17;5
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,316;22;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,2021,2022,2023,2024,2025,2026,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,R,R,R,R,R,G,G
+gstat,36,,,,,,,,,,,,,,,A,A,A,A,A,G,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-17.91224928693251,,G
 panel,C30,over_price,0.0077344245702378285,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,2.0541413863333333,,R
+panel,C35,over_price,2.0541413863333333,,A
 panel,C36,over_price,0.01977970266176622,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,7,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,2,0,5,R
+family,CT-5,,2,5,0,A
 family,CT-6,,10,0,0,G
 family,CT-7,,3,1,0,A
 family,SU-1,,,,,N
@@ -332,11 +334,11 @@ finding,IN-2,A,2026,long_term_debt,,564474000,"blank, but the filing reports it:
 finding,IN-2,A,2026,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,713609000,"blank, but the filing reports it: the README selection gives 7.13609e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,CT-5,R,2021,eps,0.54,1.2796306812359013,EPS vs net income to common / weighted shares: 57.80% apart
-finding,CT-5,R,2022,eps,0.45,3.081341036866621,EPS vs net income to common / weighted shares: 85.40% apart
-finding,CT-5,R,2023,eps,1.11,1.0670998266829592,EPS vs net income to common / weighted shares: 3.86% apart
-finding,CT-5,R,2024,eps,0.63,2.4749958829855716,EPS vs net income to common / weighted shares: 74.55% apart
-finding,CT-5,R,2025,eps,0.76,1.7781029637553805,EPS vs net income to common / weighted shares: 57.26% apart
+finding,CT-5,A,2021,eps,0.54,1.2796306812359013,"EPS vs net income to common / weighted shares: 57.80% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001321741-23-000011); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2022,eps,0.45,3.081341036866621,"EPS vs net income to common / weighted shares: 85.40% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001321741-23-000011); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2023,eps,1.11,1.0670998266829592,"EPS vs net income to common / weighted shares: 3.86% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001321741-23-000011); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2024,eps,0.63,2.4749958829855716,"EPS vs net income to common / weighted shares: 74.55% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001321741-24-000009); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2025,eps,0.76,1.7781029637553805,"EPS vs net income to common / weighted shares: 57.26% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001321741-25-000010); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2023,retained_earnings,-9939000,-11503000,retained earnings change vs net income - dividends: 13.60% apart
 finding,CP-3,A,2022,cash,14190000,2398000,cash moved 5.92x from the prior year
 finding,CP-3,A,2023,cash,2683000,14190000,cash moved 0.189x from the prior year

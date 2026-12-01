@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EYE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,185736275863.59259
+meta,fingerprint_rows,,1112494198185.2634
+meta,fingerprint_cols,,6084009726754.4277
 meta,sha256,,a27bb6460b39b040c9803353f3e2514d1566f7be8117d88045a49aeb21ae6cb7
 meta,rows,,12
 meta,status,,A
 meta,counts,,783;24;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,2016,2016,2017,2018,2019,2021,2022,2022,2023,2024,2026,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,745625000,569238000,578112000,569692000,655361000,570080000,567525000,461251000,350002000,245910000,233636000
 instat,debt,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001710155-18-000012,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001710155-18-000012,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001710155-19-000016,LongTermDebt+FinanceLeaseLiability|0001710155-20-000064;0001710155-20-000010,LongTermDebt+FinanceLeaseLiability|0001710155-21-000019,LongTermDebt+FinanceLeaseLiability|0001710155-22-000010,LongTermDebt+FinanceLeaseLiability|0001710155-23-000011,LongTermDebt+FinanceLeaseLiability|0001710155-24-000018,LongTermDebt+FinanceLeaseLiability|0001710155-25-000011,LongTermDebt+FinanceLeaseLiability|0001628280-26-014379,LongTermDebt+FinanceLeaseLiability|0001710155-26-000008
+insrc,debt,,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001710155-18-000012,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001710155-18-000012,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001710155-19-000016,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001710155-20-000064;0001710155-20-000010,LongTermDebt+FinanceLeaseLiability|0001710155-21-000019,LongTermDebt+FinanceLeaseLiability|0001710155-22-000010,LongTermDebt+FinanceLeaseLiability|0001710155-23-000011,LongTermDebt+FinanceLeaseLiability|0001710155-24-000018,LongTermDebt+FinanceLeaseLiability|0001710155-25-000011,LongTermDebt+FinanceLeaseLiability|0001628280-26-014379,LongTermDebt+FinanceLeaseLiability|0001710155-26-000008
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,17 +322,17 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0
 inexp,assets_avg,,,,,,,,,,,,1557454000,1621664000,1847057000,2183111500,2313294500,2292168500,2231878500,2090141000,1995724500,1981024000
 instat,assets_avg,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3b,A,2019,debt,569692000,583451000,"LongTermDebtAndCapitalLeaseObligationsCurrent 13,759,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
+finding,IN-3b,A,2019,debt,569692000,583451000,"LongTermDebtAndCapitalLeaseObligationsCurrent 13,759,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtNoncurrent + FinanceLeaseLiability)"
 finding,IN-3b,A,2021,debt,655361000,658959000,"LongTermDebtAndCapitalLeaseObligationsCurrent 3,598,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3b,A,2022,da,97089000,,"AmortizationOfIntangibleAssets 7,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2021-01-03..2022-01-01 (10-K 0001710155-22-000010)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,99956000,,"AmortizationOfIntangibleAssets 7,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-02..2022-12-31 (10-K 0001710155-23-000011)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,97089000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 7,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2021-01-03..2022-01-01 (10-K 0001710155-22-000010)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,99956000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 7,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-02..2022-12-31 (10-K 0001710155-23-000011)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2022,debt,570080000,574079000,"LongTermDebtAndCapitalLeaseObligationsCurrent 3,999,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2022,debt,567525000,571662000,"LongTermDebtAndCapitalLeaseObligationsCurrent 4,137,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3b,A,2023,da,98252000,,"AmortizationOfIntangibleAssets 5,300,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-30 (10-K 0001710155-24-000018)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,98252000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,300,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-30 (10-K 0001710155-24-000018)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2023,debt,461251000,471731000,"LongTermDebtAndCapitalLeaseObligationsCurrent 10,480,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3b,A,2024,da,91349000,,"AmortizationOfIntangibleAssets 1,400,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-12-31..2024-12-28 (10-K 0001710155-25-000011)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,91349000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,400,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-12-31..2024-12-28 (10-K 0001710155-25-000011)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2024,debt,350002000,451394000,"LongTermDebtAndCapitalLeaseObligationsCurrent 101,392,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3b,A,2026,da,91152000,,"AmortizationOfIntangibleAssets 700,000 is reported beside a combined D&A (DepreciationAndAmortization 2024-12-29..2026-01-03 (10-K 0001628280-26-014379)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2026,da,91152000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 700,000 is reported beside a combined D&A (DepreciationAndAmortization 2024-12-29..2026-01-03 (10-K 0001628280-26-014379)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2026,debt,245910000,262493000,"LongTermDebtAndCapitalLeaseObligationsCurrent 16,583,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,TTM,debt,233636000,249912000,"LongTermDebtAndCapitalLeaseObligationsCurrent 16,276,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,CT-6,A,2017,net_income,45820000,43138000,"four quarters vs the year: 5.85% apart (an older year: quarters may be as first filed, the year restated)"

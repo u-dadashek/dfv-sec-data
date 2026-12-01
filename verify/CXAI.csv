@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CXAI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1063771092.3669758
+meta,fingerprint_rows,,5085693074.3814154
+meta,fingerprint_cols,,44209766647.130577
 meta,sha256,,8a0a1ca57488ab3b33578a6baebbe2a526b89606621db3964d941ba65d01cffb
 meta,rows,,5
 meta,status,,A
 meta,counts,,264;16;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,,,2021,2022,2024,2025,TTM
@@ -323,9 +325,9 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2024,assets_avg,,34192000,"blank, but the filing reports it: the README selection gives 3.4192e+07 ((Assets 2023-12-31 + Assets 2024-12-31) / 2)"
 finding,IN-2,A,2024,long_term_debt,0,603000,"NotesPayable 603,000 counted on the other side; the README does not say which side it is on; the README selection gives 603,000 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,603000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2024,da,79000,,"AmortizationOfIntangibleAssets 2,732,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001829126-26-002840)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,45000,,"AmortizationOfIntangibleAssets 2,732,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001829126-26-002840)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,40000,,"AmortizationOfIntangibleAssets 2,924,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,79000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,732,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001829126-26-002840)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,45000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,732,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001829126-26-002840)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,40000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,924,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-1,A,2021,total_assets,279368873,279368873,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 278,760,000), which the liabilities and equity leave out"
 finding,CT-1,A,2022,total_assets,4151829,4151829,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 3,914,265), which the liabilities and equity leave out"
 finding,CT-4,A,2024,cash,-1375000,4655511,CFO + CFI + CFF vs change in cash: 129.53% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HYEX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,503230897.80298495
+meta,fingerprint_rows,,1401246184.1442502
+meta,fingerprint_cols,,15201428998.307751
 meta,sha256,,3fe1b6053d7e73fa7b7486ad85c077c93d19d8b3d77459f656fdac87c76ef304
 meta,rows,,12
 meta,status,,R
 meta,counts,,686;28;9
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -332,7 +334,7 @@ finding,IN-2,A,2019,long_term_debt,0,1130533,"NotesPayable 1,130,533 counted on 
 finding,IN-2,A,2019,shares_outstanding,121040150,1008667.9166666666,share basis differs from the SEC split chain by 120; the README selection gives 1.00867e+06 (CommonStockSharesOutstanding 2019-12-31 (10-K 0001520138-20-000365) x split factor 0.00833333)
 finding,IN-2,A,2019,short_term_debt,1297283,166750,"NotesPayable 1,130,533 counted on the other side; the README does not say which side it is on; the README selection gives 166,750 (short-term debt)"
 finding,IN-3b,A,2019,debt,1297283,1376950,"NotesPayableCurrent 79,667 is reported at this date but not in debt (ConvertibleNotesPayableCurrent + NotesPayable)"
-finding,IN-3b,A,2020,da,9048,,"AmortizationOfIntangibleAssets 1,579,883 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001520138-21-000113)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,9048,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,579,883 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001520138-21-000113)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2019,debt,1297283,,"NotesPayable at 2019-12-31 is not reported again by the next 10-K (filed 2021-02-19), whose comparative balance sheet re-reports 29 other balances at that date"
 finding,IN-3d,A,2022,debt,592655,,"ConvertibleNotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 42 other balances at that date"
 finding,CT-2,R,2017,gross_profit,84457,-36043,gross profit vs revenue - cost: 142.68% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OVTZ
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,657200813.86661923
+meta,fingerprint_rows,,2093864027.7863548
+meta,fingerprint_cols,,19112839823.730175
 meta,sha256,,1702034265a1c1d1f1f6c76039a7bee1e3006224b4178ea8a46807608aa26725
 meta,rows,,17
-meta,status,,R
-meta,counts,,816;17;1
+meta,status,,A
+meta,counts,,818;16;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,368,3,1,R
+family,IN-2,,370,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -236,9 +238,9 @@ insrc,cfo,,,,,NetCashProvidedByUsedInOperatingActivities|0001273511-12-000029,Ne
 inexp,cfi,,,,,,,,,,,,,,,114169,0,5153,,,,
 instat,cfi,,,,,,,,,,,,,,,G,G,G,,,,
 insrc,cfi,,,,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001437749-21-006065,NetCashProvidedByUsedInInvestingActivities|0001437749-22-006790,NetCashProvidedByUsedInInvestingActivities|0001437749-23-008107,,,,
-inexp,cff,,,,,138150,579347,,,,,,,,1176702,773038,3062246,0,,,,
-instat,cff,,,,,G,G,,,R,A,,,,G,G,G,G,,,,
-insrc,cff,,,,,NetCashProvidedByUsedInFinancingActivities|0001273511-12-000029,NetCashProvidedByUsedInFinancingActivities|0001273511-12-000029,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001437749-20-004714,NetCashProvidedByUsedInFinancingActivities|0001437749-21-006065,NetCashProvidedByUsedInFinancingActivities|0001437749-22-006790,NetCashProvidedByUsedInFinancingActivities|0001437749-23-008107,,,,
+inexp,cff,,,,,138150,579347,,,0,1123313,,,,1176702,773038,3062246,0,,,,
+instat,cff,,,,,G,G,,,G,G,,,,G,G,G,G,,,,
+insrc,cff,,,,,NetCashProvidedByUsedInFinancingActivities|0001273511-12-000029,NetCashProvidedByUsedInFinancingActivities|0001273511-12-000029,,,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001575872-16-000314,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001575872-16-000314,,,,NetCashProvidedByUsedInFinancingActivities|0001437749-20-004714,NetCashProvidedByUsedInFinancingActivities|0001437749-21-006065,NetCashProvidedByUsedInFinancingActivities|0001437749-22-006790,NetCashProvidedByUsedInFinancingActivities|0001437749-23-008107,,,,
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -322,8 +324,6 @@ instat,assets_avg,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2011,long_term_debt,0,47588,"NotesPayable 47,588 counted on the other side; the README does not say which side it is on; the README selection gives 47,588 (debt - short-term debt)"
 finding,IN-2,A,2011,short_term_debt,47588,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,R,2014,cff,0,,no reported fact or documented sum of facts equals this value
-finding,IN-2,A,2015,cff,1123313,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-3d,A,2011,debt,47588,,"NotesPayable at 2011-12-31 is not reported again by the next 10-K (filed 2013-04-08), whose comparative balance sheet re-reports 31 other balances at that date"
 finding,IN-3d,A,2015,debt,0,,"NotesPayableCurrent at 2015-12-31 is not reported again by the next 10-K (filed 2017-03-31), whose comparative balance sheet re-reports 28 other balances at that date"
 finding,CT-4,A,2022,cash,-1479216,-1520849,CFO + CFI + CFF vs change in cash: 2.74% apart

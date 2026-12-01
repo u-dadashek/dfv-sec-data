@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OSRH
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1443766118.2305546
-meta,sha256,,f54c1cea5c413fd75a9b3908c3d5646649c742db0651ef46a801a0e0bea97b91
+meta,fingerprint,,1451684149.2305546
+meta,fingerprint_rows,,2357397827.3956056
+meta,fingerprint_cols,,55178121895.862549
+meta,sha256,,cc06d81fe837da674f9f0bc0163625b5c5296af8eac559002095aed212cdf1ee
 meta,rows,,6
 meta,status,,R
-meta,counts,,318;21;18
+meta,counts,,319;21;17
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -172,7 +174,7 @@ family,CT-1,,2,2,0,A
 family,CT-2,,3,0,0,G
 family,CT-3,,12,0,0,G
 family,CT-4,,2,1,0,A
-family,CT-5,,3,0,2,R
+family,CT-5,,4,0,1,R
 family,CT-6,,9,2,2,R
 family,CT-7,,1,3,0,A
 family,SU-1,,0,1,0,A
@@ -215,9 +217,9 @@ insrc,income_tax,,,,,,,,,,,,,,,,,,IncomeTaxExpenseBenefit|0001193125-24-099137,I
 inexp,net_income,,,,,,,,,,,,,,,,-3308,-35388,403780,-2410879,-27058541,-13625993
 instat,net_income,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,net_income,,,,,,,,,,,,,,,,NetIncomeLoss|0000898432-23-000193,NetIncomeLoss|0000898432-23-000193,NetIncomeLoss|0001193125-24-099137,NetIncomeLoss|0001213900-25-034116,ProfitLoss|0001213900-26-037395,ProfitLoss|
-inexp,net_income_common,,,,,,,,,,,,,,,,-3308,-35388,403780,-10328910,-18010899,-13625993
+inexp,net_income_common,,,,,,,,,,,,,,,,-3308,-35388,403780,-2410879,-18010899,-13625993
 instat,net_income_common,,,,,,,,,,,,,,,,G,G,G,G,G,G
-insrc,net_income_common,,,,,,,,,,,,,,,,NetIncomeLoss|0000898432-23-000193,NetIncomeLoss|0000898432-23-000193,NetIncomeLoss|0001193125-24-099137,NetIncomeLossAvailableToCommonStockholdersBasic|0001213900-26-037395,NetIncomeLossAvailableToCommonStockholdersBasic|0001213900-26-037395,ProfitLoss|
+insrc,net_income_common,,,,,,,,,,,,,,,,NetIncomeLoss|0000898432-23-000193,NetIncomeLoss|0000898432-23-000193,NetIncomeLoss|0001193125-24-099137,NetIncomeLoss|0001213900-25-034116,NetIncomeLossAvailableToCommonStockholdersBasic|0001213900-26-037395,ProfitLoss|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
@@ -336,7 +338,7 @@ finding,IN-2,R,2024,shares_basic,2240846,4481692,rescaled by 0.5 with no split o
 finding,IN-2,R,2024,shares_diluted,2240846,4481692,rescaled by 0.5 with no split or unit slip in the SEC filings; the README selection gives 4.48169e+06 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0001213900-25-034116))
 finding,IN-2,R,2024,shares_outstanding,1077500,2155000,rescaled by 0.5 with no split or unit slip in the SEC filings; the README selection gives 2.155e+06 (CommonStockSharesOutstanding 2024-12-31 (10-K 0001213900-25-034116))
 finding,IN-3b,A,2022,debt,1138861,2338861,"NotesPayableCurrent 1,200,000 is reported at this date but not in debt (DebtCurrent)"
-finding,IN-3b,A,2022,debt,1138861,1200000,"NotesPayableCurrent 1,200,000 is reported at this date, more than the whole debt total (DebtCurrent)"
+finding,IN-3b,A,2022,debt,1138861,1200000,"NotesPayableCurrent 1,200,000 is reported at this date, more than the whole debt total (DebtCurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3d,A,2022,debt,1138861,,"DebtCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-17), whose comparative balance sheet re-reports 27 other balances at that date"
 finding,IN-3d,A,2023,debt,2015645,,"DebtCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-22), whose comparative balance sheet re-reports 29 other balances at that date"
 finding,IN-3d,A,2023,debt,2015645,,"NotesPayableCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-22), whose comparative balance sheet re-reports 29 other balances at that date"
@@ -344,7 +346,6 @@ finding,CT-1,A,2023,total_assets,36627733,36627733,"balances only with redeemabl
 finding,CT-1,A,2024,total_assets,2303041,2303041,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 1,847,643), which the liabilities and equity leave out"
 finding,CT-4,A,2025,cash,1397146,1634138,CFO + CFI + CFF vs change in cash: 14.50% apart
 finding,CT-5,R,2022,eps,-0.02,-0.047184,EPS vs net income to common / weighted shares: 57.61% apart
-finding,CT-5,R,2024,eps,-1.08,-4.609379671784674,EPS vs net income to common / weighted shares: 76.57% apart
 finding,CT-6,A,2024,cfo,-2187946,-1849474,"four quarters vs the year: 15.47% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,net_income,-2410879,-10328910,"four quarters vs the year: 76.66% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,R,2025,net_income,-27058541,-25990262,four quarters vs the year: 3.95% apart

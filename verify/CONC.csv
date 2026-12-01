@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CONC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-60932664.510137662
+meta,fingerprint_rows,,-156911887.51013768
+meta,fingerprint_cols,,-2096550467.0829153
 meta,sha256,,8e261c1e2686f6b30822e956c3cf4c6dcea569be060ae6a15e3cf33c4e2ce74e
 meta,rows,,3
-meta,status,,R
-meta,counts,,137;0;3
+meta,status,,A
+meta,counts,,137;3;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,,,,,,,2020,2021,TTM
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
-gstat,22,,,,,,,,,,,,,,,,,,,,,R
+gstat,22,,,,,,,,,,,,,,,,,,,,,A
 gstat,23,,,,,,,,,,,,,,,,,,,,,
 gstat,24,,,,,,,,,,,,,,,,,,,,,
 gstat,25,,,,,,,,,,,,,,,,,,,,,G
@@ -122,25 +124,25 @@ panel,C36,over_price,,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
 panel,C19,scale,,,G
-panel,Z9,affine_mcap,,,R
-panel,AA9,tier_hi5,,,R
+panel,Z9,affine_mcap,,,A
+panel,AA9,tier_hi5,,,A
 panel,Z10,value,,,G
 panel,AA10,value,,,G
-panel,Z11,value,,,R
-panel,AA11,value,,,R
+panel,Z11,value,,,A
+panel,AA11,value,,,A
 panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,,,G
 panel,AA13,value,,,G
-panel,Z14,value,0,,R
-panel,AA14,value,4,,R
+panel,Z14,value,0,,A
+panel,AA14,value,4,,A
 panel,Z15,value,,,G
 panel,AA15,value,,,G
-panel,Z16,rk_verdict,,,R
-panel,Z17,rk_total,,,R
-panel,AB28,delever,,,R
-panel,AB29,delever,,,R
-panel,AB25,adj_shares,,,R
-panel,AB30,adj_shares,1.388289,,R
+panel,Z16,rk_verdict,,,A
+panel,Z17,rk_total,,,A
+panel,AB28,delever,,,A
+panel,AB29,delever,,,A
+panel,AB25,adj_shares,,,A
+panel,AB30,adj_shares,1.388289,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,0,,G
@@ -175,7 +177,7 @@ family,CT-4,,1,0,0,G
 family,CT-5,,,,,N
 family,CT-6,,4,0,0,G
 family,CT-7,,1,0,0,G
-family,SU-1,,0,0,3,R
+family,SU-1,,0,3,0,A
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -320,6 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,0,3481.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,SU-1,R,2020,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2021,total_assets,0,,total_assets is not positive
-finding,SU-1,R,TTM,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2020,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-21-005389)
+finding,SU-1,A,2021,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-21-005389)
+finding,SU-1,A,TTM,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-26-008144)

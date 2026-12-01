@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ADVI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,57722611.099757418
+meta,fingerprint_rows,,166288393.00222448
+meta,fingerprint_cols,,1419819353.3952827
 meta,sha256,,fe986b957c3e312a3ac01969bfd7180b198b9d24e6f4cfbf6bc631c8a2f1593d
 meta,rows,,4
-meta,status,,R
-meta,counts,,238;1;1
+meta,status,,A
+meta,counts,,238;2;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-15
 grid,5,value,,,,,,,,,,,,,,,,,2024,2025,2026,TTM
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,G,G
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,G,G
 gstat,21,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,,,G,G,G,R
+gstat,22,,,,,,,,,,,,,,,,,,G,G,G,A
 gstat,23,,,,,,,,,,,,,,,,,,G,A,,
 gstat,24,,,,,,,,,,,,,,,,,,G,A,,
 gstat,25,,,,,,,,,,,,,,,,,,G,G,G,G
@@ -122,25 +124,25 @@ panel,C36,over_price,-0.0002110903426791277,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,-0.004854579439252336,,G
 panel,C19,scale,,,G
-panel,Z9,affine_mcap,,,R
-panel,AA9,tier_hi5,,,R
+panel,Z9,affine_mcap,,,A
+panel,AA9,tier_hi5,,,A
 panel,Z10,value,,,G
 panel,AA10,value,,,G
-panel,Z11,value,,,R
-panel,AA11,value,,,R
+panel,Z11,value,,,A
+panel,AA11,value,,,A
 panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,n/m: net interest income,,G
 panel,AA13,value,4,,G
-panel,Z14,value,0,,R
-panel,AA14,value,4,,R
+panel,Z14,value,0,,A
+panel,AA14,value,4,,A
 panel,Z15,value,,,G
 panel,AA15,value,,,G
-panel,Z16,rk_verdict,,,R
-panel,Z17,rk_total,,,R
-panel,AB28,delever,,,R
-panel,AB29,delever,,,R
-panel,AB25,adj_shares,,,R
-panel,AB30,adj_shares,5.35,,R
+panel,Z16,rk_verdict,,,A
+panel,Z17,rk_total,,,A
+panel,AB28,delever,,,A
+panel,AB29,delever,,,A
+panel,AB25,adj_shares,,,A
+panel,AB30,adj_shares,5.35,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,0,,G
@@ -175,7 +177,7 @@ family,CT-4,,2,0,0,G
 family,CT-5,,3,0,0,G
 family,CT-6,,12,0,0,G
 family,CT-7,,2,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -321,4 +323,4 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,,31093,75466.5,68827.5,50523.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
 finding,IN-3d,A,2025,debt,0,,"NotesPayableCurrent at 2025-05-31 is not reported again by the next 10-K (filed 2026-09-15), whose comparative balance sheet re-reports 27 other balances at that date"
-finding,SU-1,R,TTM,total_assets,0,,total_assets is not positive
+finding,SU-1,A,TTM,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-26-007862)

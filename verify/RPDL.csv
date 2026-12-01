@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RPDL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,69386333.055122584
-meta,sha256,,adc0f22c7d65d078d99a4161a2a4e81c1e0014c36c7cafddcde890696a71ce84
+meta,fingerprint,,69386332.996464834
+meta,fingerprint_rows,,206489771.9772988
+meta,fingerprint_cols,,1658396410.4257092
+meta,sha256,,e003aedb48c5a9d16d1ec9d4904fd25fed849b29fb89a1642da6eee86ceeb9ed
 meta,rows,,5
-meta,status,,R
-meta,counts,,262;12;2
+meta,status,,A
+meta,counts,,264;12;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-14
 grid,5,value,,,,,,,,,,,,,,,,2023,2024,2025,2026,TTM
@@ -44,7 +46,7 @@ grid,32,value,,,,,,,,,,,,,,,,,,,-0.006132805545866666,-0.011034335565866665
 grid,33,value,,,,,,,,,,,,,,,,,,,,
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
-grid,36,value,,,,,,,,,,,,,,,,-0.01,0,0,0,-0.0846141353
+grid,36,value,,,,,,,,,,,,,,,,-0.01,-0.01112847867,-0.007587915491,-0.03994136673,-0.0846141353
 grid,37,per_adj_share,,,,,,,,,,,,,,,,,,-30000.666666666668,-70969.66666666667,-160014.66666666666
 grid,38,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,39,value,,,,,,,,,,,,,,,,,,,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,G,R,G,R,G
+gstat,36,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-0.049427293372789206,,G
 panel,C30,over_price,0.002392677723487716,,G
 panel,C31,over_price,-0.04978349735049205,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,0,,R
+panel,C35,over_price,-0.009572131387,,G
 panel,C36,over_price,-0.006382584359874291,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,5,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,5,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,3,0,2,R
+family,CT-5,,5,0,0,G
 family,CT-6,,14,1,0,A
 family,CT-7,,3,0,0,G
 family,SU-1,,,,,N
@@ -221,9 +223,9 @@ insrc,net_income_common,,,,,,,,,,,,,,,,,NetIncomeLoss|0001683168-23-002515,NetIn
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,,,,,,,,,,,,,,-0.01,0,0,0,-0.08461413529695135
+inexp,eps,,,,,,,,,,,,,,,,,-0.01,-0.011128478669194655,-0.007587915491019201,-0.03994136673319111,-0.08461413529695135
 instat,eps,,,,,,,,,,,,,,,,,G,G,G,G,G
-insrc,eps,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-23-002515,EarningsPerShareBasic|0001683168-24-002272,EarningsPerShareBasic|0001683168-25-002019,EarningsPerShareBasic|0001683168-26-003795,
+insrc,eps,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-23-002515,,,,
 inexp,shares_basic,,,,,,,,,,,,,,,,,2877942,3616577,3632750,3632750,3632750
 instat,shares_basic,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,shares_basic,,,,,,,,,,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-23-002515,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-24-002272,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-25-002019,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-26-003795,WeightedAverageNumberOfSharesOutstandingBasic|
@@ -331,6 +333,4 @@ finding,IN-2,A,2026,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,188249,"blank, but the filing reports it: the README selection gives 188,249 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2024,debt,41000,,"LongTermDebt at 2024-01-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 28 other balances at that date"
-finding,CT-5,R,2024,eps,0,-0.011128478669194655,EPS vs net income to common / weighted shares: 100.00% apart
-finding,CT-5,R,2026,eps,0,-0.03994136673319111,EPS vs net income to common / weighted shares: 100.00% apart
 finding,CT-6,A,2023,net_income,-22190,-45119,"four quarters vs the year: 50.82% apart (an older year: quarters may be as first filed, the year restated)"

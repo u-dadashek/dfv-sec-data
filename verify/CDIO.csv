@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CDIO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,-67691693.648172155
-meta,sha256,,1734b87f0ab49e4072d5de0ddcdf0bea5c01a094f508fdcfb28517445ca847d3
+meta,fingerprint,,-78254559.648172155
+meta,fingerprint_rows,,-143015538.96372285
+meta,fingerprint_cols,,777968596.27046907
+meta,sha256,,92b5f634ef1a026a9dab228044572a3a11d3fce011bf4d8aca75f568225054f2
 meta,rows,,6
 meta,status,,R
-meta,counts,,328;33;4
+meta,counts,,329;34;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,R,A,A
 gstat,33,,,,,,,,,,,,,,,,R,R,A,A,A,G
 gstat,34,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,R,R,A,A,G,G
+gstat,36,,,,,,,,,,,,,,,,A,A,A,A,G,G
 gstat,37,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0,,G
 panel,C31,over_price,1.347620468401595,,G
 panel,C34,over_ev,-4120058.6666666665,,A
-panel,C35,over_price,-10.936666666666667,,R
+panel,C35,over_price,-10.936666666666667,,A
 panel,C36,over_price,-1.2782061016125978,,G
 panel,C37,over_price,-1.956415942634754,,G
 panel,C38,over_price,-1.450119937056276,,G
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,14,0,0,G
 family,CT-4,,0,4,0,A
-family,CT-5,,3,1,2,R
+family,CT-5,,4,2,0,A
 family,CT-6,,15,0,0,G
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
@@ -215,9 +217,9 @@ insrc,income_tax,,,,,,,,,,,,,,,,IncomeTaxExpenseBenefit|0001079973-23-000412,Inc
 inexp,net_income,,,,,,,,,,,,,,,,-620448,-4660985,-8376834,-8383453,-6498167,-6487325
 instat,net_income,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,net_income,,,,,,,,,,,,,,,,NetIncomeLoss|0001079973-23-000412,NetIncomeLoss|0001079973-23-000412,NetIncomeLoss|0001079973-24-000480,NetIncomeLoss|0001079973-25-000428,NetIncomeLoss|0001553350-26-000023,NetIncomeLoss|
-inexp,net_income_common,,,,,,,,,,,,,,,,620448,4660985,-8376834,-8383453,-6498167,-6487325
+inexp,net_income_common,,,,,,,,,,,,,,,,-620448,-4660985,-8376834,-8383453,-6498167,-6487325
 instat,net_income_common,,,,,,,,,,,,,,,,G,G,G,G,G,G
-insrc,net_income_common,,,,,,,,,,,,,,,,NetIncomeLossAvailableToCommonStockholdersBasic|0001079973-23-000412,NetIncomeLossAvailableToCommonStockholdersBasic|0001079973-23-000412,NetIncomeLoss|0001079973-24-000480,NetIncomeLoss|0001079973-25-000428,NetIncomeLoss|0001553350-26-000023,NetIncomeLoss|
+insrc,net_income_common,,,,,,,,,,,,,,,,NetIncomeLoss|0001079973-23-000412,NetIncomeLoss|0001079973-23-000412,NetIncomeLoss|0001079973-24-000480,NetIncomeLoss|0001079973-25-000428,NetIncomeLoss|0001553350-26-000023,NetIncomeLoss|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
@@ -350,8 +352,7 @@ finding,CT-4,A,2022,cash,3604754,0,CFO + CFI + CFF vs change in cash: 100.00% ap
 finding,CT-4,A,2023,cash,-2833998,1283523,CFO + CFI + CFF vs change in cash: 145.29% apart
 finding,CT-4,A,2024,cash,6543964,-1283523,CFO + CFI + CFF vs change in cash: 119.61% apart
 finding,CT-4,A,2025,cash,-2716857,0,CFO + CFI + CFF vs change in cash: 100.00% apart
-finding,CT-5,R,2021,eps,-15.9,16.001623076592292,EPS vs net income to common / weighted shares: 199.36% apart
-finding,CT-5,R,2022,eps,-45.3,45.28623889003948,EPS vs net income to common / weighted shares: 199.97% apart
+finding,CT-5,A,2021,eps,-15.9,-16.001623076592292,EPS vs net income to common / weighted shares: 0.64% apart
 finding,CT-5,A,2024,eps,-9.3,-9.352112031868865,EPS vs net income to common / weighted shares: 0.56% apart
 finding,SU-3,R,2022,shares_outstanding,317158.1,102922.7667,"shares outstanding 317,158 is 3.08x the weighted count 102,923"
 finding,SU-3,A,2024,shares_outstanding,1531467.967,896423.5,"shares outstanding 1,531,468 is 1.71x the weighted count 896,424"

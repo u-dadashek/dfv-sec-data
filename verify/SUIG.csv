@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SUIG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-26004863.272811301
+meta,fingerprint_rows,,1473974095.2709422
+meta,fingerprint_cols,,42485626410.295143
 meta,sha256,,7935628f54f92a3edcba4e8a51568fe3cfcdaa3f3151844461f5003139530439
 meta,rows,,13
 meta,status,,R
 meta,counts,,511;21;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,2006,2007,2008,2009,2010,2011,2020,2021,2022,2023,2024,2025,TTM
@@ -333,7 +335,7 @@ finding,IN-2,A,2021,shares_outstanding,4795739,10790413,"equals CommonStockShare
 finding,IN-2,A,2021,short_term_debt,0,5654,"another split of the debt total than the README export rule; the README selection gives 5,654 (short-term debt)"
 finding,IN-2,A,2022,assets_avg,,17631700,"blank, but the filing reports it: the README selection gives 1.76317e+07 ((Assets 2021-12-31 + Assets 2022-12-31) / 2)"
 finding,IN-2,A,2023,assets_avg,,18920743.5,"blank, but the filing reports it: the README selection gives 1.89207e+07 ((Assets 2022-12-31 + Assets 2023-12-31) / 2)"
-finding,IN-3e,A,2024,interest_expense,320,320,cash interest paid is used while InterestExpenseOperating 320 is reported for the period
+finding,IN-3e,A,2024,interest_expense,320,320,accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 320 is reported for the period (not an expense tag the README lists)
 finding,CT-7,A,2024,retained_earnings,0,1167726,retained earnings change vs net income - dividends: 100.00% apart
 finding,SU-3,A,2025,shares_outstanding,76802872,40212397,"shares outstanding 76,802,872 is 1.91x the weighted count 40,212,397"
 finding,CP-1,A,2020,period_end,,,3288 days between fiscal years 2011-12-31 and 2020-12-31: a year is missing inside the run

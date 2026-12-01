@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FOXO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,4013071808.7176609
+meta,fingerprint_rows,,9143668705.3379726
+meta,fingerprint_cols,,93103645248.703568
 meta,sha256,,1799459f7e9aa44866e99d609f18d702cdc0e6ab6b0616b0d90695b16c73d9c7
 meta,rows,,6
 meta,status,,R
-meta,counts,,334;39;4
+meta,counts,,334;40;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -169,7 +171,7 @@ family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
 family,CT-1,,5,1,0,A
-family,CT-2,,0,0,3,R
+family,CT-2,,0,1,2,R
 family,CT-3,,17,0,0,G
 family,CT-4,,2,1,0,A
 family,CT-5,,,,,N
@@ -337,12 +339,12 @@ finding,IN-2,A,2024,long_term_debt,0,10219905,"NotesPayable 10,219,905 counted o
 finding,IN-3b,A,2023,da,1279000,1282611,"Depreciation 25,611 + AmortizationOfIntangibleAssets 1,257,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001213900-24-050377))"
 finding,IN-3b,A,2024,debt,10219905,17499629,"NotesPayableCurrent 7,279,724 is reported at this date but not in debt (NotesAndLoansPayable)"
 finding,IN-3b,A,2025,debt,7547054,9698892,"NotesPayableCurrent 2,151,838 is reported at this date but not in debt (NotesAndLoansPayable + SeniorNotes)"
-finding,IN-3b,A,TTM,da,680461,,"AmortizationOfIntangibleAssets 73,523 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,680461,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 73,523 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,debt,17895601,29962846,"NotesPayableCurrent 12,067,245 is reported at this date but not in debt (NotesAndLoansPayable)"
 finding,IN-3d,A,2022,debt,89792000,,"ConvertibleNotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-06-06), whose comparative balance sheet re-reports 43 other balances at that date"
 finding,IN-3d,A,2022,debt,89792000,,"NotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-06-06), whose comparative balance sheet re-reports 43 other balances at that date"
 finding,CT-1,A,2021,total_assets,202151410,202151410,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 201,278,924), which the liabilities and equity leave out"
-finding,CT-2,R,2021,gross_profit,120000,0,gross profit vs revenue - cost: 100.00% apart
+finding,CT-2,A,2021,gross_profit,120000,0,"gross profit vs revenue - cost: 100.00% apart; ruling X3: the filer reports this gross profit itself (0001213900-23-024912), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
 finding,CT-2,R,2022,gross_profit,167000,0,gross profit vs revenue - cost: 100.00% apart
 finding,CT-2,R,2023,gross_profit,13000,13291,gross profit vs revenue - cost: 2.19% apart
 finding,CT-4,A,2022,cash,-1341000,4876772,CFO + CFI + CFF vs change in cash: 127.50% apart

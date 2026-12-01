@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QWTR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,2600439402.3096433
-meta,sha256,,3b288f0910442f589d11e965ebd06a21018af22d11ef58797622ad17a848d606
+meta,fingerprint,,2595295202.3096433
+meta,fingerprint_rows,,9228585273.4605942
+meta,fingerprint_cols,,56412151497.154312
+meta,sha256,,54e9feeee8dd296fe890f3e295387d2e75dc0235f1f04be286324cad836b7441
 meta,rows,,11
 meta,status,,R
-meta,counts,,503;20;4
+meta,counts,,505;20;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-03-05
 grid,5,value,,,,,,,,,,2010,2011,2012,2013,2019,2020,2021,2022,2023,2024,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,G,R,G,R,G
+gstat,36,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,A,A,G,G,A,A,A,A,G
 gstat,38,,,,,,,,,,,,,,,,,A,A,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,6.823194333164252e-08,,G
 panel,C31,over_price,-0.022771220818590905,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,-0.006666666666666667,,R
+panel,C35,over_price,-0.006666666666666667,,G
 panel,C36,over_price,-0.002220939647008915,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,-0.0030723934322994203,,A
@@ -172,7 +174,7 @@ family,CT-1,,10,0,1,R
 family,CT-2,,2,0,0,G
 family,CT-3,,16,0,0,G
 family,CT-4,,2,1,0,A
-family,CT-5,,3,0,2,R
+family,CT-5,,5,0,0,G
 family,CT-6,,15,4,0,A
 family,CT-7,,2,4,0,A
 family,SU-1,,,,,N
@@ -215,9 +217,9 @@ insrc,income_tax,,,,,,,,,,,,,,,,,,,,,
 inexp,net_income,,,,,,,,,,,-28469,-23333,-3815548,-988849,-555149,-459270,-262044,-1212320,-596013,-757611,-778464
 instat,net_income,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 insrc,net_income,,,,,,,,,,,NetIncomeLoss|0001493152-12-000329,NetIncomeLoss|0001493152-12-000329,NetIncomeLoss|0001493152-13-001129,NetIncomeLoss|0001493152-14-001124,NetIncomeLoss|0001493152-22-006567,NetIncomeLoss|0001493152-22-006567,NetIncomeLoss|0001493152-22-010091,NetIncomeLoss|0001493152-23-017485,NetIncomeLoss|0001493152-24-014872,NetIncomeLoss|0001641172-25-003648,NetIncomeLoss|
-inexp,net_income_common,,,,,,,,,,,-28469,-23333,-3815548,-988849,-555149,-459270,-262044,1212320,608484,757452,778305
+inexp,net_income_common,,,,,,,,,,,-28469,-23333,-3815548,-988849,-555149,-459270,-262044,-1212320,-596013,-757611,778305
 instat,net_income_common,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-insrc,net_income_common,,,,,,,,,,,NetIncomeLoss|0001493152-12-000329,NetIncomeLoss|0001493152-12-000329,NetIncomeLoss|0001493152-13-001129,NetIncomeLoss|0001493152-14-001124,NetIncomeLoss|0001493152-22-006567,NetIncomeLoss|0001493152-22-006567,NetIncomeLoss|0001493152-22-010091,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-24-014872,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-24-014872,NetIncomeLossAvailableToCommonStockholdersBasic|0001641172-25-003648,NetIncomeLossAvailableToCommonStockholdersBasic|
+insrc,net_income_common,,,,,,,,,,,NetIncomeLoss|0001493152-12-000329,NetIncomeLoss|0001493152-12-000329,NetIncomeLoss|0001493152-13-001129,NetIncomeLoss|0001493152-14-001124,NetIncomeLoss|0001493152-22-006567,NetIncomeLoss|0001493152-22-006567,NetIncomeLoss|0001493152-22-010091,NetIncomeLoss|0001493152-23-017485,NetIncomeLoss|0001493152-24-014872,NetIncomeLoss|0001641172-25-003648,NetIncomeLossAvailableToCommonStockholdersBasic|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
@@ -329,8 +331,6 @@ finding,IN-2,A,2020,current_assets,117429,117439,"equals AssetsCurrent 2020-12-3
 finding,IN-3b,A,2011,debt,206375,262807,"ConvertibleNotesPayableCurrent 262,807 is reported at this date, more than the whole debt total (LoansPayableCurrent + ConvertibleNotesPayable)"
 finding,CT-1,R,2011,total_assets,1875,1167709,assets vs liabilities + equity (+ minority interest): 99.84% apart
 finding,CT-4,A,2012,cash,-31328,-143,CFO + CFI + CFF vs change in cash: 99.54% apart
-finding,CT-5,R,2022,eps,-0.011,0.011446833832313137,EPS vs net income to common / weighted shares: 196.10% apart
-finding,CT-5,R,2024,eps,-0.006,0.0057424913267154765,EPS vs net income to common / weighted shares: 195.71% apart
 finding,CT-6,A,2011,cfo,-14667,-349684,"four quarters vs the year: 95.81% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2011,net_income,-23333,-595379,"four quarters vs the year: 96.08% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,-262044,-319867,"four quarters vs the year: 18.08% apart (an older year: quarters may be as first filed, the year restated)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SPRY
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11981907251.202568
+meta,fingerprint_rows,,51755032802.628601
+meta,fingerprint_cols,,413459655292.97705
 meta,sha256,,594a6b1250316a7269a937e05c9d1dae3dc3ca28e847ed097af244a8e55f144b
 meta,rows,,7
 meta,status,,R
 meta,counts,,417;17;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -326,8 +328,8 @@ finding,IN-2,A,2025,long_term_debt,,96374000,"blank, but the filing reports it: 
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,121807000,"blank, but the filing reports it: the README selection gives 1.21807e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2025,da,1367000,,"AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-097478)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,1645000,,"AmortizationOfIntangibleAssets 1,100,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,1367000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-097478)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,1645000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,100,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2022,debt,0,,"LongTermNotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-21), whose comparative balance sheet re-reports 64 other balances at that date"
 finding,IN-3d,A,2022,debt,0,,"NotesPayableCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-21), whose comparative balance sheet re-reports 64 other balances at that date"
 finding,CT-4,A,2022,cash,150455000,-43527000,CFO + CFI + CFF vs change in cash: 128.93% apart

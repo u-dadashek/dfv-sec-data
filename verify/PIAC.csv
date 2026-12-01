@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PIAC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3936599356.7792449
+meta,fingerprint_rows,,16308485638.884838
+meta,fingerprint_cols,,94955261720.647202
 meta,sha256,,5240cb2b82d06edac27a844258d948f46639767bfd1c2ce6dc3015600d8442b2
 meta,rows,,7
 meta,status,,R
-meta,counts,,313;5;3
+meta,counts,,310;7;4
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,R,G,G,G,R,R,G
+gstat,36,,,,,,,,,,,,,,,R,R,R,R,A,A,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,7 +174,7 @@ family,CT-1,,4,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,7,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,4,0,3,R
+family,CT-5,,1,2,4,R
 family,CT-6,,9,0,0,G
 family,CT-7,,3,1,0,A
 family,SU-1,,,,,N
@@ -321,9 +323,12 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,33278227,32400172,26761037,17983239,15735254
 instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,CT-1,A,2022,total_assets,32083462,32486149,assets vs liabilities + equity (+ minority interest): 1.24% apart
-finding,CT-5,R,2020,eps,-0.006,0.014856490328785834,EPS vs net income to common / weighted shares: 140.39% apart
-finding,CT-5,R,2024,eps,-0.001,-0.09014566423579903,EPS vs net income to common / weighted shares: 98.89% apart
-finding,CT-5,R,2025,eps,-0.015,-0.05627426893804753,EPS vs net income to common / weighted shares: 73.34% apart
+finding,CT-5,R,2020,eps,-0.006,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2021,eps,-0.007,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2022,eps,-0.006,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2023,eps,0.007,,EPS has the opposite sign to net income to common
+finding,CT-5,A,2024,eps,-0.001,-0.09014566423579903,"EPS vs net income to common / weighted shares: 98.89% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001213900-25-027110); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2025,eps,-0.015,-0.05627426893804753,"EPS vs net income to common / weighted shares: 73.34% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001213900-26-036469); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2022,retained_earnings,-2389530,-8970455,retained earnings change vs net income - dividends: 73.36% apart
 finding,CP-2,A,2021,net_income,269000,,"restated: NetIncomeLoss first filed 269,000 (2023-03-30), latest 11,993,452 (2025-03-05)"
 finding,CP-2,A,2022,net_income,66000,,"restated: NetIncomeLoss first filed 66,000 (2023-03-30), latest 6,646,925 (2025-04-01)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NAVN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,20221475977.91468
+meta,fingerprint_rows,,27060054582.208012
+meta,fingerprint_cols,,635106445858.42749
 meta,sha256,,180a0d0739365662cf4626261197d266b7d9152484c2b8e6253f505a78986f80
 meta,rows,,4
 meta,status,,A
 meta,counts,,243;9;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-10
 grid,5,value,,,,,,,,,,,,,,,,,2024,2025,2026,TTM
@@ -323,7 +325,7 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,
 finding,IN-2,A,2025,debt,662938000,617938000,"a sum of reported debt balances (LongTermDebt + LinesOfCreditCurrent), not the README composition; the README selection gives 6.17938e+08 (LongTermDebt)"
 finding,IN-2,A,2025,short_term_debt,45000000,0,"equals LinesOfCreditCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,A,2025,debt,662938000,838851000,"NotesPayableCurrent 175,913,000 is reported at this date but not in debt (LongTermDebt + LinesOfCreditCurrent)"
-finding,IN-3b,A,2026,da,60247000,,"AmortizationOfIntangibleAssets 36,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-02-01..2026-01-31 (10-K 0001628280-26-023250)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2026,da,60247000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 36,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-02-01..2026-01-31 (10-K 0001628280-26-023250)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2026,debt,124795000,125379000,"NotesPayableCurrent 584,000 is reported at this date but not in debt (LongTermDebt)"
 finding,CT-1,A,2025,total_assets,1083954000,1083954000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 1,301,121,000), which the liabilities and equity leave out"
 finding,CT-4,A,2025,cash,47018000,-8749000,CFO + CFI + CFF vs change in cash: 118.61% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AESI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,55808188771.792038
-meta,sha256,,773aadb0711c9bd7acee28dfb2155588e2e315dacb61d87945a7bcdb78b3189c
+meta,fingerprint_rows,,146087782583.1514
+meta,fingerprint_cols,,1685658344652.76
+meta,sha256,,b493ad40893b7295ea621ac7cae55183417a7c9cd1febe4267197534714593d3
 meta,rows,,6
-meta,status,,R
-meta,counts,,353;11;1
+meta,status,,A
+meta,counts,,352;11;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,192,2,0,A
+family,IN-2,,191,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,,,,N
 family,CT-5,,4,0,0,G
 family,CT-6,,12,0,0,G
 family,CT-7,,1,2,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,0,-41255000,0,-50304000,-167779000
 instat,retained_earnings,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0000950170-24-021342,RetainedEarningsAccumulatedDeficit|0000950170-24-021342,RetainedEarningsAccumulatedDeficit|0000950170-25-026740,RetainedEarningsAccumulatedDeficit|0001193125-26-067145,RetainedEarningsAccumulatedDeficit|0001193125-26-445547
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,0,100025584,110217322,124111436,125008936
-instat,shares_outstanding,,,,,,,,,,,,,,,,,G,G,G,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0000950170-24-021342,CommonStockSharesOutstanding|0000950170-24-055827,CommonStockSharesOutstanding|0000950170-25-026740,CommonStockSharesOutstanding|0001193125-26-067145,CommonStockSharesOutstanding|0001193125-26-445547
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,100025584,110217322,124111436,125008936
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,G,G,G,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0000950170-24-055827,CommonStockSharesOutstanding|0000950170-25-026740,CommonStockSharesOutstanding|0001193125-26-067145,CommonStockSharesOutstanding|0001193125-26-445547
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,1082000,1249000,6622000,347000,3340000
 instat,operating_lease_current,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|0000950170-24-021342,OperatingLeaseLiabilityCurrent|0000950170-24-021342,OperatingLeaseLiabilityCurrent|0000950170-25-026740,OperatingLeaseLiabilityCurrent|0001193125-26-067145,OperatingLeaseLiabilityCurrent|0001193125-26-445547
@@ -322,13 +324,12 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2022,long_term_debt,146743000,143530000,another split of the debt total than the README export rule; the README selection gives 1.4353e+08 (debt - short-term debt)
 finding,IN-2,A,2022,short_term_debt,22407000,25620000,another split of the debt total than the README export rule; the README selection gives 2.562e+07 (short-term debt)
-finding,IN-3b,A,2024,da,98747000,,"AmortizationOfIntangibleAssets 12,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-026740)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,160148000,,"AmortizationOfIntangibleAssets 23,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-067145)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,180202000,,"AmortizationOfIntangibleAssets 25,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,98747000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 12,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-026740)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,160148000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 23,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-067145)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,180202000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 25,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2023,debt,180422000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-25), whose comparative balance sheet re-reports 74 other balances at that date"
 finding,IN-3d,A,2023,debt,180422000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-25), whose comparative balance sheet re-reports 74 other balances at that date"
 finding,IN-3d,A,2024,debt,526221000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-24), whose comparative balance sheet re-reports 82 other balances at that date"
 finding,IN-3d,A,2024,debt,526221000,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-24), whose comparative balance sheet re-reports 82 other balances at that date"
 finding,CT-7,A,2023,retained_earnings,-41255000,105429000,retained earnings change vs net income - dividends: 139.13% apart
 finding,CT-7,A,2024,retained_earnings,41255000,59944000,retained earnings change vs net income - dividends: 31.18% apart
-finding,SU-1,R,2022,shares_outstanding,0,,shares_outstanding is not positive

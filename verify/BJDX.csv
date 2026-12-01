@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BJDX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,59256068.325749807
+meta,fingerprint_rows,,546548981.19838941
+meta,fingerprint_cols,,7044895728.8797054
 meta,sha256,,4a10b5c866350ac18f5719fa85fb74528f1cc24ed869f12c78afc960de4ef47b
 meta,rows,,7
 meta,status,,R
-meta,counts,,364;17;24
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,364;18;23
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,,R,R,R,R,R,
 gstat,48,,,,,,,,,,,,,,,,,,G,G,G,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,R,G,G,G,G,G,G
+gstat,51,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,52,,,,,,,,,,,,,,,,A,G,G,G,G,G
 panel,C11,mcap_plus,-7373845,,G
 panel,C22,over_ev,-7665823,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,6,0,1,R
+family,CT-1,,6,1,0,A
 family,CT-2,,1,0,0,G
 family,CT-3,,16,0,0,G
 family,CT-4,,5,0,0,G
@@ -344,7 +346,7 @@ finding,IN-2,A,2025,shares_basic,112260.75,449043,"share basis differs from the 
 finding,IN-2,A,2025,shares_diluted,112260.75,449043,"share basis differs from the SEC split chain by 0.25; the README selection gives 449,043 (WeightedAverageNumberOfDilutedSharesOutstanding 2025-01-01..2025-12-31 (10-K 0001213900-26-024616))"
 finding,IN-2,A,2025,shares_outstanding,151133.5,604534,"share basis differs from the SEC split chain by 0.25; the README selection gives 604,534 (CommonStockSharesOutstanding 2025-12-31 (10-K 0001213900-26-024616))"
 finding,IN-3d,A,2021,debt,10000,,"NotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-20), whose comparative balance sheet re-reports 47 other balances at that date"
-finding,CT-1,R,2020,total_assets,1517332,-2360783,assets vs liabilities + equity (+ minority interest): 164.27% apart
+finding,CT-1,A,2020,total_assets,1517332,-2360783,"assets vs liabilities + equity (+ minority interest): 164.27% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-22-011417) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 3,878,115 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-6,A,2021,net_income,-3488298,-2207832,"four quarters vs the year: 36.71% apart (an older year: quarters may be as first filed, the year restated)"
 finding,SU-2,R,2024,shares_outstanding,34625.75,,"shares_outstanding 34,626 is more than 100x away from the company median 194"
 finding,SU-2,R,2025,shares,112260.75,,"shares 112,261 is more than 100x away from the company median 194"

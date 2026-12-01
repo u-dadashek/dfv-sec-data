@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BRQL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,408519541.9911828
+meta,fingerprint_rows,,1069675611.5218976
+meta,fingerprint_cols,,12624129849.609316
 meta,sha256,,5377ea5d7c2944faf490e55682f3f406c7b9de61a099fc17a54ad1363dde6e0e
 meta,rows,,6
 meta,status,,A
 meta,counts,,328;13;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-18
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -327,7 +329,7 @@ finding,IN-2,A,2024,long_term_debt,,55000,"blank, but the filing reports it: the
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,0,934500,"NotesPayable 934,500 counted on the other side; the README does not say which side it is on; the README selection gives 934,500 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,1492864,558364,"NotesPayable 934,500 counted on the other side; the README does not say which side it is on; the README selection gives 558,364 (short-term debt)"
-finding,IN-3b,A,2022,da,19480,,"AmortizationOfIntangibleAssets 149,924 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001477932-24-001718)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,19480,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 149,924 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001477932-24-001718)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,da,350334,506122,"Depreciation 38,756 + AmortizationOfIntangibleAssets 467,366 exceed the combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30)"
 finding,IN-3d,A,2023,debt,4303,,"NotesPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-01), whose comparative balance sheet re-reports 22 other balances at that date"
 finding,CT-7,A,2022,retained_earnings,-191160,-311160,retained earnings change vs net income - dividends: 38.57% apart

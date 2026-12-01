@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MMCP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1611853509.8209281
+meta,fingerprint_rows,,4063284758.5639768
+meta,fingerprint_cols,,36678730751.497581
 meta,sha256,,b782edee3f32ef5f028dd574dc0a785361b74c07ebc58305beb105ed10637177
 meta,rows,,7
 meta,status,,R
-meta,counts,,346;12;6
+meta,counts,,346;14;4
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,2021,2022,2022,2023,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,,-0.10433988195012671,0.3931642660636617,-3.430695551
 grid,52,value,,,,,,,,,,,,,,,0,,,,,
 gstat,5,,,,,,,,,,,,,,,A,A,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,A,A,G,G,G,G,G
-gstat,7,,,,,,,,,,,,,,,R,R,A,G,G,G,G
+gstat,7,,,,,,,,,,,,,,,R,A,A,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,,G,G
@@ -79,10 +81,10 @@ gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,R,R,A,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,,R,,,,,
-gstat,24,,,,,,,,,,,,,,,,R,,,,,
-gstat,25,,,,,,,,,,,,,,,,R,A,G,G,G,G
-gstat,26,,,,,,,,,,,,,,,,R,A,G,G,G,G
+gstat,23,,,,,,,,,,,,,,,,A,,,,,
+gstat,24,,,,,,,,,,,,,,,,A,,,,,
+gstat,25,,,,,,,,,,,,,,,,A,A,G,G,G,G
+gstat,26,,,,,,,,,,,,,,,,A,A,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
@@ -96,7 +98,7 @@ gstat,36,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,G,A,A,A,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,R,R,A,A,A,G,G
+gstat,40,,,,,,,,,,,,,,,R,A,A,A,A,G,G
 gstat,41,,,,,,,,,,,,,,,,,G,A,A,A,A
 gstat,42,,,,,,,,,,,,,,,,,,,,,A
 gstat,43,,,,,,,,,,,,,,,,,,,,,
@@ -175,9 +177,9 @@ family,CT-4,,,,,N
 family,CT-5,,7,0,0,G
 family,CT-6,,8,3,0,A
 family,CT-7,,4,1,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,0,0,3,R
-family,SU-3,,0,1,1,R
+family,SU-3,,0,2,0,A
 family,SU-4,,0,2,0,A
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -330,11 +332,11 @@ finding,CT-6,A,2023,cfo,-537869,-304126,"four quarters vs the year: 43.46% apart
 finding,CT-6,A,2023,net_income,-3115490,-3447269,"four quarters vs the year: 9.62% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,cfo,-210738,-55738,"four quarters vs the year: 73.55% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2022,retained_earnings,492693,864190,retained earnings change vs net income - dividends: 42.99% apart
-finding,SU-1,R,2021,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2021,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001096906-22-000491)
 finding,SU-2,R,2021,shares,133284,,"shares 133,284 is more than 100x away from the company median 100,055,935"
 finding,SU-2,R,2021,shares_basic,133284,,"shares_basic 133,284 is more than 100x away from the company median 100,055,935"
 finding,SU-2,R,2021,shares_outstanding,133284,,"shares_outstanding 133,284 is more than 100x away from the company median 100,055,935"
 finding,SU-3,A,2022,shares_outstanding,10133284,5777120,"shares outstanding 10,133,284 is 1.75x the weighted count 5,777,120"
-finding,SU-3,R,2022,shares_outstanding,10133284,1612736,"shares outstanding 10,133,284 is 6.28x the weighted count 1,612,736"
+finding,SU-3,A,2022,shares_outstanding,10133284,1612736,"shares outstanding 10,133,284 is 6.28x the weighted count 1,612,736; ruling X2: both counts are the filing's own facts as filed (0001493152-22-029818)"
 finding,SU-4,A,2021,period_end,,,fiscal year end 07-31 differs from the newest (12-31)
 finding,SU-4,A,2022,period_end,,,fiscal year end 07-31 differs from the newest (12-31)

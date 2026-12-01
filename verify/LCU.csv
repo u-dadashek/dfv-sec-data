@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LCU
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,4750452210.4896517
-meta,sha256,,3067bb12be6c3c54ddf7713ce06419858035abae1fbf269fd7037bdd843f6280
+meta,fingerprint,,4754200210.4896517
+meta,fingerprint_rows,,20223805872.789768
+meta,fingerprint_cols,,105845894255.97739
+meta,sha256,,041ddc76ee8fb21e7eec8c701faf546ca2e8374d9474c2a45ae75e3a77abdfe1
 meta,rows,,6
 meta,status,,R
-meta,counts,,269;24;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,272;25;1
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
 gstat,22,,,,,,,,,,,,,,,,A,A,A,A,G,G
-gstat,23,,,,,,,,,,,,,,,,A,R,A,A,R,
-gstat,24,,,,,,,,,,,,,,,,A,R,A,A,R,
+gstat,23,,,,,,,,,,,,,,,,A,A,A,A,A,
+gstat,24,,,,,,,,,,,,,,,,A,A,A,A,A,
 gstat,25,,,,,,,,,,,,,,,,A,,,,,
 gstat,26,,,,,,,,,,,,,,,,A,,,,,
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,,G,A,A,A,A,G
-gstat,52,,,,,,,,,,,,,,,,G,R,A,G,R,
+gstat,52,,,,,,,,,,,,,,,,G,G,A,G,A,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,0.8448158207002658,,G
@@ -162,9 +164,9 @@ panel,C15,value,0,,G
 panel,C16,value,2,,G
 panel,C17,value,160.75515999999996,,G
 panel,C18,value,160.75515999999996,,G
-family,IN-2,,123,18,1,R
+family,IN-2,,126,19,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,0,1,R
+family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,,LiabilitiesCurrent|0001062993-23-008192
 inexp,total_liabilities,,,,,,,,,,,,,,,,1413000,3858000,5240000,7741000,6082000,19836000
 instat,total_liabilities,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,Liabilities|0001062993-23-008192,Liabilities|0001062993-23-008192,Liabilities|0001062993-24-007468,Liabilities|0001062993-25-006510,Liabilities|0001062993-26-001760,Liabilities|0001493152-26-050863
-inexp,short_term_debt,,,,,,,,,,,,,,,,0,1131000,0,,,
-instat,short_term_debt,,,,,,,,,,,,,,,,G,G,G,,,
+inexp,short_term_debt,,,,,,,,,,,,,,,,0,1131000,0,,0,
+instat,short_term_debt,,,,,,,,,,,,,,,,G,G,G,,A,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,0,1874000,0,,,
-instat,long_term_debt,,,,,,,,,,,,,,,,G,A,G,,,
+inexp,long_term_debt,,,,,,,,,,,,,,,,0,1874000,0,,0,
+instat,long_term_debt,,,,,,,,,,,,,,,,G,G,G,,A,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,0,3005000,0,,,
-instat,debt,,,,,,,,,,,,,,,,G,A,G,G,R,
-insrc,debt,,,,,,,,,,,,,,,,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001062993-23-008192,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001062993-23-008192,NotesPayableCurrent+ConvertibleDebtNoncurrent+FinanceLeaseLiabilityCurrent|0001062993-24-007468;0001062993-24-010308,FinanceLeaseLiabilityCurrent|,,
+inexp,debt,,,,,,,,,,,,,,,,0,3005000,0,,0,
+instat,debt,,,,,,,,,,,,,,,,G,G,G,G,G,
+insrc,debt,,,,,,,,,,,,,,,,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001062993-23-008192,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001062993-23-008192,NotesPayableCurrent+ConvertibleDebtNoncurrent+FinanceLeaseLiabilityCurrent|0001062993-24-007468;0001062993-24-010308,FinanceLeaseLiabilityCurrent|,FinanceLeaseLiabilityCurrent|0001062993-26-001760,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -317,16 +319,15 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
-inexp,assets_avg,,,,,,,,,,,,,,,,,9293000,11048500,14199000,23304000,28668000
-instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
-insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
+inexp,assets_avg,,,,,,,,,,,,,,,,7704500,9293000,11048500,14199000,23304000,28668000
+instat,assets_avg,,,,,,,,,,,,,,,,A,G,G,G,G,G
+insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-2,A,2021,assets_avg,,7704500,"blank, but the filing reports it: the README selection gives 7.7045e+06 ((Assets 2021-01-01 + Assets 2021-12-31) / 2)"
 finding,IN-2,A,2021,eps,-0.03,-0.81,share basis differs from the SEC split chain by 27; the README selection gives -0.81 (EarningsPerShareBasic 2021-01-01..2021-12-31 (10-K 0001062993-23-008192) / split factor 0.037037)
 finding,IN-2,A,2021,shares_basic,239831079,8882632.555555556,share basis differs from the SEC split chain by 27; the README selection gives 8.88263e+06 (WeightedAverageNumberOfSharesOutstandingBasic 2021-01-01..2021-12-31 (10-K 0001062993-23-008192) x split factor 0.037037)
 finding,IN-2,A,2021,shares_diluted,239831079,8882632.555555556,share basis differs from the SEC split chain by 27; the README selection gives 8.88263e+06 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-01-01..2021-12-31 (10-K 0001062993-23-008192) x split factor 0.037037)
 finding,IN-2,A,2021,shares_outstanding,293806611,10881726.333333332,share basis differs from the SEC split chain by 27; the README selection gives 1.08817e+07 (CommonStockSharesOutstanding 2021-12-31 (10-K 0001062993-23-008192) x split factor 0.037037)
-finding,IN-2,A,2022,debt,1131000,3005000,"leaves out ConvertibleDebtNoncurrent 1,874,000 that the README total includes; the README selection gives 3.005e+06 (NotesPayableCurrent + ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2022,eps,-0.01,-0.27,share basis differs from the SEC split chain by 27; the README selection gives -0.27 (EarningsPerShareBasic 2022-01-01..2022-12-31 (10-K 0001062993-23-008192) / split factor 0.037037)
-finding,IN-2,A,2022,long_term_debt,0,1874000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,A,2022,shares_basic,304538938,11279219.925925925,share basis differs from the SEC split chain by 27; the README selection gives 1.12792e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2022-01-01..2022-12-31 (10-K 0001062993-23-008192) x split factor 0.037037)
 finding,IN-2,A,2022,shares_diluted,304538938,11279219.925925925,share basis differs from the SEC split chain by 27; the README selection gives 1.12792e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001062993-23-008192) x split factor 0.037037)
 finding,IN-2,A,2022,shares_outstanding,309567975,11465480.555555554,share basis differs from the SEC split chain by 27; the README selection gives 1.14655e+07 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001062993-23-008192) x split factor 0.037037)
@@ -338,8 +339,8 @@ finding,IN-2,A,2024,eps,-0.01,-0.27,share basis differs from the SEC split chain
 finding,IN-2,A,2024,shares_basic,375049165,13890709.814814813,share basis differs from the SEC split chain by 27; the README selection gives 1.38907e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2024-01-01..2024-12-31 (10-K 0001062993-25-006510) x split factor 0.037037)
 finding,IN-2,A,2024,shares_diluted,375049165,13890709.814814813,share basis differs from the SEC split chain by 27; the README selection gives 1.38907e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0001062993-25-006510) x split factor 0.037037)
 finding,IN-2,A,2024,shares_outstanding,411011264,15222639.407407407,share basis differs from the SEC split chain by 27; the README selection gives 1.52226e+07 (CommonStockSharesOutstanding 2024-12-31 (10-K 0001062993-25-006510) x split factor 0.037037)
-finding,IN-2,R,2025,debt,0,,no reported fact or documented sum of facts equals this value
-finding,IN-3b,R,2022,debt,1131000,1874000,"ConvertibleDebtNoncurrent 1,874,000 is reported at this date, more than the whole debt total (NotesPayableCurrent)"
+finding,IN-2,A,2025,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2023,debt,0,,"ConvertibleDebtNoncurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-28), whose comparative balance sheet re-reports 42 other balances at that date"
 finding,IN-3d,A,2023,debt,0,,"NotesPayableCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-28), whose comparative balance sheet re-reports 42 other balances at that date"
 finding,CT-5,R,2025,eps,1.080000018,0.9680701027096491,EPS vs net income to common / weighted shares: 10.36% apart

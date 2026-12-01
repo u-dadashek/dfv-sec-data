@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BMRC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,196215289390.24219
+meta,fingerprint_rows,,1385059156520.4229
+meta,fingerprint_cols,,6796555166015.5322
 meta,sha256,,7bb1a946c0231116999dac49eb94b19fc9f26ffd37050393fcaa4eba16c92564
 meta,rows,,18
 meta,status,,R
 meta,counts,,997;27;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -326,9 +328,9 @@ finding,IN-3b,A,2016,da,1822000,2333000,"Depreciation 1,800,000 + AmortizationOf
 finding,IN-3b,A,2017,da,1941000,2429000,"Depreciation 1,900,000 + AmortizationOfIntangibleAssets 529,000 exceed the combined D&A (DepreciationAndAmortization 2017-01-01..2017-12-31 (10-K 0001403475-18-000006))"
 finding,IN-3b,A,2018,da,2143000,3021000,"Depreciation 2,100,000 + AmortizationOfIntangibleAssets 921,000 exceed the combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0001403475-19-000006))"
 finding,IN-3d,A,2019,debt,212000,,"LineOfCredit at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-15), whose comparative balance sheet re-reports 126 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,46359000,94660000,"cash interest paid is used while InterestIncomeExpenseNet 94,660,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,43143000,106037000,"cash interest paid is used while InterestIncomeExpenseNet 106,037,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,46341000,119469000,"cash interest paid is used while InterestIncomeExpenseNet 119,469,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,46359000,94660000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 94,660,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,43143000,106037000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 106,037,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,46341000,119469000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 119,469,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2013,cash,75424000,7400000,CFO + CFI + CFF vs change in cash: 90.19% apart
 finding,CT-4,A,2014,cash,-62406000,-5500000,CFO + CFI + CFF vs change in cash: 91.19% apart
 finding,CT-4,A,2015,cash,-15024000,600000,CFO + CFI + CFF vs change in cash: 103.99% apart

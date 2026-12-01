@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MRP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,136750229244.73055
-meta,sha256,,55ab4f1c4a8e588ef98c1c043632e157634d72fc6da8740b0757cd52484191d0
+meta,fingerprint_rows,,260512094563.68655
+meta,fingerprint_cols,,4768217655845.6406
+meta,sha256,,437769d57abf8aba3c99eb8138558be69edf3b3bb84fa95006357e02d55d0e7b
 meta,rows,,4
-meta,status,,R
-meta,counts,,173;4;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,172;4;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,2,,G
 panel,C17,value,0,,G
 panel,C18,value,6762.72799,,G
-family,IN-2,,70,4,0,A
+family,IN-2,,69,4,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,1,0,0,G
 family,CT-5,,2,0,0,G
 family,CT-6,,8,0,0,G
 family,CT-7,,,,,N
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,,,
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,,,
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,,,
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,0,,
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,,G,,
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,SharesOutstanding|0002017206-26-000002,,
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -324,4 +326,3 @@ finding,IN-2,A,2025,long_term_debt,0,13000000,"NotesPayable 13,000,000 counted o
 finding,IN-2,A,2025,short_term_debt,13000000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,0,13000000,"NotesPayable 13,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.3e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,13000000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,SU-1,R,2024,shares_outstanding,0,,shares_outstanding is not positive

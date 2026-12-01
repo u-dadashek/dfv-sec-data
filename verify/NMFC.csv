@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NMFC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,110101796819.15332
+meta,fingerprint_rows,,398344872133.60242
+meta,fingerprint_cols,,4045881638640.7358
 meta,sha256,,7654bd9b482f289bfddf46f311f7d09874b4009d309b3b1d3314a26a2bf2f2b8
 meta,rows,,7
 meta,status,,A
-meta,counts,,330;26;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,330;25;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-02
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,32.125,,G
 panel,C18,value,12632.16558,,G
-family,IN-2,,161,13,0,A
+family,IN-2,,161,12,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -248,9 +250,9 @@ insrc,dividends_paid,,,,,,,,,,,,,,,PaymentsOfDividendsCommonStock|0001496099-23-
 inexp,buybacks,,,,,,,,,,,,,,,,,,0,0,-51952000,-80262000
 instat,buybacks,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,buybacks,,,,,,,,,,,,,,,,,,PaymentsForRepurchaseOfCommonStock|0001496099-26-000008,PaymentsForRepurchaseOfCommonStock|0001496099-26-000008,PaymentsForRepurchaseOfCommonStock|0001496099-26-000008,PaymentsForRepurchaseOfCommonStock|
-inexp,issuance,,,,,,,,,,,,,,,0,12427000,40006000,21241000,67690000,0,0
-instat,issuance,,,,,,,,,,,,,,,G,G,G,G,G,G,A
-insrc,issuance,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001496099-23-000003,ProceedsFromIssuanceOfCommonStock|0001496099-23-000003,ProceedsFromIssuanceOfCommonStock|0001496099-23-000003,ProceedsFromIssuanceOfCommonStock|0001496099-24-000012,ProceedsFromIssuanceOfCommonStock|0001496099-25-000010,ProceedsFromIssuanceOfCommonStock|0001496099-26-000008,ProceedsFromIssuanceOfCommonStock|
+inexp,issuance,,,,,,,,,,,,,,,0,12427000,40006000,21241000,67690000,0,
+instat,issuance,,,,,,,,,,,,,,,G,G,G,G,G,G,
+insrc,issuance,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001496099-23-000003,ProceedsFromIssuanceOfCommonStock|0001496099-23-000003,ProceedsFromIssuanceOfCommonStock|0001496099-23-000003,ProceedsFromIssuanceOfCommonStock|0001496099-24-000012,ProceedsFromIssuanceOfCommonStock|0001496099-25-000010,ProceedsFromIssuanceOfCommonStock|0001496099-26-000008,
 inexp,ebitda,,,,,,,,,,,,,,,,,,,,,
 instat,ebitda,,,,,,,,,,,,,,,,,,,,,
 insrc,ebitda,,,,,,,,,,,,,,,,,,,,,
@@ -330,12 +332,11 @@ finding,IN-2,A,2024,long_term_debt,,1836710000,"blank, but the filing reports it
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,,1671052000,"blank, but the filing reports it: the README selection gives 1.67105e+09 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,TTM,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock four quarters to 2026-09-30)"
 finding,IN-2,A,TTM,long_term_debt,,1304201000,"blank, but the filing reports it: the README selection gives 1.3042e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,2024,interest_expense,127312000,136636000,"cash interest paid is used while InterestExpenseOperating 136,636,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,114930000,123718000,"cash interest paid is used while InterestExpenseOperating 123,718,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,99345000,102331000,"cash interest paid is used while InterestExpenseOperating 102,331,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,127312000,136636000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 136,636,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,114930000,123718000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 123,718,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,99345000,102331000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 102,331,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-6,A,2021,net_income,201399000,205130000,four quarters vs the year: 1.82% apart
 finding,CT-6,A,2024,net_income,113443000,114432000,four quarters vs the year: 0.86% apart
 finding,CT-6,A,2025,net_income,16488000,16693000,four quarters vs the year: 1.23% apart

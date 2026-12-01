@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ALHC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,69232341060.164215
+meta,fingerprint_rows,,256140121395.41409
+meta,fingerprint_cols,,1606527281852.501
 meta,sha256,,f7cf51c4dfd1aa081d9a3f0d82663bc8c41e0b4df1623b5067222ba4c68afb1a
 meta,rows,,8
 meta,status,,R
-meta,counts,,484;18;13
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,484;17;13
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,197.62688,,G
-family,IN-2,,255,6,11,R
+family,IN-2,,255,4,11,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,7,0,A
 family,IN-3c,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,7,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,22,0,0,G
 family,CT-4,,6,0,0,G
-family,CT-5,,6,0,0,G
+family,CT-5,,6,1,0,A
 family,CT-6,,21,0,0,G
 family,CT-7,,4,1,0,A
 family,SU-1,,,,,N
@@ -227,9 +229,9 @@ insrc,eps,,,,,,,,,,,,,,,EarningsPerShareBasic|0000950170-23-005096,EarningsPerSh
 inexp,shares_basic,,,,,,,,,,,,,,,,181917964,187227877,188420487,190793552,198006216,205579405.78356165
 instat,shares_basic,,,,,,,,,,,,,,,,R,R,G,G,G,G
 insrc,shares_basic,,,,,,,,,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0000950170-24-021154,WeightedAverageNumberOfSharesOutstandingBasic|0000950170-24-021154,WeightedAverageNumberOfSharesOutstandingBasic|0000950170-24-021154,WeightedAverageNumberOfSharesOutstandingBasic|0001628280-25-008730,WeightedAverageNumberOfSharesOutstandingBasic|0001628280-26-012545,WeightedAverageNumberOfSharesOutstandingBasic|
-inexp,shares_diluted,,,,,,,,,,,,,,0,0,12600803,19332429,188420487,190793552,198006216,202775186.4328767
-instat,shares_diluted,,,,,,,,,,,,,,A,A,R,A,G,G,G,G
-insrc,shares_diluted,,,,,,,,,,,,,,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-22-002810,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-22-002810,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-22-002810,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-23-005096,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-24-021154,WeightedAverageNumberOfDilutedSharesOutstanding|0001628280-25-008730,WeightedAverageNumberOfDilutedSharesOutstanding|0001628280-26-012545,WeightedAverageNumberOfDilutedSharesOutstanding|
+inexp,shares_diluted,,,,,,,,,,,,,,,,12600803,19332429,188420487,190793552,198006216,202775186.4328767
+instat,shares_diluted,,,,,,,,,,,,,,,,R,A,G,G,G,G
+insrc,shares_diluted,,,,,,,,,,,,,,,,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-22-002810,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-23-005096,WeightedAverageNumberOfDilutedSharesOutstanding|0000950170-24-021154,WeightedAverageNumberOfDilutedSharesOutstanding|0001628280-25-008730,WeightedAverageNumberOfDilutedSharesOutstanding|0001628280-26-012545,WeightedAverageNumberOfDilutedSharesOutstanding|
 inexp,cfo,,,,,,,,,,,,,,9208000,7561000,-78776000,-45427000,-59187000,34770000,139927000,108020000
 instat,cfo,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,cfo,,,,,,,,,,,,,,NetCashProvidedByUsedInOperatingActivities|0000950170-22-002810,NetCashProvidedByUsedInOperatingActivities|0000950170-22-002810,NetCashProvidedByUsedInOperatingActivities|0000950170-22-002810,NetCashProvidedByUsedInOperatingActivities|0000950170-23-005096,NetCashProvidedByUsedInOperatingActivities|0000950170-24-021154,NetCashProvidedByUsedInOperatingActivities|0001628280-25-008730,NetCashProvidedByUsedInOperatingActivities|0001628280-26-012545,NetCashProvidedByUsedInOperatingActivities|
@@ -322,11 +324,9 @@ instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,R,2019,equity,,-78711000,"blank, but the filing reports it: the README selection gives -7.8711e+07 (StockholdersEquity 2019-12-31 (10-Q 0000950170-21-000261))"
 finding,IN-2,A,2019,goodwill_intangibles,,0,"blank, while the filing reports zero (zero by rule: no goodwill or intangibles reported beside equity)"
-finding,IN-2,A,2019,shares_diluted,,0,"blank, while the filing reports zero (WeightedAverageNumberOfDilutedSharesOutstanding 2019-01-01..2019-12-31 (10-K 0000950170-22-002810))"
 finding,IN-2,R,2019,tangible_equity,,-78711000,"blank, but the filing reports it: the README selection gives -7.8711e+07 (equity - goodwill and intangibles)"
 finding,IN-2,R,2020,eps,-0.01,-0.15,rescaled by 15 with no split or unit slip in the SEC filings; the README selection gives -0.15 (EarningsPerShareBasic 2020-01-01..2020-12-31 (10-K 0000950170-23-005096))
 finding,IN-2,A,2020,long_term_debt,144736000,144598000,another split of the debt total than the README export rule; the README selection gives 1.44598e+08 (debt - short-term debt)
-finding,IN-2,A,2020,shares_diluted,,0,"blank, while the filing reports zero (WeightedAverageNumberOfDilutedSharesOutstanding 2020-01-01..2020-12-31 (10-K 0000950170-22-002810))"
 finding,IN-2,R,2020,shares_outstanding,2460956805,164063787,rescaled by 15 with no split or unit slip in the SEC filings; the README selection gives 1.64064e+08 (CommonStockSharesOutstanding 2020-12-31 (10-K 0000950170-22-002810))
 finding,IN-2,A,2020,short_term_debt,0,138000,"another split of the debt total than the README export rule; the README selection gives 138,000 (short-term debt)"
 finding,IN-2,R,2021,eps,-0.076,-1.14,rescaled by 15 with no split or unit slip in the SEC filings; the README selection gives -1.14 (EarningsPerShareBasic 2021-01-01..2021-12-31 (10-K 0000950170-23-005096))
@@ -347,6 +347,7 @@ finding,IN-3b,A,2025,da,30404000,30482000,"Depreciation 29,848,000 + Amortizatio
 finding,IN-3d,A,2021,debt,151050000,,"FinanceLeaseLiability at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-28), whose comparative balance sheet re-reports 72 other balances at that date"
 finding,IN-3d,A,2022,debt,161174000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-27), whose comparative balance sheet re-reports 72 other balances at that date"
 finding,IN-3d,A,2023,debt,161933000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-27), whose comparative balance sheet re-reports 78 other balances at that date"
+finding,CT-5,A,2020,eps,-0.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-7,A,2022,retained_earnings,-157385000,-149547000,retained earnings change vs net income - dividends: 4.98% apart
 finding,SU-3,R,2021,shares_diluted,189012045,,"diluted 189,012,045 vs basic 2,728,769,460: not the same split basis"
 finding,SU-3,R,2022,shares_diluted,181212757,,"diluted 181,212,757 vs basic 1,698,599,969: not the same split basis"

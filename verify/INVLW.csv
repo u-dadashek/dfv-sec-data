@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INVLW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,7888416.7072006166
-meta,sha256,,9287bd22b84e642969c9a0add05de2f361af6b5392fe2a90432e43027ebebc65
+meta,fingerprint,,-13791583.292799369
+meta,fingerprint_rows,,799747775.19603205
+meta,fingerprint_cols,,105495244489.3609
+meta,sha256,,5a4a72ed2be698a8ac8077881bac1ba10d6e6eef6de79f10c2bb98101803c306
 meta,rows,,3
 meta,status,,R
-meta,counts,,190;6;2
+meta,counts,,186;9;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,,2023,2025,TTM
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,51,,,,,,,,,,,,,,,,,,,A,A,G
-gstat,52,,,,,,,,,,,,,,,,,,,A,A,G
+gstat,52,,,,,,,,,,,,,,,,,,,R,A,G
 panel,C11,mcap_plus,106816000,,G
 panel,C22,over_ev,-419266000,,G
 panel,C26,over_price,-1.1423750663887087,,G
@@ -162,15 +164,15 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,106,0,0,G
+family,IN-2,,103,3,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,,,,N
+family,IN-3b,,0,0,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
 family,CT-1,,2,1,0,A
 family,CT-2,,3,0,0,G
-family,CT-3,,9,0,0,G
+family,CT-3,,8,0,0,G
 family,CT-4,,0,1,0,A
 family,CT-5,,2,0,0,G
 family,CT-6,,5,0,2,R
@@ -282,13 +284,13 @@ inexp,total_liabilities,,,,,,,,,,,,,,,,,,,29420000,115511000,74442000
 instat,total_liabilities,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,,Liabilities|0001628280-25-017614,Liabilities|0002001557-26-000060,Liabilities|0002001557-26-000207
 inexp,short_term_debt,,,,,,,,,,,,,,,,,,,4045000,4331000,4449000
-instat,short_term_debt,,,,,,,,,,,,,,,,,,,G,G,G
+instat,short_term_debt,,,,,,,,,,,,,,,,,,,A,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,,,,,,5500000,8327000,4405000
-instat,long_term_debt,,,,,,,,,,,,,,,,,,,G,G,G
+instat,long_term_debt,,,,,,,,,,,,,,,,,,,A,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,,,9545000,12658000,8854000
-instat,debt,,,,,,,,,,,,,,,,,,,G,G,G
+instat,debt,,,,,,,,,,,,,,,,,,,A,G,G
 insrc,debt,,,,,,,,,,,,,,,,,,,LongTermDebt|0001628280-24-047822,ConvertibleNotesPayableCurrent+LongTermDebtNoncurrent|0002001557-26-000115;0002001557-26-000060,ConvertibleNotesPayableCurrent+LongTermDebtNoncurrent|0002001557-26-000207
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,6 +322,10 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,752238000,393613000
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
+finding,IN-2,A,2023,debt,5500000,9545000,"a sum of reported debt balances (LongTermDebtNoncurrent), not the README composition; the README selection gives 9.545e+06 (LongTermDebt)"
+finding,IN-2,A,2023,long_term_debt,,5500000,"blank, but the filing reports it: the README selection gives 5.5e+06 (debt - short-term debt)"
+finding,IN-2,A,2023,short_term_debt,,4045000,"blank, but the filing reports it: the README selection gives 4.045e+06 (short-term debt)"
+finding,IN-3b,R,2023,debt,5500000,9545000,"LongTermDebt 9,545,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent)"
 finding,CT-1,A,2023,total_assets,21564000,21564000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 10,630,000), which the liabilities and equity leave out"
 finding,CT-4,A,2025,cash,54330000,57874000,CFO + CFI + CFF vs change in cash: 6.12% apart
 finding,CT-6,R,2025,net_income,-293317000,-461042000,four quarters vs the year: 36.38% apart

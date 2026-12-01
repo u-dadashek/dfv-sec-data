@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GUER
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,511467447.91089541
+meta,fingerprint_rows,,1822408576.6717253
+meta,fingerprint_cols,,12749403480.502516
 meta,sha256,,ecd8c92aa1ca8c0746f5afaee81ea89de63c55401f45cbf4a004b1ea9ad775de
 meta,rows,,7
 meta,status,,R
-meta,counts,,442;27;6
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,442;30;3
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-02
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,,R,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,11,,,,,,,,,,,,,,,,,A,A,R,R,R
-gstat,12,,,,,,,,,,,,,,,,,,,R,R,
+gstat,11,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,12,,,,,,,,,,,,,,,,,,,A,R,
 gstat,13,,,,,,,,,,,,,,,,,A,A,,,
 gstat,14,,,,,,,,,,,,,,,,,A,A,,,
 gstat,15,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,G,G,G,R,R
 gstat,19,,,,,,,,,,,,,,,,,G,G,G,R,R
 gstat,20,,,,,,,,,,,,,,,,,G,G,G,R,R
 gstat,21,,,,,,,,,,,,,,,,R,G,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,R,G,G,R,R,R
+gstat,22,,,,,,,,,,,,,,,,R,G,G,A,A,A
 gstat,23,,,,,,,,,,,,,,,,R,A,A,A,G,G
 gstat,24,,,,,,,,,,,,,,,,R,A,A,A,G,G
 gstat,25,,,,,,,,,,,,,,,,R,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,R,G,G,G,R,G
 gstat,48,,,,,,,,,,,,,,,,,G,G,G,R,R
 gstat,49,,,,,,,,,,,,,,,,,,,,,R
 gstat,50,,,,,,,,,,,,,,,A,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,A,G,G,G,R,R,R
-gstat,52,,,,,,,,,,,,,,,A,A,A,A,R,R,R
+gstat,51,,,,,,,,,,,,,,,A,G,G,G,A,A,A
+gstat,52,,,,,,,,,,,,,,,A,A,A,A,A,A,A
 panel,C11,mcap_plus,-1440996,,G
 panel,C22,over_ev,4737621,,G
 panel,C26,over_price,0.42579253685502266,,G
@@ -122,17 +124,17 @@ panel,C36,over_price,-0.4938358013402768,,R
 panel,C37,over_price,-0.532491291295846,,R
 panel,C38,over_price,-0.532491291295846,,R
 panel,C19,scale,,,G
-panel,Z9,affine_mcap,-5.898914992027937,4.078822586095496e-08,R
-panel,AA9,tier_hi5,,,R
+panel,Z9,affine_mcap,-5.898914992027937,4.078822586095496e-08,A
+panel,AA9,tier_hi5,,,A
 panel,Z10,value,,,R
 panel,AA10,value,4,,R
-panel,Z11,value,0,,R
-panel,AA11,value,4,,R
+panel,Z11,value,0,,A
+panel,AA11,value,4,,A
 panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,6.418803750769444,,G
 panel,AA13,value,4,,G
-panel,Z14,value,-0.7575731360942528,,R
-panel,AA14,value,4,,R
+panel,Z14,value,-0.7575731360942528,,A
+panel,AA14,value,4,,A
 panel,Z15,value,,,G
 panel,AA15,value,,,G
 panel,Z16,rk_verdict,8,,R
@@ -168,7 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,7,0,A
 family,IN-3e,,,,,N
-family,CT-1,,4,0,3,R
+family,CT-1,,4,3,0,A
 family,CT-2,,7,0,0,G
 family,CT-3,,21,0,0,G
 family,CT-4,,4,1,0,A
@@ -341,11 +343,11 @@ finding,IN-3d,A,2022,debt,9631770,,"FinanceLeaseLiability at 2022-12-31 is not r
 finding,IN-3d,A,2022,debt,9631770,,"NotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-29), whose comparative balance sheet re-reports 56 other balances at that date"
 finding,IN-3d,A,2023,debt,13521190,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-27), whose comparative balance sheet re-reports 61 other balances at that date"
 finding,IN-3d,A,2024,debt,5995889,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-26), whose comparative balance sheet re-reports 54 other balances at that date"
-finding,CT-1,R,2024,total_assets,24924523,4890968,assets vs liabilities + equity (+ minority interest): 80.38% apart
-finding,CT-1,R,2025,total_assets,19503951,-529604,assets vs liabilities + equity (+ minority interest): 102.72% apart
-finding,CT-1,R,TTM,total_assets,23327718,3294163,assets vs liabilities + equity (+ minority interest): 85.88% apart
+finding,CT-1,A,2024,total_assets,24924523,4890968,"assets vs liabilities + equity (+ minority interest): 80.38% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001437749-25-009538) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 20,033,555 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2025,total_assets,19503951,-529604,"assets vs liabilities + equity (+ minority interest): 102.72% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001437749-26-009848) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 20,033,555 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,TTM,total_assets,23327718,3294163,"assets vs liabilities + equity (+ minority interest): 85.88% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001437749-26-034283) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 20,033,555 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2021,cash,4886716,5304427,CFO + CFI + CFF vs change in cash: 7.87% apart
-finding,CT-5,A,2021,eps,-1.44,-1.454429054754882,EPS vs net income to common / weighted shares: 0.99% apart
+finding,CT-5,A,2021,eps,-1.44,-1.454429054754882,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,R,2025,cfo,-1389089,-1345373,four quarters vs the year: 3.15% apart
 finding,SU-3,R,2021,shares_outstanding,5537032,1950700.167,"shares outstanding 5,537,032 is 2.84x the weighted count 1,950,700"
 finding,CP-3,A,2021,cash,5313985,9558,cash moved 556x from the prior year

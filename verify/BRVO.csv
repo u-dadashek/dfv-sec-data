@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BRVO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-37949966.342768721
+meta,fingerprint_rows,,-3297091202.1896939
+meta,fingerprint_cols,,-8300477163.8885078
 meta,sha256,,c958aae664b80acc6a93581045ec821243c8aa76db472413d440cc5079e4c86e
 meta,rows,,17
 meta,status,,R
-meta,counts,,771;29;17
+meta,counts,,773;27;17
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-19
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,338,15,0,A
+family,IN-2,,340,13,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,1,R
 family,IN-3c,,,,,N
@@ -236,9 +238,9 @@ insrc,cfo,,,,,NetCashProvidedByUsedInOperatingActivities|0001091818-12-000121,Ne
 inexp,cfi,,,,,,,,,,,-708,,,,,,,,,,
 instat,cfi,,,,,,,,,,,G,,,,,,,,,,
 insrc,cfi,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001091818-19-000074,,,,,,,,,,
-inexp,cff,,,,,-75499,,,3000,,,-404108,955021,58138,166575,76498,47942,53014,166449,142343,72680,43000
-instat,cff,,,,,G,,,G,A,A,G,G,G,G,G,G,G,G,G,G,G
-insrc,cff,,,,,NetCashProvidedByUsedInFinancingActivities|0001091818-12-000121,,,NetCashProvidedByUsedInFinancingActivities|0001091818-14-000310,,,NetCashProvidedByUsedInFinancingActivities|0001091818-19-000074,NetCashProvidedByUsedInFinancingActivities|0001091818-19-000074,NetCashProvidedByUsedInFinancingActivities|0001091818-19-000215,NetCashProvidedByUsedInFinancingActivities|0001091818-20-000050,NetCashProvidedByUsedInFinancingActivities|0001091818-21-000030,NetCashProvidedByUsedInFinancingActivities|0001091818-22-000023,NetCashProvidedByUsedInFinancingActivities|0001091818-23-000028,NetCashProvidedByUsedInFinancingActivities|0001091818-24-000032,NetCashProvidedByUsedInFinancingActivities|0001091818-25-000042,NetCashProvidedByUsedInFinancingActivities|0001091818-26-000044,NetCashProvidedByUsedInFinancingActivities|
+inexp,cff,,,,,-75499,,,3000,-376211,19724,-404108,955021,58138,166575,76498,47942,53014,166449,142343,72680,43000
+instat,cff,,,,,G,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,cff,,,,,NetCashProvidedByUsedInFinancingActivities|0001091818-12-000121,,,NetCashProvidedByUsedInFinancingActivities|0001091818-14-000310,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001091818-16-000216,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001091818-16-000270,NetCashProvidedByUsedInFinancingActivities|0001091818-19-000074,NetCashProvidedByUsedInFinancingActivities|0001091818-19-000074,NetCashProvidedByUsedInFinancingActivities|0001091818-19-000215,NetCashProvidedByUsedInFinancingActivities|0001091818-20-000050,NetCashProvidedByUsedInFinancingActivities|0001091818-21-000030,NetCashProvidedByUsedInFinancingActivities|0001091818-22-000023,NetCashProvidedByUsedInFinancingActivities|0001091818-23-000028,NetCashProvidedByUsedInFinancingActivities|0001091818-24-000032,NetCashProvidedByUsedInFinancingActivities|0001091818-25-000042,NetCashProvidedByUsedInFinancingActivities|0001091818-26-000044,NetCashProvidedByUsedInFinancingActivities|
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -322,8 +324,6 @@ instat,assets_avg,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2013,long_term_debt,,3000,"blank, but the filing reports it: the README selection gives 3,000 (debt - short-term debt)"
 finding,IN-2,A,2013,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,2014,cff,-376211,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
-finding,IN-2,A,2015,cff,19724,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2015,long_term_debt,0,32074,"NotesPayable 32,074 counted on the other side; the README does not say which side it is on; the README selection gives 32,074 (debt - short-term debt)"
 finding,IN-2,A,2015,short_term_debt,32074,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2017,inventory,,9000,"blank; only a filing after the year's own 10-K reports 9,000 (InventoryNet 2017-12-31 (10-Q 0001091818-19-000170)) (D11)"

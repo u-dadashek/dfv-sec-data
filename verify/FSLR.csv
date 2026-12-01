@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FSLR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1163135733201.228
+meta,fingerprint_rows,,9492217620976.6621
+meta,fingerprint_cols,,36596817921849.641
 meta,sha256,,2583fb6c5da78c4da453dad03db7ad594ca70dbcae826fa3e0d06fd9e099c984
 meta,rows,,20
 meta,status,,R
 meta,counts,,1277;57;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,G,G,G,G,G,G,A,A,A,A,A,G,G,G,A,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,198470000,174958000,237391000,663648000,562572000,223323000,223954000,299327000,196691000,406388000,479157000,482892000,287149000,246737000,185000000,577420000,640792000,536399000,144070000
 instat,debt,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001274494-10-000007,ShortTermBorrowings+LongTermDebt|0001274494-10-000029,ShortTermBorrowings+LongTermDebt|0001274494-11-000007,ShortTermBorrowings+LongTermDebt|0001274494-12-000015,ShortTermBorrowings+LongTermDebt|0001274494-13-000006,ShortTermBorrowings+LongTermDebt|0001274494-14-000011,LongTermDebt|0001274494-15-000006,LongTermDebt|0001274494-16-000067,LongTermDebt|0001274494-17-000006,LongTermDebt|0001274494-18-000011,LongTermDebt|0001274494-19-000004,LongTermDebt|0001274494-20-000011,LongTermDebt|0001628280-21-003343,LongTermDebt|0001274494-22-000009,LongTermDebt|0001274494-23-000002,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-24-000004,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-25-000010,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-26-000021,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-26-000212
+insrc,debt,,,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001274494-10-000007,LongTermDebtAndCapitalLeaseObligationsCurrent+ShortTermBorrowings+LongTermDebtAndCapitalLeaseObligations|0001274494-10-000007;0001274494-10-000029,ShortTermBorrowings+LongTermDebt|0001274494-11-000007,ShortTermBorrowings+LongTermDebt|0001274494-12-000015,ShortTermBorrowings+LongTermDebt|0001274494-13-000006,ShortTermBorrowings+LongTermDebt|0001274494-14-000011,LongTermDebt|0001274494-15-000006,LongTermDebt|0001274494-16-000067,LongTermDebt|0001274494-17-000006,LongTermDebt|0001274494-18-000011,LongTermDebt|0001274494-19-000004,LongTermDebt|0001274494-20-000011,LongTermDebt|0001628280-21-003343,LongTermDebt|0001274494-22-000009,LongTermDebt|0001274494-23-000002,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-24-000004,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-25-000010,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-26-000021,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001274494-26-000212
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -332,13 +334,13 @@ finding,IN-2,A,2018,long_term_debt,461221000,473587000,"equals LongTermDebtAndCa
 finding,IN-2,A,2018,short_term_debt,17936000,5570000,another split of the debt total than the README export rule; the README selection gives 5.57e+06 (short-term debt)
 finding,IN-2,A,2022,long_term_debt,185000000,184349000,"equals DebtInstrumentCarryingAmount, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.84349e+08 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,0,651000,"another split of the debt total than the README export rule; the README selection gives 651,000 (short-term debt)"
-finding,IN-3b,A,2011,da,235231000,,"AmortizationOfIntangibleAssets 2,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-01-01..2011-12-31 (10-K 0001274494-12-000015)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2012,da,262716000,,"AmortizationOfIntangibleAssets 2,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001274494-13-000006)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2013,da,234370000,,"AmortizationOfIntangibleAssets 900,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-01-01..2013-12-31 (10-K 0001274494-14-000011)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2014,da,246649000,,"AmortizationOfIntangibleAssets 1,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001274494-15-000006)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2015,da,258022000,,"AmortizationOfIntangibleAssets 9,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0001274494-16-000067)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2016,da,204251000,,"AmortizationOfIntangibleAssets 10,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001274494-17-000006)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2017,da,91899000,,"AmortizationOfIntangibleAssets 8,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001274494-18-000011)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2011,da,235231000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-01-01..2011-12-31 (10-K 0001274494-12-000015)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2012,da,262716000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001274494-13-000006)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2013,da,234370000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 900,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-01-01..2013-12-31 (10-K 0001274494-14-000011)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2014,da,246649000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001274494-15-000006)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2015,da,258022000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 9,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0001274494-16-000067)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2016,da,204251000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 10,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001274494-17-000006)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2017,da,91899000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 8,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001274494-18-000011)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2013,debt,223323000,,"LongTermDebt at 2013-12-31 is not reported again by the next 10-K (filed 2015-02-25), whose comparative balance sheet re-reports 104 other balances at that date"
 finding,IN-3d,A,2013,debt,223323000,,"ShortTermBorrowings at 2013-12-31 is not reported again by the next 10-K (filed 2015-02-25), whose comparative balance sheet re-reports 104 other balances at that date"
 finding,IN-3d,A,2014,debt,223954000,,"LongTermDebt at 2014-12-31 is not reported again by the next 10-K (filed 2016-02-24), whose comparative balance sheet re-reports 113 other balances at that date"

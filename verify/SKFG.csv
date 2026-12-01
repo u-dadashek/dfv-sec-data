@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SKFG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,245878114.74501139
+meta,fingerprint_rows,,1064108543.7707604
+meta,fingerprint_cols,,6332243910.7430315
 meta,sha256,,ae56dd0a87537bb53013ca1fee2ab7b02043a86f8a1eb261b6b5e83bae6b8791
 meta,rows,,8
 meta,status,,R
-meta,counts,,397;14;7
+meta,counts,,397;20;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,-0.21140531684371863,-32.21032258064516,,-17.475615887
 grid,52,value,,,,,,,,,,,,,,,,0,,,,0.8434843334123909
 gstat,5,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,7,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
+gstat,7,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,G,G,,,,,,
 gstat,9,,,,,,,,,,,,,,,,,,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -77,12 +79,12 @@ gstat,17,,,,,,,,,,,,,,,,,,,,,
 gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
-gstat,21,,,,,,,,,,,,,,R,G,,,,,,
-gstat,22,,,,,,,,,,,,,,R,G,R,G,R,R,R,G
-gstat,23,,,,,,,,,,,,,,,,A,R,R,A,A,A
-gstat,24,,,,,,,,,,,,,,,,A,R,R,A,A,A
-gstat,25,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
-gstat,26,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
+gstat,21,,,,,,,,,,,,,,A,G,,,,,,
+gstat,22,,,,,,,,,,,,,,A,G,A,G,A,A,A,G
+gstat,23,,,,,,,,,,,,,,,,A,R,A,A,A,A
+gstat,24,,,,,,,,,,,,,,,,A,R,A,A,A,A
+gstat,25,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
+gstat,26,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
@@ -96,14 +98,14 @@ gstat,36,,,,,,,,,,,,,,G,G,G,G,G,G,G,
 gstat,37,,,,,,,,,,,,,,,,A,A,A,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
+gstat,40,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
 gstat,41,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,42,,,,,,,,,,,,,,,,,,,,G,G
 gstat,43,,,,,,,,,,,,,,,,,,,,,
 gstat,44,,,,,,,,,,,,,,,,,,,,,
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
-gstat,47,,,,,,,,,,,,,,R,G,G,G,,,,
+gstat,47,,,,,,,,,,,,,,A,G,G,G,,,,
 gstat,48,,,,,,,,,,,,,,,,G,G,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,,
@@ -164,7 +166,7 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,180,10,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,0,2,R
+family,IN-3b,,0,1,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
@@ -175,9 +177,9 @@ family,CT-4,,3,0,0,G
 family,CT-5,,7,0,0,G
 family,CT-6,,14,1,0,A
 family,CT-7,,5,1,0,A
-family,SU-1,,0,0,4,R
+family,SU-1,,0,4,0,A
 family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-3,,0,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -331,13 +333,13 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,0,19078,"NotesPayable 19,078 counted on the other side; the README does not say which side it is on; the README selection gives 19,078 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,19078,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,R,2022,debt,13705,47665,"LoansPayableCurrent 47,665 is reported at this date, more than the whole debt total (NotesPayableCurrent)"
-finding,IN-3b,R,2023,debt,21615,71848,"LoansPayableCurrent 71,848 is reported at this date, more than the whole debt total (DebtCurrent + ConvertibleNotesPayable)"
+finding,IN-3b,A,2023,debt,21615,71848,"LoansPayableCurrent 71,848 is reported at this date, more than the whole debt total (DebtCurrent + ConvertibleNotesPayable); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3d,A,2024,debt,66440,,"DebtCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-06-02), whose comparative balance sheet re-reports 21 other balances at that date"
 finding,CT-6,A,2021,net_income,59545,58687,four quarters vs the year: 1.44% apart
 finding,CT-7,A,2021,retained_earnings,44848,59545,retained earnings change vs net income - dividends: 24.68% apart
-finding,SU-1,R,2021,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2023,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2024,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2025,total_assets,0,,total_assets is not positive
-finding,SU-3,R,2019,shares_outstanding,10220830,3955055,"shares outstanding 10,220,830 is 2.58x the weighted count 3,955,055"
+finding,SU-1,A,2021,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001640334-22-000708)
+finding,SU-1,A,2023,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001640334-24-000661)
+finding,SU-1,A,2024,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001640334-25-000623)
+finding,SU-1,A,2025,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001640334-26-000977)
+finding,SU-3,A,2019,shares_outstanding,10220830,3955055,"shares outstanding 10,220,830 is 2.58x the weighted count 3,955,055; ruling X2: both counts are the filing's own facts as filed (0001640334-21-000838)"
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest

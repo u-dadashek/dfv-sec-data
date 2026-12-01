@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,REPL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,15497183649.264498
-meta,sha256,,c3f43436af6436aa8115e2e8c92d8e71adfe0fbb5fa4cb451911afff2add0844
+meta,fingerprint,,15441931649.264498
+meta,fingerprint_rows,,85548071497.927994
+meta,fingerprint_cols,,694831426337.02649
+meta,sha256,,98906b528432b7be67b6cf74d406d281f8d720c6e5477ec22b76383b4f6cb465
 meta,rows,,11
 meta,status,,A
-meta,counts,,607;22;0
+meta,counts,,604;24;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,309,11,0,A
+family,IN-2,,307,13,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -170,7 +172,7 @@ family,IN-3d,,0,7,0,A
 family,IN-3e,,,,,N
 family,CT-1,,9,1,0,A
 family,CT-2,,,,,N
-family,CT-3,,24,0,0,G
+family,CT-3,,23,0,0,G
 family,CT-4,,8,1,0,A
 family,CT-5,,7,0,0,G
 family,CT-6,,19,1,0,A
@@ -282,14 +284,14 @@ inexp,total_liabilities,,,,,,,,,,,,6858000,16470000,50379000,44370000,49963000,9
 instat,total_liabilities,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,Liabilities|0001047469-19-003946,Liabilities|0001047469-19-003946,Liabilities|0001047469-20-003318,Liabilities|0001104659-21-069611,Liabilities|0001737953-22-000010,Liabilities|0001737953-23-000009,Liabilities|0001737953-24-000008,Liabilities|0001737953-25-000009,Liabilities|0001628280-26-045886,Liabilities|0001628280-26-067722
 inexp,short_term_debt,,,,,,,,,,,,,,0,,0,0,0,0,0,0
-instat,short_term_debt,,,,,,,,,,,,,,A,,G,G,A,A,A,A
+instat,short_term_debt,,,,,,,,,,,,,,A,,G,A,A,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,37179000,,26968000,55252000,70937000,71905000,108100000,124142000
-instat,long_term_debt,,,,,,,,,,,,,,A,,G,G,A,A,A,A
+instat,long_term_debt,,,,,,,,,,,,,,A,,G,A,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,37179000,,26968000,55252000,70937000,71905000,108100000,124142000
 instat,debt,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,FinanceLeaseLiabilityNoncurrent|,LongTermDebt+FinanceLeaseLiability|0001047469-20-003318,FinanceLeaseLiability|,LongTermDebt+FinanceLeaseLiability|0001737953-23-000005;0001737953-22-000010,LongTermDebt+FinanceLeaseLiability|0001737953-23-000013;0001737953-23-000009,LongTermDebtNoncurrent+FinanceLeaseLiability|0001737953-24-000008,LongTermDebtNoncurrent+FinanceLeaseLiability|0001737953-25-000009,LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-045886,LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-067722
+insrc,debt,,,,,,,,,,,,,FinanceLeaseLiabilityNoncurrent|,LongTermDebt+FinanceLeaseLiability|0001047469-20-003318,FinanceLeaseLiability|,LongTermDebt+FinanceLeaseLiability|0001737953-23-000005;0001737953-22-000010,LongTermDebtNoncurrent+FinanceLeaseLiability|0001737953-23-000009,LongTermDebtNoncurrent+FinanceLeaseLiability|0001737953-24-000008,LongTermDebtNoncurrent+FinanceLeaseLiability|0001737953-25-000009,LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-045886,LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-067722
 inexp,preferred_stock,,,,,,,,,,,,,0,0,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,G,G,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,PreferredStockValueOutstanding|0001047469-19-003946,PreferredStockValueOutstanding|0001104659-20-091744,,,,,,,
@@ -323,6 +325,8 @@ insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Ass
 finding,IN-2,A,2020,long_term_debt,,37179000,"blank, but the filing reports it: the README selection gives 3.7179e+07 (debt - short-term debt)"
 finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2021,issuance,,286107000,blank; only a filing after the year's own 10-K reports 2.86107e+08 (ProceedsFromIssuanceOfCommonStock 2020-04-01..2021-03-31 (10-K 0001737953-22-000010)) (D11)
+finding,IN-2,A,2023,long_term_debt,,55252000,"blank, but the filing reports it: the README selection gives 5.5252e+07 (debt - short-term debt)"
+finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,70937000,"blank, but the filing reports it: the README selection gives 7.0937e+07 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,,71905000,"blank, but the filing reports it: the README selection gives 7.1905e+07 (debt - short-term debt)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TCBS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11716496751.241022
-meta,sha256,,71f3dace7d46b5efb8ccc61322edc13637b970ecab2c6ce922da36d0722859ce
+meta,fingerprint_rows,,43054920976.985641
+meta,fingerprint_cols,,401328480959.56213
+meta,sha256,,65745257e81ed19a25a11b5d6a50fae4c84ac2b4164ad97e40494f852c84345f
 meta,rows,,7
-meta,status,,R
-meta,counts,,373;2;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,372;2;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,0,,G
 panel,C18,value,345,,G
-family,IN-2,,177,0,0,G
+family,IN-2,,176,0,0,G
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,5,0,0,G
 family,CT-5,,6,0,0,G
 family,CT-6,,21,0,0,G
 family,CT-7,,4,1,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,31811000,32329000,34083000,31972000,30163000,32412000,34261000
 instat,retained_earnings,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001558370-22-004169,RetainedEarningsAccumulatedDeficit|0001558370-22-004169,RetainedEarningsAccumulatedDeficit|0001558370-23-005134,RetainedEarningsAccumulatedDeficit|0001558370-24-004105,RetainedEarningsAccumulatedDeficit|0001558370-25-003827,RetainedEarningsAccumulatedDeficit|0001104659-26-034560,RetainedEarningsAccumulatedDeficit|0001104659-26-125191
-inexp,shares_outstanding,,,,,,,,,,,,,,,0,3257759,3296843,3175426,3088152,2887275,2872727
-instat,shares_outstanding,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001558370-22-004169,CommonStockSharesOutstanding|0001558370-22-004169,CommonStockSharesOutstanding|0001558370-23-005134,CommonStockSharesOutstanding|0001558370-24-004105,CommonStockSharesOutstanding|0001558370-25-003827,CommonStockSharesOutstanding|0001104659-26-034560,CommonStockSharesOutstanding|0001104659-26-125191
+inexp,shares_outstanding,,,,,,,,,,,,,,,,3257759,3296843,3175426,3088152,2887275,2872727
+instat,shares_outstanding,,,,,,,,,,,,,,,,G,G,G,G,G,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001558370-22-004169,CommonStockSharesOutstanding|0001558370-23-005134,CommonStockSharesOutstanding|0001558370-24-004105,CommonStockSharesOutstanding|0001558370-25-003827,CommonStockSharesOutstanding|0001104659-26-034560,CommonStockSharesOutstanding|0001104659-26-125191
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -321,5 +323,4 @@ inexp,assets_avg,,,,,,,,,,,,,,,,332232000,391086000,434695000,447750500,43664950
 instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,CT-7,A,2023,retained_earnings,-2111000,-1101000,retained earnings change vs net income - dividends: 47.84% apart
-finding,SU-1,R,2020,shares_outstanding,0,,shares_outstanding is not positive
 finding,CP-2,A,2020,net_income,749000,,"restated: NetIncomeLoss first filed 264,372 (2021-06-28), latest 749,000 (2022-03-23)"

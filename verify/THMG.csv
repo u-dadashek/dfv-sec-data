@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,THMG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3630103153.590127
+meta,fingerprint_rows,,13995969550.210009
+meta,fingerprint_cols,,117388946223.02045
 meta,sha256,,aebfbf974e5c19b2ade8eac831686a535872db8e036224da6cbe8ee1cbff97a1
 meta,rows,,18
 meta,status,,R
-meta,counts,,894;33;6
+meta,counts,,889;38;6
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,G,G,G,G,G,,
 gstat,34,,,,,,,G,,,,,,,,A,G,G,G,G,,
 gstat,35,,,,,,,,,,,,,,,,,,,A,,
-gstat,36,,,,,,,,,,,,,,,G,G,G,G,G,G,G
+gstat,36,,,,,,,,,,,,,,,G,A,A,A,A,A,G
 gstat,37,,,,,,G,A,A,A,G,G,G,G,G,G,A,A,A,G,G,G
 gstat,38,,,,,,,,,,A,A,A,A,G,G,A,A,A,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-1.970030649819683,,A
 panel,C30,over_price,0.049417354201734064,,G
 panel,C31,over_price,0.03185058510652434,,G
 panel,C34,over_ev,561639.3333333334,,A
-panel,C35,over_price,-0.0033988751966666664,,G
+panel,C35,over_price,-0.0033988751966666664,,A
 panel,C36,over_price,-0.002773635282139797,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,0.0029666054208351777,,A
@@ -172,7 +174,7 @@ family,CT-1,,12,0,5,R
 family,CT-2,,,,,N
 family,CT-3,,30,0,0,G
 family,CT-4,,10,0,0,G
-family,CT-5,,7,0,0,G
+family,CT-5,,2,5,0,A
 family,CT-6,,34,3,0,A
 family,CT-7,,10,4,0,A
 family,SU-1,,,,,N
@@ -341,12 +343,17 @@ finding,IN-2,A,2019,long_term_debt,,0,"blank, while the filing reports zero (deb
 finding,IN-2,A,2019,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2025,debt,205167900,205205000,"NotesPayableCurrent 37,100 is reported at this date but not in debt (NotesAndLoansPayable + LongTermDebtNoncurrent)"
 finding,IN-3b,A,TTM,debt,205167900,205205000,"NotesPayableCurrent 37,100 is reported at this date but not in debt (NotesAndLoansPayable + LongTermDebtNoncurrent)"
-finding,IN-3e,A,2020,interest_expense,0,15189,"cash interest paid is used while InterestExpenseRelatedParty 15,189 is reported for the period"
+finding,IN-3e,A,2020,interest_expense,0,15189,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 15,189 is reported for the period (not an expense tag the README lists)"
 finding,CT-1,R,2016,total_assets,1120815,1299517,assets vs liabilities + equity (+ minority interest): 13.75% apart
 finding,CT-1,R,2017,total_assets,931383,1105494,assets vs liabilities + equity (+ minority interest): 15.75% apart
 finding,CT-1,R,2018,total_assets,851166,1024868,assets vs liabilities + equity (+ minority interest): 16.95% apart
 finding,CT-1,R,2019,total_assets,2329938,2503640,assets vs liabilities + equity (+ minority interest): 6.94% apart
 finding,CT-1,R,2020,total_assets,3599536,3773238,assets vs liabilities + equity (+ minority interest): 4.60% apart
+finding,CT-5,A,2021,eps,-0.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2022,eps,-0.02,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2023,eps,-0.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2024,eps,-0.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2025,eps,-0.03,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2011,cfo,-633538,-605038,"four quarters vs the year: 4.50% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2013,net_income,135791,-364209,"four quarters vs the year: 137.28% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,-566796,-571797,four quarters vs the year: 0.87% apart

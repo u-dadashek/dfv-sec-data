@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SRTA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,14791674620.538956
+meta,fingerprint_rows,,58915764167.655045
+meta,fingerprint_cols,,425576737365.24518
 meta,sha256,,233e57d59e47d006e690ba0a5b6952e31ba7dd495e4bb060a00990534e415e54
 meta,rows,,10
 meta,status,,R
-meta,counts,,570;37;6
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,570;38;5
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,2019,2019,2020,2020,2021,2022,2023,2024,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,G,,A,,A,G,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,A,A,A,G,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,A,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,R,A,A,R,A,A,G,G,G,G
+gstat,51,,,,,,,,,,,,R,A,A,A,A,A,G,G,G,G
 gstat,52,,,,,,,,,,,,,,A,,A,A,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,3277000,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,7,1,1,R
+family,CT-1,,7,2,0,A
 family,CT-2,,7,0,1,R
 family,CT-3,,20,0,0,G
 family,CT-4,,2,4,0,A
@@ -331,7 +333,7 @@ finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (deb
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2022,debt,0,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-12), whose comparative balance sheet re-reports 61 other balances at that date"
 finding,CT-1,A,2019,total_assets,277692204,277692204,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 246,579,223), which the liabilities and equity leave out"
-finding,CT-1,R,2020,total_assets,277839407,15015800,assets vs liabilities + equity (+ minority interest): 94.60% apart
+finding,CT-1,A,2020,total_assets,277839407,15015800,"assets vs liabilities + equity (+ minority interest): 94.60% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-21-034054) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 262,823,607 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-2,R,2024,gross_profit,29589000,58919000,gross profit vs revenue - cost: 49.78% apart
 finding,CT-4,A,2020,cash,-10015000,10856392,CFO + CFI + CFF vs change in cash: 192.25% apart
 finding,CT-4,A,2021,cash,-4694000,6105932,CFO + CFI + CFF vs change in cash: 176.88% apart

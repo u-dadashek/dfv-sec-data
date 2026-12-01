@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AKAM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,856959320031.57703
+meta,fingerprint_rows,,5784049609380.5771
+meta,fingerprint_cols,,26813365936647.305
 meta,sha256,,1e865a421be1a52503f4420162471db7542713587b009966fe0592a3d4ed7373
 meta,rows,,20
 meta,status,,A
 meta,counts,,1312;20;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -320,7 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,1984230500,2220093000,2349088500,2473064000,2779156000,3479615500,4094735500,4277415000,4487995000,5055343000,6234328000,7385508000,7951401500,8221036500,9101718500,10134411000,10924214000,13190098500
 instat,assets_avg,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3b,A,2007,da,71895000,,"AmortizationOfIntangibleAssets 11,414,000 is reported beside a combined D&A (DepreciationAndAmortization 2007-01-01..2007-12-31 (10-K 0001193125-10-044561)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2007,da,71895000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 11,414,000 is reported beside a combined D&A (DepreciationAndAmortization 2007-01-01..2007-12-31 (10-K 0001193125-10-044561)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2008,da,98080000,98105000,"Depreciation 84,200,000 + AmortizationOfIntangibleAssets 13,905,000 exceed the combined D&A (DepreciationAndAmortization 2008-01-01..2008-12-31 (10-K 0001193125-10-044561))"
 finding,IN-3b,A,2009,da,122494000,122522000,"Depreciation 105,800,000 + AmortizationOfIntangibleAssets 16,722,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001266432-12-000010))"
 finding,IN-3b,A,2010,da,143242000,143257000,"Depreciation 126,600,000 + AmortizationOfIntangibleAssets 16,657,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001266432-12-000010))"
@@ -329,7 +331,7 @@ finding,IN-3b,A,2015,da,299563000,299567000,"Depreciation 272,500,000 + Amortiza
 finding,IN-3b,A,2016,da,334302000,334342000,"Depreciation 307,700,000 + AmortizationOfIntangibleAssets 26,642,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001086222-17-000080))"
 finding,IN-3b,A,2019,da,440674000,440681000,"Depreciation 402,100,000 + AmortizationOfIntangibleAssets 38,581,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001086222-20-000045))"
 finding,IN-3b,A,2022,da,592754000,592783000,"Depreciation 527,800,000 + AmortizationOfIntangibleAssets 64,983,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001086222-23-000078))"
-finding,IN-3b,A,TTM,da,743385000,,"AmortizationOfIntangibleAssets 104,532,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,743385000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 104,532,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2019,debt,0,,"ConvertibleNotesPayableCurrent at 2019-12-31 is not reported again by the next 10-K (filed 2021-02-26), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,CT-6,A,2011,cfo,452555000,446278000,four quarters vs the year: 1.39% apart
 finding,CT-6,A,2015,cfo,764151000,793452000,"four quarters vs the year: 3.69% apart (an older year: quarters may be as first filed, the year restated)"

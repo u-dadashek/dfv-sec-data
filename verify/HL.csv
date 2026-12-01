@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,342781486722.42755
+meta,fingerprint_rows,,2668009572956.3828
+meta,fingerprint_cols,,11645401115879.559
 meta,sha256,,0f373f9f5857a2987e8ae710473c6f9807c4ea83f643aad868c7fc550395cde0
 meta,rows,,19
 meta,status,,R
 meta,counts,,1270;59;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -142,9 +144,9 @@ panel,AB29,delever,671.777326,0,A
 panel,AB25,adj_shares,,,A
 panel,AB30,adj_shares,671.777326,,A
 panel,AI17,value,1,,G
-panel,AJ17,value,107.25,,G
-panel,AI18,value,0,,G
-panel,AJ18,value,0,,G
+panel,AJ17,value,52.75,,G
+panel,AI18,value,1,,G
+panel,AJ18,value,54.5,,G
 panel,AI19,value,1,,G
 panel,AJ19,value,125,,G
 panel,AI20,value,1,,G
@@ -156,7 +158,7 @@ panel,AJ22,value,232.25,,G
 panel,AI23,value,1,,G
 panel,AJ23,value,232.25,,G
 panel,C12,value,1,,G
-panel,C13,value,0,,G
+panel,C13,value,1,,G
 panel,C14,value,1,,G
 panel,C15,value,1,,G
 panel,C16,value,1,,G
@@ -339,12 +341,12 @@ finding,IN-2,A,2022,long_term_debt,,538601000,"blank, but the filing reports it:
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,18289000,"blank, but the filing reports it: the README selection gives 1.8289e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2008,da,35846000,,"AmortizationOfIntangibleAssets 710,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2008-01-01..2008-12-31 (10-K 0001437749-11-001070)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2009,da,63061000,,"AmortizationOfIntangibleAssets 1,388,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001437749-11-001070)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2008,da,35846000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 710,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2008-01-01..2008-12-31 (10-K 0001437749-11-001070)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2009,da,63061000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,388,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001437749-11-001070)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2009,debt,69981000,71541000,"LongTermDebtAndCapitalLeaseObligationsCurrent 1,560,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtAndCapitalLeaseObligations)"
-finding,IN-3b,A,2010,da,60235000,,"AmortizationOfIntangibleAssets 1,380,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001437749-11-001070)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,60235000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,380,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001437749-11-001070)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2012,debt,11935000,17500000,"CapitalLeaseObligations 17,500,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent)"
-finding,IN-3b,A,2016,debt,501449000,506817000,"LongTermDebtAndCapitalLeaseObligations 506,817,000 is reported at this date, more than the whole debt total (LongTermDebtCurrent + LongTermDebtNoncurrent)"
+finding,IN-3b,A,2016,debt,501449000,506817000,"LongTermDebtAndCapitalLeaseObligations 506,817,000 is reported at this date, more than the whole debt total (LongTermDebtCurrent + LongTermDebtNoncurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2017,debt,502229000,508422000,"LongTermDebtAndCapitalLeaseObligations 508,422,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent)"
 finding,IN-3b,A,2019,debt,517372000,522761000,"LongTermDebtAndCapitalLeaseObligations 522,761,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent + FinanceLeaseLiability)"
 finding,IN-3c,A,2020,debt,1030249000,523007000,"LongTermLineOfCredit and LongTermNotesPayable carry the same 507,242,000 and both are counted"
@@ -356,7 +358,7 @@ finding,CT-2,R,2017,gross_profit,156986000,152449000,gross profit vs revenue - c
 finding,CT-4,A,2014,cash,1273000,-2510000,CFO + CFI + CFF vs change in cash: 150.72% apart
 finding,CT-4,A,2015,cash,-49304000,-54456000,CFO + CFI + CFF vs change in cash: 9.46% apart
 finding,CT-4,A,2022,cash,269663000,-105267000,CFO + CFI + CFF vs change in cash: 139.04% apart
-finding,CT-5,R,2022,eps,0.07,-0.06800109088821267,EPS vs net income to common / weighted shares: 197.14% apart
+finding,CT-5,R,2022,eps,0.07,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2016,net_income,69547000,61571000,"four quarters vs the year: 11.47% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,net_income,-23519000,-28519000,"four quarters vs the year: 17.53% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,net_income,-26563000,-26751000,four quarters vs the year: 0.70% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,JCAP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,45267062550.388039
-meta,sha256,,d70803c90a3f75e291bc43bea4d302f1f543f7a953410254c891b35bd69910aa
+meta,fingerprint_rows,,87204248656.814667
+meta,fingerprint_cols,,1446391604844.4873
+meta,sha256,,7612c96071fb9c19392ed0fefb1a330e37d27c3d969b7a8be2f56538b60e2d5b
 meta,rows,,4
-meta,status,,R
-meta,counts,,207;11;1
+meta,status,,A
+meta,counts,,206;11;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,101,6,0,A
+family,IN-2,,100,6,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,1,1,0,A
 family,CT-5,,2,0,0,G
 family,CT-6,,6,0,0,G
 family,CT-7,,1,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,0,1,0,A
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,398122000,522632000,545132000
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001104659-26-027199,RetainedEarningsAccumulatedDeficit|0001104659-26-027199,RetainedEarningsAccumulatedDeficit|0001104659-26-126267
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,0,58298923,57454589
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,,G,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001104659-26-027199,CommonStockSharesOutstanding|0001104659-26-027199,CommonStockSharesOutstanding|0001104659-26-126267
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,58298923,57454589
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,G,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001104659-26-027199,CommonStockSharesOutstanding|0001104659-26-126267
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -326,9 +328,8 @@ finding,IN-2,A,2025,long_term_debt,,1753800000,"blank, but the filing reports it
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,0,1538195000,"NotesPayable 1,538,195,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.5382e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,1538195000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2023,da,2372000,,"AmortizationOfIntangibleAssets 200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001104659-26-027199)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,2608000,,"AmortizationOfIntangibleAssets 1,284,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001104659-26-027199)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,5254000,,"AmortizationOfIntangibleAssets 3,829,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-027199)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,2372000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001104659-26-027199)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,2608000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,284,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001104659-26-027199)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,5254000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,829,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-027199)); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-4,A,2025,cash,16569000,-12275000,CFO + CFI + CFF vs change in cash: 174.08% apart
-finding,SU-1,R,2024,shares_outstanding,0,,shares_outstanding is not positive
 finding,SU-3,A,2025,shares_outstanding,58298923,30015000,"shares outstanding 58,298,923 is 1.94x the weighted count 30,015,000"

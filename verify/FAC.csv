@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FAC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,948610326.5
-meta,sha256,,594e380ebddf078665ccf9c39ea70cc07bba87c77f13e33be36ebedac455ab98
+meta,fingerprint,,1149392031.4539666
+meta,fingerprint_rows,,1623489222.2504761
+meta,fingerprint_cols,,36038791605.968155
+meta,sha256,,95cb9eb6fced5dd1d0aed9972510cb00df887f764e023ba3bd2b3343bb0edbfe
 meta,rows,,2
-meta,status,,R
-meta,counts,,93;6;1
+meta,status,,A
+meta,counts,,95;5;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,,,,,2025,TTM
@@ -60,7 +62,7 @@ grid,48,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,49,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,50,value,,,,,,,,,,,,,,,,,,,LAF,2.6252864093916535
 grid,51,value,,,,,,,,,,,,,,,,,,,-0.04644645340383949,-1.9862050472246224
-grid,52,value,,,,,,,,,,,,,,,,,,,,
+grid,52,value,,,,,,,,,,,,,,,,,,,0,0.5573995173256264
 gstat,5,,,,,,,,,,,,,,,,,,,,G,G
 gstat,6,,,,,,,,,,,,,,,,,,,,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,,,
@@ -107,16 +109,16 @@ gstat,47,,,,,,,,,,,,,,,,,,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,G,G
-gstat,51,,,,,,,,,,,,,,,,,,,,R,G
-gstat,52,,,,,,,,,,,,,,,,,,,,,
-panel,C11,mcap_plus,,,A
-panel,C22,over_ev,,,A
+gstat,51,,,,,,,,,,,,,,,,,,,,A,G
+gstat,52,,,,,,,,,,,,,,,,,,,,A,A
+panel,C11,mcap_plus,-95436000,,G
+panel,C22,over_ev,,,G
 panel,C26,over_price,,,G
 panel,C27,over_price,,,G
-panel,C28,over_price,,,A
+panel,C28,over_price,,,G
 panel,C30,over_price,,,G
 panel,C31,over_price,,,G
-panel,C34,over_ev,,,A
+panel,C34,over_ev,,,G
 panel,C35,over_price,,,G
 panel,C36,over_price,,,G
 panel,C37,over_price,,,G
@@ -126,9 +128,9 @@ panel,Z9,affine_mcap,2.001647714447457,2.7031897639214274e-08,G
 panel,AA9,tier_hi5,,,G
 panel,Z10,value,,,A
 panel,AA10,value,,,A
-panel,Z11,value,,,A
-panel,AA11,value,,,A
-panel,Z12,mcap_over_ev,,,A
+panel,Z11,value,0,,A
+panel,AA11,value,4,,A
+panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,,,G
 panel,AA13,value,,,G
 panel,Z14,value,0.40683792933580687,,G
@@ -138,7 +140,7 @@ panel,AA15,value,,,G
 panel,Z16,rk_verdict,,,A
 panel,Z17,rk_total,,,A
 panel,AB28,delever,,,A
-panel,AB29,delever,,,A
+panel,AB29,delever,,0,A
 panel,AB25,adj_shares,,,A
 panel,AB30,adj_shares,,,A
 panel,AI17,value,0,,G
@@ -162,13 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,44,6,0,A
+family,IN-2,,46,4,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,1,0,1,R
+family,CT-1,,1,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,2,0,0,G
 family,CT-4,,,,,N
@@ -288,7 +290,7 @@ inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,18889000,0
 instat,long_term_debt,,,,,,,,,,,,,,,,,,,,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,,,,18889000,0
-instat,debt,,,,,,,,,,,,,,,,,,,,A,A
+instat,debt,,,,,,,,,,,,,,,,,,,,G,G
 insrc,debt,,,,,,,,,,,,,,,,,,,,ConvertibleDebtNoncurrent|0001628280-26-055707,ConvertibleDebtNoncurrent|0001628280-26-072741
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,G,G
@@ -320,10 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncu
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,142210864,207906219.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-2,A,2025,debt,,18889000,blank; only a filing after the year's own 10-K reports 1.8889e+07 (ConvertibleDebtNoncurrent) (D11)
 finding,IN-2,A,2025,long_term_debt,,18889000,"blank, but the filing reports it: the README selection gives 1.8889e+07 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,TTM,debt,,0,"blank, while the filing reports zero (ConvertibleDebtNoncurrent)"
 finding,IN-2,A,TTM,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,CT-1,R,2025,total_assets,284154850,777574,assets vs liabilities + equity (+ minority interest): 99.73% apart
+finding,CT-1,A,2025,total_assets,284154850,777574,"assets vs liabilities + equity (+ minority interest): 99.73% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-26-032882) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 283,377,276 between them is redeemable or temporary equity the identity leaves out"

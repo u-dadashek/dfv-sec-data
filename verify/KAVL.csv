@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KAVL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,713592764.20809829
+meta,fingerprint_rows,,4590296366.5334988
+meta,fingerprint_cols,,15816564129.73876
 meta,sha256,,c34e677338b493bd65d98ea320132b5c2bbe665d8ef3a0714064655f2d9ee981
 meta,rows,,11
 meta,status,,R
-meta,counts,,528;19;14
+meta,counts,,528;22;11
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-14
 grid,5,value,,,,,,,,,,2018,2019,2019,2020,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,A,A
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,R,G,R,G,G
+gstat,36,,,,,,,,,,,,,,,,,R,G,A,G,G
 gstat,37,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,10 +174,10 @@ family,CT-1,,9,0,0,G
 family,CT-2,,5,0,0,G
 family,CT-3,,15,0,0,G
 family,CT-4,,1,1,0,A
-family,CT-5,,4,0,1,R
+family,CT-5,,4,1,0,A
 family,CT-6,,21,0,0,G
 family,CT-7,,4,1,0,A
-family,SU-1,,0,0,2,R
+family,SU-1,,0,2,0,A
 family,SU-2,,,,,N
 family,SU-3,,0,1,1,R
 family,SU-4,,0,2,0,A
@@ -343,10 +345,10 @@ finding,IN-2,R,2022,shares_basic,94548.55,90046.23809523809,"no reported fact or
 finding,IN-2,R,2022,shares_diluted,94548.55,90046.23809523809,"no reported fact or documented sum of facts equals this value; the README selection gives 90,046.2 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-11-01..2022-10-31 (10-K 0001731122-24-000237) x split factor 0.047619)"
 finding,IN-2,R,2022,shares_outstanding,2808454.5,2674718.5714285714,no reported fact or documented sum of facts equals this value; the README selection gives 2.67472e+06 (CommonStockSharesOutstanding 2022-10-31 (10-K 0001731122-23-000093) x split factor 0.047619)
 finding,CT-4,A,2023,cash,-3152234,-3685893,CFO + CFI + CFF vs change in cash: 14.48% apart
-finding,CT-5,R,2024,eps,-1.62,-1.552952548737801,EPS vs net income to common / weighted shares: 4.14% apart
+finding,CT-5,A,2024,eps,-1.62,-1.552952548737801,"EPS vs net income to common / weighted shares: 4.14% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001731122-25-000185); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2025,retained_earnings,-16629885,-17034885,retained earnings change vs net income - dividends: 2.38% apart
-finding,SU-1,R,2018,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2019,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2018,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001599916-20-000015)
+finding,SU-1,A,2019,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001599916-20-000015)
 finding,SU-3,R,2022,shares_outstanding,2808454.5,94548.55,"shares outstanding 2,808,454 is 29.70x the weighted count 94,549"
 finding,SU-3,A,2024,shares_outstanding,8517302,4313900,"shares outstanding 8,517,302 is 1.97x the weighted count 4,313,900"
 finding,SU-4,A,2019,period_end,,,fiscal year end 12-31 differs from the newest (10-31)

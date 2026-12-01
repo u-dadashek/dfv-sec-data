@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DSGN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,8160941570.0272036
+meta,fingerprint_rows,,33097028113.07317
+meta,fingerprint_cols,,236709540165.70367
 meta,sha256,,bce5ffb06bd7709aea5c7e312eee48e8f96855d7bc530b096b1a3e88087550ec
 meta,rows,,7
 meta,status,,A
 meta,counts,,382;5;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -320,7 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurren
 inexp,assets_avg,,,,,,,,,,,,,,,,213536500,365847000,315390000,270868000,239148000,214289000
 instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3e,A,2020,interest_expense,24000,30000,"cash interest paid is used while InterestExpenseRelatedParty 30,000 is reported for the period"
+finding,IN-3e,A,2020,interest_expense,24000,30000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 30,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-1,A,2020,total_assets,36516000,36516000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 45,356,000), which the liabilities and equity leave out"
 finding,CP-3,A,2021,cash,298569000,2379000,cash moved 126x from the prior year
 finding,CP-3,A,2021,total_assets,390557000,36516000,total_assets moved 10.7x from the prior year

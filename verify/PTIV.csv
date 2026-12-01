@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PTIV
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,540461301.60709465
+meta,fingerprint_rows,,645464034.1717937
+meta,fingerprint_cols,,19069803494.596516
 meta,sha256,,9739c28eabdfd3bab0994831937c4ae3d9081a33f7b303064ddba97a802fae51
 meta,rows,,5
 meta,status,,R
-meta,counts,,293;11;2
+meta,counts,,293;12;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-07-20
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,A,A
 gstat,33,,,,,,,,,,,,,,,,,G,G,G,A,
 gstat,34,,,,,,,,,,,,,,,,,,,G,G,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,A,A,A,R,
+gstat,36,,,,,,,,,,,,,,,,,A,A,A,A,
 gstat,37,,,,,,,,,,,,,,,,,,,A,A,R
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-0.22922980942716928,,G
 panel,C30,over_price,0.6105453223869128,,G
 panel,C31,over_price,-0.02899506424161914,,G
 panel,C34,over_ev,-1979264.6666666667,,G
-panel,C35,over_price,-8.57,,R
+panel,C35,over_price,-8.57,,A
 panel,C36,over_price,-0.06228522649672901,,G
 panel,C37,over_price,-0.07800898955787307,,G
 panel,C38,over_price,-0.10698204399063682,,G
@@ -172,7 +174,7 @@ family,CT-1,,5,0,0,G
 family,CT-2,,5,0,0,G
 family,CT-3,,12,0,0,G
 family,CT-4,,2,1,0,A
-family,CT-5,,0,3,1,R
+family,CT-5,,0,4,0,A
 family,CT-6,,7,4,1,R
 family,CT-7,,3,0,0,G
 family,SU-1,,,,,N
@@ -321,10 +323,10 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,,5528012,4362765,4756906.5,40277757.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
 finding,CT-4,A,2024,cash,86976,-140009,CFO + CFI + CFF vs change in cash: 162.12% apart
-finding,CT-5,A,2022,eps,-9,-8.91095721105144,EPS vs net income to common / weighted shares: 0.99% apart
-finding,CT-5,A,2023,eps,-9,-8.907710014572745,EPS vs net income to common / weighted shares: 1.03% apart
-finding,CT-5,A,2024,eps,-11.4,-11.482490964448479,EPS vs net income to common / weighted shares: 0.72% apart
-finding,CT-5,R,2025,eps,-5.31,-5.4646375897389685,EPS vs net income to common / weighted shares: 2.83% apart
+finding,CT-5,A,2022,eps,-9,-8.91095721105144,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2023,eps,-9,-8.907710014572745,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2024,eps,-11.4,-11.482490964448479,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2025,eps,-5.31,-5.4646375897389685,"EPS vs net income to common / weighted shares: 2.83% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001493152-25-025962); two-class or participating-security allocations are not income to common / shares"
 finding,CT-6,A,2023,net_income,-2809037,-2852456,four quarters vs the year: 1.52% apart
 finding,CT-6,A,2023,revenue,2502264,2553087,four quarters vs the year: 1.99% apart
 finding,CT-6,A,2024,net_income,-4102659,-4127033,four quarters vs the year: 0.59% apart

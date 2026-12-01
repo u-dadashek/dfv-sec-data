@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PDLB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,86305984135.15741
+meta,fingerprint_rows,,283453072314.79944
+meta,fingerprint_cols,,3018621996266.2783
 meta,sha256,,4b3673681c76468bfafd6dc52369d0b74bdf60b294e86490b31faaa966a082d0
 meta,rows,,8
 meta,status,,A
 meta,counts,,448;19;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -334,7 +336,7 @@ finding,IN-2,A,2025,long_term_debt,,596100000,"blank, but the filing reports it:
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,696100000,"blank, but the filing reports it: the README selection gives 6.961e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,TTM,interest_expense,86939000,120210000,"cash interest paid is used while InterestIncomeExpenseNet 120,210,000 is reported for the period"
+finding,IN-3e,A,TTM,interest_expense,86939000,120210000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 120,210,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2023,retained_earnings,4465000,3352000,retained earnings change vs net income - dividends: 24.93% apart
 finding,CT-7,A,2024,retained_earnings,10334000,10972000,retained earnings change vs net income - dividends: 5.81% apart
 finding,CT-7,A,2025,retained_earnings,27578000,28703000,retained earnings change vs net income - dividends: 3.92% apart

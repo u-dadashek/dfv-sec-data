@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INRE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,96969915955.162933
+meta,fingerprint_rows,,652726364578.46851
+meta,fingerprint_cols,,3518157938060.4692
 meta,sha256,,4f6640821de7986f845d39c2a6a722f97287deee77c3b8edc24e5ca7e063d0f2
 meta,rows,,15
 meta,status,,R
 meta,counts,,702;57;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,,,
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,,,
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,,,
-inexp,shares_outstanding,,,,,,,276238.889,6745615.338,41996913,86229018,88155707,35498444,35343256,35799388,36022368,36040928,36184058,36163852,36104130,36110108,35995406
+inexp,shares_outstanding,,,,,,,276238.889,9925392.174,41996913,86229018,88155707,35498444,35343256,35799388,36022368,36040928,36184058,36163852,36104130,36110108,35995406
 instat,shares_outstanding,,,,,,,R,R,R,R,A,G,G,G,G,G,G,G,G,G,G
-insrc,shares_outstanding,,,,,,,CommonStockSharesOutstanding|0000892626-13-000096,CommonStockSharesOutstanding|0000892626-14-000066,CommonStockSharesOutstanding|0000892626-15-000098,CommonStockSharesOutstanding|0001564590-16-014805,CommonStockSharesOutstanding|0001564590-17-004393,CommonStockSharesOutstanding|0001564590-18-005969,CommonStockSharesOutstanding|0001564590-19-008603,CommonStockSharesOutstanding|0001564590-20-011618,CommonStockSharesOutstanding|0001564590-21-014193,CommonStockSharesOutstanding|0001564590-22-010627,CommonStockSharesOutstanding|0000950170-23-009462,CommonStockSharesOutstanding|0000950170-24-030856,CommonStockSharesOutstanding|0000950170-25-033568,CommonStockSharesOutstanding|0001528985-26-000002,CommonStockSharesOutstanding|0001528985-26-000009
+insrc,shares_outstanding,,,,,,,CommonStockSharesOutstanding|0000892626-13-000096,EntityCommonStockSharesOutstanding|0000892626-14-000066,CommonStockSharesOutstanding|0001564590-16-014805,CommonStockSharesOutstanding|0001564590-16-014805,CommonStockSharesOutstanding|0001564590-17-004393,CommonStockSharesOutstanding|0001564590-18-005969,CommonStockSharesOutstanding|0001564590-19-008603,CommonStockSharesOutstanding|0001564590-20-011618,CommonStockSharesOutstanding|0001564590-21-014193,CommonStockSharesOutstanding|0001564590-22-010627,CommonStockSharesOutstanding|0000950170-23-009462,CommonStockSharesOutstanding|0000950170-24-030856,CommonStockSharesOutstanding|0000950170-25-033568,CommonStockSharesOutstanding|0001528985-26-000002,CommonStockSharesOutstanding|0001528985-26-000009
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -333,7 +335,7 @@ finding,IN-2,A,2013,equity,52752938,52753000,"equals StockholdersEquity 2013-12-
 finding,IN-2,A,2013,issuance,63362677,63363000,"equals ProceedsFromIssuanceOfCommonStock 2013-01-01..2013-12-31 (10-K 0000892626-14-000066), not the README selection; the README selection gives 6.3363e+07 (ProceedsFromIssuanceOfCommonStock 2013-01-01..2013-12-31 (10-K 0001564590-16-014805))"
 finding,IN-2,A,2013,operating_income,-1127338,-1127000,"equals OperatingIncomeLoss 2013-01-01..2013-12-31 (10-K 0000892626-14-000066), not the README selection; the README selection gives -1.127e+06 (OperatingIncomeLoss 2013-01-01..2013-12-31 (10-K 0001564590-16-014805))"
 finding,IN-2,A,2013,revenue,2824992,,"equals RealEstateRevenueNet, which the README does not list for revenue (undocumented tag)"
-finding,IN-2,R,2013,shares_outstanding,2698246.135,6745615.338,no reported fact or documented sum of facts equals this value; the README selection gives 6.74562e+06 (CommonStockSharesOutstanding 2013-12-31 (10-K 0000892626-14-000066))
+finding,IN-2,R,2013,shares_outstanding,2698246.135,9925392.174,no reported fact or documented sum of facts equals this value; the README selection gives 9.92539e+06 (cover page 2014-03-12 (10-K 0000892626-14-000066))
 finding,IN-2,A,2013,tangible_equity,52752938,52753000,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 5.2753e+07 (equity - goodwill and intangibles)"
 finding,IN-2,A,2014,cash,105871288,105871000,"equals CashAndCashEquivalentsAtCarryingValue 2014-12-31 (10-K 0000892626-15-000098), not the README selection; the README selection gives 1.05871e+08 (CashAndCashEquivalentsAtCarryingValue 2014-12-31 (10-K 0001564590-16-014805))"
 finding,IN-2,A,2014,cff,386800004,386800000,"equals NetCashProvidedByUsedInFinancingActivities 2014-01-01..2014-12-31 (10-K 0000892626-15-000098), not the README selection; the README selection gives 3.868e+08 (NetCashProvidedByUsedInFinancingActivities 2014-01-01..2014-12-31 (10-K 0001564590-16-014805))"
@@ -345,7 +347,7 @@ finding,IN-2,A,2014,issuance,345554133,345554000,"equals ProceedsFromIssuanceOfC
 finding,IN-2,A,2014,long_term_debt,,186034000,"blank, but the filing reports it: the README selection gives 1.86034e+08 (debt - short-term debt)"
 finding,IN-2,A,2014,operating_income,-1839025,-1839000,"equals OperatingIncomeLoss 2014-01-01..2014-12-31 (10-K 0000892626-15-000098), not the README selection; the README selection gives -1.839e+06 (OperatingIncomeLoss 2014-01-01..2014-12-31 (10-K 0001564590-16-014805))"
 finding,IN-2,A,2014,revenue,18946216,,"equals RealEstateRevenueNet, which the README does not list for revenue (undocumented tag)"
-finding,IN-2,R,2014,shares_outstanding,16798765.2,41996913,no reported fact or documented sum of facts equals this value; the README selection gives 4.19969e+07 (CommonStockSharesOutstanding 2014-12-31 (10-K 0000892626-15-000098))
+finding,IN-2,R,2014,shares_outstanding,16798765.2,41996913,no reported fact or documented sum of facts equals this value; the README selection gives 4.19969e+07 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001564590-16-014805))
 finding,IN-2,A,2014,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2014,tangible_equity,299768354,299768000,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 2.99768e+08 (equity - goodwill and intangibles)"
 finding,IN-2,A,2015,long_term_debt,,588966000,"blank, but the filing reports it: the README selection gives 5.88966e+08 (debt - short-term debt)"

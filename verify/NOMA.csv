@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NOMA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,185726238.95552742
+meta,fingerprint_rows,,253353805.56796822
+meta,fingerprint_cols,,6873651191.8243856
 meta,sha256,,7636da85584488bb5cf9e7c8ad0743f4a625994b62f666b6bd5eeb1fcd3d7cd2
 meta,rows,,3
 meta,status,,A
-meta,counts,,152;3;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,152;5;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,,,G,G,
+gstat,36,,,,,,,,,,,,,,,,,,,A,A,
 gstat,37,,,,,,,,,,,,,,,,,,,,,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0.019858750958751288,,G
 panel,C31,over_price,0.25614305368981827,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,,,G
+panel,C35,over_price,,,A
 panel,C36,over_price,,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -154,14 +156,14 @@ panel,AJ21,value,0,,G
 panel,AI22,value,0,,G
 panel,AJ22,value,0,,G
 panel,AI23,value,1,,G
-panel,AJ23,value,2508.1146,,G
+panel,AJ23,value,2485.1566000000003,,G
 panel,C12,value,0,,G
 panel,C13,value,0,,G
 panel,C14,value,0,,G
 panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
-panel,C18,value,2508.1146,,G
+panel,C18,value,2485.1566000000003,,G
 family,IN-2,,72,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,3,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,3,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,,,,N
+family,CT-5,,0,2,0,A
 family,CT-6,,7,0,0,G
 family,CT-7,,1,0,0,G
 family,SU-1,,,,,N
@@ -322,4 +324,6 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
 finding,IN-2,A,2024,long_term_debt,,488664,"blank, but the filing reports it: the README selection gives 488,664 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,CT-5,A,2024,eps,-0.06,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2025,eps,-0.19,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CP-3,A,2025,total_assets,14090905,16657,total_assets moved 846x from the prior year

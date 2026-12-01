@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LIMX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-334353818.80208462
+meta,fingerprint_rows,,-444871997.40607363
+meta,fingerprint_cols,,-10006022471.147852
 meta,sha256,,cd1892ab47bcd90d7ce2abcc3768ed94fe3bb0c0adbfdeb5d036dc413f1e386e
 meta,rows,,7
 meta,status,,R
 meta,counts,,418;30;4
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -327,7 +329,7 @@ finding,IN-2,A,2022,cost_of_revenue,13464631,6943038,"equals CostOfRevenue 2022-
 finding,IN-2,R,2022,revenue,39864621,58688296,"equals RevenueFromContractWithCustomerExcludingAssessedTax, the smaller of the README pair (it takes the larger complete total); the README selection gives 5.86883e+07 (RevenueFromContractWithCustomerExcludingAssessedTax 2022-01-01..2022-12-31 (10-K 0001493152-24-015181))"
 finding,IN-3d,A,2021,debt,35000,,"NotesPayableCurrent at 2021-12-31 is not reported again by the next 10-K (filed 2023-04-17), whose comparative balance sheet re-reports 36 other balances at that date"
 finding,IN-3d,A,2022,debt,13672028,,"NotesPayableCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-18), whose comparative balance sheet re-reports 31 other balances at that date"
-finding,IN-3e,A,2021,interest_expense,5275,3100,"cash interest paid is used while InterestExpenseRelatedParty 3,100 is reported for the period"
+finding,IN-3e,A,2021,interest_expense,5275,3100,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 3,100 is reported for the period (not an expense tag the README lists)"
 finding,CT-1,A,2024,total_assets,120836,120836,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 1,742,953), which the liabilities and equity leave out"
 finding,CT-1,A,2025,total_assets,183516,183516,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 1,742,953), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,1588689,1588689,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 3,117,953), which the liabilities and equity leave out"

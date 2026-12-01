@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DFNS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,841723411.84973085
+meta,fingerprint_rows,,3928099861.9625835
+meta,fingerprint_cols,,34370342269.603874
 meta,sha256,,f2f4a071202614080f82fefc2e2ffd8314c96a2266bf545d7f2e5452066898e9
 meta,rows,,9
 meta,status,,R
-meta,counts,,430;63;5
+meta,counts,,430;64;4
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-23
 grid,5,value,,,,,,,,,,,,2019,2020,2021,2022,2022,2023,2024,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,R,A,R,A,A,A,G
 gstat,48,,,,,,,,,,,,,,,,A,A,A,A,A,G
 gstat,49,,,,,,,,,,,,,,,,,,,,A,A
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,G,A,R,A,A,A,G,A,A
+gstat,51,,,,,,,,,,,,,G,A,A,A,A,A,G,A,A
 gstat,52,,,,,,,,,,,,,,,,,A,A,A,A,A
 panel,C11,mcap_plus,8081000,,A
 panel,C22,over_ev,,,A
@@ -168,7 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,4,4,1,R
+family,CT-1,,4,5,0,A
 family,CT-2,,3,0,0,G
 family,CT-3,,16,0,0,G
 family,CT-4,,1,5,0,A
@@ -349,11 +351,11 @@ finding,IN-2,A,2024,shares_basic,1728144,13825.152,"share basis differs from the
 finding,IN-2,A,2024,shares_diluted,1728144,13825.152,"share basis differs from the SEC split chain by 125; the README selection gives 13,825.2 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-10-01..2024-09-30 (10-K 0001213900-25-011694) x split factor 0.008)"
 finding,IN-2,A,2024,shares_outstanding,2098999,16791.992000000002,"share basis differs from the SEC split chain by 125; the README selection gives 16,792 (CommonStockSharesOutstanding 2024-09-30 (10-K 0001213900-25-011694) x split factor 0.008)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2022,da,264224,,"AmortizationOfIntangibleAssets 2,690,617 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-10-01..2022-09-30 (10-K 0001213900-24-060986)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,273711,,"AmortizationOfIntangibleAssets 2,380,115 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-10-01..2023-09-30 (10-K 0001213900-24-060986)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,264224,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,690,617 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-10-01..2022-09-30 (10-K 0001213900-24-060986)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,273711,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,380,115 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-10-01..2023-09-30 (10-K 0001213900-24-060986)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,debt,5512000,7384000,"NotesPayableCurrent 1,872,000 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebtNoncurrent)"
 finding,CT-1,A,2020,total_assets,46730470,46730470,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 46,000,000), which the liabilities and equity leave out"
-finding,CT-1,R,2021,total_assets,47671090,1663403,assets vs liabilities + equity (+ minority interest): 96.51% apart
+finding,CT-1,A,2021,total_assets,47671090,1663403,"assets vs liabilities + equity (+ minority interest): 96.51% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-22-016768) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 46,007,687 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2022,total_assets,6111545,6111545,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 6,055,016), which the liabilities and equity leave out"
 finding,CT-1,A,2025,total_assets,202386000,202386000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 172,779,000), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,256801000,256801000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 177,482,000), which the liabilities and equity leave out"

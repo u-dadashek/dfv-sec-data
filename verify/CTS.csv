@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CTS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,102486147530.91666
+meta,fingerprint_rows,,849111022701.8844
+meta,fingerprint_cols,,2942509709771.668
 meta,sha256,,83d0284a30454643b09834d20a47dde7053a6d177cb2f8b3f48a6ddecbdc0ac1
 meta,rows,,18
 meta,status,,A
-meta,counts,,1163;48;0
+meta,counts,,1163;49;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,A,G,G,G,A,A,A,A,G,G,G,G,G,G,G,G,G
 gstat,34,,,,,,A,A,G,A,A,A,A,A,A,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,A,A,A,A,A,A,A,A,A,G,G,G
-gstat,36,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,A,A,A
 gstat,38,,,,,,,,,,G,G,G,G,G,G,G,G,G,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,3.117294227892025,,G
 panel,C30,over_price,5.0463129332707535,,G
 panel,C31,over_price,3.281997352263998,,G
 panel,C34,over_ev,110074000,,A
-panel,C35,over_price,2.0166666666666666,,G
+panel,C35,over_price,2.0166666666666666,,A
 panel,C36,over_price,3.6159981728334825,,A
 panel,C37,over_price,3.0581610363053247,,A
 panel,C38,over_price,1.803644180551568,,A
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,18,0,0,G
 family,CT-3,,38,0,0,G
 family,CT-4,,13,3,0,A
-family,CT-5,,17,0,0,G
+family,CT-5,,17,1,0,A
 family,CT-6,,36,3,0,A
 family,CT-7,,13,2,0,A
 family,SU-1,,,,,N
@@ -353,14 +355,15 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,55000000,"blank, but the filing reports it: the README selection gives 5.5e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2010,da,17565000,17600000,"Depreciation 15,100,000 + AmortizationOfIntangibleAssets 2,500,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-12-076105))"
-finding,IN-3b,A,2014,da,16971000,,"AmortizationOfIntangibleAssets 4,190,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001047469-15-001116)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2015,da,16254000,,"AmortizationOfIntangibleAssets 4,035,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0000026058-16-000044)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2016,da,18992000,,"AmortizationOfIntangibleAssets 5,815,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0000026058-17-000026)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2017,da,20674000,,"AmortizationOfIntangibleAssets 6,603,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0000026058-18-000020)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2014,da,16971000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,190,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001047469-15-001116)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2015,da,16254000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,035,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0000026058-16-000044)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2016,da,18992000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,815,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0000026058-17-000026)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2017,da,20674000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,603,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0000026058-18-000020)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2013,debt,75000000,,"LongTermDebt at 2013-12-31 is not reported again by the next 10-K (filed 2015-02-24), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,CT-4,A,2010,cash,22643000,22148000,CFO + CFI + CFF vs change in cash: 2.19% apart
 finding,CT-4,A,2014,cash,9418000,10140000,CFO + CFI + CFF vs change in cash: 7.12% apart
 finding,CT-4,A,2025,cash,-14847000,-12039000,CFO + CFI + CFF vs change in cash: 18.91% apart
+finding,CT-5,A,2009,eps,-1.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2015,cfo,38624000,39151000,four quarters vs the year: 1.35% apart
 finding,CT-6,A,2024,cfo,99289000,98242000,four quarters vs the year: 1.05% apart
 finding,CT-6,A,2024,net_income,58114000,55473000,"four quarters vs the year: 4.54% apart (an older year: quarters may be as first filed, the year restated)"

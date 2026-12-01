@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KPEA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,10208226349.459734
+meta,fingerprint_rows,,67842257897.289993
+meta,fingerprint_cols,,276631862930.6051
 meta,sha256,,4bfbba4ce740c3119af1e50a0fd9a92a5a3b8145be4bd05219e035805c351be0
 meta,rows,,16
 meta,status,,R
-meta,counts,,878;57;5
+meta,counts,,878;59;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-14
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -164,7 +166,7 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,435,26,2,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,1,R
+family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,0,5,0,A
 family,CT-5,,5,0,0,G
 family,CT-6,,36,9,0,A
 family,CT-7,,8,4,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,,,,N
 family,SU-3,,0,0,1,R
 family,SU-4,,,,,N
@@ -349,7 +351,7 @@ finding,IN-2,A,2021,eps,-0.0004,-0.004,share basis differs from the SEC split ch
 finding,IN-2,A,2021,shares_basic,4000000000,400000000,share basis differs from the SEC split chain by 10; the README selection gives 4e+08 (WeightedAverageNumberOfSharesOutstandingBasic 2020-10-01..2021-09-30 (10-K 0001493152-22-036792))
 finding,IN-2,A,2021,shares_outstanding,400000000,40000000,share basis differs from the SEC split chain by 10; the README selection gives 4e+07 (CommonStockSharesOutstanding 2021-09-30 (10-K 0001493152-22-001121))
 finding,IN-3b,A,2015,debt,125500,326356,"NotesPayableCurrent 200,856 is reported at this date but not in debt (NotesPayable)"
-finding,IN-3b,R,2015,debt,125500,200856,"NotesPayableCurrent 200,856 is reported at this date, more than the whole debt total (NotesPayable)"
+finding,IN-3b,A,2015,debt,125500,200856,"NotesPayableCurrent 200,856 is reported at this date, more than the whole debt total (NotesPayable); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3d,A,2017,debt,194757,,"NotesPayable at 2017-09-30 is not reported again by the next 10-K (filed 2019-01-15), whose comparative balance sheet re-reports 30 other balances at that date"
 finding,IN-3d,A,2018,debt,57497,,"NotesPayable at 2018-09-30 is not reported again by the next 10-K (filed 2019-12-30), whose comparative balance sheet re-reports 29 other balances at that date"
 finding,IN-3d,A,2020,debt,58064,,"ShortTermBorrowings at 2020-09-30 is not reported again by the next 10-K (filed 2022-01-13), whose comparative balance sheet re-reports 51 other balances at that date"
@@ -371,7 +373,7 @@ finding,CT-7,A,2014,retained_earnings,321,15971,retained earnings change vs net 
 finding,CT-7,A,2017,retained_earnings,434914,-15816,retained earnings change vs net income - dividends: 103.64% apart
 finding,CT-7,A,2018,retained_earnings,-1792692,-548366,retained earnings change vs net income - dividends: 69.41% apart
 finding,CT-7,A,2021,retained_earnings,746308,-1612334,retained earnings change vs net income - dividends: 146.29% apart
-finding,SU-1,R,2013,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2013,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001477932-14-000142)
 finding,SU-3,R,2021,shares_outstanding,400000000,4000000000,"shares outstanding 400,000,000 is 0.10x the weighted count 4,000,000,000"
 finding,CP-2,A,2013,net_income,-10365,,"restated: NetIncomeLoss first filed -10,365 (2014-01-13), latest 610,450 (2015-01-12)"
 finding,CP-2,A,2017,net_income,-15816,,"restated: NetIncomeLoss first filed -15,816 (2017-12-21), latest -745,541 (2019-01-15)"

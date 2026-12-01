@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FRSH
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,29607162264.98148
+meta,fingerprint_rows,,44379912226.071152
+meta,fingerprint_cols,,640939200138.64832
 meta,sha256,,89503932e49049f0263c4cbe567a8050a751058efba2f316f71a90ca353b10d1
 meta,rows,,8
 meta,status,,A
 meta,counts,,482;7;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -320,8 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,,,,,,,,,,,925118000,1431514000,1418494000,1534328000,1607298000,1434816000
 instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3b,A,2019,da,6260000,,"AmortizationOfIntangibleAssets 1,400,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001628280-22-003537)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,31681000,,"AmortizationOfIntangibleAssets 16,105,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,6260000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,400,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001628280-22-003537)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,31681000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 16,105,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-1,A,2020,total_assets,367424000,367424000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 2,895,096,000), which the liabilities and equity leave out"
 finding,CT-4,A,2020,cash,19196000,20383000,CFO + CFI + CFF vs change in cash: 5.82% apart
 finding,CT-4,A,2025,cash,11845000,-50541000,CFO + CFI + CFF vs change in cash: 123.44% apart

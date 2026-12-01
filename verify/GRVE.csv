@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GRVE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,724786147.45121992
+meta,fingerprint_rows,,1916760158.4230144
+meta,fingerprint_cols,,14744402464.557478
 meta,sha256,,b24c6e5cf843f9db7e42cbc74101125dc74d6e778a4c796a687386bb57a4ea1a
 meta,rows,,12
 meta,status,,R
-meta,counts,,606;40;1
+meta,counts,,606;40;6
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,2011,2012,2013,2014,2015,2016,2017,2023,2024,2025,2026,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,A,A,A,A,G,,,,,
 gstat,35,,,,,,,,,,,,,,,,A,,,,,
-gstat,36,,,,,,,,,,,G,G,G,G,G,,G,G,G,G,
+gstat,36,,,,,,,,,,,R,R,R,R,R,,G,G,G,G,
 gstat,37,,,,,,,,,,,,A,A,G,A,A,A,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,A,A,A,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,3.128612008551808e-05,,G
 panel,C31,over_price,-0.027131672079478416,,G
 panel,C34,over_ev,-459340.3333333333,,A
-panel,C35,over_price,64.80399223333335,,G
+panel,C35,over_price,64.80399223333335,,R
 panel,C36,over_price,-0.0015979785433104243,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,-0.00665078753557846,,G
@@ -172,7 +174,7 @@ family,CT-1,,11,0,1,R
 family,CT-2,,,,,N
 family,CT-3,,22,0,0,G
 family,CT-4,,5,0,0,G
-family,CT-5,,4,0,0,G
+family,CT-5,,4,0,5,R
 family,CT-6,,21,2,0,A
 family,CT-7,,2,8,0,A
 family,SU-1,,,,,N
@@ -337,9 +339,9 @@ finding,IN-2,A,2017,long_term_debt,0,149200,"NotesPayable 149,200 counted on the
 finding,IN-2,A,2017,short_term_debt,149200,0,"equals LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2023,long_term_debt,,90000,"blank, but the filing reports it: the README selection gives 90,000 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2011,da,100869,,"AmortizationOfIntangibleAssets 42,584 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-04-01..2011-03-31 (10-K 0001354488-12-003545)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2011,da,100869,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 42,584 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-04-01..2011-03-31 (10-K 0001354488-12-003545)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2013,debt,1114750,1364750,"NotesPayableCurrent 250,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2014,da,63046,,"AmortizationOfIntangibleAssets 42,587 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-04-01..2014-03-31 (10-K 0001607062-14-000116)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2014,da,63046,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 42,587 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-04-01..2014-03-31 (10-K 0001607062-14-000116)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2015,debt,448600,500000,"ConvertibleNotesPayableCurrent 500,000 is reported at this date, more than the whole debt total (NotesAndLoansPayable + LongTermDebt)"
 finding,IN-3b,A,2023,debt,90000,100000,"ConvertibleNotesPayableCurrent 100,000 is reported at this date, more than the whole debt total (ConvertibleNotesPayable)"
 finding,IN-3c,A,2015,debt,448600,224300,"LongTermDebt and NotesAndLoansPayable carry the same 224,300 and both are counted"
@@ -349,6 +351,11 @@ finding,IN-3d,A,2015,debt,448600,,"LongTermDebt at 2015-03-31 is not reported ag
 finding,IN-3d,A,2015,debt,448600,,"NotesAndLoansPayable at 2015-03-31 is not reported again by the next 10-K (filed 2018-08-28), whose comparative balance sheet re-reports 59 other balances at that date"
 finding,IN-3d,A,2016,debt,149200,,"LongTermDebt at 2016-03-31 is not reported again by the next 10-K (filed 2019-01-11), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,CT-1,R,2014,total_assets,2731243,3395805,assets vs liabilities + equity (+ minority interest): 19.57% apart
+finding,CT-5,R,2012,eps,194.0999767,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2013,eps,0.227,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2014,eps,0.085,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2015,eps,0.0006,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2016,eps,0.154,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2012,net_income,-737154,-798034,"four quarters vs the year: 7.63% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2016,net_income,-2503934,-2364983,"four quarters vs the year: 5.55% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2014,retained_earnings,-850758,-785978,retained earnings change vs net income - dividends: 7.61% apart

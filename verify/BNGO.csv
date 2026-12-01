@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BNGO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,628878559.74772692
+meta,fingerprint_rows,,7520084880.2569838
+meta,fingerprint_cols,,87628103373.95607
 meta,sha256,,70f7ef3827b1837a1b11213063675511e2f2f6b199642b4fc9da9599cfe4f1de
 meta,rows,,10
 meta,status,,R
-meta,counts,,646;16;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,646;17;1
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,,G,G,G,G,A,G
 gstat,8,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,11,,,,,,,,,,,,,,R,G,G,G,G,G,A,A
-gstat,12,,,,,,,,,,,,,,R,G,G,G,G,G,A,A
+gstat,11,,,,,,,,,,,,,,A,G,G,G,G,G,A,A
+gstat,12,,,,,,,,,,,,,,A,G,G,G,G,G,A,A
 gstat,13,,,,,,,,,,,,,,,G,A,A,A,A,A,A
 gstat,14,,,,,,,,,,,,,,,G,,,,,,
 gstat,15,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,G,G,G,G,A,G
 gstat,48,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,50,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,R,G,G,G,A,A,A,A,A,G
+gstat,51,,,,,,,,,,,,A,G,G,G,G,G,G,G,G,G
+gstat,52,,,,,,,,,,,,A,G,G,G,A,A,A,A,A,G
 panel,C11,mcap_plus,-4503000,,G
 panel,C22,over_ev,-20956000,,G
 panel,C26,over_price,-1.4127618624620624,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
-family,CT-1,,9,0,1,R
+family,CT-1,,9,1,0,A
 family,CT-2,,10,0,0,G
 family,CT-3,,24,0,0,G
 family,CT-4,,7,1,0,A
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,,G,G,G,G,A,,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,6729752,9029374,20084945,16325501,3941000,,,,,
 instat,debt,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001628280-19-002959,LongTermDebt|0001411690-20-000006,LongTermDebt|0001411690-20-000006,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001411690-21-000004;0001411690-22-000007,LongTermDebtNoncurrent+FinanceLeaseLiability|0001411690-22-000007,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|
+insrc,debt,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001628280-19-002959,LongTermDebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-19-002959;0001628280-19-010447,LongTermDebt|0001411690-20-000006,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001411690-21-000004;0001411690-22-000007,LongTermDebtNoncurrent+FinanceLeaseLiability|0001411690-22-000007,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|
 inexp,preferred_stock,,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,PreferredStockValue|0001628280-19-002959,PreferredStockValue|0001628280-19-002959,PreferredStockValue|0001411690-20-000006,PreferredStockValue|0001411690-21-000004,PreferredStockValue|0001411690-22-000007,PreferredStockValue|0001411690-23-000010,PreferredStockValue|0001411690-24-000013,PreferredStockValue|0001411690-25-000037,PreferredStockValue|0001411690-26-000007,PreferredStockValue|0001411690-26-000059
@@ -328,7 +330,7 @@ finding,IN-3d,A,2021,debt,3941000,,"LongTermDebtNoncurrent at 2021-12-31 is not 
 finding,IN-3d,A,2022,debt,3904000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-05), whose comparative balance sheet re-reports 93 other balances at that date"
 finding,IN-3d,A,2023,debt,3857000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 96 other balances at that date"
 finding,IN-3d,A,2024,debt,3799000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-23), whose comparative balance sheet re-reports 94 other balances at that date"
-finding,CT-1,R,2017,total_assets,10145153,-32864984,assets vs liabilities + equity (+ minority interest): 130.87% apart
+finding,CT-1,A,2017,total_assets,10145153,-32864984,"assets vs liabilities + equity (+ minority interest): 130.87% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001628280-19-002959) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 43,010,137 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2025,cash,-5053000,-6183000,CFO + CFI + CFF vs change in cash: 18.28% apart
 finding,CT-5,A,2021,eps,-156.0000682,-157.02256287110308,EPS vs net income to common / weighted shares: 0.65% apart
 finding,CT-6,A,2017,net_income,-23365364,23365364,"four quarters vs the year: 200.00% apart (an older year: quarters may be as first filed, the year restated)"

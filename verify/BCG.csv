@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BCG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2088308185.757611
+meta,fingerprint_rows,,4945255255.4506197
+meta,fingerprint_cols,,43765359272.389008
 meta,sha256,,9f93d5f3aef52e322dc2ffadcfb35da4eb132b5b5b0cf89a86d13716ff60831c
 meta,rows,,4
 meta,status,,R
 meta,counts,,197;18;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -328,13 +330,13 @@ finding,IN-2,A,2025,long_term_debt,0,17679000,"NotesPayable 17,679,000 counted o
 finding,IN-2,A,2025,short_term_debt,17679000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,0,16267000,"NotesPayable 16,267,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.6267e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,16267000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2023,da,500000,,"AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001410578-25-000604)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,400000,,"AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001410578-25-000604)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,300000,,"AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-037897)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3e,A,2023,interest_expense,3978000,5119000,"cash interest paid is used while InterestExpenseOperating 5,119,000 is reported for the period"
-finding,IN-3e,A,2024,interest_expense,2632000,4026000,"cash interest paid is used while InterestExpenseOperating 4,026,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,1611000,2119000,"cash interest paid is used while InterestExpenseOperating 2,119,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,1423000,2018000,"cash interest paid is used while InterestExpenseOperating 2,018,000 is reported for the period"
+finding,IN-3b,A,2023,da,500000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001410578-25-000604)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,400000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001410578-25-000604)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,300000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-037897)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3e,A,2023,interest_expense,3978000,5119000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 5,119,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2024,interest_expense,2632000,4026000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 4,026,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,1611000,2119000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 2,119,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,1423000,2018000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 2,018,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2024,cash,865000,265000,CFO + CFI + CFF vs change in cash: 69.36% apart
 finding,CT-5,R,2024,eps,-0.32,-0.38672934369915024,EPS vs net income to common / weighted shares: 17.25% apart
 finding,CT-7,A,2024,retained_earnings,-23253000,-5292000,retained earnings change vs net income - dividends: 77.24% apart

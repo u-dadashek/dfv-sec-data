@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ARTL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,9404053.3010168932
+meta,fingerprint_rows,,848667627.70596039
+meta,fingerprint_cols,,3803522755.9220252
 meta,sha256,,1398e7a6b8f9f3fe7f85b6293f8864d8829771fee80cd9db18ee784fa45b30c4
 meta,rows,,14
 meta,status,,R
-meta,counts,,672;33;3
+meta,counts,,675;30;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,2014,2015,2016,2017,2018,2019,2020,2021,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,311,17,0,A
+family,IN-2,,314,14,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -236,9 +238,9 @@ insrc,cfo,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations|
 inexp,cfi,,,,,,,,,,,,-845,-1500688,0,-3439000,,2958000,3507000,7769000,-62000,188000
 instat,cfi,,,,,,,,,,,,G,G,A,G,,G,G,G,G,G
 insrc,cfi,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001640334-18-002309,NetCashProvidedByUsedInInvestingActivities|0001640334-19-002443,NetCashProvidedByUsedInInvestingActivities|0001640334-21-002983,NetCashProvidedByUsedInInvestingActivities|0001640334-21-002983,,NetCashProvidedByUsedInInvestingActivities|0001640334-23-000509,NetCashProvidedByUsedInInvestingActivities|0001640334-24-000473,NetCashProvidedByUsedInInvestingActivities|0001640334-25-000335,NetCashProvidedByUsedInInvestingActivities|0001640334-26-000368,NetCashProvidedByUsedInInvestingActivities|
-inexp,cff,,,,,,,,,,,785349,1388451,8377427,1980736,14112000,,0,567000,112000,6867000,14264000
-instat,cff,,,,,,,,A,A,A,G,G,G,G,G,,G,G,G,G,G
-insrc,cff,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001640334-18-002309,NetCashProvidedByUsedInFinancingActivities|0001640334-18-002309,NetCashProvidedByUsedInFinancingActivities|0001640334-19-002443,NetCashProvidedByUsedInFinancingActivities|0001640334-20-002722,NetCashProvidedByUsedInFinancingActivities|0001640334-21-002983,,NetCashProvidedByUsedInFinancingActivities|0001640334-23-000509,NetCashProvidedByUsedInFinancingActivities|0001640334-24-000473,NetCashProvidedByUsedInFinancingActivities|0001640334-25-000335,NetCashProvidedByUsedInFinancingActivities|0001640334-26-000368,NetCashProvidedByUsedInFinancingActivities|
+inexp,cff,,,,,,,,30000,15800,5050,785349,1388451,8377427,1980736,14112000,,0,567000,112000,6867000,14264000
+instat,cff,,,,,,,,G,G,G,G,G,G,G,G,,G,G,G,G,G
+insrc,cff,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001640334-15-000413,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001640334-15-000413,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001640334-16-002136,NetCashProvidedByUsedInFinancingActivities|0001640334-18-002309,NetCashProvidedByUsedInFinancingActivities|0001640334-18-002309,NetCashProvidedByUsedInFinancingActivities|0001640334-19-002443,NetCashProvidedByUsedInFinancingActivities|0001640334-20-002722,NetCashProvidedByUsedInFinancingActivities|0001640334-21-002983,,NetCashProvidedByUsedInFinancingActivities|0001640334-23-000509,NetCashProvidedByUsedInFinancingActivities|0001640334-24-000473,NetCashProvidedByUsedInFinancingActivities|0001640334-25-000335,NetCashProvidedByUsedInFinancingActivities|0001640334-26-000368,NetCashProvidedByUsedInFinancingActivities|
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -320,11 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent
 inexp,assets_avg,,,,,,,,,15880,10309.5,288932.5,485636.5,3439862,5429794,8505500,,24337500,16733500,8870500,3749500,5471000
 instat,assets_avg,,,,,,,,,G,G,G,G,G,G,G,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2014,cff,30000,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2014,shares_outstanding,750000,308.64197530864186,share basis differs from the SEC split chain by 2430; the README selection gives 308.642 (CommonStockSharesOutstanding 2014-08-31 (10-K 0001640334-15-000413) x split factor 5.14403e-05)
-finding,IN-2,A,2015,cff,15800,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2015,shares_outstanding,955000,393.0041152263373,share basis differs from the SEC split chain by 2430; the README selection gives 393.004 (CommonStockSharesOutstanding 2015-08-31 (10-K 0001640334-15-000413) x split factor 5.14403e-05)
-finding,IN-2,A,2016,cff,5050,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2016,shares_outstanding,955000,393.0041152263373,share basis differs from the SEC split chain by 2430; the README selection gives 393.004 (CommonStockSharesOutstanding 2016-08-31 (10-K 0001640334-16-002136) x split factor 5.14403e-05)
 finding,IN-2,A,2017,eps,-0.9749961345,-2369.240606817199,"share basis differs from the SEC split chain by 2430; the README selection gives -2,369.24 (net income to common / weighted shares)"
 finding,IN-2,A,2017,shares_diluted,240912.75,99.14104938271602,share basis differs from the SEC split chain by 2430; the README selection gives 99.141 (WeightedAverageNumberOfDilutedSharesOutstanding 2016-09-01..2017-08-31 (10-K 0001640334-18-002309) x split factor 5.14403e-05)

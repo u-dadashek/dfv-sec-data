@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RNGR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,28514955851.364521
+meta,fingerprint_rows,,136719240545.39606
+meta,fingerprint_cols,,866227579661.27686
 meta,sha256,,f8574ed687caf584c3be9b8fa08f953d1e57adf7726a4253634f3768243ba929
 meta,rows,,12
 meta,status,,A
 meta,counts,,754;15;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,G,G,A,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,12100000,7100000,71500000,51100000,28300000,71000000,25900000,12500000,15100000,19800000,14600000
 instat,debt,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001558370-18-001955,LongTermDebt|0001699039-18-000036,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001699039-19-000012;0001699039-19-000028,LongTermDebt+FinanceLeaseLiability|0001699039-20-000008,LongTermDebt+FinanceLeaseLiability|0001699039-21-000017,LongTermDebt+FinanceLeaseLiability|0001699039-22-000029,LongTermDebt+FinanceLeaseLiability|0001699039-23-000016,LongTermDebt+FinanceLeaseLiability|0001699039-24-000025,LongTermDebt+FinanceLeaseLiability|0001699039-25-000015,LongTermDebtCurrent+FinanceLeaseLiability|0001628280-26-015248,LongTermDebtCurrent+FinanceLeaseLiability|0001628280-26-072295
+insrc,debt,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001558370-18-001955,LongTermDebtCurrent+LongTermDebtNoncurrent|0001558370-18-001955,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001699039-19-000012;0001699039-19-000028,LongTermDebt+FinanceLeaseLiability|0001699039-20-000008,LongTermDebt+FinanceLeaseLiability|0001699039-21-000017,LongTermDebt+FinanceLeaseLiability|0001699039-22-000029,LongTermDebt+FinanceLeaseLiability|0001699039-23-000016,LongTermDebt+FinanceLeaseLiability|0001699039-24-000025,LongTermDebt+FinanceLeaseLiability|0001699039-25-000015,LongTermDebtCurrent+FinanceLeaseLiability|0001628280-26-015248,LongTermDebtCurrent+FinanceLeaseLiability|0001628280-26-072295
 inexp,preferred_stock,,,,,,,,,,,,0,0,0,0,100000,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,PreferredStockValue|0001699039-18-000017,PreferredStockValue|0001699039-19-000012,PreferredStockValue|0001699039-20-000008,PreferredStockValue|0001699039-21-000017,PreferredStockValue|0001699039-22-000029,PreferredStockValue|0001699039-23-000016,PreferredStockValue|0001699039-24-000025,PreferredStockValue|0001699039-25-000015,PreferredStockValue|0001628280-26-015248,PreferredStockValue|0001628280-26-072295
@@ -322,7 +324,7 @@ instat,assets_avg,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2018,long_term_debt,55700000,51300000,another split of the debt total than the README export rule; the README selection gives 5.13e+07 (debt - short-term debt)
 finding,IN-2,A,2018,short_term_debt,15800000,20200000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.02e+07 (short-term debt)"
-finding,IN-3b,A,2017,debt,7100000,8000000,"CapitalLeaseObligationsCurrent 8,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2017,debt,7100000,8000000,"CapitalLeaseObligationsCurrent 8,000,000 is reported at this date, more than the whole debt total (LongTermDebtCurrent + LongTermDebtNoncurrent)"
 finding,IN-3d,A,2019,debt,51100000,,"FinanceLeaseLiability at 2019-12-31 is not reported again by the next 10-K (filed 2021-02-26), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2020,debt,28300000,,"FinanceLeaseLiability at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-30), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2021,debt,71000000,,"FinanceLeaseLiability at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-13), whose comparative balance sheet re-reports 52 other balances at that date"

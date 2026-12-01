@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BRCC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11241285354.765949
+meta,fingerprint_rows,,35835844545.502037
+meta,fingerprint_cols,,250941222223.50906
 meta,sha256,,b74ce2a67350873b23eb90ba11a9b777cb2b8844f63061af8185d455fc06bf5e
 meta,rows,,8
 meta,status,,R
-meta,counts,,494;18;5
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,494;20;3
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-02
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,,,G,G,G,G,
 gstat,8,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,A,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,11,,,,,,,,,,,,,,,,,R,R,A,A,A
-gstat,12,,,,,,,,,,,,,,,,,R,R,A,A,A
+gstat,11,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,12,,,,,,,,,,,,,,,,,A,A,A,A,A
 gstat,13,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,14,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,15,,,,,,,,,,,,,,,,G,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,G,G,G,G,
 gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,R,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,R,R,A,A,A,A,A
+gstat,51,,,,,,,,,,,,,,,,A,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,,A,A,A,A,A,A,A
 panel,C11,mcap_plus,43634000,,G
 panel,C22,over_ev,-3545000,,G
 panel,C26,over_price,,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,5,0,2,R
+family,CT-1,,5,2,0,A
 family,CT-2,,8,0,0,G
 family,CT-3,,23,0,0,G
 family,CT-4,,2,3,0,A
@@ -331,8 +333,8 @@ finding,IN-2,A,2025,long_term_debt,32332000,32328000,another split of the debt t
 finding,IN-2,A,2025,short_term_debt,2400000,2404000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.404e+06 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,20756000,20752000,another split of the debt total than the README export rule; the README selection gives 2.0752e+07 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,10642000,10646000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.0646e+07 (short-term debt)"
-finding,CT-1,R,2020,total_assets,72542000,-56441000,assets vs liabilities + equity (+ minority interest): 177.80% apart
-finding,CT-1,R,2021,total_assets,87082000,-67199000,assets vs liabilities + equity (+ minority interest): 177.17% apart
+finding,CT-1,A,2020,total_assets,72542000,-56441000,"assets vs liabilities + equity (+ minority interest): 177.80% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-22-034159) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 128,983,000 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2021,total_assets,87082000,-67199000,"assets vs liabilities + equity (+ minority interest): 177.17% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-22-034159) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 154,281,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2021,cash,-17298000,-16898000,CFO + CFI + CFF vs change in cash: 2.31% apart
 finding,CT-4,A,2023,cash,-25077000,-26542000,CFO + CFI + CFF vs change in cash: 5.52% apart
 finding,CT-4,A,2024,cash,-7103000,-5638000,CFO + CFI + CFF vs change in cash: 20.63% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EPR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,435124186705.31824
+meta,fingerprint_rows,,3820916687703.2642
+meta,fingerprint_cols,,14666309930412.732
 meta,sha256,,32be6000f4e24a4aaa9b85f9fb672666febaea3130d0fa61287a97cba3814ecb
 meta,rows,,19
-meta,status,,R
-meta,counts,,1002;80;1
+meta,status,,A
+meta,counts,,1003;80;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,513,59,1,R
+family,IN-2,,514,59,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -317,12 +319,11 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
-inexp,assets_avg,,,,,,2828707500,2840362500,3109503000,3487162000,3951772500,4541146000,5528257500,6161441500,6354450500,6640848000,6252667500,5779925500,5729793000,5658696000,5658134500,5861637500
-instat,assets_avg,,,,,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+inexp,assets_avg,,,,,2802076000,2828707500,2840362500,3109503000,3487162000,3951772500,4541146000,5528257500,6161441500,6354450500,6640848000,6252667500,5779925500,5729793000,5658696000,5658134500,5861637500
+instat,assets_avg,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2009,long_term_debt,,1141423000,"blank, but the filing reports it: the README selection gives 1.14142e+09 (debt - short-term debt)"
 finding,IN-2,A,2009,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,R,2010,assets_avg,2802076000,,not the average of the start and end total assets
 finding,IN-2,A,2010,capex,-242183000,-131057000,"equals PaymentsToAcquireProductiveAssets 2010-01-01..2010-12-31 (10-K 0001193125-11-051389), not the README selection; the README selection gives -1.31057e+08 (PaymentsToAcquireProductiveAssets)"
 finding,IN-2,A,2010,da,52099000,43076000,"equals DepreciationAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-11-051389), not the README selection; the README selection gives 4.3076e+07 (DepreciationAndAmortization 2009-12-31..2010-12-31 (10-K 0001045450-13-000019))"
 finding,IN-2,A,2010,ebitda,233513000,227737000,"equals operating income + D&A, not the README selection; the README selection gives 2.27737e+08 (operating income + D&A)"

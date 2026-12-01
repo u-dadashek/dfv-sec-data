@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PTPI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,621021810.81755233
+meta,fingerprint_rows,,3489988456.8715186
+meta,fingerprint_cols,,21845514707.881084
 meta,sha256,,bddd4ac90b6699bff0a6005301afbb7c508225869e94ef0e012b957bf3300cf8
 meta,rows,,7
 meta,status,,R
 meta,counts,,419;16;9
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-13
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -324,17 +326,17 @@ finding,IN-2,A,2023,long_term_debt,0,8000000,"NotesPayable 8,000,000 counted on 
 finding,IN-2,A,2023,short_term_debt,8000000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,0,7200000,"NotesPayable 7,200,000 counted on the other side; the README does not say which side it is on; the README selection gives 7.2e+06 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,7200000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2021,da,6877990,,"AmortizationOfIntangibleAssets 6,867,770 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001410578-22-000783)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,5598884,,"AmortizationOfIntangibleAssets 5,588,665 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001410578-23-000575)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,3282967,,"AmortizationOfIntangibleAssets 3,272,747 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001410578-24-000401)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,6877990,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,867,770 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001410578-22-000783)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,5598884,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,588,665 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001410578-23-000575)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,3282967,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,272,747 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001410578-24-000401)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2023,debt,8000000,9156550,"NotesPayableCurrent 1,156,550 is reported at this date but not in debt (NotesPayable)"
-finding,IN-3b,A,2024,da,2831219,,"AmortizationOfIntangibleAssets 2,800,623 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001410578-25-000579)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,2831219,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,800,623 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001410578-25-000579)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2024,debt,7200000,14448635,"NotesPayableCurrent 7,248,635 is reported at this date but not in debt (NotesPayable)"
 finding,IN-3b,A,2024,debt,7200000,7248635,"NotesPayableCurrent 7,248,635 is reported at this date, more than the whole debt total (NotesPayable)"
 finding,IN-3d,A,2024,debt,7200000,,"NotesPayable at 2024-12-31 is not reported again by the next 10-K (filed 2026-04-15), whose comparative balance sheet re-reports 40 other balances at that date"
 finding,CT-1,A,2023,total_assets,33795795,33795795,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 408,982), which the liabilities and equity leave out"
-finding,CT-5,A,2021,eps,-207.5,-206.31012640675658,EPS vs net income to common / weighted shares: 0.57% apart
-finding,CT-5,R,2025,eps,-1.56,0.06818351389873396,EPS vs net income to common / weighted shares: 104.37% apart
+finding,CT-5,A,2021,eps,-207.5,-206.31012640675658,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,R,2025,eps,-1.56,,EPS has the opposite sign to net income to common
 finding,SU-2,R,2025,shares,28065362,,"shares 28,065,362 is more than 100x away from the company median 87,041"
 finding,SU-2,R,2025,shares_basic,28065362,,"shares_basic 28,065,362 is more than 100x away from the company median 87,041"
 finding,SU-2,R,2025,shares_diluted,28065362,,"shares_diluted 28,065,362 is more than 100x away from the company median 87,041"

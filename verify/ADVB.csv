@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ADVB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,214727571.21023402
+meta,fingerprint_rows,,516024832.68450147
+meta,fingerprint_cols,,6266083640.1910295
 meta,sha256,,33f2097ce1b51322a012114c9fa686b45fe67b714a3ae3718776afc714105eab
 meta,rows,,4
 meta,status,,A
 meta,counts,,200;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,2024,2025,2026,TTM
@@ -325,5 +327,5 @@ finding,IN-2,A,2024,shares_basic,20000000,1000000,share basis differs from the S
 finding,IN-2,A,2024,shares_diluted,20000000,1000000,share basis differs from the SEC split chain by 20; the README selection gives 1e+06 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-07-01..2024-06-30 (10-K 0001213900-25-097465) x split factor 0.05)
 finding,IN-2,A,2024,shares_outstanding,20000000,1000000,share basis differs from the SEC split chain by 20; the README selection gives 1e+06 (CommonStockSharesOutstanding 2024-06-30 (10-K 0001213900-25-097465) x split factor 0.05)
 finding,CT-4,A,2025,cash,77596,295942,CFO + CFI + CFF vs change in cash: 73.78% apart
-finding,CT-5,A,2025,eps,-3.2,-3.1755011120449543,EPS vs net income to common / weighted shares: 0.77% apart
+finding,CT-5,A,2025,eps,-3.2,-3.1755011120449543,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CP-3,A,2026,cash,385535,2903915,cash moved 0.133x from the prior year

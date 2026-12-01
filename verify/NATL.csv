@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NATL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,243236710431.95255
+meta,fingerprint_rows,,712928390722.63806
+meta,fingerprint_cols,,7944915982284.3555
 meta,sha256,,0efee71aa2631dbc384dfe8b1732fc15400e36de2009a277663219b3a67268fe
 meta,rows,,6
 meta,status,,A
 meta,counts,,365;24;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -326,7 +328,7 @@ finding,IN-2,A,2023,long_term_debt,3025000000,2940000000,another split of the de
 finding,IN-2,A,2023,short_term_debt,76000000,161000000,"equals CapitalizedComputerSoftwareNet, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.61e+08 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,2920000000,2862000000,another split of the debt total than the README export rule; the README selection gives 2.862e+09 (debt - short-term debt)
 finding,IN-2,A,2024,short_term_debt,81000000,139000000,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.39e+08 (short-term debt)"
-finding,IN-3b,A,TTM,da,280000000,,"AmortizationOfIntangibleAssets 92,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,280000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 92,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2023,debt,3101000000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-03), whose comparative balance sheet re-reports 83 other balances at that date"
 finding,IN-3d,A,2023,debt,3101000000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-03), whose comparative balance sheet re-reports 83 other balances at that date"
 finding,CT-4,A,2022,cash,40000000,55000000,CFO + CFI + CFF vs change in cash: 27.27% apart

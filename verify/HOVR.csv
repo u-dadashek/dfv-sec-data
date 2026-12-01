@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HOVR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,299828584.83814341
+meta,fingerprint_rows,,524614884.33814341
+meta,fingerprint_cols,,9006220136.8232441
 meta,sha256,,85f32cb5b608ee1081ccd15ef2de0a8836443b0f151921e33d5509bfb3c3b9fc
 meta,rows,,2
 meta,status,,A
 meta,counts,,82;2;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-09
 grid,5,value,,,,,,,,,,,,,,,,,,,2023,TTM
@@ -321,4 +323,4 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,,,,61270821.5,
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,
 finding,CT-1,A,2023,total_assets,122083192,122083192,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 121,861,421), which the liabilities and equity leave out"
-finding,SU-3,A,TTM,shares_outstanding,18220436,8769695.555,"shares outstanding 18,220,436 is 2.08x the weighted count 8,769,696"
+finding,SU-3,A,TTM,shares_outstanding,18220436,8769695.555,"accepted by exception EX2 (raw A): shares outstanding 18,220,436 is 2.08x the weighted count 8,769,696 (a cover-page count, dated after the period end)"

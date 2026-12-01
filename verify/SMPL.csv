@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SMPL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,167272081522.76584
-meta,sha256,,1466ee3ed8c5e90553efbb6f1816d27c34b10686d8978cff6311e66d9e68c6fa
+meta,fingerprint_rows,,824458168630.25684
+meta,fingerprint_cols,,5523123282796.7285
+meta,sha256,,8be7029807bf217e5a7432ee60f91d27e3d2b7d66b5827c90fecbc868fa1a706
 meta,rows,,11
 meta,status,,R
-meta,counts,,717;33;14
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,716;32;13
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,,,,,,,,,2016,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -164,13 +166,13 @@ panel,C17,value,0,,G
 panel,C18,value,1109.262,,G
 family,IN-2,,391,13,12,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,9,1,R
+family,IN-3b,,0,8,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
 family,CT-1,,10,0,0,G
 family,CT-2,,9,0,1,R
-family,CT-3,,31,0,0,G
+family,CT-3,,30,0,0,G
 family,CT-4,,8,0,0,G
 family,CT-5,,10,0,0,G
 family,CT-6,,28,2,0,A
@@ -323,14 +325,14 @@ insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Asse
 finding,IN-2,R,2016,cash,,78492000,"blank, but the filing reports it: the README selection gives 7.8492e+07 (CashAndCashEquivalentsAtCarryingValue 2016-08-27 (10-Q 0001702744-17-000004))"
 finding,IN-2,R,2016,current_assets,,158981000,"blank, but the filing reports it: the README selection gives 1.58981e+08 (AssetsCurrent 2016-08-27 (10-Q 0001702744-17-000004))"
 finding,IN-2,R,2016,current_liabilities,,50794000,"blank, but the filing reports it: the README selection gives 5.0794e+07 (LiabilitiesCurrent 2016-08-27 (10-Q 0001702744-17-000004))"
-finding,IN-2,R,2016,debt,0,333025000,no reported fact or documented sum of facts equals this value; the README selection gives 3.33025e+08 (LongTermDebt)
+finding,IN-2,R,2016,debt,,333025000,"blank, but the filing reports it: the README selection gives 3.33025e+08 (LongTermDebt)"
 finding,IN-2,R,2016,equity,,-27834000,"blank, but the filing reports it: the README selection gives -2.7834e+07 (StockholdersEquity 2016-08-27 (10-Q 0001702744-17-000004))"
 finding,IN-2,R,2016,goodwill_intangibles,,226412000,"blank, but the filing reports it: the README selection gives 2.26412e+08 (Goodwill + IntangibleAssetsNetExcludingGoodwill)"
 finding,IN-2,R,2016,inventory,,27544000,"blank, but the filing reports it: the README selection gives 2.7544e+07 (InventoryNet 2016-08-27 (10-Q 0001702744-17-000004))"
-finding,IN-2,A,2016,long_term_debt,0,321638000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2016,long_term_debt,,321638000,"blank, but the filing reports it: the README selection gives 3.21638e+08 (debt - short-term debt)"
 finding,IN-2,R,2016,receivables,,42839000,"blank, but the filing reports it: the README selection gives 4.2839e+07 (AccountsReceivableNetCurrent)"
 finding,IN-2,R,2016,retained_earnings,,16155000,"blank, but the filing reports it: the README selection gives 1.6155e+07 (RetainedEarningsAccumulatedDeficit 2016-08-27 (10-Q 0001702744-17-000004))"
-finding,IN-2,A,2016,short_term_debt,0,11387000,"follows the published debt total, which is not the README selection (short-term debt)"
+finding,IN-2,A,2016,short_term_debt,,11387000,"blank, but the filing reports it: the README selection gives 1.1387e+07 (short-term debt)"
 finding,IN-2,A,2016,short_term_investments,,0,"blank, while the filing reports zero (zero by rule)"
 finding,IN-2,R,2016,tangible_equity,,-254246000,"blank, but the filing reports it: the README selection gives -2.54246e+08 (equity - goodwill and intangibles)"
 finding,IN-2,R,2016,total_assets,,389512000,"blank, but the filing reports it: the README selection gives 3.89512e+08 (Assets 2016-08-27 (10-Q 0001702744-17-000004))"
@@ -345,10 +347,8 @@ finding,IN-2,A,2026,debt,697219000,347219000,"a sum of reported debt balances (L
 finding,IN-2,A,2026,short_term_debt,350000000,0,"equals DebtInstrumentCarryingAmount, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,debt,697219000,347219000,"a sum of reported debt balances (LongTermDebtNoncurrent + LineOfCredit), not the README composition; the README selection gives 3.47219e+08 (LongTermDebtNoncurrent)"
 finding,IN-2,A,TTM,short_term_debt,350000000,0,"equals DebtInstrumentCarryingAmount, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,R,2016,debt,0,333025000,"LongTermDebt 333,025,000 is reported at this date, more than the whole debt total (zero)"
-finding,IN-3b,A,2016,debt,0,11387000,"LongTermDebtCurrent 11,387,000 is reported at this date but not in debt (zero)"
 finding,IN-3b,A,2018,da,7672000,7700000,"Depreciation 1,200,000 + AmortizationOfIntangibleAssets 6,500,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2017-08-27..2018-08-25 (10-K 0001702744-18-000064))"
-finding,IN-3b,A,2019,debt,191611000,196500000,"LineOfCredit 196,500,000 is reported at this date, more than the whole debt total (LongTermDebt + LongTermDebtCurrent)"
+finding,IN-3b,A,2019,debt,191611000,196500000,"LineOfCredit 196,500,000 is reported at this date, more than the whole debt total (LongTermDebt + LongTermDebtCurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2020,debt,598072000,606500000,"LineOfCredit 606,500,000 is reported at this date, more than the whole debt total (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2021,debt,452244000,456500000,"LineOfCredit 456,500,000 is reported at this date, more than the whole debt total (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2022,debt,403692000,406500000,"LineOfCredit 406,500,000 is reported at this date, more than the whole debt total (LongTermDebt + FinanceLeaseLiability)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EXOD
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,6290256337.5611048
+meta,fingerprint_rows,,14258239461.230074
+meta,fingerprint_cols,,198373003186.17749
 meta,sha256,,16a7aa891ecad291c23749db93b1ffcdb6c3b0d04e4fad1105704d7c17893de3
 meta,rows,,4
 meta,status,,A
 meta,counts,,213;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -323,7 +325,7 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
 finding,IN-2,A,2023,goodwill_intangibles,1945000,9996000,"leaves out FiniteLivedIntangibleAssetsNet 8,051,000 that the README total includes; the README selection gives 9.996e+06 (FiniteLivedIntangibleAssetsNet)"
 finding,IN-2,A,2023,tangible_equity,101816000,93765000,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 9.3765e+07 (equity - goodwill and intangibles)"
 finding,IN-3b,A,2023,da,4570000,4600000,"Depreciation 400,000 + AmortizationOfIntangibleAssets 4,200,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-25-034884))"
-finding,IN-3b,A,2025,da,3753000,,"AmortizationOfIntangibleAssets 3,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001821534-26-000009)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,4691000,,"AmortizationOfIntangibleAssets 2,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,3753000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001821534-26-000009)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,4691000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-7,A,2024,retained_earnings,151212000,112958000,retained earnings change vs net income - dividends: 25.30% apart
 finding,CP-3,A,2025,cash,4938000,37883000,cash moved 0.13x from the prior year

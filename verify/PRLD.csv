@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PRLD
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3505808689.6790581
+meta,fingerprint_rows,,17424045646.496151
+meta,fingerprint_cols,,136568792555.15607
 meta,sha256,,3ce2d7d63906366aee58f4d7ab695215b3a57f592a846f6ef27a18c461770e2a
 meta,rows,,8
-meta,status,,R
-meta,counts,,424;5;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,425;7;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,20,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,21,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,22,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,,,,,A,R,
-gstat,24,,,,,,,,,,,,,,,,,,,A,R,
+gstat,23,,,,,,,,,,,,,,,,,,,A,A,
+gstat,24,,,,,,,,,,,,,,,,,,,A,A,
 gstat,25,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,,,A,R,
+gstat,52,,,,,,,,,,,,,,,,,,,A,A,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-59741000,,G
 panel,C26,over_price,-0.34867950267829667,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,24999.997199999998,,G
-family,IN-2,,203,0,1,R
+family,IN-2,,204,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,LiabilitiesCurrent|0001564590-21-013330,L
 inexp,total_liabilities,,,,,,,,,,,,,,4840000,11407000,19201000,25063000,40575000,44056000,72678000,51349000
 instat,total_liabilities,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,Liabilities|0001564590-21-013330,Liabilities|0001564590-21-013330,Liabilities|0001564590-22-010723,Liabilities|0000950170-23-007989,Liabilities|0000950170-24-016016,Liabilities|0000950170-25-035921,Liabilities|0001193125-26-099428,Liabilities|0001193125-26-462062
-inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,short_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,0,
+instat,short_term_debt,,,,,,,,,,,,,,,,,,,,A,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,long_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,0,
+instat,long_term_debt,,,,,,,,,,,,,,,,,,,,A,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,,,,,
-instat,debt,,,,,,,,,,,,,,,,,,,G,R,
-insrc,debt,,,,,,,,,,,,,,,,,,,FinanceLeaseLiability|,,
+inexp,debt,,,,,,,,,,,,,,,,,,,,0,
+instat,debt,,,,,,,,,,,,,,,,,,,G,G,
+insrc,debt,,,,,,,,,,,,,,,,,,,FinanceLeaseLiability|,FinanceLeaseLiabilityCurrent|0001193125-26-099428,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,7 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurr
 inexp,assets_avg,,,,,,,,,,,,,,,122730500,264344000,262799000,249082500,226590000,158415000,135120000
 instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2025,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2025,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2024,debt,208000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-10), whose comparative balance sheet re-reports 44 other balances at that date"
 finding,CT-1,A,2019,total_assets,21871000,21871000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 66,443,000), which the liabilities and equity leave out"
 finding,CP-3,A,2020,cash,218309000,18879000,cash moved 11.6x from the prior year

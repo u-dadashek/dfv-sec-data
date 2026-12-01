@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OPY
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,255629229712.08633
+meta,fingerprint_rows,,2172481260840.2366
+meta,fingerprint_cols,,8342943640691.7461
 meta,sha256,,9ee78f30330399a19c52e9a7730a0dd2b48006439c6243f41a4db9b998dd5df7
 meta,rows,,18
 meta,status,,A
 meta,counts,,979;58;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -354,9 +356,9 @@ finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-3b,A,2015,debt,148868000,150000000,"SecuredDebt 150,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3d,A,2011,debt,195000000,,"SeniorNotes at 2011-12-31 is not reported again by the next 10-K (filed 2013-03-06), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,IN-3d,A,2024,debt,0,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-26), whose comparative balance sheet re-reports 107 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,88795000,87991000,"cash interest paid is used while InterestExpenseOperating 87,991,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,86910000,86561000,"cash interest paid is used while InterestExpenseOperating 86,561,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,79873000,80438000,"cash interest paid is used while InterestExpenseOperating 80,438,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,88795000,87991000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 87,991,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,86910000,86561000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 86,561,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,79873000,80438000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 80,438,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-1,A,2021,total_assets,3043250000,3043250000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 127,765,000), which the liabilities and equity leave out"
 finding,CT-1,A,2022,total_assets,2714392000,2714392000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 25,466,000), which the liabilities and equity leave out"
 finding,CT-4,A,2021,cash,306100000,178335000,CFO + CFI + CFF vs change in cash: 41.74% apart

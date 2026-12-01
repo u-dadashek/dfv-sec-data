@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RGR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,68936798985.024155
+meta,fingerprint_rows,,594139623620.78711
+meta,fingerprint_cols,,1488637655552.5193
 meta,sha256,,777189635044e961c74904d3f52586913f5b327a14471660f2d170596f6cd27e
 meta,rows,,19
 meta,status,,A
-meta,counts,,1170;10;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,1170;12;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,G,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G
 gstat,34,,,,,G,G,G,G,G,G,G,G,G,G,A,A,A,G,G,G,G
 gstat,35,,,,,,,,,G,G,G,G,G,G,A,A,A,A,A,A,A
-gstat,36,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,6.345686287664937,,G
 panel,C31,over_price,10.367464384097989,,G
 panel,C34,over_ev,168419000,,A
-panel,C35,over_price,6.346666666666667,,G
+panel,C35,over_price,6.346666666666667,,A
 panel,C36,over_price,8.206485947736306,,G
 panel,C37,over_price,6.522217860739412,,G
 panel,C38,over_price,5.323109105274067,,G
@@ -172,7 +174,7 @@ family,CT-1,,18,0,0,G
 family,CT-2,,19,0,0,G
 family,CT-3,,38,0,0,G
 family,CT-4,,17,0,0,G
-family,CT-5,,17,0,0,G
+family,CT-5,,17,2,0,A
 family,CT-6,,34,0,0,G
 family,CT-7,,11,5,0,A
 family,SU-1,,,,,N
@@ -321,6 +323,8 @@ inexp,assets_avg,,,,,149720000,182135500,190498000,225802000,265750000,285132500
 instat,assets_avg,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-3b,A,2020,da,27576000,27584000,"Depreciation 27,284,000 + AmortizationOfIntangibleAssets 300,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001174947-21-000168))"
+finding,CT-5,A,2008,eps,0.43,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2009,eps,1.44,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-7,A,2012,retained_earnings,-45539000,-40894000,retained earnings change vs net income - dividends: 10.20% apart
 finding,CT-7,A,2014,retained_earnings,6071000,7182000,retained earnings change vs net income - dividends: 15.47% apart
 finding,CT-7,A,2018,retained_earnings,29100000,31732000,retained earnings change vs net income - dividends: 8.29% apart

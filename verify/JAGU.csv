@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,JAGU
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,162448702.73673791
-meta,sha256,,0e6e91f3d603d4e3c4f7cd789c9a9a27d2e706f6437d0f082eb1f6e24eecf999
+meta,fingerprint,,170082227.35216475
+meta,fingerprint_rows,,257591548.30182087
+meta,fingerprint_cols,,8037197658.9123917
+meta,sha256,,21ec5581acc2842d4c909203e3e11e46939f782270b1b3619d8e122105a5d6a5
 meta,rows,,3
-meta,status,,R
-meta,counts,,155;4;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,156;4;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -33,8 +35,8 @@ grid,21,value,,,,,,,,,,,,,,,,,,,,
 grid,22,value,,,,,,,,,,,,,,,,,,1.2333650140188832,0.9460894534575447,1.3087523120689692
 grid,23,value,,,,,,,,,,,,,,,,,,,0,
 grid,24,value,,,,,,,,,,,,,,,,,,,0.1658945000978373,
-grid,25,value,,,,,,,,,,,,,,,,,,0.9694148762,0.6630970094799861,1.202846685492048
-grid,26,value,,,,,,,,,,,,,,,,,,0.9694148762,0.6630970094799861,1.202846685492048
+grid,25,value,,,,,,,,,,,,,,,,,,0.9694148762,0.6630970095,1.202846685
+grid,26,value,,,,,,,,,,,,,,,,,,0.9694148762,0.6630970095,1.202846685
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
 gstat,22,,,,,,,,,,,,,,,,,,,G,A,G
-gstat,23,,,,,,,,,,,,,,,,,,,,R,
-gstat,24,,,,,,,,,,,,,,,,,,,,R,
+gstat,23,,,,,,,,,,,,,,,,,,,,A,
+gstat,24,,,,,,,,,,,,,,,,,,,,A,
 gstat,25,,,,,,,,,,,,,,,,,,,G,A,G
 gstat,26,,,,,,,,,,,,,,,,,,,G,A,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,51,,,,,,,,,,,,,,,,,,,G,A,G
-gstat,52,,,,,,,,,,,,,,,,,,,,R,
+gstat,52,,,,,,,,,,,,,,,,,,,,A,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-23345084,,G
 panel,C26,over_price,-0.24693639295379138,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,0,,G
 panel,C18,value,1019.2,,G
-family,IN-2,,76,2,1,R
+family,IN-2,,77,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -288,7 +290,7 @@ inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,150000,
 instat,long_term_debt,,,,,,,,,,,,,,,,,,,,A,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,,,,150000,
-instat,debt,,,,,,,,,,,,,,,,,,,,R,
+instat,debt,,,,,,,,,,,,,,,,,,,,G,
 insrc,debt,,,,,,,,,,,,,,,,,,,,ConvertibleDebtNoncurrent|0001213900-26-035549,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,8 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,8470374.5,
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,
-finding,IN-2,R,2025,debt,,150000,"blank, but the filing reports it: the README selection gives 150,000 (ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2025,long_term_debt,,150000,"blank, but the filing reports it: the README selection gives 150,000 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-7,A,2025,retained_earnings,-4653746,-2314521,retained earnings change vs net income - dividends: 50.27% apart
-finding,SU-3,A,2025,shares_outstanding,20193777,8846321,"shares outstanding 20,193,777 is 2.28x the weighted count 8,846,321"
+finding,SU-3,A,2025,shares_outstanding,20193777,8846321,"accepted by exception EX2 (raw A): shares outstanding 20,193,777 is 2.28x the weighted count 8,846,321 (a cover-page count, dated after the period end)"

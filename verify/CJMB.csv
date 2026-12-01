@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CJMB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,152784297.09801331
-meta,sha256,,5570698843d502ee02b1392834ee5de4d4e2b28e1f3c81bac19f06b82ca24958
+meta,fingerprint,,138939369.7024956
+meta,fingerprint_rows,,523825665.04149783
+meta,fingerprint_cols,,3992510657.1895919
+meta,sha256,,8d7fd919fd060c54c962a4b1e966aa52c8229ab86caa2454659b873e1a7f7b26
 meta,rows,,4
-meta,status,,R
-meta,counts,,256;5;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,251;5;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -60,7 +62,7 @@ grid,48,per_adj_share,,,,,,,,,,,,,,,,,,,612064,-3120989.6666666665
 grid,49,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,50,value,,,,,,,,,,,,,,,,,9.285678189634053,1.7385311370103882,LAF,LAF
 grid,51,value,,,,,,,,,,,,,,,,,,-0.4512790727644731,-1.7764101708173605,-3.0818774466626437
-grid,52,value,,,,,,,,,,,,,,,,,0.5150103008295581,0.39986055815694055,,0.11895471062347437
+grid,52,value,,,,,,,,,,,,,,,,,,0.39986055815694055,,0.11895471062347437
 gstat,5,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,G,G,G
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,,R,A,,A
+gstat,52,,,,,,,,,,,,,,,,,,,A,,A
 panel,C11,mcap_plus,-776719,,G
 panel,C22,over_ev,-7707581,,G
 panel,C26,over_price,-0.6978906075133062,,G
@@ -162,20 +164,20 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,165.54885000000002,,G
-family,IN-2,,140,2,0,A
+family,IN-2,,136,2,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,1,R
+family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
 family,CT-1,,4,0,0,G
 family,CT-2,,4,0,0,G
-family,CT-3,,11,0,0,G
+family,CT-3,,10,0,0,G
 family,CT-4,,2,0,0,G
 family,CT-5,,3,0,0,G
 family,CT-6,,8,1,0,A
 family,CT-7,,1,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,,,,LiabilitiesCurrent|0001641172-25-0012
 inexp,total_liabilities,,,,,,,,,,,,,,,,,,910269,1909191,3447662,5220334
 instat,total_liabilities,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,Liabilities|0001641172-25-001249,Liabilities|0001641172-25-001249,Liabilities|0001493152-26-014292,Liabilities|0001493152-26-051892
-inexp,short_term_debt,,,,,,,,,,,,,,,,,,17073,0,,0
-instat,short_term_debt,,,,,,,,,,,,,,,,,,G,G,,A
+inexp,short_term_debt,,,,,,,,,,,,,,,,,,,0,,0
+instat,short_term_debt,,,,,,,,,,,,,,,,,,,G,,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,,0,0,,1000000
-instat,long_term_debt,,,,,,,,,,,,,,,,,,G,G,,A
+inexp,long_term_debt,,,,,,,,,,,,,,,,,,,0,,1000000
+instat,long_term_debt,,,,,,,,,,,,,,,,,,,G,,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,,17073,0,,1000000
-instat,debt,,,,,,,,,,,,,,,,,,G,G,,G
-insrc,debt,,,,,,,,,,,,,,,,,,ShortTermBorrowings|0001641172-25-001249,ShortTermBorrowings|0001641172-25-001249,,LineOfCredit|0001493152-26-051892
+inexp,debt,,,,,,,,,,,,,,,,,,,0,,1000000
+instat,debt,,,,,,,,,,,,,,,,,,,G,,G
+insrc,debt,,,,,,,,,,,,,,,,,,,ShortTermBorrowings|0001641172-25-001249,,LineOfCredit|0001493152-26-051892
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,-2293648,-10260014,-17441870
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001641172-25-001249,RetainedEarningsAccumulatedDeficit|0001493152-26-014292,RetainedEarningsAccumulatedDeficit|0001493152-26-051892
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,0,3000000,4858663,6674718
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,G,G,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001641172-25-001249,CommonStockSharesOutstanding|0001641172-25-001249,CommonStockSharesOutstanding|0001493152-26-014292,CommonStockSharesOutstanding|0001493152-26-051892
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,3000000,4858663,6674718
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,G,G,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001641172-25-001249,CommonStockSharesOutstanding|0001493152-26-014292,CommonStockSharesOutstanding|0001493152-26-051892
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,151627,279176,323935,362205
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|0001641172-25-001249,OperatingLeaseLiabilityCurrent|0001641172-25-001249,OperatingLeaseLiabilityCurrent|0001493152-26-014292,OperatingLeaseLiabilityCurrent|0001493152-26-051892
@@ -322,8 +324,6 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
 finding,IN-2,A,TTM,long_term_debt,0,1000000,"LineOfCredit 1,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 1e+06 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,1000000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2023,debt,17073,115882,"NotesPayableCurrent 98,809 is reported at this date but not in debt (ShortTermBorrowings)"
-finding,IN-3b,R,2023,debt,17073,98809,"NotesPayableCurrent 98,809 is reported at this date, more than the whole debt total (ShortTermBorrowings)"
 finding,IN-3d,A,2024,debt,0,,"ShortTermBorrowings at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-31), whose comparative balance sheet re-reports 57 other balances at that date"
 finding,CT-6,A,2024,net_income,-2293648,-2406124,"four quarters vs the year: 4.67% apart (an older year: quarters may be as first filed, the year restated)"
-finding,SU-1,R,2023,shares_outstanding,0,,shares_outstanding is not positive
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:98809>17073:0001641172-25-001249

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ALCUF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,294686876
-meta,sha256,,d9ea24b32ea59f55e1fd3cd5814092bb0c24bd5efdf6f61dcc53c26149b87759
+meta,fingerprint_rows,,1081391642
+meta,fingerprint_cols,,11324626519
+meta,sha256,,dd5b663902d364f114461a5c925fae480d7367bd0314578ddac3a20d94211c0d
 meta,rows,,5
-meta,status,,R
-meta,counts,,222;5;5
+meta,status,,A
+meta,counts,,221;9;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-20
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,,G,R,R,R,R
-gstat,52,,,,,,,,,,,,,,,,,,,R,R,R
+gstat,51,,,,,,,,,,,,,,,,,G,A,A,A,A
+gstat,52,,,,,,,,,,,,,,,,,,,A,A,A
 panel,C11,mcap_plus,2265356,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,,,G
@@ -122,25 +124,25 @@ panel,C36,over_price,,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
 panel,C19,scale,,,G
-panel,Z9,affine_mcap,-25.71239194146861,1.0576711833255419e-07,R
-panel,AA9,tier_hi5,,,R
+panel,Z9,affine_mcap,-25.71239194146861,1.0576711833255419e-07,A
+panel,AA9,tier_hi5,,,A
 panel,Z10,value,-0.12942019620208137,,G
 panel,AA10,value,1,,G
-panel,Z11,value,3.053615056885224,,R
-panel,AA11,value,1,,R
+panel,Z11,value,3.053615056885224,,A
+panel,AA11,value,1,,A
 panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,-3.6205829262316804,,G
 panel,AA13,value,1,,G
-panel,Z14,value,-0.24717033073707714,,R
-panel,AA14,value,4,,R
+panel,Z14,value,-0.24717033073707714,,A
+panel,AA14,value,4,,A
 panel,Z15,value,,,G
 panel,AA15,value,,,G
-panel,Z16,rk_verdict,2,,R
-panel,Z17,rk_total,2,,R
-panel,AB28,delever,,12.255017666666667,R
-panel,AB29,delever,,6.709384099999999,R
-panel,AB25,adj_shares,,,R
-panel,AB30,adj_shares,,,R
+panel,Z16,rk_verdict,2,,A
+panel,Z17,rk_total,2,,A
+panel,AB28,delever,,12.255017666666667,A
+panel,AB29,delever,,6.709384099999999,A
+panel,AB25,adj_shares,,,A
+panel,AB30,adj_shares,,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,0,,G
@@ -162,20 +164,20 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,100,0,0,G
+family,IN-2,,99,0,0,G
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,1,0,4,R
+family,CT-1,,1,4,0,A
 family,CT-2,,,,,N
 family,CT-3,,9,0,0,G
 family,CT-4,,1,0,0,G
 family,CT-5,,,,,N
 family,CT-6,,8,0,0,G
 family,CT-7,,0,3,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,-8750,-5361185,-6568584,-8509397,-9760941
 instat,retained_earnings,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001410578-24-000490,RetainedEarningsAccumulatedDeficit|0001410578-24-000490,RetainedEarningsAccumulatedDeficit|0001410578-25-000635,RetainedEarningsAccumulatedDeficit|0001104659-26-041050,RetainedEarningsAccumulatedDeficit|0001104659-26-130685
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,0,,
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,,G,,
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001104659-25-113665,,
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -320,13 +322,12 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,61215828,66657066.5,10495369,5730609.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
-finding,CT-1,R,2023,total_assets,121215705,651141,assets vs liabilities + equity (+ minority interest): 99.46% apart
-finding,CT-1,R,2024,total_assets,12098428,436621,assets vs liabilities + equity (+ minority interest): 96.39% apart
-finding,CT-1,R,2025,total_assets,8892310,179273,assets vs liabilities + equity (+ minority interest): 97.98% apart
-finding,CT-1,R,TTM,total_assets,2436573,166878,assets vs liabilities + equity (+ minority interest): 93.15% apart
+finding,CT-1,A,2023,total_assets,121215705,651141,"assets vs liabilities + equity (+ minority interest): 99.46% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-24-000490) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 120,564,564 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2024,total_assets,12098428,436621,"assets vs liabilities + equity (+ minority interest): 96.39% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-25-000635) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 11,661,807 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2025,total_assets,8892310,179273,"assets vs liabilities + equity (+ minority interest): 97.98% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-26-041050) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 8,713,037 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,TTM,total_assets,2436573,166878,"assets vs liabilities + equity (+ minority interest): 93.15% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-26-130685) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 2,269,695 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-7,A,2023,retained_earnings,-5352435,3296064,retained earnings change vs net income - dividends: 161.58% apart
 finding,CT-7,A,2024,retained_earnings,-1207399,4247564,retained earnings change vs net income - dividends: 128.43% apart
 finding,CT-7,A,2025,retained_earnings,-1940813,-1098247,retained earnings change vs net income - dividends: 43.41% apart
-finding,SU-1,R,2024,shares_outstanding,0,,shares_outstanding is not positive
 finding,CP-3,A,2023,total_assets,121215705,1215951,total_assets moved 99.7x from the prior year
 finding,CP-3,A,2024,total_assets,12098428,121215705,total_assets moved 0.0998x from the prior year

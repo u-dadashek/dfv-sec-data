@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LCID
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,140674644334.06781
+meta,fingerprint_rows,,567969591716.97534
+meta,fingerprint_cols,,6331795281202.5654
 meta,sha256,,2f044121c385df9aa804bb07c8cddf1eff164b6a9ceaafeaeb8f7bed313cbe0e
 meta,rows,,8
 meta,status,,R
-meta,counts,,512;20;3
+meta,counts,,512;19;4
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,20,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,21,,,,,,,,,,,,,,R,G,A,G,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,A,A,G,G,A,A,A
-gstat,23,,,,,,,,,,,,,,,A,A,G,G,A,G,G
-gstat,24,,,,,,,,,,,,,,,A,A,G,G,A,G,G
+gstat,23,,,,,,,,,,,,,,,R,A,G,G,A,G,G
+gstat,24,,,,,,,,,,,,,,,R,A,G,G,A,G,G
 gstat,25,,,,,,,,,,,,,,R,A,A,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,R,A,A,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,A,A,G,G,A,A,A
-gstat,52,,,,,,,,,,,,,,,A,G,G,G,A,A,A
+gstat,52,,,,,,,,,,,,,,,R,G,G,G,A,A,A
 panel,C11,mcap_plus,3619941000,,G
 panel,C22,over_ev,-3510694000,,G
 panel,C26,over_price,-10.291197236852563,,G
@@ -164,7 +166,7 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,282,7,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,0,A
+family,IN-3b,,0,0,1,R
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
@@ -327,7 +329,7 @@ finding,IN-2,A,2020,retained_earnings,-1356893000,2521839,"equals RetainedEarnin
 finding,IN-2,A,2020,tangible_equity,-1318777000,5000006,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 5.00001e+06 (equity - goodwill and intangibles)"
 finding,IN-2,A,2020,total_assets,1402681000,2074616649,"equals Assets 2020-12-31 (10-Q 0001628280-21-023384), not the README selection; the README selection gives 2.07462e+09 (Assets 2020-12-31 (10-K 0001104659-21-036537))"
 finding,IN-2,A,2020,total_liabilities,227382000,73978373,"equals Liabilities 2020-12-31 (10-Q 0001628280-21-023384), not the README selection; the README selection gives 7.39784e+07 (Liabilities 2020-12-31 (10-K 0001104659-21-036537))"
-finding,IN-3b,A,2020,debt,980000,1261000,"CapitalLeaseObligationsCurrent 1,261,000 is reported at this date, more than the whole debt total (ShortTermBorrowings + LongTermDebtNoncurrent + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
+finding,IN-3b,R,2020,debt,980000,1996000,"CapitalLeaseObligationsNoncurrent 1,996,000 is reported at this date, more than the whole debt total (ShortTermBorrowings + LongTermDebtNoncurrent + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
 finding,IN-3c,A,2024,debt,2337869000,2211452000,"LongTermDebtCurrent and ShortTermBorrowings carry the same 126,417,000 and both are counted"
 finding,IN-3d,A,2024,debt,2337869000,,"ShortTermBorrowings at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-24), whose comparative balance sheet re-reports 80 other balances at that date"
 finding,CT-1,A,2020,total_assets,1402681000,1402681000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 2,494,076,000), which the liabilities and equity leave out"

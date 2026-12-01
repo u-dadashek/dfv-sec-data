@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CORZ
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,64512096323.444756
+meta,fingerprint_rows,,119339838789.52986
+meta,fingerprint_cols,,2721908401843.8359
 meta,sha256,,95a62d4ad2d78f185ec85462871f4da1cfbcabf5580d648bfa85a8a42d5c3196
 meta,rows,,7
 meta,status,,R
 meta,counts,,448;24;4
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -326,8 +328,8 @@ finding,IN-2,R,2020,retained_earnings,,-10400,"blank, but the filing reports it:
 finding,IN-2,A,2020,tangible_equity,89224000,14600,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 14,600 (equity - goodwill and intangibles)"
 finding,IN-2,R,2020,total_assets,,15000,"blank, but the filing reports it: the README selection gives 15,000 (Assets 2020-12-31 (10-K 0001193125-22-088850))"
 finding,IN-2,R,2020,total_liabilities,,400,"blank, but the filing reports it: the README selection gives 400 (Liabilities 2020-12-31 (10-K 0001193125-22-088850))"
-finding,IN-3b,A,2021,da,33362000,,"AmortizationOfIntangibleAssets 1,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001628280-23-010454)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,225259000,,"AmortizationOfIntangibleAssets 1,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001628280-23-010454)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,33362000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001628280-23-010454)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,225259000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001628280-23-010454)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2021,debt,728209000,,"LongTermNotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2024-03-13), whose comparative balance sheet re-reports 21 other balances at that date"
 finding,IN-3d,A,2021,debt,728209000,,"NotesPayableCurrent at 2021-12-31 is not reported again by the next 10-K (filed 2024-03-13), whose comparative balance sheet re-reports 21 other balances at that date"
 finding,IN-3d,A,2022,debt,36242000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-13), whose comparative balance sheet re-reports 67 other balances at that date"

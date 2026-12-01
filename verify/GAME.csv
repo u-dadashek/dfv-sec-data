@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GAME
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1058357015.0991058
-meta,sha256,,62fb4986bbade5d041c9b44fc34ea7c661bae49a8e745856c915c03cb77efff2
+meta,fingerprint,,1112614152.2916174
+meta,fingerprint_rows,,2818107407.4877238
+meta,fingerprint_cols,,37216845241.000862
+meta,sha256,,9efde87fd6d62b160d940b435418ce58bbb8f8728d561217a76493c86e4fca18
 meta,rows,,5
 meta,status,,A
-meta,counts,,317;16;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,317;15;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -164,7 +166,7 @@ panel,C17,value,0,,G
 panel,C18,value,1653.3092900000001,,G
 family,IN-2,,170,4,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,5,0,A
+family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
@@ -320,19 +322,18 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,,,,,,,,,,,,,42457860.5,71721177.5,79016414,93844358.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2023,debt,7050000,19745499,"leaves out LinesOfCreditCurrent 4,518,571, ConvertibleDebtNoncurrent 8,176,928 that the README total includes; the README selection gives 1.97455e+07 (DebtCurrent + LinesOfCreditCurrent + ConvertibleDebtNoncurrent)"
-finding,IN-2,A,2023,long_term_debt,0,12695499,"follows the published debt total, which is not the README selection (debt - short-term debt)"
-finding,IN-2,A,2024,debt,15374299,28784540,"leaves out LinesOfCreditCurrent 3,501,457, ConvertibleDebtNoncurrent 9,908,784 that the README total includes; the README selection gives 2.87845e+07 (DebtCurrent + LinesOfCreditCurrent + ConvertibleDebtNoncurrent)"
-finding,IN-2,A,2024,long_term_debt,0,13410241,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2023,debt,15226928,19745499,"leaves out LinesOfCreditCurrent 4,518,571 that the README total includes; the README selection gives 1.97455e+07 (DebtCurrent + LinesOfCreditCurrent + ConvertibleDebtNoncurrent)"
+finding,IN-2,A,2023,long_term_debt,8176928,12695499,"equals ConvertibleDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.26955e+07 (debt - short-term debt)"
+finding,IN-2,A,2024,debt,25283083,28784540,"leaves out LinesOfCreditCurrent 3,501,457 that the README total includes; the README selection gives 2.87845e+07 (DebtCurrent + LinesOfCreditCurrent + ConvertibleDebtNoncurrent)"
+finding,IN-2,A,2024,long_term_debt,9908784,13410241,"equals ConvertibleDebtNoncurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.34102e+07 (debt - short-term debt)"
 finding,IN-3b,A,2023,da,3294015,3300000,"Depreciation 700,000 + AmortizationOfIntangibleAssets 2,600,000 exceed the combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0001493152-24-014809))"
-finding,IN-3b,A,2023,debt,7050000,8176928,"ConvertibleDebtNoncurrent 8,176,928 is reported at this date, more than the whole debt total (DebtCurrent)"
 finding,IN-3b,A,2024,da,3237349,3500000,"Depreciation 700,000 + AmortizationOfIntangibleAssets 2,800,000 exceed the combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0001641172-25-004869))"
 finding,IN-3b,A,2025,da,1122459,1500000,"Depreciation 200,000 + AmortizationOfIntangibleAssets 1,300,000 exceed the combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001493152-26-015717))"
-finding,IN-3b,A,TTM,da,1749183,,"AmortizationOfIntangibleAssets 1,600,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3d,A,2023,debt,7050000,,"DebtCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2026-04-08), whose comparative balance sheet re-reports 21 other balances at that date"
+finding,IN-3b,A,TTM,da,1749183,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,600,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3d,A,2023,debt,15226928,,"DebtCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2026-04-08), whose comparative balance sheet re-reports 21 other balances at that date"
 finding,CT-4,A,2024,cash,10102478,9149577,CFO + CFI + CFF vs change in cash: 9.43% apart
 finding,CT-6,A,2024,revenue,96198101,121131918,"four quarters vs the year: 20.58% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CP-2,A,2023,revenue,51997642,,"restated: RevenueFromContractWithCustomerExcludingAssessedTax first filed 51,997,642 (2024-04-16), latest 41,303,381 (2025-04-15)"
 finding,CP-2,A,2024,revenue,96198101,,"restated: RevenueFromContractWithCustomerExcludingAssessedTax first filed 96,198,101 (2025-04-15), latest 27,543,856 (2026-04-08)"
-finding,CP-3,A,2025,debt,2000000,15374299,debt moved 0.13x from the prior year
+finding,CP-3,A,2025,debt,2000000,25283083,debt moved 0.0791x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2025-04-15 0001641172-25-004869 first period 2024-12-31 (discontinued_operations, 2023-01-01..2023-12-31 51,997,642 > 41,303,381); 2026-04-08 0001493152-26-015717 first period 2025-12-31 (discontinued_operations, 2024-01-01..2024-12-31 96,198,101 > 27,543,856)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EAF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,274889814248.05029
+meta,fingerprint_rows,,2804085085506.1743
+meta,fingerprint_cols,,8766649968310.5459
 meta,sha256,,3e1e6ca735ce7b284dc0861e660aeab7ec39d813f57089f528739b2229b81a14
 meta,rows,,20
 meta,status,,R
-meta,counts,,1238;47;43
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,1242;47;41
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-23
 grid,5,value,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,R,R,R,R,,,,,G,G,G,G,G,G,G,G
 gstat,33,,,R,R,R,R,R,R,R,,R,G,G,A,G,G,A,A,A,G,A
 gstat,34,,,,G,G,G,A,A,A,,,,G,A,A,A,A,A,A,A,A
 gstat,35,,,,,,,,A,A,,,,,,,,A,A,A,A,A
-gstat,36,,R,R,R,R,R,R,R,R,,R,R,G,G,G,G,G,G,G,G,G
+gstat,36,,R,R,R,R,R,R,R,R,,R,A,G,G,G,G,G,G,G,G,G
 gstat,37,,,,A,A,A,G,G,G,,,,G,A,A,A,A,A,A,A,G
 gstat,38,,,,,,,,A,A,,,,,,,,A,A,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -162,17 +164,17 @@ panel,C15,value,2,,G
 panel,C16,value,2,,G
 panel,C17,value,87.5,,G
 panel,C18,value,87.5,,G
-family,IN-2,,663,13,35,R
+family,IN-2,,667,9,35,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,7,0,A
-family,IN-3c,,0,1,0,A
+family,IN-3c,,0,2,0,A
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
 family,CT-1,,18,0,0,G
 family,CT-2,,13,1,1,R
 family,CT-3,,57,0,0,G
 family,CT-4,,15,2,0,A
-family,CT-5,,15,0,3,R
+family,CT-5,,15,3,1,R
 family,CT-6,,45,6,0,A
 family,CT-7,,9,6,0,A
 family,SU-1,,,,,N
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,LiabilitiesCurrent|0001193125-10-037566,LiabilitiesC
 inexp,total_liabilities,,,438539000,315549000,683457000,828422000,948064000,897099000,829279000,611486000,594891000,585888000,2582260000,2217237000,1762097000,1388916000,1266463000,1210642000,1303176000,1288417000,1410591000
 instat,total_liabilities,,,G,G,G,G,G,G,G,R,G,G,G,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,,,,
-inexp,short_term_debt,,,9347000,1113000,155000,14168000,8426000,1161000,188104000,9544000,17704000,32948000,212646000,282000,262000,254000,248000,268000,0,0,0
-instat,short_term_debt,,,G,G,G,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G
+inexp,short_term_debt,,,9347000,1113000,155000,14168000,8426000,2322000,376208000,9544000,17704000,32948000,212646000,282000,262000,254000,248000,268000,0,0,0
+instat,short_term_debt,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,50557000,1467000,275799000,387624000,535709000,541593000,341615000,362455000,356580000,322900000,2050311000,1812682000,1420000000,1029561000,921803000,925804000,1087282000,1095066000,1200550000
 instat,long_term_debt,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,59904000,2580000,275954000,401792000,544135000,542754000,529719000,371999000,374284000,355848000,2262957000,1812964000,1420262000,1029815000,922051000,926072000,1087282000,1095066000,1200550000
-instat,debt,,,G,G,G,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,ShortTermBorrowings+LongTermDebtNoncurrent|0001193125-10-037566,ShortTermBorrowings+LongTermDebtNoncurrent|0001193125-10-037566,ShortTermBorrowings+LongTermDebt|0001193125-11-045614;0001193125-11-200875,ShortTermBorrowings+LongTermDebt|0001193125-12-075483,ShortTermBorrowings+LongTermDebt|0000931148-13-000030,ShortTermBorrowings+LongTermDebt|0000931148-14-000040;0000931148-14-000056,LongTermDebtCurrent+LongTermDebt|0000931148-15-000027,ShortTermBorrowings+LongTermDebt|0000931148-16-000113;0000931148-16-000108,ShortTermBorrowings+LongTermDebt|0000931148-17-000012;0000931148-17-000007,ShortTermBorrowings+LongTermDebt|0000931148-19-000009,ShortTermBorrowings+LongTermDebt|0000931148-19-000009,ShortTermBorrowings+LongTermDebt|0000931148-20-000024,ShortTermBorrowings+LongTermDebt|0000931148-21-000035,ShortTermBorrowings+LongTermDebt|0000931148-22-000027,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0000931148-23-000035;0000931148-24-000021,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0000931148-24-000021,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0000931148-25-000028,LongTermDebt+FinanceLeaseLiability|0000931148-26-000017,LongTermDebt|0000931148-26-000087
+inexp,debt,,,59904000,2580000,275954000,401792000,544135000,543915000,717823000,371999000,374284000,355848000,2262957000,1812964000,1420262000,1029815000,922051000,926072000,1087282000,1095066000,1200550000
+instat,debt,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,debt,,,ShortTermBorrowings+LongTermDebtNoncurrent|0001193125-10-037566,ShortTermBorrowings+LongTermDebtNoncurrent|0001193125-10-037566,ShortTermBorrowings+LongTermDebtNoncurrent|0001193125-11-045614,ShortTermBorrowings+LongTermDebt|0001193125-12-075483,ShortTermBorrowings+LongTermDebt|0000931148-13-000030,LongTermDebtCurrent+ShortTermBorrowings+LongTermDebtNoncurrent|0000931148-15-000007;0000931148-14-000040,LongTermDebtCurrent+ShortTermBorrowings+LongTermDebtNoncurrent|0000931148-15-000007,ShortTermBorrowings+LongTermDebt|0000931148-16-000113;0000931148-16-000108,ShortTermBorrowings+LongTermDebt|0000931148-17-000012;0000931148-17-000007,ShortTermBorrowings+LongTermDebt|0000931148-19-000009,ShortTermBorrowings+LongTermDebt|0000931148-19-000009,ShortTermBorrowings+LongTermDebt|0000931148-20-000024,ShortTermBorrowings+LongTermDebt|0000931148-21-000035,ShortTermBorrowings+LongTermDebt|0000931148-22-000027,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0000931148-23-000035;0000931148-24-000021,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0000931148-24-000021,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0000931148-25-000028,LongTermDebt+FinanceLeaseLiability|0000931148-26-000017,LongTermDebt|0000931148-26-000087
 inexp,preferred_stock,,,0,0,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0
 instat,preferred_stock,,,G,G,G,G,G,G,G,,G,G,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,PreferredStockValue|0001193125-10-037566,PreferredStockValue|0001193125-10-037566,PreferredStockValue|0001193125-11-045614,PreferredStockValue|0001193125-12-075483,PreferredStockValue|0000931148-13-000030,PreferredStockValue|0000931148-14-000040,PreferredStockValue|0000931148-15-000007,,PreferredStockValue|0000931148-17-000012,PreferredStockValue|0000931148-19-000009,PreferredStockValue|0000931148-19-000009,PreferredStockValue|0000931148-20-000024,PreferredStockValue|0000931148-21-000035,PreferredStockValue|0000931148-22-000027,PreferredStockValue|0000931148-23-000035,PreferredStockValue|0000931148-24-000021,PreferredStockValue|0000931148-25-000028,PreferredStockValue|0000931148-26-000017,PreferredStockValue|0000931148-26-000087
@@ -340,18 +342,14 @@ finding,IN-2,R,2012,eps,3.857364859,8.5,no reported fact or documented sum of fa
 finding,IN-2,R,2012,shares_basic,30530955.12,13855180.4,no reported fact or documented sum of facts equals this value; the README selection gives 1.38552e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2012-01-01..2012-12-31 (10-K 0000931148-13-000030) x split factor 0.1)
 finding,IN-2,R,2012,shares_diluted,30783991.85,13970010.4,no reported fact or documented sum of facts equals this value; the README selection gives 1.397e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2012-01-01..2012-12-31 (10-K 0000931148-13-000030) x split factor 0.1)
 finding,IN-2,R,2012,shares_outstanding,29748652.94,13500165.700000001,no reported fact or documented sum of facts equals this value; the README selection gives 1.35002e+07 (cover page 2013-01-31 (10-K 0000931148-13-000030) x split factor 0.1)
-finding,IN-2,A,2013,debt,543915000,542754000,"a sum of reported debt balances (LongTermDebt + ShortTermBorrowings + LongTermDebtCurrent), not the README composition; the README selection gives 5.42754e+08 (ShortTermBorrowings + LongTermDebt)"
 finding,IN-2,R,2013,eps,-0.9076152611,-2,no reported fact or documented sum of facts equals this value; the README selection gives -2 (EarningsPerShareBasic 2013-01-01..2013-12-31 (10-K 0000931148-14-000040) / split factor 0.1)
 finding,IN-2,R,2013,shares_basic,29763113.03,13506727.8,no reported fact or documented sum of facts equals this value; the README selection gives 1.35067e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2013-01-01..2013-12-31 (10-K 0000931148-14-000040) x split factor 0.1)
 finding,IN-2,R,2013,shares_diluted,29839673,13541471.3,no reported fact or documented sum of facts equals this value; the README selection gives 1.35415e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2013-01-01..2013-12-31 (10-K 0000931148-14-000040) x split factor 0.1)
 finding,IN-2,R,2013,shares_outstanding,29880491.84,13559995.200000001,no reported fact or documented sum of facts equals this value; the README selection gives 1.356e+07 (cover page 2014-01-31 (10-K 0000931148-14-000040) x split factor 0.1)
-finding,IN-2,A,2013,short_term_debt,2322000,1161000,"follows the published debt total, which is not the README selection (short-term debt)"
-finding,IN-2,A,2014,debt,717823000,529719000,"a sum of reported debt balances (LongTermDebt + ShortTermBorrowings), not the README composition; the README selection gives 5.29719e+08 (LongTermDebtCurrent + LongTermDebt)"
 finding,IN-2,R,2014,eps,-9.529960241,-21,no reported fact or documented sum of facts equals this value; the README selection gives -21 (EarningsPerShareBasic 2014-01-01..2014-12-31 (10-K 0000931148-15-000007) / split factor 0.1)
 finding,IN-2,R,2014,shares_basic,30002865.94,13615529.5,no reported fact or documented sum of facts equals this value; the README selection gives 1.36155e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2014-01-01..2014-12-31 (10-K 0000931148-15-000007) x split factor 0.1)
 finding,IN-2,R,2014,shares_diluted,30002865.94,13615529.5,no reported fact or documented sum of facts equals this value; the README selection gives 1.36155e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2014-01-01..2014-12-31 (10-K 0000931148-15-000007) x split factor 0.1)
 finding,IN-2,R,2014,shares_outstanding,30148747.13,13681731.5,no reported fact or documented sum of facts equals this value; the README selection gives 1.36817e+07 (cover page 2015-01-31 (10-K 0000931148-15-000007) x split factor 0.1)
-finding,IN-2,A,2014,short_term_debt,376208000,188104000,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,IN-2,A,2015,assets_avg,,1627910000,"blank, but the filing reports it: the README selection gives 1.62791e+09 ((Assets 2014-12-31 + Assets 2015-12-31) / 2)"
 finding,IN-2,A,2015,current_assets,426885000,426878000,"equals AssetsCurrent 2015-12-31 (10-Q 0000931148-16-000118), not the README selection; the README selection gives 4.26878e+08 (AssetsCurrent 2015-12-31 (10-Q 0000931148-16-000113))"
 finding,IN-2,A,2015,current_liabilities,96123000,96116000,"equals LiabilitiesCurrent 2015-12-31 (10-Q 0000931148-16-000118), not the README selection; the README selection gives 9.6116e+07 (LiabilitiesCurrent 2015-12-31 (10-Q 0000931148-16-000113))"
@@ -374,17 +372,19 @@ finding,IN-3b,A,2019,da,61819000,61900000,"Depreciation 49,700,000 + Amortizatio
 finding,IN-3b,A,2022,da,55496000,55500000,"Depreciation 45,400,000 + AmortizationOfIntangibleAssets 10,100,000 exceed the combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0000931148-23-000035))"
 finding,IN-3b,A,2023,da,56889000,56900000,"Depreciation 47,700,000 + AmortizationOfIntangibleAssets 9,200,000 exceed the combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0000931148-24-000021))"
 finding,IN-3b,A,2024,da,62245000,62300000,"Depreciation 54,300,000 + AmortizationOfIntangibleAssets 8,000,000 exceed the combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0000931148-25-000028))"
-finding,IN-3b,A,TTM,da,61037000,,"AmortizationOfIntangibleAssets 6,800,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,61037000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,800,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3c,A,2013,debt,543915000,542754000,"LongTermDebtCurrent and ShortTermBorrowings carry the same 1,161,000 and both are counted"
+finding,IN-3c,A,2014,debt,717823000,529719000,"LongTermDebtCurrent and ShortTermBorrowings carry the same 188,104,000 and both are counted"
 finding,IN-3d,A,2014,debt,717823000,,"ShortTermBorrowings at 2014-12-31 is not reported again by the next 10-K (filed 2016-03-07), whose comparative balance sheet re-reports 44 other balances at that date"
 finding,IN-3d,A,2024,debt,1087282000,,"ShortTermBorrowings at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-13), whose comparative balance sheet re-reports 96 other balances at that date"
 finding,CT-2,R,2016,gross_profit,-30239000,-11265000,gross profit vs revenue - cost: 62.75% apart
 finding,CT-2,A,2017,gross_profit,87717000,89226000,gross profit vs revenue - cost: 1.69% apart
 finding,CT-4,A,2016,cash,4027000,4683000,CFO + CFI + CFF vs change in cash: 14.01% apart
 finding,CT-4,A,2025,cash,-120288000,-117821000,CFO + CFI + CFF vs change in cash: 2.05% apart
+finding,CT-5,A,2007,eps,6.625591406,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2009,eps,0.4538076305,0.47577024262361856,EPS vs net income to common / weighted shares: 4.62% apart
-finding,CT-5,R,2016,eps,-3.539699518,-7.80353312048616,EPS vs net income to common / weighted shares: 54.64% apart
-finding,CT-5,R,2017,eps,0.3,0.26414014789856394,EPS vs net income to common / weighted shares: 11.95% apart
+finding,CT-5,A,2016,eps,-3.539699518,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2017,eps,0.3,0.26414014789856394,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,2009,net_income,12550000,15708000,"four quarters vs the year: 20.10% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2019,net_income,744602000,569680000,"four quarters vs the year: 23.49% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,net_income,434374000,309278000,"four quarters vs the year: 28.80% apart (an older year: quarters may be as first filed, the year restated)"

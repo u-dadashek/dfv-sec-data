@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VRCA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,950891312.05537021
+meta,fingerprint_rows,,8637876722.124115
+meta,fingerprint_cols,,52851385339.446167
 meta,sha256,,e6f429e9b380978a42c21a53c51278f537b289a43188a39700cebfb9f98895e3
 meta,rows,,10
 meta,status,,A
 meta,counts,,583;13;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -327,7 +329,7 @@ finding,IN-3d,A,2021,debt,41715000,,"FinanceLeaseLiability at 2021-12-31 is not 
 finding,IN-3d,A,2022,debt,0,,"ShortTermBorrowings at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-29), whose comparative balance sheet re-reports 56 other balances at that date"
 finding,IN-3d,A,2023,debt,44276000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-11), whose comparative balance sheet re-reports 59 other balances at that date"
 finding,IN-3d,A,2024,debt,45041000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-11), whose comparative balance sheet re-reports 61 other balances at that date"
-finding,IN-3e,A,2017,interest_expense,1000,2000,"cash interest paid is used while InterestExpenseRelatedParty 2,000 is reported for the period"
+finding,IN-3e,A,2017,interest_expense,1000,2000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 2,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-1,A,2017,total_assets,9083000,9083000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 15,508,000), which the liabilities and equity leave out"
 finding,SU-3,A,2024,shares_outstanding,9177999.3,5180822.8,"shares outstanding 9,177,999 is 1.77x the weighted count 5,180,823"
 finding,CP-3,A,2018,total_assets,91906000,9083000,total_assets moved 10.1x from the prior year

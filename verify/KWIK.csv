@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KWIK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,5411906.8097025575
+meta,fingerprint_rows,,-73918593.028936774
+meta,fingerprint_cols,,337665961.08905846
 meta,sha256,,7433b14a713f6aa0b3c99c05fb3504946066551b22f7740e03c723fd76ddfa94
 meta,rows,,6
 meta,status,,R
-meta,counts,,386;4;5
+meta,counts,,386;7;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-18
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,G
 gstat,33,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,R,R,R,G,G
+gstat,36,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0.07776101540748101,,G
 panel,C31,over_price,-0.9208284966345824,,G
 panel,C34,over_ev,-2167277,,G
-panel,C35,over_price,-0.6466666666666666,,R
+panel,C35,over_price,-0.6466666666666666,,A
 panel,C36,over_price,-0.32278982239565124,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,-0.34023464635522904,,G
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,5,0,1,R
 family,CT-3,,17,0,0,G
 family,CT-4,,4,0,0,G
-family,CT-5,,2,0,3,R
+family,CT-5,,2,3,0,A
 family,CT-6,,16,0,0,G
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
@@ -324,8 +326,8 @@ finding,IN-2,A,2021,pretax_income,-2370051,,"equals IncomeLossFromContinuingOper
 finding,IN-3b,R,2022,debt,0,66053,"CapitalLeaseObligations 66,053 is reported at this date, more than the whole debt total (LoansPayableCurrent)"
 finding,IN-3d,A,2022,debt,0,,"LoansPayableCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-15), whose comparative balance sheet re-reports 40 other balances at that date"
 finding,CT-2,R,2021,gross_profit,175640,252311,gross profit vs revenue - cost: 30.39% apart
-finding,CT-5,R,2022,eps,-1.2,-1.2258999918426898,EPS vs net income to common / weighted shares: 2.11% apart
-finding,CT-5,R,2023,eps,-1.2,-1.0360362506604333,EPS vs net income to common / weighted shares: 13.66% apart
-finding,CT-5,R,2024,eps,-0.4,-0.5084399766864782,EPS vs net income to common / weighted shares: 21.33% apart
+finding,CT-5,A,2022,eps,-1.2,-1.2258999918426898,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2023,eps,-1.2,-1.0360362506604333,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2024,eps,-0.4,-0.5084399766864782,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CP-2,A,2021,revenue,252311,,"restated: Revenues first filed 252,311 (2022-04-15), latest 175,640 (2023-04-17)"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2023-04-17 0001096906-23-000835 first period 2022-12-31 (recast, 2021-01-01..2021-12-31 252,311 > 175,640)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SVVC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-807471267.31999993
+meta,fingerprint_rows,,-2415122160.4000001
+meta,fingerprint_cols,,-22886041997.98
 meta,sha256,,cf38851de7bf5a9605ee56d67e2abcb933104e2ec108d68bed281bcf8f3b975e
 meta,rows,,7
 meta,status,,A
-meta,counts,,223;4;0
+meta,counts,,223;9;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-14
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,G,G,G,G,G,
+gstat,36,,,,,,,,,,,,,,,,A,A,A,A,A,
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,-1.4799999999999998,,G
+panel,C35,over_price,-1.4799999999999998,,A
 panel,C36,over_price,0.09688776535174325,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,,,,N
 family,CT-2,,,,,N
 family,CT-3,,,,,N
 family,CT-4,,,,,N
-family,CT-5,,,,,N
+family,CT-5,,0,5,0,A
 family,CT-6,,10,0,0,G
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
@@ -323,4 +325,9 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2021,cash,,0,"blank, while the filing reports zero (CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents 2021-12-31 (10-Q/A 0001398344-23-009950))"
 finding,IN-2,A,2021,short_term_investments,,0,"blank, while the filing reports zero (zero by rule)"
 finding,IN-2,A,2022,shares_outstanding,6893056,7016432,"equals CommonStockSharesOutstanding 2022-12-31 (10-Q 0001437749-24-016607), not the README selection; the README selection gives 7.01643e+06 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001437749-24-009861))"
+finding,CT-5,A,2021,eps,-1.07,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2022,eps,-9.31,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2023,eps,-4.26,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2024,eps,-0.03,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2025,eps,-0.15,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CP-3,A,2025,total_assets,270161,1795613,total_assets moved 0.15x from the prior year

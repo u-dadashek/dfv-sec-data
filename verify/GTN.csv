@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GTN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,810262921937.67078
+meta,fingerprint_rows,,4681481053277.7002
+meta,fingerprint_cols,,30635834035408.602
 meta,sha256,,83ca2fa9f02dcc802251399b00b36c2cde1b04c085f264a804433756f6cd2f5b
 meta,rows,,18
 meta,status,,A
 meta,counts,,1128;37;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,826704000,832233000,832867000,842900000,1200000000,1200000000,1800000000,1800000000,2500000000,3697000000,3974000000,6800000000,6500000000,6200000000,5600000000,5700000000,5800000000
 instat,debt,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-12-098811,LongTermDebt|0001437749-13-002311,LongTermDebt|0001437749-13-002311,LongTermDebt|0001437749-14-003874,LongTermDebt|0001437749-15-004131,LongTermDebt|0001437749-16-026123,LongTermDebt|0001437749-17-003503,LongTermDebt|0001437749-18-003441,LongTermDebt|0001437749-19-003615,LongTermDebt|0001437749-20-003706,LongTermDebt|0001437749-21-004048,LongTermDebt|0001437749-22-004412,LongTermDebt|0001437749-23-004505,LongTermDebt|0001437749-24-005295,LongTermDebt|0001437749-25-005406,LongTermDebt|0001437749-26-005803,LongTermDebt|0001437749-26-035462
+insrc,debt,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-12-098811,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-12-098811,LongTermDebt|0001437749-13-002311,LongTermDebt|0001437749-14-003874,LongTermDebt|0001437749-15-004131,LongTermDebt|0001437749-16-026123,LongTermDebt|0001437749-17-003503,LongTermDebt|0001437749-18-003441,LongTermDebt|0001437749-19-003615,LongTermDebt|0001437749-20-003706,LongTermDebt|0001437749-21-004048,LongTermDebt|0001437749-22-004412,LongTermDebt|0001437749-23-004505,LongTermDebt|0001437749-24-005295,LongTermDebt|0001437749-25-005406,LongTermDebt|0001437749-26-005803,LongTermDebt|0001437749-26-035462
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -323,7 +325,7 @@ insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,As
 finding,IN-2,A,2014,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2014-01-01..2014-12-31 (10-K 0001437749-16-026123))"
 finding,IN-2,A,2017,revenue,883000000,882728000,"equals RevenueFromContractWithCustomerExcludingAssessedTax 2017-01-01..2017-12-31 (10-K 0001437749-20-003706), not the README selection; the README selection gives 8.82728e+08 (RevenueFromContractWithCustomerExcludingAssessedTax 2017-01-01..2017-12-31 (10-K 0001437749-19-003615))"
 finding,IN-2,A,2018,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2018-01-01..2018-12-31 (10-K 0001437749-20-003706))"
-finding,IN-3b,A,2011,debt,832233000,836968000,"SecuredDebt 836,968,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2011,debt,832233000,836968000,"SecuredDebt 836,968,000 is reported at this date, more than the whole debt total (LongTermDebtCurrent + LongTermDebtNoncurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2014,debt,1200000000,1236401000,"LongTermDebtNoncurrent 1,236,401,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,2015,debt,1200000000,1235537000,"LongTermDebtNoncurrent 1,235,537,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,2017,debt,1800000000,1806417000,"LongTermDebtCurrent 6,417,000 is reported at this date but not in debt (LongTermDebt)"

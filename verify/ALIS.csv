@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ALIS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,319219364.06403542
-meta,sha256,,1457dd0d93bde339fb727293aeb568723148b6d5b84ec8cab75427da30e02894
+meta,fingerprint,,379648588.06403542
+meta,fingerprint_rows,,537563802.56403542
+meta,fingerprint_cols,,13307841526.682037
+meta,sha256,,6021f40491b21b3f7415e6e3ac40187edf880f3e69402e0da582225c2900e381
 meta,rows,,2
 meta,status,,A
-meta,counts,,84;2;0
+meta,counts,,86;1;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,,,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,,,,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,G,G
-gstat,51,,,,,,,,,,,,,,,,,,,,A,A
+gstat,51,,,,,,,,,,,,,,,,,,,,G,A
 gstat,52,,,,,,,,,,,,,,,,,,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,,,G
@@ -162,13 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,36,0,0,G
+family,IN-2,,37,0,0,G
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,0,2,0,A
+family,CT-1,,1,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,2,0,0,G
 family,CT-4,,,,,N
@@ -293,9 +295,9 @@ insrc,debt,,,,,,,,,,,,,,,,,,,,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
-inexp,minority_interest,,,,,,,,,,,,,,,,,,,,,
-instat,minority_interest,,,,,,,,,,,,,,,,,,,,,
-insrc,minority_interest,,,,,,,,,,,,,,,,,,,,,
+inexp,minority_interest,,,,,,,,,,,,,,,,,,,,60429224,
+instat,minority_interest,,,,,,,,,,,,,,,,,,,,G,
+insrc,minority_interest,,,,,,,,,,,,,,,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount|0001493152-26-012686,
 inexp,equity,,,,,,,,,,,,,,,,,,,,503036,77723
 instat,equity,,,,,,,,,,,,,,,,,,,,G,G
 insrc,equity,,,,,,,,,,,,,,,,,,,,StockholdersEquity|0001493152-26-012686,StockholdersEquity|0001493152-26-051900
@@ -320,5 +322,4 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,30619039.5,32253701.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,CT-1,A,2025,total_assets,61017446,61017446,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 60,429,224), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,62312981,62312981,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 62,062,113), which the liabilities and equity leave out"

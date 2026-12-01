@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LMMY
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,327165477.93335426
-meta,sha256,,b240c72690a45dd77d26b9a4b5d79e046dac8a55a060ea28dbb18641736e1b47
+meta,fingerprint,,327165477.93004054
+meta,fingerprint_rows,,494599437.18793088
+meta,fingerprint_cols,,9120018139.7876472
+meta,sha256,,62fb4ad7223b19e12bf2d9b6a27d68efd4e11ec2eb7a1ff92da95f3c2af1810b
 meta,rows,,4
 meta,status,,R
-meta,counts,,242;0;4
+meta,counts,,242;1;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-06-16
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -44,7 +46,7 @@ grid,32,value,,,,,,,,,,,,,,,,,,,,0.10546538767133333
 grid,33,value,,,,,,,,,,,,,,,,,-0.009037227828429141,-0.0026712099781406712,0.007093995113797094,-0.0011191
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,-5664,-14647
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
-grid,36,value,,,,,,,,,,,,,,,,,0,0,0,-0.006840065822
+grid,36,value,,,,,,,,,,,,,,,,,-0.009922344347,0,0.00660858943,-0.006840065822
 grid,37,per_adj_share,,,,,,,,,,,,,,,,,,,-10277.666666666666,-18191
 grid,38,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,39,value,,,,,,,,,,,,,,,,,,,,
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,G,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,G,
 gstat,21,,,,,,,,,,,,,,,,,,G,G,G,R
-gstat,22,,,,,,,,,,,,,,,,,,G,G,R,R
+gstat,22,,,,,,,,,,,,,,,,,,G,G,A,R
 gstat,23,,,,,,,,,,,,,,,,,,,,,
 gstat,24,,,,,,,,,,,,,,,,,,,,,
 gstat,25,,,,,,,,,,,,,,,,,,G,G,G,R
@@ -117,7 +119,7 @@ panel,C28,over_price,,,R
 panel,C30,over_price,0,,R
 panel,C31,over_price,-0.0037289,,R
 panel,C34,over_ev,-5664,,G
-panel,C35,over_price,0,,G
+panel,C35,over_price,-0.0011045849723333332,,G
 panel,C36,over_price,-0.0002624904761904762,,R
 panel,C37,over_price,,,R
 panel,C38,over_price,-0.0002624904761904762,,R
@@ -175,7 +177,7 @@ family,CT-4,,2,0,0,G
 family,CT-5,,4,0,0,G
 family,CT-6,,10,0,2,R
 family,CT-7,,2,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,,,,N
 family,SU-3,,0,0,1,R
 family,SU-4,,,,,N
@@ -221,9 +223,9 @@ insrc,net_income_common,,,,,,,,,,,,,,,,,,NetIncomeLoss|0001683168-23-006240,NetI
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,,,,,,,,,,,,,,,0,0,0,-0.006840065821800139
+inexp,eps,,,,,,,,,,,,,,,,,,-0.00992234434708104,0,0.006608589430371609,-0.006840065821800139
 instat,eps,,,,,,,,,,,,,,,,,,G,G,G,G
-insrc,eps,,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-23-006240,EarningsPerShareBasic|0001683168-24-006126,EarningsPerShareBasic|0001683168-25-007621,
+insrc,eps,,,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001683168-24-006126,,
 inexp,shares_basic,,,,,,,,,,,,,,,,,,5686257,7777000,7777000,11719331.66849315
 instat,shares_basic,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,shares_basic,,,,,,,,,,,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-23-006240,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-24-006126,WeightedAverageNumberOfSharesOutstandingBasic|0001683168-25-007621,WeightedAverageNumberOfSharesOutstandingBasic|
@@ -322,5 +324,5 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
 finding,CT-6,R,2025,net_income,51395,127083,four quarters vs the year: 59.56% apart
 finding,CT-6,R,TTM,net_income,-80161,-99244,four quarters vs the year: 19.23% apart
-finding,SU-1,R,2025,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2025,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-25-007621)
 finding,SU-3,R,TTM,shares_outstanding,70000000,11719331.67,"shares outstanding 70,000,000 is 5.97x the weighted count 11,719,332"

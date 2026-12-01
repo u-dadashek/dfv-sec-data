@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HYNE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,6269910582.6805611
+meta,fingerprint_rows,,11979694520.950338
+meta,fingerprint_cols,,218733390352.27066
 meta,sha256,,b6cc7a7dcc1efcefebbeb94f626dffe289e9ba5e7549369f029c068ff36aad6d
 meta,rows,,3
 meta,status,,R
-meta,counts,,136;1;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,137;3;1
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,3,,G
 panel,C17,value,0,,G
 panel,C18,value,2490.16595,,G
-family,IN-2,,60,0,1,R
+family,IN-2,,61,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,,,,,,,
 inexp,total_liabilities,,,,,,,,,,,,,,,,,,,363682833,328011851,319821000
 instat,total_liabilities,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,,Liabilities|0001104659-26-035156,Liabilities|0001104659-26-035156,Liabilities|0001104659-26-125140
-inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,short_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,0,
+instat,short_term_debt,,,,,,,,,,,,,,,,,,,,A,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,long_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,0,
+instat,long_term_debt,,,,,,,,,,,,,,,,,,,,A,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,,,,,
-instat,debt,,,,,,,,,,,,,,,,,,,G,R,
-insrc,debt,,,,,,,,,,,,,,,,,,,FinanceLeaseLiability|,,
+inexp,debt,,,,,,,,,,,,,,,,,,,,0,
+instat,debt,,,,,,,,,,,,,,,,,,,G,G,
+insrc,debt,,,,,,,,,,,,,,,,,,,FinanceLeaseLiability|,FinanceLeaseLiability|0001104659-26-035156,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,6 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,469445328,466883378
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-2,R,2025,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2025,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-6,R,2025,net_income,232690,223655,four quarters vs the year: 3.88% apart
 finding,CT-7,A,2025,retained_earnings,-334672,232690,retained earnings change vs net income - dividends: 169.53% apart

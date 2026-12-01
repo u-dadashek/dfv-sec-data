@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MADL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1356862510
-meta,sha256,,4870afe8699e25bbf1f53ca022117b0125711159f3a459975c68d376c1dc0fe2
+meta,fingerprint_rows,,5610304332
+meta,fingerprint_cols,,50003996216
+meta,sha256,,77e719d7508659102ff5bb7eaacdf7386bc8b00284cce2b816836d2e9180a9fb
 meta,rows,,8
-meta,status,,R
-meta,counts,,245;6;8
+meta,status,,A
+meta,counts,,237;6;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,76,6,0,A
+family,IN-2,,68,6,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,,,,N
 family,CT-5,,,,,N
 family,CT-6,,6,0,0,G
 family,CT-7,,,,,N
-family,SU-1,,0,0,8,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,,,
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,,,
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,,,
-inexp,shares_outstanding,,,,,,,,,,,,,,0,0,0,0,0,0,0,0
-instat,shares_outstanding,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,EntityCommonStockSharesOutstanding|0001193125-17-168572,EntityCommonStockSharesOutstanding|0001193125-18-162534,EntityCommonStockSharesOutstanding|0001193125-19-147830,EntityCommonStockSharesOutstanding|0001193125-20-142904,EntityCommonStockSharesOutstanding|0001193125-21-162345,EntityCommonStockSharesOutstanding|0001193125-22-151774,EntityCommonStockSharesOutstanding|0001193125-23-149143,EntityCommonStockSharesOutstanding|0000950170-24-035494
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -326,11 +328,3 @@ finding,IN-2,A,2020,assets_avg,,89539725,"blank, but the filing reports it: the 
 finding,IN-2,A,2021,assets_avg,,87853868,"blank, but the filing reports it: the README selection gives 8.78539e+07 ((Assets 2020-12-31 + Assets 2021-12-31) / 2)"
 finding,IN-2,A,2022,assets_avg,,92854235.5,"blank, but the filing reports it: the README selection gives 9.28542e+07 ((Assets 2021-12-31 + Assets 2022-12-31) / 2)"
 finding,IN-2,A,TTM,assets_avg,,101041655,"blank, but the filing reports it: the README selection gives 1.01042e+08 ((Assets 2022-09-30 + Assets 2023-09-30) / 2)"
-finding,SU-1,R,2016,shares_outstanding,0,,shares_outstanding is not positive
-finding,SU-1,R,2017,shares_outstanding,0,,shares_outstanding is not positive
-finding,SU-1,R,2018,shares_outstanding,0,,shares_outstanding is not positive
-finding,SU-1,R,2019,shares_outstanding,0,,shares_outstanding is not positive
-finding,SU-1,R,2020,shares_outstanding,0,,shares_outstanding is not positive
-finding,SU-1,R,2021,shares_outstanding,0,,shares_outstanding is not positive
-finding,SU-1,R,2022,shares_outstanding,0,,shares_outstanding is not positive
-finding,SU-1,R,TTM,shares_outstanding,0,,shares_outstanding is not positive

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SMTK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-829044254.72511423
+meta,fingerprint_rows,,-2582118335.1099668
+meta,fingerprint_cols,,-18981505895.457069
 meta,sha256,,f0b8befc5cce2a7836f24b9573e845473d3b7bdfd3435f97d8838a8efa144140
 meta,rows,,7
 meta,status,,R
-meta,counts,,416;28;8
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,419;34;5
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -69,8 +71,8 @@ gstat,9,,,,,,,,,,,,,,,,,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,G
-gstat,13,,,,,,,,,,,,,,,,,R,R,R,,
-gstat,14,,,,,,,,,,,,,,,,,R,R,R,,
+gstat,13,,,,,,,,,,,,,,,,,A,A,G,,
+gstat,14,,,,,,,,,,,,,,,,,A,A,G,,
 gstat,15,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,16,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,17,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,A,A,G,G,
 gstat,20,,,,,,,,,,,,,,,,,A,A,G,G,G
 gstat,21,,,,,,,,,,,,,,,R,G,G,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,R,G,G,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,R,A,R,R,R,G,
-gstat,24,,,,,,,,,,,,,,,R,A,R,R,R,G,
+gstat,23,,,,,,,,,,,,,,,R,A,A,A,A,G,
+gstat,24,,,,,,,,,,,,,,,R,A,A,A,A,G,
 gstat,25,,,,,,,,,,,,,,,R,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,R,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,A,A,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,A
 gstat,50,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,A,G,G,G,A,G,G
-gstat,52,,,,,,,,,,,,,,,A,A,R,R,R,G,
+gstat,52,,,,,,,,,,,,,,,A,A,A,A,A,G,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-7924000,,G
 panel,C26,over_price,-5.595168733642224,,G
@@ -162,7 +164,7 @@ panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,163.95639000000003,,G
 panel,C18,value,163.95639000000003,,G
-family,IN-2,,211,16,4,R
+family,IN-2,,214,22,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,0,1,0,A
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,LiabilitiesCurrent|0001213900-21-010547,
 inexp,total_liabilities,,,,,,,,,,,,,,,29000,1538000,1642000,3159000,2313000,6222000,556000
 instat,total_liabilities,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,Liabilities|0001213900-21-010547,Liabilities|0001558370-22-004423,Liabilities|0001558370-23-005133,Liabilities|0001558370-24-004098,Liabilities|0001558370-25-004151,Liabilities|0001104659-26-040562,Liabilities|0001104659-26-127038
-inexp,short_term_debt,,,,,,,,,,,,,,,257313,0,,,,928000,
-instat,short_term_debt,,,,,,,,,,,,,,,G,A,,,,G,
+inexp,short_term_debt,,,,,,,,,,,,,,,257313,0,0,0,0,928000,
+instat,short_term_debt,,,,,,,,,,,,,,,G,A,A,A,A,G,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,20475,47500,,,,0,
-instat,long_term_debt,,,,,,,,,,,,,,,G,A,,,,G,
+inexp,long_term_debt,,,,,,,,,,,,,,,20475,47500,0,0,0,0,
+instat,long_term_debt,,,,,,,,,,,,,,,G,A,A,A,A,G,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,277788,47500,,,,928000,
-instat,debt,,,,,,,,,,,,,,,G,G,R,R,R,G,
-insrc,debt,,,,,,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+ConvertibleNotesPayableCurrent+LongTermDebtAndCapitalLeaseObligations|0001558370-21-007419;0001558370-22-004423;0001213900-21-010547,NotesPayable+ConvertibleNotesPayable+FinanceLeaseLiability|0001558370-22-004423,,,,NotesPayableCurrent+FinanceLeaseLiability|0001104659-26-040562,
+inexp,debt,,,,,,,,,,,,,,,277788,47500,0,0,0,928000,
+instat,debt,,,,,,,,,,,,,,,G,G,G,G,G,G,
+insrc,debt,,,,,,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+ConvertibleNotesPayableCurrent+LongTermDebtAndCapitalLeaseObligations|0001558370-21-007419;0001558370-22-004423;0001213900-21-010547,NotesPayable+ConvertibleNotesPayable+FinanceLeaseLiability|0001558370-22-004423,FinanceLeaseLiability|0001558370-23-005133,FinanceLeaseLiability|0001558370-24-004098,FinanceLeaseLiability|0001558370-25-004151,NotesPayableCurrent+FinanceLeaseLiability|0001104659-26-040562,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -337,9 +339,12 @@ finding,IN-2,A,2020,total_assets,2949000,8441,"equals Assets 2020-12-31 (10-Q 00
 finding,IN-2,A,2020,total_liabilities,1098000,29000,"equals Liabilities 2020-12-31 (10-Q 0001558370-21-015698), not the README selection; the README selection gives 29,000 (Liabilities 2020-12-31 (10-K 0001213900-21-010547))"
 finding,IN-2,A,2021,long_term_debt,0,47500,"NotesPayable 47,500 counted on the other side; the README does not say which side it is on; the README selection gives 47,500 (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,47500,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,R,2022,debt,0,,no reported fact or documented sum of facts equals this value
-finding,IN-2,R,2023,debt,0,,no reported fact or documented sum of facts equals this value
-finding,IN-2,R,2024,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-2,A,2023,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-2,A,2024,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3c,A,2020,debt,277788,257788,"ConvertibleNotesPayableCurrent and NotesPayable carry the same 20,000 and both are counted"
 finding,IN-3d,A,2020,debt,277788,,"ConvertibleNotesPayableCurrent at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-28), whose comparative balance sheet re-reports 47 other balances at that date"
 finding,IN-3d,A,2020,debt,277788,,"NotesPayable at 2020-12-31 is not reported again by the next 10-K (filed 2022-08-23), whose comparative balance sheet re-reports 46 other balances at that date"

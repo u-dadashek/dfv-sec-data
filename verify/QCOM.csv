@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QCOM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,8193825642838.7744
+meta,fingerprint_rows,,78925254271664.578
+meta,fingerprint_cols,,234736694845303.81
 meta,sha256,,be1f71d8c98b6a5206fa048ca78bbc0eb34b2e8d46d9d5531b4ec6a14fc830fc
 meta,rows,,21
 meta,status,,R
 meta,counts,,1382;44;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -323,13 +325,13 @@ insrc,assets_avg,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Asset
 finding,IN-2,A,2009,interest_expense,-13000000,24000000,"equals InterestExpense 2008-09-29..2009-09-27 (10-K 0001234452-11-000360), not the README selection; the README selection gives 2.4e+07 (InterestExpense 2008-09-29..2009-09-27 (10-K 0000950123-10-100207))"
 finding,IN-2,A,2016,long_term_debt,8259000000,10008000000,another split of the debt total than the README export rule; the README selection gives 1.0008e+10 (debt - short-term debt)
 finding,IN-2,A,2016,short_term_debt,1749000000,0,"equals CommercialPaper, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2008,da,456000000,,"AmortizationOfIntangibleAssets 84,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2007-10-01..2008-09-28 (10-K 0000950123-09-057827)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2009,da,635000000,,"AmortizationOfIntangibleAssets 207,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2008-09-29..2009-09-27 (10-K 0000950123-09-057827)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2010,da,666000000,,"AmortizationOfIntangibleAssets 227,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2009-09-28..2010-09-26 (10-K 0000950123-10-100207)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2011,da,1061000000,,"AmortizationOfIntangibleAssets 357,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2010-09-27..2011-09-25 (10-K 0001234452-11-000360)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2012,da,897000000,,"AmortizationOfIntangibleAssets 473,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2011-09-26..2012-09-30 (10-K 0001234452-12-000371)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2008,da,456000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 84,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2007-10-01..2008-09-28 (10-K 0000950123-09-057827)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2009,da,635000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 207,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2008-09-29..2009-09-27 (10-K 0000950123-09-057827)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,666000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 227,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2009-09-28..2010-09-26 (10-K 0000950123-10-100207)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2011,da,1061000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 357,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2010-09-27..2011-09-25 (10-K 0001234452-11-000360)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2012,da,897000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 473,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2011-09-26..2012-09-30 (10-K 0001234452-12-000371)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,R,2012,debt,0,60000000,"CapitalLeaseObligationsNoncurrent 60,000,000 is reported at this date, more than the whole debt total (ShortTermBankLoansAndNotesPayable)"
-finding,IN-3b,A,2013,da,1017000000,,"AmortizationOfIntangibleAssets 499,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2012-10-01..2013-09-29 (10-K 0001234452-13-000483)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2013,da,1017000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 499,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2012-10-01..2013-09-29 (10-K 0001234452-13-000483)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2014,da,1150000000,1152000000,"Depreciation 609,000,000 + AmortizationOfIntangibleAssets 543,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2013-09-30..2014-09-28 (10-K 0001234452-16-000552))"
 finding,IN-3b,A,2015,da,1214000000,1216000000,"Depreciation 625,000,000 + AmortizationOfIntangibleAssets 591,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2014-09-29..2015-09-27 (10-K 0001234452-16-000552))"
 finding,IN-3b,A,2016,debt,10008000000,11757000000,"DebtCurrent 1,749,000,000 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt)"

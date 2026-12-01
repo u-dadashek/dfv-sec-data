@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RYM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1415686546.6654024
+meta,fingerprint_rows,,3297411557.082396
+meta,fingerprint_cols,,68942229740.110703
 meta,sha256,,f8aa766a40e5292dc8d06c87450f6698b27f7d659a537d28b4f67ccdb0fe108d
 meta,rows,,7
 meta,status,,R
 meta,counts,,457;30;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,LiabilitiesCurrent|0001213900-22-016936,
 inexp,total_liabilities,,,,,,,,,,,,,,,28293000,44624000,78728000,59980000,25933000,93657000,92585000
 instat,total_liabilities,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,Liabilities|0001213900-22-016936,Liabilities|0001213900-22-016936,Liabilities|0001213900-23-090366,Liabilities|0001213900-24-033048,Liabilities|0001013762-25-000918,Liabilities|0001213900-26-023069,Liabilities|0001213900-26-115734
-inexp,short_term_debt,,,,,,,,,,,,,,,12493000,1245000,32654000,21257000,10521000,75621000,8624000
+inexp,short_term_debt,,,,,,,,,,,,,,,12493000,1257000,32654000,21257000,10521000,75621000,8624000
 instat,short_term_debt,,,,,,,,,,,,,,,G,A,G,G,G,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,1411000,305000,706000,16047000,1000,5000000,72000000
+inexp,long_term_debt,,,,,,,,,,,,,,,1411000,1097000,706000,16047000,1000,5000000,72000000
 instat,long_term_debt,,,,,,,,,,,,,,,G,A,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,13904000,1550000,33360000,37304000,10522000,80621000,80624000
+inexp,debt,,,,,,,,,,,,,,,13904000,2354000,33360000,37304000,10522000,80621000,80624000
 instat,debt,,,,,,,,,,,,,,,G,A,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,,NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001213900-22-016936;0001213900-21-058223,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001213900-22-048227,DebtCurrent+LongTermDebt+FinanceLeaseLiability|0001213900-23-090366,DebtCurrent+LongTermDebt|0001213900-24-033048,LongTermDebt|0001013762-25-000918,LongTermDebt|0001213900-26-023069,LongTermDebt|0001213900-26-115734
+insrc,debt,,,,,,,,,,,,,,,NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001213900-22-016936;0001213900-21-058223,DebtCurrent+LoansPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001213900-22-048227;0001213900-22-016936,DebtCurrent+LongTermDebt+FinanceLeaseLiability|0001213900-23-090366,DebtCurrent+LongTermDebt|0001213900-24-033048,LongTermDebt|0001013762-25-000918,LongTermDebt|0001213900-26-023069,LongTermDebt|0001213900-26-115734
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -324,19 +326,19 @@ finding,IN-2,A,2020,eps,-15960.07403,-3192000,share basis differs from the SEC s
 finding,IN-2,A,2020,shares_basic,1391.718878,6.9586266666666665,share basis differs from the SEC split chain by 200; the README selection gives 6.95863 (WeightedAverageNumberOfSharesOutstandingBasic 2020-01-01..2020-12-31 (10-K 0001213900-22-016936) x split factor 1.66667e-06)
 finding,IN-2,A,2020,shares_diluted,1391.949211,6.959778333333333,share basis differs from the SEC split chain by 200; the README selection gives 6.95978 (WeightedAverageNumberOfDilutedSharesOutstanding 2020-01-01..2020-12-31 (10-K 0001213900-22-016936) x split factor 1.66667e-06)
 finding,IN-2,A,2020,shares_outstanding,1403.885822,7.0194616666666665,share basis differs from the SEC split chain by 200; the README selection gives 7.01946 (CommonStockSharesOutstanding 2020-12-31 (10-K 0001213900-22-016936) x split factor 1.66667e-06)
-finding,IN-2,A,2021,debt,1562000,1550000,"a sum of reported debt balances (LongTermDebt + LongTermDebtNoncurrent + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent), not the README composition; the README selection gives 1.55e+06 (LongTermDebt + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
+finding,IN-2,A,2021,debt,1562000,2354000,"leaves out LoansPayableCurrent 792,000 that the README total includes; the README selection gives 2.354e+06 (DebtCurrent + LoansPayableCurrent + LongTermDebtNoncurrent + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
 finding,IN-2,A,2021,eps,-5070.023516,-1014000,share basis differs from the SEC split chain by 200; the README selection gives -1.014e+06 (EarningsPerShareBasic 2021-01-01..2021-12-31 (10-K 0001213900-22-016936) / split factor 1.66667e-06)
-finding,IN-2,A,2021,long_term_debt,461000,305000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2021,long_term_debt,461000,1097000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,A,2021,shares_basic,6363.614484,31.81822,share basis differs from the SEC split chain by 200; the README selection gives 31.8182 (WeightedAverageNumberOfSharesOutstandingBasic 2021-01-01..2021-12-31 (10-K 0001213900-22-016936) x split factor 1.66667e-06)
 finding,IN-2,A,2021,shares_diluted,6363.614484,31.81822,share basis differs from the SEC split chain by 200; the README selection gives 31.8182 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-01-01..2021-12-31 (10-K 0001213900-22-016936) x split factor 1.66667e-06)
 finding,IN-2,A,2021,shares_outstanding,7402.333333,37.01183833333333,share basis differs from the SEC split chain by 200; the README selection gives 37.0118 (CommonStockSharesOutstanding 2021-12-31 (10-K 0001213900-22-016936) x split factor 1.66667e-06)
-finding,IN-2,A,2021,short_term_debt,1101000,1245000,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.245e+06 (short-term debt)"
+finding,IN-2,A,2021,short_term_debt,1101000,1257000,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.257e+06 (short-term debt)"
 finding,IN-2,R,2022,goodwill_intangibles,0,2210000,"zero, but goodwill or intangibles are reported; the README selection gives 2.21e+06 (IntangibleAssetsNetExcludingGoodwill)"
 finding,IN-2,A,2022,tangible_equity,-9272000,-11482000,"equals equity - goodwill and intangibles, not the README selection; the README selection gives -1.1482e+07 (equity - goodwill and intangibles)"
 finding,IN-2,A,2023,issuance,,1545000,blank; only a filing after the year's own 10-K reports 1.545e+06 (ProceedsFromIssuanceOfCommonStock 2023-01-01..2023-12-31 (10-K 0001013762-25-000918)) (D11)
 finding,IN-2,A,2024,issuance,,345000,"blank; only a filing after the year's own 10-K reports 345,000 (ProceedsFromIssuanceOfCommonStock 2024-01-01..2024-12-31 (10-K 0001213900-26-023069)) (D11)"
 finding,IN-3b,A,2022,da,3047000,3100000,"Depreciation 1,700,000 + AmortizationOfIntangibleAssets 1,400,000 exceed the combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001213900-23-090353))"
-finding,IN-3b,A,2025,da,6156000,,"AmortizationOfIntangibleAssets 1,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001213900-26-023069)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,6156000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001213900-26-023069)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,debt,80624000,89248000,"LongTermDebtCurrent 8,624,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3d,A,2023,debt,37304000,,"DebtCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-21), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2023,debt,37304000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-21), whose comparative balance sheet re-reports 73 other balances at that date"

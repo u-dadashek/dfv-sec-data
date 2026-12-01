@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ENPH
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,198762431622.22858
+meta,fingerprint_rows,,857689877732.67773
+meta,fingerprint_cols,,5728871665427.0195
 meta,sha256,,bee67a35e3ecd553f29ad677a91ff2239924ef4b619bec8ed3dc1089c0add6d9
 meta,rows,,17
 meta,status,,R
 meta,counts,,1100;34;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -335,7 +337,7 @@ finding,IN-2,A,2016,short_term_debt,16164000,3032000,"follows the published debt
 finding,IN-2,A,2017,debt,67180000,49751000,"a sum of reported debt balances (LongTermDebt + LongTermDebtCurrent), not the README composition; the README selection gives 4.9751e+07 (LongTermDebt)"
 finding,IN-2,A,2017,short_term_debt,34858000,17429000,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,IN-3b,A,2018,da,9667000,9700000,"Depreciation 8,300,000 + AmortizationOfIntangibleAssets 1,400,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001463101-19-000033))"
-finding,IN-3b,A,TTM,da,81543000,,"AmortizationOfIntangibleAssets 18,708,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,81543000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 18,708,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3c,A,2015,debt,34000000,17000000,"LinesOfCreditCurrent and LoansPayableCurrent carry the same 17,000,000 and both are counted"
 finding,IN-3d,A,2014,debt,0,,"LongTermDebt at 2014-12-31 is not reported again by the next 10-K (filed 2016-03-01), whose comparative balance sheet re-reports 55 other balances at that date"
 finding,IN-3d,A,2016,debt,36932000,,"LongTermDebtCurrent at 2016-12-31 is not reported again by the next 10-K (filed 2018-04-02), whose comparative balance sheet re-reports 64 other balances at that date"

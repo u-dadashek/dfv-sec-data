@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ICU
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-574210633.85618353
+meta,fingerprint_rows,,-1323069419.883863
+meta,fingerprint_cols,,-10262482723.195684
 meta,sha256,,792ce34bd1df268f5097c9e881d6ae03b77560ec5cb4364d2c1a6d274b0a7488
 meta,rows,,6
 meta,status,,R
-meta,counts,,329;18;16
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,329;19;15
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,R,,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,A,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,R,A,A,G,G,G
-gstat,52,,,,,,,,,,,,,,,,R,G,G,A,G,G
+gstat,51,,,,,,,,,,,,,,,,A,A,A,G,G,G
+gstat,52,,,,,,,,,,,,,,,,A,G,G,A,G,G
 panel,C11,mcap_plus,-3989000,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,-2.96326842545829,,G
@@ -141,10 +143,10 @@ panel,AB28,delever,4.461965,71.38,G
 panel,AB29,delever,4.461965,0,G
 panel,AB25,adj_shares,,,G
 panel,AB30,adj_shares,4.461965,,G
-panel,AI17,value,1,,G
-panel,AJ17,value,1.9,,G
-panel,AI18,value,0,,G
-panel,AJ18,value,0,,G
+panel,AI17,value,0,,G
+panel,AJ17,value,0,,G
+panel,AI18,value,1,,G
+panel,AJ18,value,1.9,,G
 panel,AI19,value,2,,G
 panel,AJ19,value,8.71394,,G
 panel,AI20,value,3,,G
@@ -155,8 +157,8 @@ panel,AI22,value,3,,G
 panel,AJ22,value,10.61394,,G
 panel,AI23,value,4,,G
 panel,AJ23,value,19.15206,,G
-panel,C12,value,1,,G
-panel,C13,value,0,,G
+panel,C12,value,0,,G
+panel,C13,value,1,,G
 panel,C14,value,2,,G
 panel,C15,value,3,,G
 panel,C16,value,3,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,5,0,1,R
+family,CT-1,,5,1,0,A
 family,CT-2,,4,0,0,G
 family,CT-3,,12,0,0,G
 family,CT-4,,,,,N
@@ -339,8 +341,8 @@ finding,IN-2,R,2024,shares_basic,407495.7315,374355.4,"no reported fact or docum
 finding,IN-2,R,2024,shares_diluted,407495.7315,374355.4,"no reported fact or documented sum of facts equals this value; the README selection gives 374,355 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0000950170-25-046200) x split factor 0.1)"
 finding,IN-2,A,2024,shares_outstanding,650639,597724.6,"equals CommonStockSharesOutstanding 2024-12-31 (10-K 0001437749-26-009797), not the README selection; the README selection gives 597,725 (CommonStockSharesOutstanding 2024-12-31 (10-K 0000950170-25-046200) x split factor 0.1)"
 finding,IN-3d,A,2024,debt,574000,,"LongTermDebtCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-25), whose comparative balance sheet re-reports 48 other balances at that date"
-finding,CT-1,R,2021,total_assets,105934441,364441,assets vs liabilities + equity (+ minority interest): 99.66% apart
-finding,CT-5,R,2021,eps,-144.6910261,2.3896233984965964,EPS vs net income to common / weighted shares: 101.65% apart
+finding,CT-1,A,2021,total_assets,105934441,364441,"assets vs liabilities + equity (+ minority interest): 99.66% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-22-013725) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 105,570,000 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-5,R,2021,eps,-144.6910261,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2021,cfo,-1169826,-5114000,"four quarters vs the year: 77.13% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,75317,-4596000,"four quarters vs the year: 101.64% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,-23013000,-12190000,"four quarters vs the year: 47.03% apart (an older year: quarters may be as first filed, the year restated)"

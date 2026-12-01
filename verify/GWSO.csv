@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GWSO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,146810775.82596329
+meta,fingerprint_rows,,288308702.93425888
+meta,fingerprint_cols,,3645752073.9961419
 meta,sha256,,7ed30d373f3d6f4efa26c478558438377f47d205ac5dd5933ea75f6594796399
 meta,rows,,6
 meta,status,,A
 meta,counts,,340;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2024-11-20
 grid,5,value,,,,,,,,,,,,,,,2019,2020,2021,2022,2023,TTM
@@ -322,8 +324,8 @@ instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2022,long_term_debt,0,300000,"NotesPayable 300,000 counted on the other side; the README does not say which side it is on; the README selection gives 300,000 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,300000,0,"equals LoansPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2023,da,15850,,AmortizationOfIntangibleAssets 62 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001477932-24-003836)); no Depreciation fact shows whether it is inside (D13)
-finding,IN-3b,A,TTM,da,13659,,AmortizationOfIntangibleAssets 62 is reported beside a combined D&A (DepreciationAndAmortization YTD 2024-09-30 + FY 2023-12-31 - YTD 2023-09-30); no Depreciation fact shows whether it is inside (D13)
+finding,IN-3b,A,2023,da,15850,,accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 62 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001477932-24-003836)); no Depreciation fact shows whether it is inside (D13)
+finding,IN-3b,A,TTM,da,13659,,accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 62 is reported beside a combined D&A (DepreciationAndAmortization YTD 2024-09-30 + FY 2023-12-31 - YTD 2023-09-30); no Depreciation fact shows whether it is inside (D13)
 finding,IN-3d,A,2020,debt,0,,"DebtCurrent at 2020-12-31 is not reported again by the next 10-K (filed 2022-04-04), whose comparative balance sheet re-reports 25 other balances at that date"
 finding,IN-3d,A,2022,debt,300000,,"NotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-06-24), whose comparative balance sheet re-reports 27 other balances at that date"
 finding,CT-6,A,2021,net_income,-601252,-1246895,"four quarters vs the year: 51.78% apart (an older year: quarters may be as first filed, the year restated)"

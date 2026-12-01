@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MBIO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-229125135.41873825
+meta,fingerprint_rows,,6607133548.0622168
+meta,fingerprint_cols,,23850634058.758766
 meta,sha256,,f949b831d061cbe0753d0f9bf85e272aedf41c15845ee629c4323f471a1080c2
 meta,rows,,11
 meta,status,,R
-meta,counts,,588;25;12
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,592;26;7
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -64,9 +66,9 @@ grid,52,value,,,,,,,,,,,,0.7796229592552744,0.653332425624617,0.8899363057324841
 gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,R,R,G,G,G,G
-gstat,8,,,,,,,,,,,R,R,R,R,,,,,,,
-gstat,9,,,,,,,,,,,,,R,R,,,,,,,
-gstat,10,,,,,,,,,,,,,R,R,,,,,,,
+gstat,8,,,,,,,,,,,G,G,G,G,,,,,,,
+gstat,9,,,,,,,,,,,,,A,A,,,,,,,
+gstat,10,,,,,,,,,,,,,G,G,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
 gstat,13,,,,,,,,,,,,,,,A,A,A,A,,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,R,G,G
 gstat,33,,,,,,,,,,,,,,,,R,R,G,G,G,G
 gstat,34,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,36,,,,,,,,,,,,,,,,R,R,G,R,G,G
+gstat,36,,,,,,,,,,,,,,,,R,R,G,A,G,G
 gstat,37,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,50,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,
 gstat,51,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,R,R,A,A,A,A,,,
+gstat,52,,,,,,,,,,,,,G,A,A,A,A,A,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-3956000,,G
 panel,C26,over_price,-0.6857536539046536,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0.23761000000000002,,G
-family,IN-2,,282,14,11,R
+family,IN-2,,286,14,7,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,11,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,25,0,0,G
 family,CT-4,,8,1,0,A
-family,CT-5,,4,1,1,R
+family,CT-5,,4,2,0,A
 family,CT-6,,26,0,0,G
 family,CT-7,,9,0,0,G
 family,SU-1,,,,,N
@@ -189,8 +191,8 @@ family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
 family,BT-2,,1,0,0,G
 inexp,revenue,,,,,,,,,,,,,,,,,,,,,
-instat,revenue,,,,,,,,,,,R,R,R,R,,,,,,,
-insrc,revenue,,,,,,,,,,,,,,,,,,,,,
+instat,revenue,,,,,,,,,,,G,G,G,G,,,,,,,
+insrc,revenue,,,,,,,,,,,SalesRevenueNet four quarters to 2016-12-31|,Revenues four quarters to 2017-12-31|,Revenues four quarters to 2018-12-31|,Revenues four quarters to 2019-12-31|,,,,,,,
 inexp,cost_of_revenue,,,,,,,,,,,,,,,,,,,,,
 instat,cost_of_revenue,,,,,,,,,,,,,,,,,,,,,
 insrc,cost_of_revenue,,,,,,,,,,,,,,,,,,,,,
@@ -320,16 +322,12 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0
 inexp,assets_avg,,,,,,,,,,,13749500,45496000,53123500,58099500,91672500,117535000,108796000,55082000,13525000,13450500,17022000
 instat,assets_avg,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2016,revenue,0,,no reported fact or documented sum of facts equals this value
 finding,IN-2,A,2016,shares_outstanding,15165244,303304.88,"share basis differs from the SEC split chain by 50; the README selection gives 303,305 (CommonStockSharesOutstanding 2016-12-31 (10-K 0001144204-17-017831) x split factor 0.02)"
 finding,IN-2,A,2017,cash,34975000,35475000,"equals CashEquivalentsAtCarryingValue, which the README does not list for cash (undocumented tag); the README selection gives 3.5475e+07 (CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents 2017-12-31 (10-K 0001144204-18-017988))"
-finding,IN-2,R,2017,revenue,0,,no reported fact or documented sum of facts equals this value
 finding,IN-2,A,2017,shares_outstanding,25236255,504725.10000000003,"share basis differs from the SEC split chain by 50; the README selection gives 504,725 (CommonStockSharesOutstanding 2017-12-31 (10-K 0001144204-18-017988) x split factor 0.02)"
-finding,IN-2,R,2018,revenue,0,,no reported fact or documented sum of facts equals this value
 finding,IN-2,A,2018,shares_outstanding,26610183,532203.66,"share basis differs from the SEC split chain by 50; the README selection gives 532,204 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001144204-19-014624) x split factor 0.02)"
 finding,IN-2,A,2019,debt,13429000,14679000,"leaves out ShortTermBorrowings 1,250,000 that the README total includes; the README selection gives 1.4679e+07 (ShortTermBorrowings + NotesPayable)"
 finding,IN-2,A,2019,long_term_debt,12179000,13429000,"equals LongTermNotesPayable, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.3429e+07 (debt - short-term debt)"
-finding,IN-2,R,2019,revenue,0,,no reported fact or documented sum of facts equals this value
 finding,IN-2,A,2019,shares_outstanding,39403519,788070.38,"share basis differs from the SEC split chain by 50; the README selection gives 788,070 (CommonStockSharesOutstanding 2019-12-31 (10-K 0001104659-20-034130) x split factor 0.02)"
 finding,IN-2,A,2020,shares_outstanding,70920693,1418413.86,share basis differs from the SEC split chain by 50; the README selection gives 1.41841e+06 (CommonStockSharesOutstanding 2020-12-31 (10-K 0001558370-21-003433) x split factor 0.02)
 finding,IN-2,R,2021,eps,-511.4756747,-38,no reported fact or documented sum of facts equals this value; the README selection gives -38 (EarningsPerShareBasic 2021-01-01..2021-12-31 (10-K 0001558370-23-004979) / split factor 0.02)
@@ -353,7 +351,7 @@ finding,IN-3d,A,2020,debt,0,,"ShortTermBorrowings at 2020-12-31 is not reported 
 finding,IN-3d,A,2023,debt,0,,"LongTermNotesPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-28), whose comparative balance sheet re-reports 48 other balances at that date"
 finding,CT-4,A,2024,cash,-145000,605000,CFO + CFI + CFF vs change in cash: 123.97% apart
 finding,CT-5,A,2021,eps,-511.4756747,-508.2381845072879,EPS vs net income to common / weighted shares: 0.63% apart
-finding,CT-5,R,2024,eps,-38.57,-25.83582637904792,EPS vs net income to common / weighted shares: 33.02% apart
+finding,CT-5,A,2024,eps,-38.57,-25.83582637904792,"EPS vs net income to common / weighted shares: 33.02% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001558370-25-003913); two-class or participating-security allocations are not income to common / shares"
 finding,CP-3,A,2023,cash,6234000,75656000,cash moved 0.0824x from the prior year
 finding,CP-3,A,2023,equity,123000,46273000,equity moved 0.00266x from the prior year
 finding,CP-3,A,2023,total_assets,17742000,92422000,total_assets moved 0.192x from the prior year

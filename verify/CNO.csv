@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CNO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2730029113121.1362
+meta,fingerprint_rows,,24801208098169.738
+meta,fingerprint_cols,,92960646655781.109
 meta,sha256,,08bbaf19ce9151ca343bfbb9e648ebc6a0667c8d5c32f3e806fc3ccddec3187d
 meta,rows,,19
-meta,status,,R
-meta,counts,,1063;73;1
+meta,status,,A
+meta,counts,,1064;73;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,526,48,1,R
+family,IN-2,,527,48,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -317,13 +319,12 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
-inexp,assets_avg,,,,,,32616150000,33526650000,34456000000,32982400000,31140500000,31550150000,32542750000,32275050000,32535350000,34485400000,35772150000,34771800000,34117800000,36439850000,38319950000,38801450000
-instat,assets_avg,,,,,R,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+inexp,assets_avg,,,,,31121700000,32616150000,33526650000,34456000000,32982400000,31140500000,31550150000,32542750000,32275050000,32535350000,34485400000,35772150000,34771800000,34117800000,36439850000,38319950000,38801450000
+instat,assets_avg,,,,,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2009,income_tax,60100000,87900000,"equals IncomeTaxExpenseBenefit 2009-01-01..2009-12-31 (10-K 0001224608-11-000009), not the README selection; the README selection gives 8.79e+07 (IncomeTaxExpenseBenefit 2008-12-31..2009-12-31 (10-K 0001224608-12-000011))"
 finding,IN-2,A,2009,long_term_debt,0,1037400000,"NotesPayable 1,037,400,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.0374e+09 (debt - short-term debt)"
 finding,IN-2,A,2009,short_term_debt,1037400000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,R,2010,assets_avg,31121700000,,not the average of the start and end total assets
 finding,IN-2,A,2010,da,346500000,465300000,"equals DepreciationDepletionAndAmortization 2009-12-31..2010-12-31 (10-K 0001224608-13-000017), not the README selection; the README selection gives 4.653e+08 (DepreciationDepletionAndAmortization 2009-12-31..2010-12-31 (10-K 0001224608-12-000011))"
 finding,IN-2,A,2010,ebitda,753200000,872000000,"equals operating income + D&A, not the README selection; the README selection gives 8.72e+08 (operating income + D&A)"
 finding,IN-2,A,2010,income_tax,103900000,8900000,"equals IncomeTaxExpenseBenefit 2010-01-01..2010-12-31 (10-K 0001224608-11-000009), not the README selection; the README selection gives 8.9e+06 (IncomeTaxExpenseBenefit 2009-12-31..2010-12-31 (10-K 0001224608-12-000011))"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CCB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,119658446639.51169
+meta,fingerprint_rows,,453463840900.88788
+meta,fingerprint_cols,,3937921256311.1523
 meta,sha256,,8aa57d0952987394efc17d72ca56a28ae5d29eff6632ff366033098253e60a39
 meta,rows,,10
 meta,status,,A
 meta,counts,,551;13;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -321,9 +323,9 @@ inexp,assets_avg,,,,,,,,,,,,,878931500,1040318000,1447324000,2200819500,28899920
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-3d,A,2024,debt,60000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-27), whose comparative balance sheet re-reports 95 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,123679000,273028000,"cash interest paid is used while InterestIncomeExpenseNet 273,028,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,119079000,310065000,"cash interest paid is used while InterestIncomeExpenseNet 310,065,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,118806000,340375000,"cash interest paid is used while InterestIncomeExpenseNet 340,375,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,123679000,273028000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 273,028,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,119079000,310065000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 310,065,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,118806000,340375000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 340,375,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2018,cash,9200000,2528000,CFO + CFI + CFF vs change in cash: 72.52% apart
 finding,CT-4,A,2019,cash,3591000,240000,CFO + CFI + CFF vs change in cash: 93.32% apart
 finding,CT-4,A,2020,cash,-24945000,2410000,CFO + CFI + CFF vs change in cash: 109.66% apart

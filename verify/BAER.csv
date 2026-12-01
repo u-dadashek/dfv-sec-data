@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BAER
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,4844411486.0041952
+meta,fingerprint_rows,,11169450225.505157
+meta,fingerprint_cols,,167566746142.45148
 meta,sha256,,44ade2b5c953a52298b192c5d8f3d936d72ed6494e964ecda1d14ccaee23ebb1
 meta,rows,,5
 meta,status,,A
 meta,counts,,322;12;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -320,8 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,,,,,,,,,,,,,289724500,282139500,310557500,338681500
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
-finding,IN-3b,A,2022,da,9091000,,"AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001628280-24-012213)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,11089000,,"AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001628280-24-012213)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,9091000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001628280-24-012213)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,11089000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001628280-24-012213)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2024,debt,208424000,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-06), whose comparative balance sheet re-reports 81 other balances at that date"
 finding,CT-1,A,2022,total_assets,305979000,305979000,"balances with TemporaryEquityCarryingAmountAttributableToParent 489,022,000, but only a filing that does not report these balances carries it (ambiguous vintage)"
 finding,CT-1,A,2023,total_assets,273470000,273470000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 354,840,000), which the liabilities and equity leave out"

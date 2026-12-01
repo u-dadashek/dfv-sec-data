@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MAIN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,180213577991.75299
+meta,fingerprint_rows,,582373831372.84912
+meta,fingerprint_cols,,6617838747776.4355
 meta,sha256,,fb4d68b621d1f80bbae137b67c120ec125dec78ba2aaa563afb4c454e2e2e415
 meta,rows,,7
-meta,status,,R
-meta,counts,,312;17;5
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,312;22;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,R,R,A,R,R,R,G
+gstat,36,,,,,,,,,,,,,,,A,A,A,A,A,A,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-26.525130095537218,,G
 panel,C30,over_price,1.0922114274776764,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,4.06,,R
+panel,C35,over_price,4.06,,A
 panel,C36,over_price,0.5422600866611262,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,7,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,1,1,5,R
+family,CT-5,,1,6,0,A
 family,CT-6,,11,0,0,G
 family,CT-7,,0,4,0,A
 family,SU-1,,,,,N
@@ -332,12 +334,12 @@ finding,IN-2,A,2025,long_term_debt,,2457594000,"blank, but the filing reports it
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,2588928000,"blank, but the filing reports it: the README selection gives 2.58893e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,CT-5,R,2020,eps,2.1,0.44718924521355846,EPS vs net income to common / weighted shares: 78.71% apart
-finding,CT-5,R,2021,eps,2.65,4.796368517283332,EPS vs net income to common / weighted shares: 44.75% apart
+finding,CT-5,A,2020,eps,2.1,0.44718924521355846,"EPS vs net income to common / weighted shares: 78.71% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001396440-23-000035); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2021,eps,2.65,4.796368517283332,"EPS vs net income to common / weighted shares: 44.75% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001396440-23-000035); two-class or participating-security allocations are not income to common / shares"
 finding,CT-5,A,2022,eps,3.29,3.2438096330590556,EPS vs net income to common / weighted shares: 1.40% apart
-finding,CT-5,R,2023,eps,4.14,5.230278972667624,EPS vs net income to common / weighted shares: 20.85% apart
-finding,CT-5,R,2024,eps,4.09,5.853068151990614,EPS vs net income to common / weighted shares: 30.12% apart
-finding,CT-5,R,2025,eps,3.95,5.521269731569414,EPS vs net income to common / weighted shares: 28.46% apart
+finding,CT-5,A,2023,eps,4.14,5.230278972667624,"EPS vs net income to common / weighted shares: 20.85% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001396440-24-000055); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2024,eps,4.09,5.853068151990614,"EPS vs net income to common / weighted shares: 30.12% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001396440-25-000018); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2025,eps,3.95,5.521269731569414,"EPS vs net income to common / weighted shares: 28.46% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001396440-26-000016); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2022,retained_earnings,25478000,49306000,retained earnings change vs net income - dividends: 48.33% apart
 finding,CT-7,A,2023,retained_earnings,128731000,204147000,retained earnings change vs net income - dividends: 36.94% apart
 finding,CT-7,A,2024,retained_earnings,196460000,151236000,retained earnings change vs net income - dividends: 23.02% apart

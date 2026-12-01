@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1344748414564.3306
-meta,sha256,,8ddceffb9e2ea77734070253306adf00aa554e19a288966a6e754787a7aee64d
+meta,fingerprint,,1352583414564.344
+meta,fingerprint_rows,,2483366056728.418
+meta,fingerprint_cols,,49082365669897.703
+meta,sha256,,cd9486deb8e76ad4c7dbfd79128d310d4dabd7f0ce33f8eb32dde107c8cd6eb4
 meta,rows,,4
 meta,status,,A
-meta,counts,,233;8;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,236;6;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -21,8 +23,8 @@ grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,8879333333.333334,12373000000
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,0.12039284038333332
-grid,13,value,,,,,,,,,,,,,,,,,,,,0.07816603783333333
-grid,14,value,,,,,,,,,,,,,,,,,,,,-0.20022641656666665
+grid,13,value,,,,,,,,,,,,,,,,,,,,0.07649217805333333
+grid,14,value,,,,,,,,,,,,,,,,,,,,-0.19399065686666664
 grid,15,value,,,,,,,,,,,,,,,,,,,,
 grid,16,value,,,,,,,,,,,,,,,,,,,0.5037961803666667,0.43921497163333334
 grid,17,value,,,,,,,,,,,,,,,,,,,0.1959716270849977,0.18754307686726882
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,G,G
 gstat,19,,,,,,,,,,,,,,,,,,,,G,G
 gstat,20,,,,,,,,,,,,,,,,,,,,G,G
 gstat,21,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,,,,A,A,G
+gstat,22,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,,,A,G,A
 gstat,24,,,,,,,,,,,,,,,,,,,A,G,A
 gstat,25,,,,,,,,,,,,,,,,,,,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,51,,,,,,,,,,,,,,,,,,,A,A,G
-gstat,52,,,,,,,,,,,,,,,,,,,A,A,A
+gstat,51,,,,,,,,,,,,,,,,,,,G,A,G
+gstat,52,,,,,,,,,,,,,,,,,,,A,G,A
 panel,C11,mcap_plus,44874000000,,G
 panel,C22,over_ev,8371000000,,G
 panel,C26,over_price,2.767213020430558,,G
@@ -162,13 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,0,,G
 panel,C18,value,15.98091,,G
-family,IN-2,,125,4,0,A
+family,IN-2,,126,4,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,1,2,0,A
+family,CT-1,,3,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,10,0,0,G
 family,CT-4,,1,1,0,A
@@ -293,9 +295,9 @@ insrc,debt,,,,,,,,,,,,,,,,,,,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLe
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
-inexp,minority_interest,,,,,,,,,,,,,,,,,,,3470000000,3557000000,3429000000
-instat,minority_interest,,,,,,,,,,,,,,,,,,,G,G,G
-insrc,minority_interest,,,,,,,,,,,,,,,,,,,MinorityInterest|0002007855-26-000013,MinorityInterest|0002007855-26-000013,MinorityInterest|0002007855-26-000088
+inexp,minority_interest,,,,,,,,,,,,,,,,,,1385000000,4999000000,5253000000,3429000000
+instat,minority_interest,,,,,,,,,,,,,,,,,,G,G,G,G
+insrc,minority_interest,,,,,,,,,,,,,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount|0002007855-26-000013,MinorityInterest+RedeemableNoncontrollingInterestEquityCarryingAmount|0002007855-26-000013,MinorityInterest+RedeemableNoncontrollingInterestEquityCarryingAmount|0002007855-26-000013,MinorityInterest|0002007855-26-000088
 inexp,equity,,,,,,,,,,,,,,,,,,,2897000000,6743000000,11064000000
 instat,equity,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,equity,,,,,,,,,,,,,,,,,,,StockholdersEquity|0002007855-26-000013,StockholdersEquity|0002007855-26-000013,StockholdersEquity|0002007855-26-000088
@@ -324,7 +326,5 @@ finding,IN-2,A,2024,long_term_debt,29344000000,29334000000,another split of the 
 finding,IN-2,A,2024,short_term_debt,190000000,200000000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2e+08 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,43171000000,43162000000,another split of the debt total than the README export rule; the README selection gives 4.3162e+10 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,1694000000,1703000000,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.703e+09 (short-term debt)"
-finding,CT-1,A,2024,total_assets,43491000000,43491000000,"balances only with redeemable or temporary equity (RedeemableNoncontrollingInterestEquityCarryingAmount 1,529,000,000), which the liabilities and equity leave out"
-finding,CT-1,A,2025,total_assets,53446000000,53446000000,"balances only with redeemable or temporary equity (RedeemableNoncontrollingInterestEquityCarryingAmount 1,696,000,000), which the liabilities and equity leave out"
 finding,CT-4,A,2024,cash,-1258000000,-2264000000,CFO + CFI + CFF vs change in cash: 44.43% apart
 finding,CT-7,A,2025,retained_earnings,2109000000,2268000000,retained earnings change vs net income - dividends: 7.01% apart

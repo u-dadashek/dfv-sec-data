@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CISO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1013693494.7893285
+meta,fingerprint_rows,,4584626712.7619181
+meta,fingerprint_cols,,42927471941.929169
 meta,sha256,,464768572226c8399dfc0fd6c46e53ac8ead92b1f61c42689c84d945fef65fbc
 meta,rows,,9
-meta,status,,R
-meta,counts,,569;28;3
+meta,status,,A
+meta,counts,,569;31;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -67,7 +69,7 @@ gstat,7,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,A,G,G,G
 gstat,9,,,,,,,,,,,,,,,A,A,A,A,,,A
 gstat,10,,,,,,,,,,,,,,,,G,G,A,,,G
-gstat,11,,,,,,,,,,,,,,,G,G,G,A,,,R
+gstat,11,,,,,,,,,,,,,,,G,G,G,A,,,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
 gstat,13,,,,,,,,,,,,,,,,,A,A,,,A
 gstat,14,,,,,,,,,,,,,,,,,,,,,
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,G,G,G,A,,,G
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,G,G,A,,,
 gstat,21,,,,,,,,,,,,,G,G,G,G,G,A,G,G,G
-gstat,22,,,,,,,,,,,,,G,G,G,G,G,G,G,R,G
+gstat,22,,,,,,,,,,,,,G,G,G,G,G,G,G,A,G
 gstat,23,,,,,,,,,,,,,,,A,A,G,A,A,G,A
 gstat,24,,,,,,,,,,,,,,,A,A,G,A,A,G,A
 gstat,25,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,G,G,G,,,G
 gstat,33,,,,,,,,,,,,,,G,G,G,A,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,,G,A,A,,,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,R,R,G,G,A,G,G,G,G
+gstat,36,,,,,,,,,,,,,A,A,G,G,A,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,G,G,G,G,,,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,G,G,G,G,G,G,G,
 gstat,48,,,,,,,,,,,,,,,,G,G,G,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,G,A,G,G,G,G,G,R,G
-gstat,52,,,,,,,,,,,,,,,A,A,G,A,A,R,A
+gstat,51,,,,,,,,,,,,,G,A,G,G,G,G,G,A,G
+gstat,52,,,,,,,,,,,,,,,A,A,G,A,A,A,A
 panel,C11,mcap_plus,7685071,,A
 panel,C22,over_ev,-7036685,,A
 panel,C26,over_price,-0.06373105931375804,,G
@@ -117,7 +119,7 @@ panel,C28,over_price,-0.16861089208840246,,A
 panel,C30,over_price,0.009911990973685229,,G
 panel,C31,over_price,-0.21442043563561902,,G
 panel,C34,over_ev,-14700664,,A
-panel,C35,over_price,-0.19999999999999998,,R
+panel,C35,over_price,-0.19999999999999998,,A
 panel,C36,over_price,-0.012152341338250714,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,-0.04962418072720786,,G
@@ -168,11 +170,11 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
-family,CT-1,,8,0,1,R
+family,CT-1,,8,1,0,A
 family,CT-2,,9,0,0,G
 family,CT-3,,24,0,0,G
 family,CT-4,,6,1,0,A
-family,CT-5,,6,1,2,R
+family,CT-5,,6,3,0,A
 family,CT-6,,23,1,0,A
 family,CT-7,,6,1,0,A
 family,SU-1,,0,2,0,A
@@ -329,17 +331,17 @@ finding,IN-2,A,2024,short_term_debt,16314058,11682030,"follows the published deb
 finding,IN-2,A,TTM,debt,8136847,4072580,"a sum of reported debt balances (LongTermDebt + LongTermDebtCurrent), not the README composition; the README selection gives 4.07258e+06 (LongTermDebt)"
 finding,IN-2,A,TTM,short_term_debt,8128534,4064267,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,IN-3b,A,2021,debt,7210699,17519530,"LongTermDebtCurrent 10,308,831 is reported at this date but not in debt (LongTermDebt + LoansPayableCurrent)"
-finding,IN-3b,A,2021,debt,7210699,10308831,"LongTermDebtCurrent 10,308,831 is reported at this date, more than the whole debt total (LongTermDebt + LoansPayableCurrent)"
+finding,IN-3b,A,2021,debt,7210699,10308831,"LongTermDebtCurrent 10,308,831 is reported at this date, more than the whole debt total (LongTermDebt + LoansPayableCurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2022,da,3071917,3074454,"Depreciation 736,181 + AmortizationOfIntangibleAssets 2,338,273 exceed the combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001493152-23-010229))"
 finding,IN-3d,A,2020,debt,2939014,,"ConvertibleNotesPayable at 2020-12-31 is not reported again by the next 10-K (filed 2022-04-15), whose comparative balance sheet re-reports 52 other balances at that date"
 finding,IN-3d,A,2021,debt,7210699,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-31), whose comparative balance sheet re-reports 71 other balances at that date"
 finding,IN-3d,A,2023,debt,17181716,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 70 other balances at that date"
 finding,IN-3d,A,2024,debt,16351330,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-30), whose comparative balance sheet re-reports 66 other balances at that date"
-finding,CT-1,R,2025,total_assets,25028253,22856273,assets vs liabilities + equity (+ minority interest): 8.68% apart
+finding,CT-1,A,2025,total_assets,25028253,22856273,"assets vs liabilities + equity (+ minority interest): 8.68% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001493152-26-013324) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 2,171,980 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2023,cash,112776,-770721,CFO + CFI + CFF vs change in cash: 114.63% apart
-finding,CT-5,R,2018,eps,0,0.05124085713919708,EPS vs net income to common / weighted shares: 100.00% apart
-finding,CT-5,R,2019,eps,-0.15,-0.21825770330156513,EPS vs net income to common / weighted shares: 31.27% apart
-finding,CT-5,A,2022,eps,-3.6,-3.641311611607721,EPS vs net income to common / weighted shares: 1.13% apart
+finding,CT-5,A,2018,eps,0,0.05124085713919708,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2019,eps,-0.15,-0.21825770330156513,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2022,eps,-3.6,-3.641311611607721,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,2023,revenue,57058757,39066956,"four quarters vs the year: 31.53% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2019,retained_earnings,-1478948,-1354368,retained earnings change vs net income - dividends: 8.42% apart
 finding,SU-1,A,2021,acquisitions,2050057,,"acquisitions is positive (2,050,057); outlays are negative"

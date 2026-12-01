@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DKL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,119221104042.82187
+meta,fingerprint_rows,,678721890136.04065
+meta,fingerprint_cols,,2971566526399.2993
 meta,sha256,,7b2a1dc139a5397c5a08644c017d1d222da62fbb51cc79823faecebccf47efa9
 meta,rows,,17
 meta,status,,R
 meta,counts,,890;41;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -342,7 +344,7 @@ finding,IN-2,A,2020,long_term_debt,,997702000,"blank, but the filing reports it:
 finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,2156051000,2145522000,another split of the debt total than the README export rule; the README selection gives 2.14552e+09 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,0,10529000,another split of the debt total than the README export rule; the README selection gives 1.0529e+07 (short-term debt)
-finding,IN-3b,A,2010,da,2810000,,"AmortizationOfIntangibleAssets 1,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001552797-13-000009)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,2810000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001552797-13-000009)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2011,da,4820000,4857000,"Depreciation 3,757,000 + AmortizationOfIntangibleAssets 1,100,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2011-01-01..2011-12-31 (10-K 0001552797-13-000009))"
 finding,IN-3b,A,2012,da,8675000,8711000,"Depreciation 7,611,000 + AmortizationOfIntangibleAssets 1,100,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001552797-13-000009))"
 finding,IN-3c,A,2011,debt,60600000,30300000,"LinesOfCreditCurrent and LongTermDebtAndCapitalLeaseObligationsCurrent carry the same 30,300,000 and both are counted"

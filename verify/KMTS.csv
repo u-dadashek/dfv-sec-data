@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KMTS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,479740854.19480073
+meta,fingerprint_rows,,416919977.91507643
+meta,fingerprint_cols,,30013390414.835495
 meta,sha256,,e0e4f859f70332672de5a1771df5d56b2eaa04799099debfc94dad62b955b524
 meta,rows,,4
 meta,status,,R
-meta,counts,,233;12;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,233;13;1
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-14
 grid,5,value,,,,,,,,,,,,,,,,,2024,2025,2026,TTM
@@ -177,7 +179,7 @@ family,CT-6,,8,1,0,A
 family,CT-7,,2,0,0,G
 family,SU-1,,,,,N
 family,SU-2,,0,0,1,R
-family,SU-3,,0,1,1,R
+family,SU-3,,0,2,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -330,7 +332,7 @@ finding,IN-2,A,TTM,long_term_debt,,72495000,"blank, but the filing reports it: t
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-6,A,2025,net_income,-113814000,-114506000,four quarters vs the year: 0.60% apart
 finding,SU-2,R,2024,shares_outstanding,105808,,"shares_outstanding 105,808 is more than 100x away from the company median 54,184,698"
-finding,SU-3,R,2024,shares_outstanding,105808,19885382,"shares outstanding 105,808 is 0.01x the weighted count 19,885,382"
+finding,SU-3,A,2024,shares_outstanding,105808,19885382,"shares outstanding 105,808 is 0.01x the weighted count 19,885,382; ruling X2: both counts are the filing's own facts as filed (0000950170-25-096609)"
 finding,SU-3,A,2025,shares_outstanding,51348656,24583745,"shares outstanding 51,348,656 is 2.09x the weighted count 24,583,745"
 finding,CP-3,A,2025,cash,237595000,8249000,cash moved 28.8x from the prior year
 finding,CP-3,A,2025,total_assets,295744000,45949000,total_assets moved 6.44x from the prior year

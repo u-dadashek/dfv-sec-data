@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SKYD
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,599228136092.854
+meta,fingerprint_rows,,955306272182.28357
+meta,fingerprint_cols,,21213689197658.648
 meta,sha256,,f748dfd6928649e630e2804ffebdf5a378737e96f068bd73cdbb64118e197e3b
 meta,rows,,3
 meta,status,,R
-meta,counts,,143;1;19
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,143;2;18
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,,,,2023,2024,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,G,G,R
 gstat,34,,,,,,,,,,,,,,,,,,,,,R
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,,,R,G,R
+gstat,36,,,,,,,,,,,,,,,,,,,A,G,R
 gstat,37,,,,,,,,,,,,,,,,,,,,,R
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-12.28117837350777,,R
 panel,C30,over_price,1.2373734265252212,,R
 panel,C31,over_price,-18.06457370619936,,R
 panel,C34,over_ev,,,G
-panel,C35,over_price,,,R
+panel,C35,over_price,,,A
 panel,C36,over_price,,,R
 panel,C37,over_price,,,R
 panel,C38,over_price,,,R
@@ -142,11 +144,11 @@ panel,AB29,delever,1112.841095890411,6210.33,R
 panel,AB25,adj_shares,,,R
 panel,AB30,adj_shares,1112.841095890411,,R
 panel,AI17,value,1,,G
-panel,AJ17,value,149.88259,,G
+panel,AJ17,value,49.7622,,G
 panel,AI18,value,1,,G
-panel,AJ18,value,1196.1490800000001,,G
+panel,AJ18,value,801.42562,,G
 panel,AI19,value,1,,G
-panel,AJ19,value,1000.63715,,G
+panel,AJ19,value,1495.481,,G
 panel,AI20,value,1,,G
 panel,AJ20,value,2346.66882,,G
 panel,AI21,value,1,,G
@@ -172,7 +174,7 @@ family,CT-1,,2,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,6,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,1,0,1,R
+family,CT-5,,1,1,0,A
 family,CT-6,,,,,N
 family,CT-7,,,,,N
 family,SU-1,,,,,N
@@ -339,4 +341,4 @@ finding,IN-2,R,TTM,pretax_income,,635000000,"blank, but the filing reports it: t
 finding,IN-2,R,TTM,revenue,,29433000000,"blank, but the filing reports it: the README selection gives 2.9433e+10 (RevenueFromContractWithCustomerExcludingAssessedTax four quarters to 2026-09-30)"
 finding,IN-2,R,TTM,shares_basic,,1112841095.890411,"blank, but the filing reports it: the README selection gives 1.11284e+09 (WeightedAverageNumberOfSharesOutstandingBasic share-days of four quarters to 2026-09-30)"
 finding,IN-2,R,TTM,shares_diluted,,1116821917.8082192,"blank, but the filing reports it: the README selection gives 1.11682e+09 (WeightedAverageNumberOfDilutedSharesOutstanding share-days of four quarters to 2026-09-30)"
-finding,CT-5,R,2023,eps,-1.02,-0.9325153374233128,EPS vs net income to common / weighted shares: 8.58% apart
+finding,CT-5,A,2023,eps,-1.02,-0.9325153374233128,"EPS vs net income to common / weighted shares: 8.58% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0002041610-26-000011); two-class or participating-security allocations are not income to common / shares"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TWAV
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-1410159669.7987375
+meta,fingerprint_rows,,-6216931567.1161451
+meta,fingerprint_cols,,-46321685153.902023
 meta,sha256,,144524ee17f2670abcfb80d5fc055c769bac9e1f8941c2f9721ad511ab59c806
 meta,rows,,17
 meta,status,,R
 meta,counts,,1012;27;65
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -376,9 +378,9 @@ finding,IN-2,R,2023,shares_basic,186500,10154.26497277677,"rescaled by 18 with n
 finding,IN-2,R,2023,shares_diluted,186500,10154.26497277677,"rescaled by 18 with no split or unit slip in the SEC filings; the README selection gives 10,154.3 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0000746210-24-000009) x split factor 0.00181488)"
 finding,IN-2,R,2023,shares_outstanding,556152.3667,30280.528130671504,"rescaled by 18 with no split or unit slip in the SEC filings; the README selection gives 30,280.5 (CommonStockSharesOutstanding 2023-12-31 (10-K 0000746210-24-000009) x split factor 0.00181488)"
 finding,IN-3b,A,2015,da,2235000,1366869000,"Depreciation 1,366,000,000 + AmortizationOfIntangibleAssets 869,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0000746210-16-000121))"
-finding,IN-3b,A,2020,da,3140000,,"AmortizationOfIntangibleAssets 2,432,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0000746210-21-000024)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2021,da,2736000,,"AmortizationOfIntangibleAssets 2,371,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0000746210-22-000023)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,1903000,,"AmortizationOfIntangibleAssets 1,825,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0000746210-23-000011)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,3140000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,432,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0000746210-21-000024)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,2736000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,371,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0000746210-22-000023)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,1903000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,825,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0000746210-23-000011)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3c,A,2011,debt,1500000,750000,"LongTermDebt and ShortTermBorrowings carry the same 750,000 and both are counted"
 finding,IN-3d,A,2012,debt,12425000,,"ShortTermBorrowings at 2012-12-31 is not reported again by the next 10-K (filed 2014-03-06), whose comparative balance sheet re-reports 65 other balances at that date"
 finding,IN-3d,A,2020,debt,2417000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-29), whose comparative balance sheet re-reports 72 other balances at that date"

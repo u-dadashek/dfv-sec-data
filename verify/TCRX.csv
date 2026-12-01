@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TCRX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,6123616129.5324831
+meta,fingerprint_rows,,22982894557.482811
+meta,fingerprint_cols,,258563775107.7655
 meta,sha256,,691506839550229948dfe5368abf07d1988d583004885933fbd7e62030d17d21
 meta,rows,,7
 meta,status,,A
 meta,counts,,407;6;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -325,4 +327,4 @@ finding,IN-3d,A,2023,debt,30047000,,"LongTermDebt at 2023-12-31 is not reported 
 finding,IN-3d,A,2024,debt,32072000,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-04), whose comparative balance sheet re-reports 47 other balances at that date"
 finding,CT-1,A,2020,total_assets,49738000,49738000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 59,681,000), which the liabilities and equity leave out"
 finding,CT-4,A,2021,cash,131050000,126614000,CFO + CFI + CFF vs change in cash: 3.38% apart
-finding,SU-3,A,2021,shares_outstanding,23976942,11662672,"shares outstanding 23,976,942 is 2.06x the weighted count 11,662,672"
+finding,SU-3,A,2021,shares_outstanding,23976942,11662672,"accepted by exception EX2 (raw A): shares outstanding 23,976,942 is 2.06x the weighted count 11,662,672 (a cover-page count, dated after the period end)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AVBC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,34171364267.957355
-meta,sha256,,ece818ef6a0dbaa6ff3de0a9b7714d08acad25eac874b8d450a1255d0ed7c9c2
+meta,fingerprint_rows,,64436131660.238579
+meta,fingerprint_cols,,1166237873811.1226
+meta,sha256,,ef4deff289ab2258b3badeedc7e2221a757118761196b776cd27b588bac62c85
 meta,rows,,3
-meta,status,,R
-meta,counts,,162;4;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,161;4;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -154,15 +156,15 @@ panel,AJ21,value,586.5688400000001,,G
 panel,AI22,value,2,,G
 panel,AJ22,value,210.455,,G
 panel,AI23,value,12,,G
-panel,AJ23,value,1624.1449400000004,,G
+panel,AJ23,value,1443.8176600000004,,G
 panel,C12,value,0,,G
 panel,C13,value,0,,G
 panel,C14,value,0,,G
 panel,C15,value,0,,G
 panel,C16,value,5,,G
 panel,C17,value,210.455,,G
-panel,C18,value,1624.1449400000004,,G
-family,IN-2,,78,0,0,G
+panel,C18,value,1443.8176600000004,,G
+family,IN-2,,77,0,0,G
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,0,1,0,A
 family,CT-5,,2,0,0,G
 family,CT-6,,9,0,0,G
 family,CT-7,,1,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,215270000,211981000,230546000
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001193125-26-129221,RetainedEarningsAccumulatedDeficit|0001193125-26-129221,RetainedEarningsAccumulatedDeficit|0001193125-26-458706
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,0,20076250,19238111
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,,G,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001193125-26-129221,CommonStockSharesOutstanding|0001193125-26-129221,CommonStockSharesOutstanding|0001193125-26-458706
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,20076250,19238111
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,G,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001193125-26-129221,CommonStockSharesOutstanding|0001193125-26-458706
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -320,8 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,2746814500,2781057000
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-3e,A,2024,interest_expense,50554000,73260000,"cash interest paid is used while InterestIncomeExpenseNet 73,260,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,44234000,86541000,"cash interest paid is used while InterestIncomeExpenseNet 86,541,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,39112000,96731000,"cash interest paid is used while InterestIncomeExpenseNet 96,731,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,50554000,73260000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 73,260,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,44234000,86541000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 86,541,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,39112000,96731000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 96,731,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2025,cash,83010000,243000,CFO + CFI + CFF vs change in cash: 99.71% apart
-finding,SU-1,R,2024,shares_outstanding,0,,shares_outstanding is not positive

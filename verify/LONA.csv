@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LONA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1210968690.2261376
-meta,sha256,,9d40b250a5faad7ab6e9541e8d483847740647cbddf6336a39878be365aaf212
+meta,fingerprint,,1195883690.2261376
+meta,fingerprint_rows,,15942534346.210068
+meta,fingerprint_cols,,78346812744.905426
+meta,sha256,,385a5d94c0b48e1dd7be39f877b2c57394310bce037f0354b5bf4f6c96ca553e
 meta,rows,,8
-meta,status,,R
-meta,counts,,426;7;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,427;7;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,R,,,,,,,
+gstat,52,,,,,,,,,,,,,,A,,,,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-135778000,,G
 panel,C26,over_price,-7.671294036251881,,A
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,9919161.2809,,G
 panel,C18,value,9919161.2809,,G
-family,IN-2,,208,2,1,R
+family,IN-2,,209,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -288,7 +290,7 @@ inexp,long_term_debt,,,,,,,,,,,,,,1553000,,,,,,,
 instat,long_term_debt,,,,,,,,,,,,,,A,,,,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,1553000,,,,,,,
-instat,debt,,,,,,,,,,,,,,R,,,,,,,
+instat,debt,,,,,,,,,,,,,,G,,,,,,,
 insrc,debt,,,,,,,,,,,,,,ConvertibleDebtNoncurrent|0001564590-21-015495,,,,,,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,7 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent
 inexp,assets_avg,,,,,,,,,,,,,,,140876000,305785500,295080500,209199000,109512000,75465000,34084500
 instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2019,debt,,1553000,"blank, but the filing reports it: the README selection gives 1.553e+06 (ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2019,long_term_debt,,1553000,"blank, but the filing reports it: the README selection gives 1.553e+06 (debt - short-term debt)"
 finding,IN-2,A,2019,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-1,A,2019,total_assets,2189000,2189000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 17,051,000), which the liabilities and equity leave out"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VRNO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,90051568048.543579
+meta,fingerprint_rows,,334655257496.06537
+meta,fingerprint_cols,,3135225335209.1968
 meta,sha256,,575dedafc8bc433412536bf83339c09f458d74db6e4033194883ae27decdfc31
 meta,rows,,7
 meta,status,,R
-meta,counts,,446;4;4
+meta,counts,,446;5;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,33,,,,,,,,,,,,,,,G,R,G,G,G,G,A
 gstat,34,,,,,,,,,,,,,,,,,G,G,G,G,A
 gstat,35,,,,,,,,,,,,,,,,,,,,,A
-gstat,36,,,,,,,,,,,,,,,R,R,G,A,G,A,
+gstat,36,,,,,,,,,,,,,,,A,R,G,A,G,A,
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,7,0,0,G
 family,CT-3,,19,0,0,G
 family,CT-4,,5,0,0,G
-family,CT-5,,2,2,2,R
+family,CT-5,,2,3,1,R
 family,CT-6,,15,0,0,G
 family,CT-7,,1,0,0,G
 family,SU-1,,,,,N
@@ -322,9 +324,9 @@ instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,R,2021,shares_basic,61435488.4,58088686.400000006,no reported fact or documented sum of facts equals this value; the README selection gives 5.80887e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2021-01-01..2021-12-31 (10-K 0001628280-23-009918) x split factor 0.2)
 finding,IN-2,R,2021,shares_diluted,61435488.4,58088686.400000006,no reported fact or documented sum of facts equals this value; the README selection gives 5.80887e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-01-01..2021-12-31 (10-K 0001628280-23-009918) x split factor 0.2)
-finding,IN-3b,A,TTM,da,117741000,,"AmortizationOfIntangibleAssets 58,057,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
-finding,CT-5,R,2020,eps,0.75,0.7275138725515126,EPS vs net income to common / weighted shares: 3.00% apart
+finding,IN-3b,A,TTM,da,117741000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 58,057,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,CT-5,A,2020,eps,0.75,0.7275138725515126,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,R,2021,eps,-1,-0.9360550635746228,EPS vs net income to common / weighted shares: 6.39% apart
-finding,CT-5,A,2023,eps,-1.7,-1.7117389184407663,EPS vs net income to common / weighted shares: 0.69% apart
-finding,CT-5,A,2025,eps,-3.55,-3.57301094482516,EPS vs net income to common / weighted shares: 0.64% apart
+finding,CT-5,A,2023,eps,-1.7,-1.7117389184407663,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2025,eps,-3.55,-3.57301094482516,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CP-3,A,2021,cash,99118000,16402000,cash moved 6.04x from the prior year

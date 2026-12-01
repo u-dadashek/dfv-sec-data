@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SSM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-625343351.66926289
+meta,fingerprint_rows,,-953495878.17556453
+meta,fingerprint_cols,,-21079148912.684757
 meta,sha256,,5e00c9f607a8748a083a7f0c106aab10f2bfc5440f9a5485c8e573447733e5b6
 meta,rows,,2
-meta,status,,R
-meta,counts,,90;2;1
+meta,status,,A
+meta,counts,,90;3;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,,,,,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,,,,,,-199.5152603231598,-60.506702412868634
 grid,52,value,,,,,,,,,,,,,,,,,,,0.12268102932375823,0
 gstat,5,,,,,,,,,,,,,,,,,,,,G,G
 gstat,6,,,,,,,,,,,,,,,,,,,,G,G
-gstat,7,,,,,,,,,,,,,,,,,,,,R,A
+gstat,7,,,,,,,,,,,,,,,,,,,,A,A
 gstat,8,,,,,,,,,,,,,,,,,,,,,
 gstat,9,,,,,,,,,,,,,,,,,,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -78,11 +80,11 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
-gstat,22,,,,,,,,,,,,,,,,,,,,R,A
-gstat,23,,,,,,,,,,,,,,,,,,,,R,A
-gstat,24,,,,,,,,,,,,,,,,,,,,R,A
-gstat,25,,,,,,,,,,,,,,,,,,,,R,A
-gstat,26,,,,,,,,,,,,,,,,,,,,R,A
+gstat,22,,,,,,,,,,,,,,,,,,,,A,A
+gstat,23,,,,,,,,,,,,,,,,,,,,A,A
+gstat,24,,,,,,,,,,,,,,,,,,,,A,A
+gstat,25,,,,,,,,,,,,,,,,,,,,A,A
+gstat,26,,,,,,,,,,,,,,,,,,,,A,A
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
@@ -96,7 +98,7 @@ gstat,36,,,,,,,,,,,,,,,,,,,,,
 gstat,37,,,,,,,,,,,,,,,,,,,,,
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,,,,,,R,A
+gstat,40,,,,,,,,,,,,,,,,,,,,A,A
 gstat,41,,,,,,,,,,,,,,,,,,,,,
 gstat,42,,,,,,,,,,,,,,,,,,,,,
 gstat,43,,,,,,,,,,,,,,,,,,,,,
@@ -177,7 +179,7 @@ family,CT-6,,2,0,0,G
 family,CT-7,,,,,N
 family,SU-1,,,,,N
 family,SU-2,,,,,N
-family,SU-3,,0,1,1,R
+family,SU-3,,0,2,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -321,5 +323,5 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,,,,,
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,,
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,,
 finding,IN-2,A,2025,cash,205000,243000,"equals CashAndCashEquivalentsAtCarryingValue 2025-12-31 (10-Q 0001171843-26-005543), not the README selection; the README selection gives 243,000 (CashAndCashEquivalentsAtCarryingValue 2025-12-31 (10-Q 0001171843-26-003535))"
-finding,SU-3,R,2025,shares_diluted,8034644,,"diluted 8,034,644 vs basic 1,456,914: not the same split basis"
-finding,SU-3,A,TTM,shares_outstanding,4095162,1689828.625,"shares outstanding 4,095,162 is 2.42x the weighted count 1,689,829"
+finding,SU-3,A,2025,shares_diluted,8034644,,"diluted 8,034,644 vs basic 1,456,914: not the same split basis; ruling X2: both counts are the filing's own facts as filed (0001171843-26-002178)"
+finding,SU-3,A,TTM,shares_outstanding,4095162,1689828.625,"accepted by exception EX2 (raw A): shares outstanding 4,095,162 is 2.42x the weighted count 1,689,829 (a cover-page count, dated after the period end)"

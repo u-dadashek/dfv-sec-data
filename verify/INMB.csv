@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INMB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,2091092755.2135277
-meta,sha256,,ef2ad761b24d31f2c4917e2bf9985c9a0c58cba8e75b4ae733277465d3c2ef2c
+meta,fingerprint,,2112884755.297364
+meta,fingerprint_rows,,12573877629.315987
+meta,fingerprint_cols,,83833195225.04007
+meta,sha256,,eaea9d079731f3bd884e3fda986b5c7e2ca557ba392168adc98c9cb53ebcce19
 meta,rows,,10
 meta,status,,A
-meta,counts,,523;14;0
+meta,counts,,525;12;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -21,7 +23,7 @@ grid,9,unconfirmed,,,,,,,,,,,,,,,,188638.66666666666,236666.66666666666,181000,7
 grid,10,value,,,,,,,,,,,,,,,,0.0023418857291333333,0.002974641724333333,0.0022130765593666667,0.0013046763523666665,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
-grid,13,value,,,,,,,,,,,,,,,,-0.32197026193333333,-0.4269918131333334,-0.6266954007666666,,
+grid,13,value,,,,,,,,,,,,,,,,-0.32197026193333333,-0.3990463335666667,-0.5987499212,,
 grid,14,value,,,,,,,,,,,,,,,,,,,,
 grid,15,value,,,,,,,,,,,,,,,,,,,,
 grid,16,value,,,,,,,,,,,,,,,,,,,,
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,G,G,G,G,G,
 gstat,22,,,,,,,,,,,,,,,,G,G,A,G,G,G
-gstat,23,,,,,,,,,,,,,,,,A,A,A,A,,
-gstat,24,,,,,,,,,,,,,,,,A,A,A,A,,
+gstat,23,,,,,,,,,,,,,,,,A,A,G,A,,
+gstat,24,,,,,,,,,,,,,,,,A,A,G,A,,
 gstat,25,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,256,4,0,A
+family,IN-2,,258,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
@@ -285,10 +287,10 @@ inexp,short_term_debt,,,,,,,,,,,,,,,160000,704000,5303000,9921000,0,,
 instat,short_term_debt,,,,,,,,,,,,,,,G,G,G,G,A,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,,0,14296000,9697000,7264000,15000000,,
-instat,long_term_debt,,,,,,,,,,,,,,,G,G,G,A,A,,
+instat,long_term_debt,,,,,,,,,,,,,,,G,G,G,G,A,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,160000,15000000,15000000,17185000,15000000,,
-instat,debt,,,,,,,,,,,,,,,G,G,G,A,G,,
+instat,debt,,,,,,,,,,,,,,,G,G,G,G,G,,
 insrc,debt,,,,,,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent|0001213900-22-010573,LongTermDebt|0001213900-22-010573,LongTermDebt|0001213900-23-016875,LongTermDebtCurrent+OtherLongTermDebt|0001213900-24-027206;0001213900-23-035972,LongTermDebt|0001013762-25-003354,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,8 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,,17888406,20916831.5,32563128.5,70300500,90870000,69398000,48281500,35956500,27433000
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2023,debt,9921000,17185000,"leaves out OtherLongTermDebt 7,264,000 that the README total includes; the README selection gives 1.7185e+07 (LongTermDebtCurrent + OtherLongTermDebt)"
-finding,IN-2,A,2023,long_term_debt,0,7264000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,15000000,"blank, but the filing reports it: the README selection gives 1.5e+07 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2021,debt,15000000,15704000,"LongTermDebtAndCapitalLeaseObligationsCurrent 704,000 is reported at this date but not in debt (LongTermDebt)"

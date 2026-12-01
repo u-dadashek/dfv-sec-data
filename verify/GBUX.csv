@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GBUX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2127617887.2692463
+meta,fingerprint_rows,,5153668153.7911844
+meta,fingerprint_cols,,56919797556.801369
 meta,sha256,,8a166d65e5f9032d16fe17c7e14e96e47b948b781239d96de2365727d0271374
 meta,rows,,5
-meta,status,,R
-meta,counts,,293;12;1
+meta,status,,A
+meta,counts,,293;13;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-20
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,G
 gstat,21,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,,,G,A,R,A,G
-gstat,24,,,,,,,,,,,,,,,,,G,A,R,A,G
+gstat,23,,,,,,,,,,,,,,,,,G,A,A,A,G
+gstat,24,,,,,,,,,,,,,,,,,G,A,A,A,G
 gstat,25,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,,,G,G,G,A,G
-gstat,52,,,,,,,,,,,,,,,,,G,A,R,A,G
+gstat,52,,,,,,,,,,,,,,,,,G,A,A,A,G
 panel,C11,mcap_plus,2592752,,G
 panel,C22,over_ev,-1385025,,G
 panel,C26,over_price,-0.0009276374744292176,,G
@@ -164,7 +166,7 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,152,8,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,1,R
+family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,163900,0,0,2855820,2671788
 instat,debt,,,,,,,,,,,,,,,,,G,A,A,G,G
-insrc,debt,,,,,,,,,,,,,,,,,LoansPayableCurrent+ConvertibleNotesPayable|0001640334-25-001693,LongTermDebt|0001640334-25-001693,LongTermDebt|0001640334-25-001693,LoansPayableCurrent+NotesPayableCurrent+ConvertibleNotesPayable+ConvertibleDebtNoncurrent|0001640334-26-000737,LoansPayableCurrent+NotesPayableCurrent+ConvertibleNotesPayable+ConvertibleDebtNoncurrent|0001640334-26-001865
+insrc,debt,,,,,,,,,,,,,,,,,LoansPayableCurrent+ConvertibleNotesPayable|0001640334-25-001693,LongTermDebt|0001640334-25-001693,LongTermDebt|0001640334-25-001693,LoansPayableCurrent+NotesPayableCurrent+ConvertibleNotesPayable|0001640334-26-000737,LoansPayableCurrent+NotesPayableCurrent+ConvertibleNotesPayable|0001640334-26-001865
 inexp,preferred_stock,,,,,,,,,,,,,,,,,0,0,0,0,1000
 instat,preferred_stock,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,,,,,PreferredStockValue|0001640334-25-001693,PreferredStockValue|0001640334-25-001693,PreferredStockValue|0001640334-25-001693,PreferredStockValue|0001640334-26-000737,PreferredStockValue|0001640334-26-001865
@@ -329,7 +331,7 @@ finding,IN-2,A,2024,issuance,,0,"blank, while the filing reports zero (ProceedsF
 finding,IN-2,A,2024,operating_lease_current,,0,"blank, while the filing reports zero (OperatingLeaseLiabilityCurrent 2024-12-31 (10-K/A 0001640334-25-001693))"
 finding,IN-2,A,2024,short_term_debt,526150,0,"equals DebtInstrumentCarryingAmount, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,A,2024,debt,526150,1481315,"NotesPayableCurrent 955,165 is reported at this date but not in debt (LoansPayableCurrent)"
-finding,IN-3b,R,2024,debt,526150,955165,"NotesPayableCurrent 955,165 is reported at this date, more than the whole debt total (LoansPayableCurrent)"
+finding,IN-3b,A,2024,debt,526150,955165,"NotesPayableCurrent 955,165 is reported at this date, more than the whole debt total (LoansPayableCurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,CT-4,A,2025,cash,108433,-18374,CFO + CFI + CFF vs change in cash: 116.95% apart
 finding,CT-7,A,2025,retained_earnings,-27243432,-4095562,retained earnings change vs net income - dividends: 84.97% apart
 finding,CP-3,A,2025,debt,2855820,526150,debt moved 5.43x from the prior year

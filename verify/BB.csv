@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,142030048651.09619
+meta,fingerprint_rows,,882698088993.40027
+meta,fingerprint_cols,,4345295858167.8799
 meta,sha256,,f58f653a3dd74dee375a4adcfd5d01bcc5e33e1459dea30ea8736345f7bdb3da
 meta,rows,,10
-meta,status,,R
-meta,counts,,634;22;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,635;25;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-24
 grid,5,value,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,G,G,G,G,A,,,G
 gstat,20,,,,,,,,,,,,,,G,G,G,G,A,,,G
 gstat,21,,,,,,,,,,,,G,G,G,G,G,G,A,G,G,G
 gstat,22,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-gstat,23,,,,,,,,,,,,,,A,R,,A,A,A,A,A
-gstat,24,,,,,,,,,,,,,,A,R,,A,A,A,A,A
+gstat,23,,,,,,,,,,,,,,A,A,,A,A,A,A,A
+gstat,24,,,,,,,,,,,,,,A,A,,A,A,A,A,A
 gstat,25,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,G,G,G,G,A,,,G
 gstat,49,,,,,,,,,,,,,,,,,,A,,,
 gstat,50,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,G,A,G,G,G,G,G,A,G
-gstat,52,,,,,,,,,,,,,,A,R,,A,A,A,A,A
+gstat,52,,,,,,,,,,,,,,A,A,,A,A,A,A,A
 panel,C11,mcap_plus,-180400000,,G
 panel,C22,over_ev,99400000,,A
 panel,C26,over_price,0.16745246133219874,,G
@@ -162,11 +164,11 @@ panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,40.9,,G
 panel,C18,value,40.9,,G
-family,IN-2,,351,10,1,R
+family,IN-2,,352,12,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
-family,IN-3d,,,,,N
+family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
 family,CT-1,,9,0,0,G
 family,CT-2,,10,0,0,G
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,LiabilitiesCurrent|0001070235-20-000025,Li
 inexp,total_liabilities,,,,,,,,,,,,,1332000000,1359000000,1314000000,1011000000,822000000,619000000,575700000,499200000,471400000
 instat,total_liabilities,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,Liabilities|0001070235-20-000025,Liabilities|0001070235-20-000025,Liabilities|0001070235-21-000029,Liabilities|0001070235-22-000048,Liabilities|0001070235-23-000054,Liabilities|0001070235-24-000057,Liabilities|0001070235-25-000068,Liabilities|0001070235-26-000039,Liabilities|0001070235-26-000115
-inexp,short_term_debt,,,,,,,,,,,,,,,,,0,0,0,0,0
-instat,short_term_debt,,,,,,,,,,,,,,,,,A,A,A,A,A
+inexp,short_term_debt,,,,,,,,,,,,,,,0,,0,0,0,0,0
+instat,short_term_debt,,,,,,,,,,,,,,,A,,A,A,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,0,194000000,195300000,196500000,197100000
-instat,long_term_debt,,,,,,,,,,,,,,,,,A,A,A,A,A
+inexp,long_term_debt,,,,,,,,,,,,,,,0,,0,194000000,195300000,196500000,197100000
+instat,long_term_debt,,,,,,,,,,,,,,,A,,A,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,0,194000000,195300000,196500000,197100000
-instat,debt,,,,,,,,,,,,,,G,R,,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,FinanceLeaseLiability|,,,LongTermDebt|0001070235-24-000057,LongTermDebt|0001070235-24-000057,LongTermDebt|0001070235-25-000068,LongTermDebt|0001070235-26-000039,LongTermDebt|0001070235-26-000115
+inexp,debt,,,,,,,,,,,,,,,0,,0,194000000,195300000,196500000,197100000
+instat,debt,,,,,,,,,,,,,,G,G,,G,G,G,G,G
+insrc,debt,,,,,,,,,,,,,,FinanceLeaseLiability|,FinanceLeaseLiability|0001070235-21-000029,,LongTermDebt|0001070235-24-000057,LongTermDebt|0001070235-24-000057,LongTermDebt|0001070235-25-000068,LongTermDebt|0001070235-26-000039,LongTermDebt|0001070235-26-000115
 inexp,preferred_stock,,,,,,,,,,,,,0,0,0,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,PreferredStockValue|0001070235-20-000025,PreferredStockValue|0001070235-20-000025,PreferredStockValue|0001070235-21-000029,PreferredStockValue|0001070235-22-000048,PreferredStockValue|0001070235-23-000054,PreferredStockValue|0001070235-24-000057,PreferredStockValue|0001070235-25-000068,PreferredStockValue|0001070235-26-000039,PreferredStockValue|0001070235-26-000115
@@ -320,7 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0
 inexp,assets_avg,,,,,,,,,,,,,,3928000000,3353000000,2692500000,2123000000,1537000000,1345300000,1270400000,1223550000
 instat,assets_avg,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2021,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2021,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2023,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,194000000,"blank, but the filing reports it: the README selection gives 1.94e+08 (debt - short-term debt)"
@@ -331,7 +334,8 @@ finding,IN-2,A,2026,long_term_debt,,196500000,"blank, but the filing reports it:
 finding,IN-2,A,2026,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,197100000,"blank, but the filing reports it: the README selection gives 1.971e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,TTM,da,15700000,,"AmortizationOfIntangibleAssets 9,400,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-08-31 + FY 2026-02-28 - YTD 2025-08-31); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,15700000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 9,400,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-08-31 + FY 2026-02-28 - YTD 2025-08-31); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3d,A,2021,debt,0,,"FinanceLeaseLiability at 2021-02-28 is not reported again by the next 10-K (filed 2022-04-01), whose comparative balance sheet re-reports 71 other balances at that date"
 finding,CT-4,A,2020,cash,-155000000,-171000000,CFO + CFI + CFF vs change in cash: 9.36% apart
 finding,CT-4,A,2021,cash,-210000000,-163000000,CFO + CFI + CFF vs change in cash: 22.38% apart
 finding,CT-4,A,2022,cash,189000000,164000000,CFO + CFI + CFF vs change in cash: 13.23% apart

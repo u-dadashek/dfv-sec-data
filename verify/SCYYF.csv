@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SCYYF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11252802719.867348
+meta,fingerprint_rows,,80822282966.850159
+meta,fingerprint_cols,,287762239903.00146
 meta,sha256,,6ce302c4b70cdb6c194718f4d8e3cedf5291e0b7ec1950d1dfb077d5250f45e3
 meta,rows,,18
 meta,status,,R
-meta,counts,,850;19;3
+meta,counts,,850;21;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2024-11-13
 grid,5,value,,,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,,,
 gstat,34,,,,,,,,,G,G,G,G,G,G,G,G,G,G,,,
 gstat,35,,,,,,,,,,,,,G,G,G,G,G,G,,,
-gstat,36,,,,,,,G,G,R,R,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,,,,,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,G,G,A,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,A,A,A,A,A,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0.0020189747613486176,,G
 panel,C31,over_price,0.0013424040595332422,,G
 panel,C34,over_ev,-1757353,,G
-panel,C35,over_price,-0.0016521018936666665,,R
+panel,C35,over_price,-0.0016521018936666665,,A
 panel,C36,over_price,-0.0006139956747639982,,A
 panel,C37,over_price,-0.0041975278313846455,,A
 panel,C38,over_price,-0.001023046052558757,,A
@@ -172,7 +174,7 @@ family,CT-1,,15,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,37,0,0,G
 family,CT-4,,8,1,0,A
-family,CT-5,,13,0,2,R
+family,CT-5,,13,2,0,A
 family,CT-6,,24,4,0,A
 family,CT-7,,8,1,0,A
 family,SU-1,,,,,N
@@ -326,8 +328,8 @@ finding,IN-2,A,2014,debt,2500000,5000000,"leaves out LongTermNotesPayable 2,500,
 finding,IN-2,A,2014,long_term_debt,0,2500000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-3d,A,2015,debt,0,,"NotesPayableCurrent at 2015-12-31 is not reported again by the next 10-K (filed 2017-03-16), whose comparative balance sheet re-reports 21 other balances at that date"
 finding,CT-4,A,2012,cash,-501719,-601223,CFO + CFI + CFF vs change in cash: 16.55% apart
-finding,CT-5,R,2012,eps,-0.02,-0.031899756850376215,EPS vs net income to common / weighted shares: 37.30% apart
-finding,CT-5,R,2013,eps,-0.01,-0.15536319163635517,EPS vs net income to common / weighted shares: 93.56% apart
+finding,CT-5,A,2012,eps,-0.02,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2013,eps,-0.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2011,cfo,-4029048,-4146486,"four quarters vs the year: 2.83% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2011,net_income,-7408552,-7156033,"four quarters vs the year: 3.41% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,cfo,-81981,81981,"four quarters vs the year: 200.00% apart (an older year: quarters may be as first filed, the year restated)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SFBS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,624006609417.45068
+meta,fingerprint_rows,,4321061440364.9346
+meta,fingerprint_cols,,18964987271087.18
 meta,sha256,,a79318534c84a4469c4bfd14610a74238012534256f1d6fb41621c16616527cd
 meta,rows,,18
 meta,status,,R
-meta,counts,,982;73;7
+meta,counts,,982;74;7
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,42,0,0,G
 family,CT-4,,10,0,0,G
-family,CT-5,,16,0,0,G
+family,CT-5,,16,1,0,A
 family,CT-6,,44,4,0,A
 family,CT-7,,8,7,0,A
 family,SU-1,,,,,N
@@ -372,9 +374,10 @@ finding,IN-3b,A,2021,da,4100000,4388000,"Depreciation 4,118,000 + AmortizationOf
 finding,IN-3d,A,2016,debt,378000000,,"LinesOfCreditCurrent at 2016-12-31 is not reported again by the next 10-K (filed 2018-02-28), whose comparative balance sheet re-reports 107 other balances at that date"
 finding,IN-3d,A,2017,debt,0,,"LineOfCredit at 2017-12-31 is not reported again by the next 10-K (filed 2019-02-28), whose comparative balance sheet re-reports 107 other balances at that date"
 finding,IN-3d,A,2018,debt,0,,"LineOfCredit at 2018-12-31 is not reported again by the next 10-K (filed 2020-02-25), whose comparative balance sheet re-reports 121 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,498981000,446659000,"cash interest paid is used while InterestIncomeExpenseNet 446,659,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,453254000,535209000,"cash interest paid is used while InterestIncomeExpenseNet 535,209,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,389930000,610120000,"cash interest paid is used while InterestIncomeExpenseNet 610,120,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,498981000,446659000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 446,659,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,453254000,535209000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 535,209,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,389930000,610120000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 610,120,000 is reported for the period (not an expense tag the README lists)"
+finding,CT-5,A,2009,eps,0.003850453682,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2014,cfo,64115000,65086000,four quarters vs the year: 1.49% apart
 finding,CT-6,A,2015,cfo,74424000,76717000,"four quarters vs the year: 2.99% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2016,revenue,205209000,204104000,four quarters vs the year: 0.54% apart

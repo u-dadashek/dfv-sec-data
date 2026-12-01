@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BDC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,540470225349.74884
+meta,fingerprint_rows,,4594285509534.6133
+meta,fingerprint_cols,,16752484365219.062
 meta,sha256,,c17c7b1f4e8e9426a8bbb1ffba402f6538c2093222f2cc522e79aef617440d96
 meta,rows,,19
 meta,status,,R
 meta,counts,,1279;46;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,G,G,G,G,G,G,G,G,A,A,A,A,A,A,A,A,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,590210000,551155000,550926000,1151205000,1367036000,1767922000,1753021000,1620161000,1560748000,1463200000,1439484000,1573726000,1460454000,1167495000,1211014000,1140594000,1295567000,3058935000
 instat,debt,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0000950123-11-018365,LongTermDebt|0001193125-12-087394,LongTermDebt|0001193125-12-087394,LongTermDebt|0001193125-13-082378,LongTermDebt|0001193125-14-071414,LongTermDebt|0001193125-15-057344,LongTermDebt|0001193125-16-477756,LongTermDebt|0000913142-17-000005,LongTermDebtNoncurrent|0000913142-18-000006,LongTermDebtNoncurrent|0000913142-19-000004,LongTermDebtNoncurrent|0000913142-20-000008,LongTermDebtNoncurrent|0000913142-21-000007,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-22-000007;0000913142-23-000008,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-23-000008,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-24-000007,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-25-000005,LongTermDebt+FinanceLeaseLiability|0000913142-26-000042;0000913142-26-000009,LongTermDebt+FinanceLeaseLiability|0000913142-26-000042
+insrc,debt,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0000950123-11-018365,LongTermDebtCurrent+LongTermDebtNoncurrent|0000950123-11-018365,LongTermDebt|0001193125-12-087394,LongTermDebt|0001193125-13-082378,LongTermDebt|0001193125-14-071414,LongTermDebt|0001193125-15-057344,LongTermDebt|0001193125-16-477756,LongTermDebt|0000913142-17-000005,LongTermDebtNoncurrent|0000913142-18-000006,LongTermDebtNoncurrent|0000913142-19-000004,LongTermDebtNoncurrent|0000913142-20-000008,LongTermDebtNoncurrent|0000913142-21-000007,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-22-000007;0000913142-23-000008,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-23-000008,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-24-000007,LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-25-000005,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0000913142-26-000042;0000913142-26-000009,LongTermDebt+FinanceLeaseLiability|0000913142-26-000042
 inexp,preferred_stock,,,,0,0,,,,,0,1000,1000,1000,0,,,,,,,
 instat,preferred_stock,,,,G,G,,,,,G,G,G,G,G,,,,,,,
 insrc,preferred_stock,,,,PreferredStockValue|0000950123-11-018365,PreferredStockValue|0000950123-11-018365,,,,,PreferredStockValue|0000913142-16-000007,PreferredStockValue|0000913142-17-000005,PreferredStockValue|0000913142-18-000006,PreferredStockValue|0000913142-19-000004,PreferredStockValue|0000913142-20-000008,,,,,,,
@@ -338,7 +340,7 @@ finding,IN-2,A,2023,long_term_debt,,1211014000,"blank, but the filing reports it
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,1140594000,"blank, but the filing reports it: the README selection gives 1.14059e+09 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2008,da,56836000,,"AmortizationOfIntangibleAssets 9,874,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2008-01-01..2008-12-31 (10-K 0000950123-11-018365)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2008,da,56836000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 9,874,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2008-01-01..2008-12-31 (10-K 0000950123-11-018365)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2015,da,150342000,150391000,"Depreciation 46,600,000 + AmortizationOfIntangibleAssets 103,791,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0001193125-16-477756))"
 finding,IN-3d,A,2016,debt,1620161000,,"LongTermDebt at 2016-12-31 is not reported again by the next 10-K (filed 2018-02-13), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,CT-2,R,2017,gross_profit,934039000,1103778000,gross profit vs revenue - cost: 15.38% apart

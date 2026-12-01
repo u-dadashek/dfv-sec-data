@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KMPR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,958836225187.87256
+meta,fingerprint_rows,,7891880247114.6934
+meta,fingerprint_cols,,31869849888423.223
 meta,sha256,,9edaa3ce94121fda1cb6aef623e539091c4a373f6563f686387b48d460c3cdb7
 meta,rows,,19
 meta,status,,R
-meta,counts,,1017;77;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,1018;77;3
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,G,A,A,G,G,G,G,G,G,G,,,,,,,,
 gstat,34,,,,,,,,,G,G,G,G,G,,,,,,,,
 gstat,35,,,,,,,,,,,,,G,,,,,,,,
-gstat,36,,,G,R,R,G,G,G,G,G,G,A,A,G,G,G,G,G,G,G,G
+gstat,36,,,R,R,R,G,G,G,G,G,G,A,A,G,G,G,G,G,G,G,G
 gstat,37,,,,,G,,,,G,G,G,G,G,G,G,A,A,A,A,G,G
 gstat,38,,,,,,,,,,,,,G,G,G,A,A,A,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,5,,G
 panel,C17,value,0,,G
 panel,C18,value,367.88,,G
-family,IN-2,,508,47,1,R
+family,IN-2,,509,47,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,14,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,34,0,0,G
 family,CT-4,,16,0,0,G
-family,CT-5,,14,2,2,R
+family,CT-5,,14,2,3,R
 family,CT-6,,45,6,0,A
 family,CT-7,,3,13,0,A
 family,SU-1,,,,,N
@@ -317,9 +319,9 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
-inexp,assets_avg,,,,,,8222200000,7971900000,7832750000,7744900000,7934750000,8123300000,8293350000,9960550000,12267000000,13665500000,14629200000,14140250000,13028150000,12686550000,12551550000,12048700000
-instat,assets_avg,,,,,R,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+inexp,assets_avg,,,,,8466000000,8222200000,7971900000,7832750000,7744900000,7934750000,8123300000,8293350000,9960550000,12267000000,13665500000,14629200000,14140250000,13028150000,12686550000,12551550000,12048700000
+instat,assets_avg,,,,,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2008,cash,,184200000,blank; only a filing after the year's own 10-K reports 1.842e+08 (Cash + CashEquivalentsAtCarryingValue) (D11)
 finding,IN-2,A,2008,short_term_investments,,0,"blank, while the filing reports zero (zero by rule)"
 finding,IN-2,A,2009,buybacks,,0,"blank, while the filing reports zero (PaymentsForRepurchaseOfCommonStock 2008-12-31..2009-12-31 (10-K 0000860748-12-000034))"
@@ -329,7 +331,6 @@ finding,IN-2,A,2009,pretax_income,229600000,228000000,"equals IncomeLossFromCont
 finding,IN-2,A,2009,revenue,2933400000,2752100000,"equals Revenues 2009-01-01..2009-12-31 (10-K 0001193125-11-023337), not the README selection; the README selection gives 2.7521e+09 (Revenues 2008-12-31..2009-12-31 (10-K 0000860748-12-000034))"
 finding,IN-2,A,2009,short_term_debt,561400000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2010,acquisitions,,0,"blank, while the filing reports zero (PaymentsToAcquireBusinessesNetOfCashAcquired 2009-12-31..2010-12-31 (10-K 0000860748-12-000034))"
-finding,IN-2,R,2010,assets_avg,8466000000,,not the average of the start and end total assets
 finding,IN-2,A,2010,ebitda,214700000,225100000,"equals operating income + D&A, not the README selection; the README selection gives 2.251e+08 (operating income + D&A)"
 finding,IN-2,A,2010,income_tax,77400000,67500000,"equals IncomeTaxExpenseBenefit 2010-01-01..2010-12-31 (10-K 0001193125-11-023337), not the README selection; the README selection gives 6.75e+07 (IncomeTaxExpenseBenefit 2009-12-31..2010-12-31 (10-K 0000860748-12-000034))"
 finding,IN-2,A,2010,long_term_debt,0,609800000,"NotesPayable 609,800,000 counted on the other side; the README does not say which side it is on; the README selection gives 6.098e+08 (debt - short-term debt)"
@@ -370,8 +371,9 @@ finding,IN-2,A,2022,long_term_debt,,1386900000,"blank, but the filing reports it
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2019,debt,778900000,,"FinanceLeaseLiability at 2019-12-31 is not reported again by the next 10-K (filed 2021-02-10), whose comparative balance sheet re-reports 78 other balances at that date"
 finding,IN-3d,A,2020,debt,1173000000,,"FinanceLeaseLiability at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-10), whose comparative balance sheet re-reports 79 other balances at that date"
-finding,CT-5,R,2009,eps,-2.64,2.6507823590192587,EPS vs net income to common / weighted shares: 199.59% apart
-finding,CT-5,R,2010,eps,-2.98,2.992808181423189,EPS vs net income to common / weighted shares: 199.57% apart
+finding,CT-5,R,2008,eps,0.47,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2009,eps,-2.64,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2010,eps,-2.98,,EPS has the opposite sign to net income to common
 finding,CT-5,A,2017,eps,2.34,2.354632139852295,EPS vs net income to common / weighted shares: 0.62% apart
 finding,CT-5,A,2018,eps,3.25,3.2691652880339266,EPS vs net income to common / weighted shares: 0.59% apart
 finding,CT-6,A,2010,revenue,2743400000,2642500000,"four quarters vs the year: 3.68% apart (an older year: quarters may be as first filed, the year restated)"

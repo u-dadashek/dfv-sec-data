@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SNDR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,413134699794.18781
+meta,fingerprint_rows,,2391766577528.2778
+meta,fingerprint_cols,,11950312376963.381
 meta,sha256,,87ff25ad932702dad241790250721f05a5a01438250b21d2ff897d9de1972c13
 meta,rows,,12
 meta,status,,A
 meta,counts,,769;30;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,G,G,G,G,A,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,684300000,429800000,405000000,361700000,307000000,270300000,215100000,302100000,523400000,402000000,389600000
 instat,debt,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,LongTermDebt|0001692063-18-000056,LongTermDebt|0001692063-18-000056,LongTermDebt|0001692063-19-000043,LongTermDebt+FinanceLeaseLiability|0001692063-20-000032,LongTermDebt+FinanceLeaseLiability|0001692063-21-000056,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001692063-22-000050,LongTermDebt+FinanceLeaseLiability|0001692063-23-000190;0001692063-23-000027,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001692063-24-000038,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001692063-25-000023,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001692063-26-000013,LongTermDebtCurrent+LongTermDebtNoncurrent|0001692063-26-000062
+insrc,debt,,,,,,,,,,,LongTermDebt|0001692063-18-000056,LongTermDebt|0001692063-18-000056,LongTermDebt|0001692063-19-000043,LongTermDebt+FinanceLeaseLiability|0001692063-20-000032,LongTermDebt+FinanceLeaseLiability|0001692063-21-000056,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001692063-22-000050,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001692063-24-000038;0001692063-23-000027,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001692063-24-000038,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001692063-25-000023,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001692063-26-000013,LongTermDebtCurrent+LongTermDebtNoncurrent|0001692063-26-000062
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -322,25 +324,25 @@ instat,assets_avg,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2020,long_term_debt,268400000,266600000,another split of the debt total than the README export rule; the README selection gives 2.666e+08 (debt - short-term debt)
 finding,IN-2,A,2020,short_term_debt,38600000,40400000,another split of the debt total than the README export rule; the README selection gives 4.04e+07 (short-term debt)
-finding,IN-3b,A,2015,da,236300000,,"AmortizationOfIntangibleAssets 400,000 is reported beside a combined D&A (DepreciationAndAmortization 2015-01-01..2015-12-31 (10-K 0001692063-18-000056)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2016,da,266000000,,"AmortizationOfIntangibleAssets 900,000 is reported beside a combined D&A (DepreciationAndAmortization 2016-01-01..2016-12-31 (10-K 0001692063-18-000056)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2015,da,236300000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 400,000 is reported beside a combined D&A (DepreciationAndAmortization 2015-01-01..2015-12-31 (10-K 0001692063-18-000056)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2016,da,266000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 900,000 is reported beside a combined D&A (DepreciationAndAmortization 2016-01-01..2016-12-31 (10-K 0001692063-18-000056)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2016,debt,684300000,942958000,"LongTermDebtAndCapitalLeaseObligationsCurrent 258,658,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2017,da,279000000,,"AmortizationOfIntangibleAssets 1,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2017-01-01..2017-12-31 (10-K 0001692063-18-000056)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2017,da,279000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,500,000 is reported beside a combined D&A (DepreciationAndAmortization 2017-01-01..2017-12-31 (10-K 0001692063-18-000056)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2017,debt,429800000,448900000,"LongTermDebtAndCapitalLeaseObligationsCurrent 19,100,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2018,da,291300000,,"AmortizationOfIntangibleAssets 1,400,000 is reported beside a combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0001692063-19-000043)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2018,da,291300000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,400,000 is reported beside a combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0001692063-19-000043)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2018,debt,405000000,456700000,"LongTermDebtAndCapitalLeaseObligationsCurrent 51,700,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2019,da,292900000,,"AmortizationOfIntangibleAssets 700,000 is reported beside a combined D&A (DepreciationAndAmortization 2019-01-01..2019-12-31 (10-K 0001692063-20-000032)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,292900000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 700,000 is reported beside a combined D&A (DepreciationAndAmortization 2019-01-01..2019-12-31 (10-K 0001692063-20-000032)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2019,debt,361700000,417200000,"LongTermDebtAndCapitalLeaseObligationsCurrent 55,500,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2020,debt,307000000,347400000,"LongTermDebtAndCapitalLeaseObligationsCurrent 40,400,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3b,A,2022,da,350000000,,"AmortizationOfIntangibleAssets 1,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001692063-23-000027)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,debt,215100000,288400000,"LongTermDebtAndCapitalLeaseObligationsCurrent 73,300,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3b,A,2023,da,382500000,,"AmortizationOfIntangibleAssets 2,700,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0001692063-24-000038)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,350000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001692063-23-000027)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,debt,215100000,288400000,"LongTermDebtAndCapitalLeaseObligationsCurrent 73,300,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtNoncurrent + FinanceLeaseLiability)"
+finding,IN-3b,A,2023,da,382500000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,700,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0001692063-24-000038)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2023,debt,302100000,406600000,"LongTermDebtAndCapitalLeaseObligationsCurrent 104,500,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtNoncurrent + FinanceLeaseLiability)"
-finding,IN-3b,A,2024,da,413700000,,"AmortizationOfIntangibleAssets 5,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0001692063-25-000023)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,413700000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0001692063-25-000023)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2024,debt,523400000,629400000,"LongTermDebtAndCapitalLeaseObligationsCurrent 106,000,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtNoncurrent + FinanceLeaseLiability)"
-finding,IN-3b,A,2025,da,450000000,,"AmortizationOfIntangibleAssets 7,100,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001692063-26-000013)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,450000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 7,100,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001692063-26-000013)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2025,debt,402000000,413100000,"LongTermDebtAndCapitalLeaseObligationsCurrent 11,100,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtNoncurrent + FinanceLeaseLiability)"
-finding,IN-3b,A,TTM,da,439300000,,"AmortizationOfIntangibleAssets 6,900,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,439300000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,900,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,debt,389600000,401400000,"LongTermDebtAndCapitalLeaseObligationsCurrent 11,800,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtNoncurrent)"
 finding,IN-3d,A,2019,debt,361700000,,"FinanceLeaseLiability at 2019-12-31 is not reported again by the next 10-K (filed 2021-02-19), whose comparative balance sheet re-reports 71 other balances at that date"
 finding,IN-3d,A,2020,debt,307000000,,"FinanceLeaseLiability at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-18), whose comparative balance sheet re-reports 73 other balances at that date"

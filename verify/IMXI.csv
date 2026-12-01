@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IMXI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,37823090875.978905
+meta,fingerprint_rows,,169784333282.53677
+meta,fingerprint_cols,,1078721831384.9238
 meta,sha256,,6730b248dcc3553c848408698cf96cf2633301deebb46d8631cccfbaabbe2727
 meta,rows,,11
 meta,status,,R
-meta,counts,,663;37;6
+meta,counts,,664;37;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -66,7 +68,7 @@ gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
-gstat,10,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
+gstat,10,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
 gstat,13,,,,,,,,,,,,,,A,G,G,G,G,A,A,A
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,351,19,6,R
+family,IN-2,,352,19,5,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
@@ -317,11 +319,10 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|0001
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,23272000,22670000,18582000,15483000,14636000
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001683695-23-000022,OperatingLeaseLiabilityNoncurrent|0001683695-24-000042,OperatingLeaseLiabilityNoncurrent|0001683695-25-000030,OperatingLeaseLiabilityNoncurrent|0001628280-26-015647,OperatingLeaseLiabilityNoncurrent|0001628280-26-072217
-inexp,assets_avg,,,,,,,,,,,,,221209000,226572500,243389500,300004500,426304000,544442000,519594500,490034000,489145500
-instat,assets_avg,,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G
-insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+inexp,assets_avg,,,,,,,,,,,,88364931.5,221209000,226572500,243389500,300004500,426304000,544442000,519594500,490034000,489145500
+instat,assets_avg,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,R,2016,shares_outstanding,11731444.79,5298333,no reported fact or documented sum of facts equals this value; the README selection gives 5.29833e+06 (CommonStockSharesOutstanding 2016-12-31 (10-K 0001213900-17-003999))
-finding,IN-2,R,2017,assets_avg,88364931.5,,not the average of the start and end total assets
 finding,IN-2,A,2017,cff,175447687,12927000,"equals NetCashProvidedByUsedInFinancingActivities 2017-01-01..2017-12-31 (10-K 0001213900-18-003024), not the README selection; the README selection gives 1.2927e+07 (NetCashProvidedByUsedInFinancingActivities 2017-02-01..2017-12-31 (10-K 0001140361-19-005471))"
 finding,IN-2,A,2017,cfi,-174500000,-5275000,"equals NetCashProvidedByUsedInInvestingActivities 2017-01-01..2017-12-31 (10-K 0001213900-18-003024), not the README selection; the README selection gives -5.275e+06 (NetCashProvidedByUsedInInvestingActivities 2017-02-01..2017-12-31 (10-K 0001140361-19-005471))"
 finding,IN-2,A,2017,cfo,-667720,7417000,"equals NetCashProvidedByUsedInOperatingActivities 2017-01-01..2017-12-31 (10-K 0001213900-18-003024), not the README selection; the README selection gives 7.417e+06 (NetCashProvidedByUsedInOperatingActivities 2017-02-01..2017-12-31 (10-K 0001140361-19-005471))"
@@ -348,7 +349,7 @@ finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (sho
 finding,IN-3b,A,2017,da,16645000,16659000,"Depreciation 2,100,000 + AmortizationOfIntangibleAssets 14,559,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2017-02-01..2017-12-31 (10-K 0001140361-19-005471))"
 finding,IN-3b,A,2020,da,10828000,10851000,"Depreciation 3,900,000 + AmortizationOfIntangibleAssets 6,951,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001683695-21-000005))"
 finding,IN-3b,A,2023,da,12866000,12883000,"Depreciation 8,000,000 + AmortizationOfIntangibleAssets 4,883,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001683695-24-000042))"
-finding,IN-3b,A,TTM,da,19086000,,"AmortizationOfIntangibleAssets 4,243,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,19086000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,243,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2024,debt,156623000,,"LongTermDebtCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-06), whose comparative balance sheet re-reports 82 other balances at that date"
 finding,CT-1,A,2017,total_assets,176259327,176259327,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 161,127,060), which the liabilities and equity leave out"
 finding,CT-4,A,2018,cash,13274000,72666419,CFO + CFI + CFF vs change in cash: 81.73% apart

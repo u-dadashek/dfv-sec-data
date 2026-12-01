@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FIEE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1609625438.29317
+meta,fingerprint_rows,,13233496619.106585
+meta,fingerprint_cols,,25783540946.677444
 meta,sha256,,69d45f367310272906c1066757b8c02fca0e69e71abb99183aa62461f61ec7a6
 meta,rows,,17
 meta,status,,R
 meta,counts,,1035;59;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -353,8 +355,8 @@ finding,IN-2,A,2020,shares_outstanding,35074922,1402996.8800000001,share basis d
 finding,IN-2,A,2024,interest_expense,,-82,blank; only a filing after the year's own 10-K reports -82 (InterestExpense 2024-01-01..2024-12-31 (10-K 0001829126-26-002591)) (D11)
 finding,IN-2,A,2025,receivables,2195849,3243273,"equals AccountsReceivableNetCurrent + OtherReceivablesNetCurrent, not the README selection; the README selection gives 3.24327e+06 (AccountsReceivableNetCurrent + OtherReceivablesNetCurrent)"
 finding,IN-3b,A,2024,da,282000,315000,"Depreciation 282,000 + AmortizationOfIntangibleAssets 33,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001829126-26-002591))"
-finding,IN-3b,A,2025,da,160000,,"AmortizationOfIntangibleAssets 282,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001829126-26-002591)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,141000,,"AmortizationOfIntangibleAssets 1,124,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,160000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 282,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001829126-26-002591)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,141000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,124,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3c,A,2021,debt,5133548,5099311,"LoansPayableCurrent and LongTermDebtCurrent carry the same 34,237 and both are counted"
 finding,IN-3d,A,2019,debt,0,,"LinesOfCreditCurrent at 2019-12-31 is not reported again by the next 10-K (filed 2021-04-13), whose comparative balance sheet re-reports 54 other balances at that date"
 finding,IN-3d,A,2020,debt,5030187,,"LongTermDebtCurrent at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-31), whose comparative balance sheet re-reports 68 other balances at that date"
@@ -363,7 +365,7 @@ finding,CT-4,A,2019,cash,1240911,1090911,CFO + CFI + CFF vs change in cash: 12.0
 finding,CT-4,A,2020,cash,204864,-445136,CFO + CFI + CFF vs change in cash: 146.02% apart
 finding,CT-4,A,2023,cash,-320788,179212,CFO + CFI + CFF vs change in cash: 155.87% apart
 finding,CT-5,R,2021,eps,-1.5,-2.255180380854956,EPS vs net income to common / weighted shares: 33.49% apart
-finding,CT-5,A,2022,eps,-8.5,-8.377981254263414,EPS vs net income to common / weighted shares: 1.44% apart
+finding,CT-5,A,2022,eps,-8.5,-8.377981254263414,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,2021,net_income,-3586740,-2198667,"four quarters vs the year: 38.70% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2020,retained_earnings,-16490305,-3858415,retained earnings change vs net income - dividends: 76.60% apart
 finding,CT-7,A,2022,retained_earnings,-14161171,-15549244,retained earnings change vs net income - dividends: 8.93% apart

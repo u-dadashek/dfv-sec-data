@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PLTR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,357834821586.05334
+meta,fingerprint_rows,,954351291181.72656
+meta,fingerprint_cols,,8714249940573.4004
 meta,sha256,,c6f0cee2bff23b6e5a97b148ed92ba70c48510734118e74f708998aab4d148b7
 meta,rows,,9
-meta,status,,R
-meta,counts,,564;13;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,564;14;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,G,G,A,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,A,A,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,11,,,,,,,,,,,,,,,,R,A,A,A,G,G
-gstat,12,,,,,,,,,,,,,,,,R,A,A,,,
+gstat,11,,,,,,,,,,,,,,,,A,A,A,A,G,G
+gstat,12,,,,,,,,,,,,,,,,A,A,A,,,
 gstat,13,,,,,,,,,,,,,,,,,,,,,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,G,G,G,G,G,G,G
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,19,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,20,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,21,,,,,,,,,,,,,G,G,A,G,G,G,G,G,G
-gstat,22,,,,,,,,,,,,,,R,A,G,G,G,G,G,G
+gstat,22,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,A,A,A,,,,,
 gstat,24,,,,,,,,,,,,,,A,A,A,,,,,
 gstat,25,,,,,,,,,,,,,G,G,A,G,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,G,G,A,G,G,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,R,A,A,,,,,
+gstat,51,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,A,A,A,,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,3355290000,,G
 panel,C26,over_price,1.7006794504126554,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,7,0,1,R
+family,CT-1,,7,1,0,A
 family,CT-2,,9,0,0,G
 family,CT-3,,18,0,0,G
 family,CT-4,,3,4,0,A
@@ -327,7 +329,7 @@ finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,2021,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2021,debt,0,,"LongTermDebtNoncurrent at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-21), whose comparative balance sheet re-reports 61 other balances at that date"
-finding,CT-1,R,2019,total_assets,1594025000,-533206000,assets vs liabilities + equity (+ minority interest): 133.45% apart
+finding,CT-1,A,2019,total_assets,1594025000,-533206000,"assets vs liabilities + equity (+ minority interest): 133.45% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-21-060650) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 2,127,231,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2019,cash,137354000,-37188000,CFO + CFI + CFF vs change in cash: 127.07% apart
 finding,CT-4,A,2020,cash,724925000,932169000,CFO + CFI + CFF vs change in cash: 22.23% apart
 finding,CT-4,A,2021,cash,242686000,279351000,CFO + CFI + CFF vs change in cash: 13.13% apart

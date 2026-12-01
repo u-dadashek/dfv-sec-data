@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BETR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,6904989436.8706999
+meta,fingerprint_rows,,15348523895.367798
+meta,fingerprint_cols,,359926786658.8457
 meta,sha256,,74fdc4bd2ab0c180b3d5a0fad031422d20c116132a46a7b2a5aace429ab79ba4
 meta,rows,,6
 meta,status,,R
-meta,counts,,327;31;6
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,327;32;5
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,G,,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,,,,
-gstat,51,,,,,,,,,,,,,,,,A,R,A,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,R,,,,
+gstat,51,,,,,,,,,,,,,,,,A,A,A,G,G,G
+gstat,52,,,,,,,,,,,,,,,,,A,,,,
 panel,C11,mcap_plus,121310000,,G
 panel,C22,over_ev,-171744000,,G
 panel,C26,over_price,-3.664493979801186,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
-family,CT-1,,4,1,1,R
+family,CT-1,,4,2,0,A
 family,CT-2,,,,,N
 family,CT-3,,13,0,0,G
 family,CT-4,,1,2,0,A
@@ -338,7 +340,7 @@ finding,IN-3b,A,2025,da,1000000,14069000,"Depreciation 1,044,000 + AmortizationO
 finding,IN-3d,A,2023,debt,514644000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-19), whose comparative balance sheet re-reports 80 other balances at that date"
 finding,IN-3d,A,2023,debt,514644000,,"LineOfCredit at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-19), whose comparative balance sheet re-reports 80 other balances at that date"
 finding,CT-1,A,2021,total_assets,279089672,279089672,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 243,002,870), which the liabilities and equity leave out"
-finding,CT-1,R,2022,total_assets,282703802,36075315,assets vs liabilities + equity (+ minority interest): 87.24% apart
+finding,CT-1,A,2022,total_assets,282703802,36075315,"assets vs liabilities + equity (+ minority interest): 87.24% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-23-046240) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 246,628,487 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2023,cash,183088000,503305693,CFO + CFI + CFF vs change in cash: 63.62% apart
 finding,CT-4,A,2024,cash,-284650000,-292490000,CFO + CFI + CFF vs change in cash: 2.68% apart
 finding,CT-5,R,2022,eps,-12.54166667,-150.38865590352904,EPS vs net income to common / weighted shares: 91.66% apart

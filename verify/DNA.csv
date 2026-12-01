@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DNA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,5946893194.3669491
+meta,fingerprint_rows,,47832381433.183113
+meta,fingerprint_cols,,1019194788532.5767
 meta,sha256,,0e08cf9ff0d77c93f7c813b18cddebb1d18a50bbdc15ac63a62d5079d4f6cf4c
 meta,rows,,8
-meta,status,,R
-meta,counts,,476;16;1
+meta,status,,A
+meta,counts,,476;17;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,
 gstat,33,,,,,,,,,,,,,,G,G,G,G,G,G,A,A
 gstat,34,,,,,,,,,,,,,,,,G,G,G,G,A,
 gstat,35,,,,,,,,,,,,,,,,,,,,A,
-gstat,36,,,,,,,,,,,,,,R,A,G,G,G,G,G,G
+gstat,36,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,,G,G,G,G,G,
 gstat,38,,,,,,,,,,,,,,,,,,,,G,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,1.3101998447029288,,G
 panel,C31,over_price,-3.7362029889406845,,G
 panel,C34,over_ev,-515641333.3333333,,A
-panel,C35,over_price,-11.526666666666666,,R
+panel,C35,over_price,-11.526666666666666,,A
 panel,C36,over_price,-2.2446046134020237,,G
 panel,C37,over_price,-2.9503787029617943,,G
 panel,C38,over_price,-3.355663508500621,,G
@@ -172,7 +174,7 @@ family,CT-1,,7,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,16,0,0,G
 family,CT-4,,3,3,0,A
-family,CT-5,,6,1,1,R
+family,CT-5,,6,2,0,A
 family,CT-6,,16,3,0,A
 family,CT-7,,5,0,0,G
 family,SU-1,,0,1,0,A
@@ -322,15 +324,15 @@ instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2020,acquisitions,,0,"blank, while the filing reports zero (PaymentsToAcquireBusinessesNetOfCashAcquired 2020-01-01..2020-12-31 (10-K 0000950170-23-007461))"
 finding,IN-3b,A,2025,da,58990000,59000000,"Depreciation 40,300,000 + AmortizationOfIntangibleAssets 18,700,000 exceed the combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001628280-26-012346))"
-finding,IN-3b,A,TTM,da,49536000,,"AmortizationOfIntangibleAssets 17,200,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-01-01..2026-09-30 x 4 / 3 (annualized from 3 new-basis quarters)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,49536000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 17,200,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-01-01..2026-09-30 x 4 / 3 (annualized from 3 new-basis quarters)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2022,debt,2805000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-29), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,IN-3d,A,2023,debt,1536000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-25), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,IN-3d,A,2024,debt,361000,,"FinanceLeaseLiabilityNoncurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-26), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,CT-4,A,2021,cash,1207070000,1169203000,CFO + CFI + CFF vs change in cash: 3.14% apart
 finding,CT-4,A,2022,cash,-224255000,-234212000,CFO + CFI + CFF vs change in cash: 4.25% apart
 finding,CT-4,A,2023,cash,-379409000,-371719000,CFO + CFI + CFF vs change in cash: 2.03% apart
-finding,CT-5,R,2019,eps,-4,-4.154115114798237,EPS vs net income to common / weighted shares: 3.71% apart
-finding,CT-5,A,2020,eps,-4,-3.9727733279032,EPS vs net income to common / weighted shares: 0.68% apart
+finding,CT-5,A,2019,eps,-4,-4.154115114798237,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2020,eps,-4,-3.9727733279032,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,2025,revenue,170155000,140140000,"four quarters vs the year: 17.64% apart (quarters on another basis than the row: restated after a basis break, D15)"
 finding,CT-6,A,TTM,net_income,-227041333.3,-251032000,"four quarters vs the year: 9.56% apart (quarters on another basis than the row: restated after a basis break, D15)"
 finding,CT-6,A,TTM,revenue,89788000,100737000,"four quarters vs the year: 10.87% apart (quarters on another basis than the row: restated after a basis break, D15)"

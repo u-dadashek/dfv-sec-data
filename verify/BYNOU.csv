@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BYNOU
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,359108939
+meta,fingerprint_rows,,1647122454
+meta,fingerprint_cols,,12817591371
 meta,sha256,,822a4e095c0a1e48ce44460f5ccd352700107d835edc108f17dc336a51af96ca
 meta,rows,,7
-meta,status,,R
-meta,counts,,300;12;2
+meta,status,,A
+meta,counts,,300;14;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,,,,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,G,G,A,A,A,R,R
+gstat,51,,,,,,,,,,,,,,,G,G,A,A,A,A,A
 gstat,52,,,,,,,,,,,,,,,,,,A,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,,,G
@@ -122,25 +124,25 @@ panel,C36,over_price,,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
 panel,C19,scale,,,G
-panel,Z9,affine_mcap,-18.677102066588454,6.68479583296567e-08,R
-panel,AA9,tier_hi5,,,R
+panel,Z9,affine_mcap,-18.677102066588454,6.68479583296567e-08,A
+panel,AA9,tier_hi5,,,A
 panel,Z10,value,,,G
 panel,AA10,value,,,G
-panel,Z11,value,,,R
-panel,AA11,value,,,R
+panel,Z11,value,,,A
+panel,AA11,value,,,A
 panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,,,G
 panel,AA13,value,,,G
-panel,Z14,value,-0.2155086405744167,,R
-panel,AA14,value,4,,R
+panel,Z14,value,-0.2155086405744167,,A
+panel,AA14,value,4,,A
 panel,Z15,value,,,G
 panel,AA15,value,,,G
-panel,Z16,rk_verdict,,,R
-panel,Z17,rk_total,,,R
-panel,AB28,delever,,,R
-panel,AB29,delever,,,R
-panel,AB25,adj_shares,,,R
-panel,AB30,adj_shares,,,R
+panel,Z16,rk_verdict,,,A
+panel,Z17,rk_total,,,A
+panel,AB28,delever,,,A
+panel,AB29,delever,,,A
+panel,AB25,adj_shares,,,A
+panel,AB30,adj_shares,,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,0,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,2,3,2,R
+family,CT-1,,2,5,0,A
 family,CT-2,,,,,N
 family,CT-3,,8,0,0,G
 family,CT-4,,4,0,0,G
@@ -324,8 +326,8 @@ finding,IN-3d,A,2023,debt,625000,,"ConvertibleNotesPayableCurrent at 2023-12-31 
 finding,CT-1,A,2022,total_assets,179842619,179842619,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 177,952,353), which the liabilities and equity leave out"
 finding,CT-1,A,2023,total_assets,41858190,41858190,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 39,424,354), which the liabilities and equity leave out"
 finding,CT-1,A,2024,total_assets,12248615,12248615,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 11,916,287), which the liabilities and equity leave out"
-finding,CT-1,R,2025,total_assets,5904232,369660,assets vs liabilities + equity (+ minority interest): 93.74% apart
-finding,CT-1,R,TTM,total_assets,4798730,1885404,assets vs liabilities + equity (+ minority interest): 60.71% apart
+finding,CT-1,A,2025,total_assets,5904232,369660,"assets vs liabilities + equity (+ minority interest): 93.74% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-26-033818) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 5,534,572 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,TTM,total_assets,4798730,1885404,"assets vs liabilities + equity (+ minority interest): 60.71% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-26-120707) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 2,913,326 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-7,A,2022,retained_earnings,-5269978,1160817,retained earnings change vs net income - dividends: 122.03% apart
 finding,CT-7,A,2023,retained_earnings,-5105795,3406689,retained earnings change vs net income - dividends: 166.72% apart
 finding,CT-7,A,2024,retained_earnings,-2484806,-206537,retained earnings change vs net income - dividends: 91.69% apart

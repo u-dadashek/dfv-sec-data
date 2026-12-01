@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PNFP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,880031063193.9082
+meta,fingerprint_rows,,1569101805950.3291
+meta,fingerprint_cols,,28314078168107.668
 meta,sha256,,aaef1f0a23898e4cb58878bebd8e07d7e02e26dc4ed0dd80185190d7509780c0
 meta,rows,,4
 meta,status,,A
 meta,counts,,208;17;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-02
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
@@ -325,13 +327,13 @@ finding,IN-2,A,2024,cash,3342280000,3435925000,"equals restricted-cash reconcili
 finding,IN-2,A,2024,pretax_income,581209000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2025,cash,3473908000,3565082000,"equals restricted-cash reconciliation, not the README selection; the README selection gives 3.56508e+09 (CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents 2025-12-31 (10-K 0002082866-26-000018))"
 finding,IN-2,A,2025,pretax_income,779878000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
-finding,IN-3b,A,2023,da,30200000,,"AmortizationOfIntangibleAssets 7,090,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0002082866-26-000018)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,35100000,,"AmortizationOfIntangibleAssets 6,254,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0002082866-26-000018)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,36800000,,"AmortizationOfIntangibleAssets 5,608,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0002082866-26-000018)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3e,A,2023,interest_expense,1042542000,1262118000,"cash interest paid is used while InterestIncomeExpenseNet 1,262,118,000 is reported for the period"
-finding,IN-3e,A,2024,interest_expense,1342635000,1365590000,"cash interest paid is used while InterestIncomeExpenseNet 1,365,590,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,1253950000,1548261000,"cash interest paid is used while InterestIncomeExpenseNet 1,548,261,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,2129950000,3280261000,"cash interest paid is used while InterestIncomeExpenseNet 3,280,261,000 is reported for the period"
+finding,IN-3b,A,2023,da,30200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 7,090,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0002082866-26-000018)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,35100000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,254,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0002082866-26-000018)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,36800000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,608,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0002082866-26-000018)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3e,A,2023,interest_expense,1042542000,1262118000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 1,262,118,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2024,interest_expense,1342635000,1365590000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 1,365,590,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,1253950000,1548261000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 1,548,261,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,2129950000,3280261000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 3,280,261,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2024,cash,1205576000,1111931000,CFO + CFI + CFF vs change in cash: 7.77% apart
 finding,CT-7,A,2025,retained_earnings,552011000,567203000,retained earnings change vs net income - dividends: 2.68% apart
 finding,SU-1,A,2023,issuance,-3725000,,issuance is negative

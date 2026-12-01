@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BDPT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,468284385.03908437
-meta,sha256,,bc516e9f7236e2029dc6e3069dc5d83699bd712cd7004ad32a788c4073546ef3
+meta,fingerprint,,468278057.03908437
+meta,fingerprint_rows,,746568001.02647424
+meta,fingerprint_cols,,13348881082.115421
+meta,sha256,,8242b3639fff29fd50810b60010a4d76a15afd0b11d055b89c33685d5562b0a1
 meta,rows,,11
 meta,status,,R
-meta,counts,,588;29;4
+meta,counts,,588;29;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,2014,2015,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -51,7 +53,7 @@ grid,39,value,,,,,,,,,,,,,,,,,,,,
 grid,40,value,,,,,,,,,,-0.004699757196312822,,,,,,,-5.620816690355164,-0.030371766479303692,-0.05123075427773448,-0.0017819533157764848
 grid,41,per_adj_share,,,,,,,,,,,,-159615,-196112.33333333334,-231718,-144553.33333333334,-164266.33333333334,-203227.66666666666,-233516.33333333334,-329771.6666666667,-388041.6666666667
 grid,42,per_adj_share,,,,,,,,,,,,,,,,-162823.42857142858,-186415.57142857142,-222050.57142857142,-235747.7142857143,-268671
-grid,43,value,,,,,,,,,,-0.004572940387201699,,,,,,,,-0.030371766479303692,-0.05301778703195999,-0.0017819533157764848
+grid,43,value,,,,,,,,,,-0.0048265740054239436,,,,,,,,-0.030371766479303692,-0.05301778703195999,-0.0017819533157764848
 grid,44,per_adj_share,,,,,,,,,,,,,,,,,,,,-394041.6666666667
 grid,45,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,46,value,,,,,,,,,,,,,,,,,,,,
@@ -99,7 +101,7 @@ gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,,,,,,,A,,,,,,,R,G,G,G
 gstat,41,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,42,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,43,,,,,,,,,,,R,,,,,,,,G,G,G
+gstat,43,,,,,,,,,,,A,,,,,,,,G,G,G
 gstat,44,,,,,,,,,,,,,,,,,,,,,G
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
@@ -119,7 +121,7 @@ panel,C31,over_price,-0.011877627769546163,,G
 panel,C34,over_ev,,,G
 panel,C35,over_price,-6.086673533333333,,A
 panel,C36,over_price,-0.0006462575966357743,,G
-panel,C37,over_price,,,R
+panel,C37,over_price,,,G
 panel,C38,over_price,,,G
 panel,C19,scale,,,G
 panel,Z9,affine_mcap,-1099.7096636872675,3.88203781104828e-07,G
@@ -175,7 +177,7 @@ family,CT-4,,0,3,0,A
 family,CT-5,,3,1,0,A
 family,CT-6,,29,0,0,G
 family,CT-7,,8,1,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,0,0,2,R
 family,SU-3,,0,0,1,R
 family,SU-4,,,,,N
@@ -254,7 +256,7 @@ insrc,issuance,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001640334-23-00
 inexp,ebitda,,,,,,,,,,,-2435898,-226748,,,,,,,-582149,-1038173,-930009
 instat,ebitda,,,,,,,,,,,G,G,,,,,,,G,G,G
 insrc,ebitda,,,,,,,,,,,,,,,,,,,,,
-inexp,capex,,,,,,,,,,,1582,,,,,,,,0,-18000,0
+inexp,capex,,,,,,,,,,,-1582,,,,,,,,0,-18000,0
 instat,capex,,,,,,,,,,,G,,,,,,,,G,G,G
 insrc,capex,,,,,,,,,,,PaymentsToAcquirePropertyPlantAndEquipment|,,,,,,,,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|
 inexp,cash,,,,,,,,,,,37871,99,56215,12313,4587,82936,25405,60776,261885,215205,5144
@@ -337,16 +339,15 @@ finding,IN-2,A,2025,long_term_debt,352332,384428,"equals ConvertibleNotesPayable
 finding,IN-2,A,2025,short_term_debt,32096,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,515887,547983,"equals ConvertibleNotesPayable, which the README does not list for long_term_debt (undocumented tag); the README selection gives 547,983 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,32096,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2024,debt,343096,461000,"ConvertibleNotesPayableCurrent 461,000 is reported at this date, more than the whole debt total (NotesPayable + ConvertibleNotesPayable)"
+finding,IN-3b,A,2024,debt,343096,461000,"ConvertibleNotesPayableCurrent 461,000 is reported at this date, more than the whole debt total (NotesPayable + ConvertibleNotesPayable); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3c,A,2019,debt,327329,320111,"LoansPayableCurrent and NotesPayableCurrent carry the same 7,218 and both are counted"
 finding,IN-3d,A,2020,debt,405236,,"LoansPayableCurrent at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-31), whose comparative balance sheet re-reports 45 other balances at that date"
-finding,IN-3e,A,2015,interest_expense,902,156,cash interest paid is used while InterestExpenseRelatedParty 156 is reported for the period
+finding,IN-3e,A,2015,interest_expense,902,156,accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 156 is reported for the period (not an expense tag the README lists)
 finding,CT-4,A,2018,cash,37855,56116,CFO + CFI + CFF vs change in cash: 32.54% apart
 finding,CT-4,A,2024,cash,76694,201109,CFO + CFI + CFF vs change in cash: 61.86% apart
 finding,CT-4,A,2025,cash,20975,-46680,CFO + CFI + CFF vs change in cash: 144.93% apart
 finding,CT-5,A,2023,eps,-18.0000206,-17.895996318191123,EPS vs net income to common / weighted shares: 0.58% apart
 finding,CT-7,A,2018,retained_earnings,-1698846,-1406663,retained earnings change vs net income - dividends: 17.20% apart
-finding,SU-1,R,2014,capex,1582,,"capex is positive (1,582); outlays are negative"
 finding,SU-2,R,2023,shares,39811.47444,,"shares 39,811 is more than 100x away from the company median 8,215,426"
 finding,SU-2,R,2023,shares_basic,39811.47444,,"shares_basic 39,811 is more than 100x away from the company median 8,215,426"
 finding,SU-3,R,2023,shares_outstanding,5971728,39811.47444,"shares outstanding 5,971,728 is 150.00x the weighted count 39,811"

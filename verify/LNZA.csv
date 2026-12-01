@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LNZA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-1580374475.5274482
+meta,fingerprint_rows,,-2017361441.2319441
+meta,fingerprint_cols,,-23011620939.847939
 meta,sha256,,a675ad08c5e2ef1bb44f9ff0eedce9e100533827d735a05d2887cd8745067fdb
 meta,rows,,6
-meta,status,,R
-meta,counts,,335;18;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,335;19;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -68,7 +70,7 @@ gstat,8,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
-gstat,12,,,,,,,,,,,,,,,,,,,R,A,A
+gstat,12,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,13,,,,,,,,,,,,,,,,,,,,,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,,,,,,,
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,A,A,G,G
 gstat,19,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,20,,,,,,,,,,,,,,,,,,A,A,G,G
 gstat,21,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,,R,G,G,A,G
+gstat,22,,,,,,,,,,,,,,,,,A,G,G,A,G
 gstat,23,,,,,,,,,,,,,,,,,A,A,,,
 gstat,24,,,,,,,,,,,,,,,,,A,A,,,
 gstat,25,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,A,A,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,A,R,A,G,A,G
-gstat,52,,,,,,,,,,,,,,,,,R,A,,,
+gstat,51,,,,,,,,,,,,,,,,A,A,A,G,A,G
+gstat,52,,,,,,,,,,,,,,,,,A,A,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-25780000,,G
 panel,C26,over_price,-2.2185470965101985,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,3,2,1,R
+family,CT-1,,3,3,0,A
 family,CT-2,,,,,N
 family,CT-3,,11,0,0,G
 family,CT-4,,1,2,0,A
@@ -327,11 +329,11 @@ finding,IN-2,A,2023,long_term_debt,,25150000,"blank, but the filing reports it: 
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2023,debt,25150000,,"LongTermDebtNoncurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-15), whose comparative balance sheet re-reports 77 other balances at that date"
 finding,CT-1,A,2021,total_assets,150871760,150871760,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 150,000,000), which the liabilities and equity leave out"
-finding,CT-1,R,2022,total_assets,152493867,1380234,assets vs liabilities + equity (+ minority interest): 99.09% apart
+finding,CT-1,A,2022,total_assets,152493867,1380234,"assets vs liabilities + equity (+ minority interest): 99.09% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001628280-23-009618) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 151,113,633 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2025,total_assets,100207000,100207000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 13,169,000), which the liabilities and equity leave out"
 finding,CT-4,A,2023,cash,-7022000,75578329,CFO + CFI + CFF vs change in cash: 109.29% apart
 finding,CT-4,A,2025,cash,-28085000,-30335000,CFO + CFI + CFF vs change in cash: 7.42% apart
-finding,CT-5,A,2023,eps,-79,-78.52089104222097,EPS vs net income to common / weighted shares: 0.61% apart
+finding,CT-5,A,2023,eps,-79,-78.52089104222097,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,2022,cfo,-345728,-84703000,"four quarters vs the year: 99.59% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,-1358446,-76356000,"four quarters vs the year: 98.22% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2022,retained_earnings,2406221,-1358446,retained earnings change vs net income - dividends: 156.46% apart

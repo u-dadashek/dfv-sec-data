@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TVAI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,948258301.5
-meta,sha256,,954cdb233de7c95af826d182a09ada4f1be152768c4525f594fb6e775db96261
+meta,fingerprint,,947953116.5
+meta,fingerprint_rows,,1261694447
+meta,fingerprint_cols,,35727516638.5
+meta,sha256,,e55c9a97384e1dd1a94658d1aa07b84f6af6eff8882835d77696b8fd3cf3f149
 meta,rows,,2
 meta,status,,R
-meta,counts,,91;5;1
+meta,counts,,89;4;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,,,,,2025,TTM
@@ -162,15 +164,15 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,40,2,0,A
+family,IN-2,,39,2,1,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,1,R
+family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
 family,CT-1,,0,2,0,A
 family,CT-2,,,,,N
-family,CT-3,,4,0,0,G
+family,CT-3,,3,0,0,G
 family,CT-4,,,,,N
 family,CT-5,,,,,N
 family,CT-6,,4,0,0,G
@@ -282,13 +284,13 @@ inexp,total_liabilities,,,,,,,,,,,,,,,,,,,,8644400,9155971
 instat,total_liabilities,,,,,,,,,,,,,,,,,,,,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,,,Liabilities|0001193125-26-131579,Liabilities|0001193125-26-461036
 inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,0,0
-instat,short_term_debt,,,,,,,,,,,,,,,,,,,,G,G
+instat,short_term_debt,,,,,,,,,,,,,,,,,,,,A,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,10,0
 instat,long_term_debt,,,,,,,,,,,,,,,,,,,,A,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,,,,10,0
-instat,debt,,,,,,,,,,,,,,,,,,,,A,G
+instat,debt,,,,,,,,,,,,,,,,,,,,R,G
 insrc,debt,,,,,,,,,,,,,,,,,,,,DebtCurrent+NotesPayableCurrent|0001193125-26-131579,DebtCurrent+NotesPayableCurrent|0001193125-26-461036
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,G,G
@@ -320,9 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,103720242.5,208569083
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-2,A,2025,debt,0,10,leaves out NotesPayableCurrent 10 that the README total includes; the README selection gives 10 (DebtCurrent + NotesPayableCurrent)
-finding,IN-2,A,2025,long_term_debt,0,10,"follows the published debt total, which is not the README selection (debt - short-term debt)"
-finding,IN-3b,A,2025,debt,0,10,NotesPayableCurrent 10 is reported at this date but not in debt (zero)
-finding,IN-3b,R,2025,debt,0,10,"NotesPayableCurrent 10 is reported at this date, more than the whole debt total (zero)"
+finding,IN-2,R,2025,debt,,10,"blank, but the filing reports it: the README selection gives 10 (DebtCurrent + NotesPayableCurrent)"
+finding,IN-2,A,2025,long_term_debt,,10,"blank, but the filing reports it: the README selection gives 10 (debt - short-term debt)"
+finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-1,A,2025,total_assets,206817707,206817707,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 206,357,012), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,212045822,212045822,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 211,948,746), which the liabilities and equity leave out"

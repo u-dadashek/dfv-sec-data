@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DRDB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1426384526
+meta,fingerprint_rows,,2112067024
+meta,fingerprint_cols,,54267295500
 meta,sha256,,d24a6266f093944da53e4fdc77a7ad60de8ead795fa11c7413d1feac7ceec615
 meta,rows,,2
-meta,status,,R
-meta,counts,,86;4;2
+meta,status,,A
+meta,counts,,86;6;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,,,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,G,G
-gstat,51,,,,,,,,,,,,,,,,,,,,R,R
-gstat,52,,,,,,,,,,,,,,,,,,,,R,R
+gstat,51,,,,,,,,,,,,,,,,,,,,A,A
+gstat,52,,,,,,,,,,,,,,,,,,,,A,A
 panel,C11,mcap_plus,565078,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,,,G
@@ -122,25 +124,25 @@ panel,C36,over_price,,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
 panel,C19,scale,,,G
-panel,Z9,affine_mcap,3.0286017298864736,2.981764380978615e-07,R
-panel,AA9,tier_hi5,,,R
+panel,Z9,affine_mcap,3.0286017298864736,2.981764380978615e-07,A
+panel,AA9,tier_hi5,,,A
 panel,Z10,value,,,A
 panel,AA10,value,,,A
-panel,Z11,value,0.0022802509705365658,,R
-panel,AA11,value,4,,R
+panel,Z11,value,0.0022802509705365658,,A
+panel,AA11,value,4,,A
 panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,,,G
 panel,AA13,value,,,G
-panel,Z14,value,-71.7102166623596,,R
-panel,AA14,value,4,,R
+panel,Z14,value,-71.7102166623596,,A
+panel,AA14,value,4,,A
 panel,Z15,value,,,G
 panel,AA15,value,,,G
-panel,Z16,rk_verdict,,,R
-panel,Z17,rk_total,,,R
-panel,AB28,delever,,,R
-panel,AB29,delever,,0,R
-panel,AB25,adj_shares,,,R
-panel,AB30,adj_shares,,,R
+panel,Z16,rk_verdict,,,A
+panel,Z17,rk_total,,,A
+panel,AB28,delever,,,A
+panel,AB29,delever,,0,A
+panel,AB25,adj_shares,,,A
+panel,AB30,adj_shares,,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,0,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,0,0,2,R
+family,CT-1,,0,2,0,A
 family,CT-2,,,,,N
 family,CT-3,,2,0,0,G
 family,CT-4,,,,,N
@@ -324,5 +326,5 @@ finding,IN-2,A,2025,long_term_debt,,200000,"blank, but the filing reports it: th
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,580000,"blank, but the filing reports it: the README selection gives 580,000 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,CT-1,R,2025,total_assets,241506267,317712,assets vs liabilities + equity (+ minority interest): 99.87% apart
-finding,CT-1,R,TTM,total_assets,247813950,65844,assets vs liabilities + equity (+ minority interest): 99.97% apart
+finding,CT-1,A,2025,total_assets,241506267,317712,"assets vs liabilities + equity (+ minority interest): 99.87% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-26-023575) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 241,188,555 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,TTM,total_assets,247813950,65844,"assets vs liabilities + equity (+ minority interest): 99.97% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001104659-26-126320) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 247,748,106 between them is redeemable or temporary equity the identity leaves out"

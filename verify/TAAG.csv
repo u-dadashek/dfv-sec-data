@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TAAG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,977311504.66279817
+meta,fingerprint_rows,,2117971905.6087489
+meta,fingerprint_cols,,30649826503.2005
 meta,sha256,,ef7c27f4a47e016f4976221da4b3572164804b4fcd1dfe39c9fdf5b1d09f1078
 meta,rows,,7
 meta,status,,R
-meta,counts,,362;37;4
+meta,counts,,362;38;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-07-16
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,A,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,G,A,,G
-gstat,22,,,,,,,,,,,,,,,,,,G,R,,G
+gstat,22,,,,,,,,,,,,,,,,,,G,A,,G
 gstat,23,,,,,,,,,,,,,,,,,,A,A,,
 gstat,24,,,,,,,,,,,,,,,,,,A,A,,
 gstat,25,,,,,,,,,,,,,,,,,,G,G,,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,,G,,G
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,G,G,G,G,R,R,G
-gstat,52,,,,,,,,,,,,,,,A,A,A,A,R,R,
+gstat,51,,,,,,,,,,,,,,,G,G,G,G,A,R,G
+gstat,52,,,,,,,,,,,,,,,A,A,A,A,A,R,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,-0.0036095326488988838,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,0,3,0,A
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,5,0,2,R
+family,CT-1,,5,1,1,R
 family,CT-2,,4,0,1,R
 family,CT-3,,12,0,0,G
 family,CT-4,,0,2,0,A
@@ -341,7 +343,7 @@ finding,IN-3b,A,2025,debt,727706,1162946,"NotesPayableCurrent 435,240 is reporte
 finding,IN-3c,A,2023,debt,126680,126680,"LineOfCredit 0 is counted beside NotesPayable 126,680, which may already hold it"
 finding,IN-3c,A,2024,debt,192485,190505,"LineOfCredit 1,980 is counted beside NotesPayableCurrent 53,561, which may already hold it"
 finding,IN-3c,A,2025,debt,727706,719352,"LinesOfCreditCurrent 8,354 is counted beside NotesPayable 719,352, which may already hold it"
-finding,CT-1,R,2024,total_assets,30270399,23913248,assets vs liabilities + equity (+ minority interest): 21.00% apart
+finding,CT-1,A,2024,total_assets,30270399,23913248,"assets vs liabilities + equity (+ minority interest): 21.00% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001477932-25-000298) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 6,357,151 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,R,2025,total_assets,32598184,41307706,assets vs liabilities + equity (+ minority interest): 21.08% apart
 finding,CT-2,R,2024,gross_profit,267459,1238195,gross profit vs revenue - cost: 78.40% apart
 finding,CT-4,A,2024,cash,-1260764,95227,CFO + CFI + CFF vs change in cash: 107.55% apart

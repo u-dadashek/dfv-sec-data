@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,STSR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11384387887.279119
+meta,fingerprint_rows,,65899308265.599495
+meta,fingerprint_cols,,400747211935.86078
 meta,sha256,,7615f41b48c1dd29974d566dc2448dd7017c64a6e044ee9bf44cd27568277505
 meta,rows,,10
 meta,status,,R
-meta,counts,,492;37;11
+meta,counts,,492;46;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,,,,,,,
 gstat,8,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,A,A,A,A,A,,,A
 gstat,10,,,,,,,,,,,,,,,G,G,G,G,,,G
-gstat,11,,,,,,,,,,,,,,,R,R,R,R,,,
-gstat,12,,,,,,,,,,,,,,,,,,R,,,
+gstat,11,,,,,,,,,,,,,,,A,A,A,A,,,
+gstat,12,,,,,,,,,,,,,,,,,,A,,,
 gstat,13,,,,,,,,,,,,,,G,G,G,G,G,,,G
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,G,G,G,G,,,
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,,,,,,,
 gstat,48,,,,,,,,,,,,,,A,A,G,G,G,,,G
 gstat,49,,,,,,,,,,,,,,,,,,A,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,,
-gstat,51,,,,,,,,,,,,A,R,R,R,R,R,R,R,R,R
+gstat,51,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A
 gstat,52,,,,,,,,,,,,,,,,,,,,,
 panel,C11,mcap_plus,93885748,,G
 panel,C22,over_ev,6550882,,G
@@ -122,25 +124,25 @@ panel,C36,over_price,,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,,,A
 panel,C19,scale,,,G
-panel,Z9,affine_mcap,,,R
-panel,AA9,tier_hi5,,,R
+panel,Z9,affine_mcap,,,A
+panel,AA9,tier_hi5,,,A
 panel,Z10,value,,,A
 panel,AA10,value,,,A
-panel,Z11,value,,,R
-panel,AA11,value,,,R
+panel,Z11,value,,,A
+panel,AA11,value,,,A
 panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,1.572765371862203,,G
 panel,AA13,value,1,,G
-panel,Z14,value,29.967525688443576,,R
-panel,AA14,value,1,,R
+panel,Z14,value,29.967525688443576,,A
+panel,AA14,value,1,,A
 panel,Z15,value,,,G
 panel,AA15,value,,,G
-panel,Z16,rk_verdict,,,R
-panel,Z17,rk_total,,,R
-panel,AB28,delever,,,R
-panel,AB29,delever,,,R
-panel,AB25,adj_shares,,,R
-panel,AB30,adj_shares,,,R
+panel,Z16,rk_verdict,,,A
+panel,Z17,rk_total,,,A
+panel,AB28,delever,,,A
+panel,AB29,delever,,,A
+panel,AB25,adj_shares,,,A
+panel,AB30,adj_shares,,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,0,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,0,1,9,R
+family,CT-1,,0,10,0,A
 family,CT-2,,6,0,0,G
 family,CT-3,,20,0,0,G
 family,CT-4,,3,5,0,A
@@ -341,15 +343,15 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,101067531,"blank, but the filing reports it: the README selection gives 1.01068e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-1,A,2017,total_assets,115126186,115761176,assets vs liabilities + equity (+ minority interest): 0.55% apart
-finding,CT-1,R,2018,total_assets,277969615,266208276,assets vs liabilities + equity (+ minority interest): 4.23% apart
-finding,CT-1,R,2019,total_assets,273078407,259264057,assets vs liabilities + equity (+ minority interest): 5.06% apart
-finding,CT-1,R,2020,total_assets,259539727,245119835,assets vs liabilities + equity (+ minority interest): 5.56% apart
-finding,CT-1,R,2021,total_assets,250320597,235915606,assets vs liabilities + equity (+ minority interest): 5.75% apart
-finding,CT-1,R,2022,total_assets,210454098,196047166,assets vs liabilities + equity (+ minority interest): 6.85% apart
-finding,CT-1,R,2023,total_assets,201348756,186963512,assets vs liabilities + equity (+ minority interest): 7.14% apart
-finding,CT-1,R,2024,total_assets,158041421,143626476,assets vs liabilities + equity (+ minority interest): 9.12% apart
-finding,CT-1,R,2025,total_assets,152918071,138513112,assets vs liabilities + equity (+ minority interest): 9.42% apart
-finding,CT-1,R,TTM,total_assets,150075696,135678778,assets vs liabilities + equity (+ minority interest): 9.59% apart
+finding,CT-1,A,2018,total_assets,277969615,266208276,"assets vs liabilities + equity (+ minority interest): 4.23% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-19-010213) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 11,761,339 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2019,total_assets,273078407,259264057,"assets vs liabilities + equity (+ minority interest): 5.06% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-20-012027) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 13,814,350 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2020,total_assets,259539727,245119835,"assets vs liabilities + equity (+ minority interest): 5.56% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001564590-21-015794) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 14,419,892 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2021,total_assets,250320597,235915606,"assets vs liabilities + equity (+ minority interest): 5.75% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-22-004296) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 14,404,991 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2022,total_assets,210454098,196047166,"assets vs liabilities + equity (+ minority interest): 6.85% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-23-009674) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 14,406,932 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2023,total_assets,201348756,186963512,"assets vs liabilities + equity (+ minority interest): 7.14% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-24-035186) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 14,385,244 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2024,total_assets,158041421,143626476,"assets vs liabilities + equity (+ minority interest): 9.12% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-25-043115) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 14,414,945 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2025,total_assets,152918071,138513112,"assets vs liabilities + equity (+ minority interest): 9.42% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-26-117409) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 14,404,959 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,TTM,total_assets,150075696,135678778,"assets vs liabilities + equity (+ minority interest): 9.59% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-26-459857) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 14,396,918 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2019,cash,-205966,-648305,CFO + CFI + CFF vs change in cash: 68.23% apart
 finding,CT-4,A,2020,cash,-1613652,130437,CFO + CFI + CFF vs change in cash: 108.08% apart
 finding,CT-4,A,2021,cash,431588,204590,CFO + CFI + CFF vs change in cash: 52.60% apart

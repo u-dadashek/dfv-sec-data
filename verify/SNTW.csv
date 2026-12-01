@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SNTW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,4113163371.4887314
+meta,fingerprint_rows,,26644768385.019997
+meta,fingerprint_cols,,97666582701.067459
 meta,sha256,,b68d5aff2f07734543518b5b03b5077f17ed225f40ee5fca7b6671f2290781e2
 meta,rows,,13
 meta,status,,R
-meta,counts,,651;25;6
+meta,counts,,651;28;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,G,G,,,,,,,,A,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,G,,,,,,,,G,
-gstat,22,,,,,,,,,,,,G,R,R,R,G,G,G,G,G,G
+gstat,22,,,,,,,,,,,,G,R,R,A,G,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,,A,,,,,
 gstat,24,,,,,,,,,,,,,,,,A,,,,,
 gstat,25,,,,,,,,,,,,G,R,R,G,G,G,G,G,G,G
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,R,R,G,G,G,G,G
 gstat,33,,,,,,,,,,,,G,R,,,G,G,G,G,G,G
 gstat,34,,,,,,,,,,,,G,G,,,,,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,G,G,G,G,G,G,G,G,R,G
+gstat,36,,,,,,,,,,,,G,G,G,G,G,G,G,G,A,G
 gstat,37,,,,,,,,,,,G,G,G,G,G,G,G,G,A,A,A
 gstat,38,,,,,,,,,,,,,,,G,G,G,G,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,R,,,G,,,,G,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,G,G,G,,G,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,G,G,G,G,R,G,R,A,G,G,G,A,G
+gstat,51,,,,,,,,,G,G,G,G,A,G,A,A,G,G,G,A,G
 gstat,52,,,,,,,,,,,,,,,,A,,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-258146,,G
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0.0013842215403411357,,G
 panel,C31,over_price,-0.015990792385096764,,G
 panel,C34,over_ev,-14345.333333333334,,G
-panel,C35,over_price,0,,R
+panel,C35,over_price,0,,A
 panel,C36,over_price,-0.00012503448195032277,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,,,A
@@ -168,11 +170,11 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,11,0,2,R
+family,CT-1,,11,2,0,A
 family,CT-2,,5,0,0,G
 family,CT-3,,24,0,0,G
 family,CT-4,,1,2,0,A
-family,CT-5,,9,0,1,R
+family,CT-5,,9,1,0,A
 family,CT-6,,22,3,0,A
 family,CT-7,,9,2,0,A
 family,SU-1,,,,,N
@@ -323,11 +325,11 @@ insrc,assets_avg,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets
 finding,IN-2,A,2014,shares_outstanding,4000000,40000000,share basis differs from the SEC split chain by 0.1; the README selection gives 4e+07 (CommonStockSharesOutstanding 2014-07-31 (10-K 0001477932-15-006668) x split factor 10)
 finding,IN-2,A,2015,shares_outstanding,5000000,50000000,share basis differs from the SEC split chain by 0.1; the README selection gives 5e+07 (CommonStockSharesOutstanding 2015-07-31 (10-K 0001477932-15-006668) x split factor 10)
 finding,IN-2,A,2018,shares_basic,536032800,53603280,share basis differs from the SEC split chain by 10; the README selection gives 5.36033e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2017-08-01..2018-07-31 (10-K 0001091818-19-000318) x split factor 10)
-finding,CT-1,R,2018,total_assets,34457,33457,assets vs liabilities + equity (+ minority interest): 2.90% apart
-finding,CT-1,R,2020,total_assets,310266,0,assets vs liabilities + equity (+ minority interest): 100.00% apart
+finding,CT-1,A,2018,total_assets,34457,33457,"assets vs liabilities + equity (+ minority interest): 2.90% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001091818-18-000212) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 1,000 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2020,total_assets,310266,0,"assets vs liabilities + equity (+ minority interest): 100.00% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-20-036967) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 310,266 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2021,cash,-211725,-223918,CFO + CFI + CFF vs change in cash: 5.45% apart
 finding,CT-4,A,2025,cash,55329,48233,CFO + CFI + CFF vs change in cash: 12.83% apart
-finding,CT-5,R,2025,eps,-0.05,-0.0048043105392168994,EPS vs net income to common / weighted shares: 90.39% apart
+finding,CT-5,A,2025,eps,-0.05,-0.0048043105392168994,"EPS vs net income to common / weighted shares: 90.39% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001091818-26-000053); two-class or participating-security allocations are not income to common / shares"
 finding,CT-6,A,2019,cfo,11387,-337380,"four quarters vs the year: 103.38% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,cfo,-345288,-119372,"four quarters vs the year: 65.43% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,net_income,-216150,-219155,four quarters vs the year: 1.37% apart

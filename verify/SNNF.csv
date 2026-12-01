@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SNNF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3621927140.5808783
+meta,fingerprint_rows,,6827824885.8277092
+meta,fingerprint_cols,,123225839297.34888
 meta,sha256,,31e885aef7e12a1af2258c14481f69b716bff517ee4360c83a5103d4f5bbd501
 meta,rows,,3
 meta,status,,A
 meta,counts,,173;4;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -321,6 +323,6 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,,,,296526500,316047500
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
 finding,IN-3b,A,2024,da,530000,531000,"Depreciation 375,000 + AmortizationOfIntangibleAssets 156,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001104659-26-036813))"
-finding,IN-3e,A,2024,interest_expense,5213000,8134000,"cash interest paid is used while InterestIncomeExpenseNet 8,134,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,5780000,8896000,"cash interest paid is used while InterestIncomeExpenseNet 8,896,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,4175000,10006000,"cash interest paid is used while InterestIncomeExpenseNet 10,006,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,5213000,8134000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 8,134,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,5780000,8896000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 8,896,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,4175000,10006000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 10,006,000 is reported for the period (not an expense tag the README lists)"

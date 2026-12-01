@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LUCD
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,304402697.91305989
+meta,fingerprint_rows,,1287007074.5608947
+meta,fingerprint_cols,,17799229751.679611
 meta,sha256,,97b67bc06e4ce707de2c35d402846575ae4af2909988cab62bc9451ea74044a4
 meta,rows,,7
-meta,status,,R
-meta,counts,,429;10;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,429;11;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -169,7 +171,7 @@ family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
 family,CT-1,,7,0,0,G
-family,CT-2,,4,0,1,R
+family,CT-2,,4,1,0,A
 family,CT-3,,17,0,0,G
 family,CT-4,,5,0,0,G
 family,CT-5,,6,0,0,G
@@ -322,10 +324,10 @@ instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2020,long_term_debt,,13261435,"blank, but the filing reports it: the README selection gives 1.32614e+07 (debt - short-term debt)"
 finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2022,da,1936000,,"AmortizationOfIntangibleAssets 1,649,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001493152-23-007482)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,2499000,,"AmortizationOfIntangibleAssets 2,021,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001493152-24-011161)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,880000,,"AmortizationOfIntangibleAssets 420,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
-finding,CT-2,R,2022,gross_profit,377000,-99623000,gross profit vs revenue - cost: 100.38% apart
+finding,IN-3b,A,2022,da,1936000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,649,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001493152-23-007482)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,2499000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,021,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001493152-24-011161)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,880000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 420,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,CT-2,A,2022,gross_profit,377000,-99623000,"gross profit vs revenue - cost: 100.38% apart; ruling X3: the filer reports this gross profit itself (0001493152-23-007482), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
 finding,CT-7,A,2024,retained_earnings,-53025000,-45529000,retained earnings change vs net income - dividends: 14.14% apart
 finding,CT-7,A,2025,retained_earnings,-70569000,-58010000,retained earnings change vs net income - dividends: 17.80% apart
 finding,SU-3,A,2021,shares_outstanding,34917907,18603619,"shares outstanding 34,917,907 is 1.88x the weighted count 18,603,619"

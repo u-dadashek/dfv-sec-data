@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,JJSF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,179766420674.2684
+meta,fingerprint_rows,,1463839797117.4998
+meta,fingerprint_cols,,4786636675731.1104
 meta,sha256,,172722544423849b1d1b837f917996c87cbc06ca94a4e8b39e53ba52c6f6ed56
 meta,rows,,19
 meta,status,,R
-meta,counts,,1285;32;7
+meta,counts,,1286;32;6
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-25
 grid,5,value,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -66,7 +68,7 @@ gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
-gstat,10,,,,,,,R,R,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,10,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,G,G,G,A,A,A,G,G,G,G,G,G,G,G,A,A
 gstat,12,,,,,,G,G,A,A,A,A,G,G,G,G,A,A,A,A,A,A
 gstat,13,,,,,,,,,R,R,R,R,R,R,G,G,G,G,G,G,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,730,16,2,R
+family,IN-2,,731,16,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,5,R
 family,IN-3c,,,,,N
@@ -317,13 +319,12 @@ insrc,operating_lease_current,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|0001437
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,0,47688000,46557000,42660000,77631000,140751000,140021000,134559000,134559000
 instat,operating_lease_noncurrent,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001437749-20-001469,OperatingLeaseLiabilityNoncurrent|0001437749-20-024447,OperatingLeaseLiabilityNoncurrent|0001437749-21-027317,OperatingLeaseLiabilityNoncurrent|0001437749-22-027923,OperatingLeaseLiabilityNoncurrent|0001437749-23-033110,OperatingLeaseLiabilityNoncurrent|0001437749-24-036279,OperatingLeaseLiabilityNoncurrent|0001437749-25-036456,OperatingLeaseLiabilityNoncurrent|0001437749-26-038299,OperatingLeaseLiabilityNoncurrent|0001437749-26-038299
-inexp,assets_avg,,,,,517405000,,624352500,675217000,723854000,765078000,828857500,899620500,975676000,1037946000,1089386000,1169592500,1247101000,1321168500,1373301000,1363823000,1363823000
-instat,assets_avg,,,,,G,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,assets_avg,,,,,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+inexp,assets_avg,,,,,517405000,576930000,624352500,675217000,723854000,765078000,828857500,899620500,975676000,1037946000,1089386000,1169592500,1247101000,1321168500,1373301000,1363823000,1363823000
+instat,assets_avg,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2009,equity,,342844000,blank; only a filing after the year's own 10-K reports 3.42844e+08 (StockholdersEquity 2009-09-26 (10-K 0001437749-12-012188)) (D11)
 finding,IN-2,A,2009,goodwill_intangibles,,0,"blank, while the filing reports zero (zero by rule: no goodwill or intangibles reported beside equity)"
 finding,IN-2,R,2009,tangible_equity,,342844000,"blank, but the filing reports it: the README selection gives 3.42844e+08 (equity - goodwill and intangibles)"
-finding,IN-2,R,2012,assets_avg,576930000,,not the average of the start and end total assets
 finding,IN-2,A,2012,pretax_income,86286000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2013,pretax_income,100790000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2014,pretax_income,111206000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"

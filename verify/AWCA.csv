@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AWCA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,9128715793.270483
+meta,fingerprint_rows,,36432866190.920776
+meta,fingerprint_cols,,218628194327.73349
 meta,sha256,,186c8cf0da28dd14cf647355b0cbb984ef28c43dbc0b0fec12416db92ff8661c
 meta,rows,,12
 meta,status,,A
-meta,counts,,678;26;0
+meta,counts,,679;25;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,2011,2012,2013,2014,2015,2021,2022,2023,2024,2025,2026,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,335,9,0,A
+family,IN-2,,336,8,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
@@ -236,9 +238,9 @@ insrc,cfo,,,,,,,,,,NetCashProvidedByUsedInOperatingActivities|0001072588-12-0001
 inexp,cfi,,,,,,,,,,-8556,-367,-6352,-11562,,,-22145,-29631,-857196,-1042124,-27641,
 instat,cfi,,,,,,,,,,G,G,G,G,,,G,G,G,G,G,
 insrc,cfi,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001072588-12-000158,NetCashProvidedByUsedInInvestingActivities|0001072588-12-000158,NetCashProvidedByUsedInInvestingActivities|0001072588-13-000113,NetCashProvidedByUsedInInvestingActivities|0001072588-14-000102,,,NetCashProvidedByUsedInInvestingActivities|0001493152-22-030675,NetCashProvidedByUsedInInvestingActivities|0001493152-23-037411,NetCashProvidedByUsedInInvestingActivities|0001493152-24-040958,NetCashProvidedByUsedInInvestingActivities|0001493152-25-023545,NetCashProvidedByUsedInInvestingActivities|0001493152-26-047301,
-inexp,cff,,,,,,,,,,188344,431377,195722,101831,,5923,661755,-195000,1100000,5325592,975457,1095245
-instat,cff,,,,,,,,,,G,G,G,G,A,G,G,G,G,G,G,G
-insrc,cff,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001072588-12-000158,NetCashProvidedByUsedInFinancingActivities|0001072588-12-000158,NetCashProvidedByUsedInFinancingActivities|0001072588-13-000113,NetCashProvidedByUsedInFinancingActivities|0001072588-14-000102,,NetCashProvidedByUsedInFinancingActivities|0001493152-22-030675,NetCashProvidedByUsedInFinancingActivities|0001493152-22-030675,NetCashProvidedByUsedInFinancingActivities|0001493152-23-037411,NetCashProvidedByUsedInFinancingActivities|0001493152-24-040958,NetCashProvidedByUsedInFinancingActivities|0001493152-25-023545,NetCashProvidedByUsedInFinancingActivities|0001493152-26-047301,NetCashProvidedByUsedInFinancingActivities|
+inexp,cff,,,,,,,,,,188344,431377,195722,101831,15816,5923,661755,-195000,1100000,5325592,975457,1095245
+instat,cff,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,cff,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001072588-12-000158,NetCashProvidedByUsedInFinancingActivities|0001072588-12-000158,NetCashProvidedByUsedInFinancingActivities|0001072588-13-000113,NetCashProvidedByUsedInFinancingActivities|0001072588-14-000102,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001065949-15-000294,NetCashProvidedByUsedInFinancingActivities|0001493152-22-030675,NetCashProvidedByUsedInFinancingActivities|0001493152-22-030675,NetCashProvidedByUsedInFinancingActivities|0001493152-23-037411,NetCashProvidedByUsedInFinancingActivities|0001493152-24-040958,NetCashProvidedByUsedInFinancingActivities|0001493152-25-023545,NetCashProvidedByUsedInFinancingActivities|0001493152-26-047301,NetCashProvidedByUsedInFinancingActivities|
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -320,7 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,,,,,,484349,541719,341845.5,133174,,5958155,11824560,12108078,14985963,17587614.5,17681401.5
 instat,assets_avg,,,,,,,,,,,G,G,G,G,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2015,cff,15816,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2022,long_term_debt,0,2880000,"NotesPayable 2,880,000 counted on the other side; the README does not say which side it is on; the README selection gives 2.88e+06 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,2880000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2024,da,30139,32886,"equals DepreciationAndAmortization 2023-07-01..2024-06-30 (10-K 0001493152-25-023545), not the README selection; the README selection gives 32,886 (DepreciationAndAmortization 2023-07-01..2024-06-30 (10-Q 0001493152-24-046775))"
@@ -329,7 +330,7 @@ finding,IN-2,A,2026,long_term_debt,0,3350154,"LineOfCredit 3,350,154 counted on 
 finding,IN-2,A,2026,short_term_debt,3350154,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,977268,"blank, but the filing reports it: the README selection gives 977,268 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2012,da,150221,,"AmortizationOfIntangibleAssets 188,890 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-07-01..2012-06-30 (10-K 0001072588-13-000113)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2012,da,150221,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 188,890 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-07-01..2012-06-30 (10-K 0001072588-13-000113)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2013,da,152404,241000,"Depreciation 152,404 + AmortizationOfIntangibleAssets 88,596 exceed the combined D&A (DepreciationDepletionAndAmortization 2012-07-01..2013-06-30 (10-K 0001072588-13-000113))"
 finding,IN-3d,A,2014,debt,452790,,"NotesPayableCurrent at 2014-06-30 is not reported again by the next 10-K (filed 2015-12-14), whose comparative balance sheet re-reports 31 other balances at that date"
 finding,IN-3d,A,2022,debt,2880000,,"NotesPayable at 2022-06-30 is not reported again by the next 10-K (filed 2023-10-17), whose comparative balance sheet re-reports 32 other balances at that date"

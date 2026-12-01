@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,XAGEW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,929848054.63815475
+meta,fingerprint_rows,,5716158796.8481617
+meta,fingerprint_cols,,37179717895.935295
 meta,sha256,,92824977e096ea99e899394181caca3dea176cdb9dab7b3d61adbc59e0d7da4c
 meta,rows,,6
-meta,status,,R
-meta,counts,,366;24;2
+meta,status,,A
+meta,counts,,366;26;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-23
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,A
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,A
 gstat,21,,,,,,,,,,,,,,,,,,A,A,G,G
-gstat,22,,,,,,,,,,,,,,,,,R,A,A,G,G
+gstat,22,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,23,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,24,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,25,,,,,,,,,,,,,,,,,A,A,A,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,,,A
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,R,R,A,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,R,G,G,G,G
+gstat,51,,,,,,,,,,,,,,,,A,A,A,G,G,G
+gstat,52,,,,,,,,,,,,,,,,,A,G,G,G,G
 panel,C11,mcap_plus,244081,,G
 panel,C22,over_ev,-5006041,,G
 panel,C26,over_price,-0.5227023081046862,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,4,0,2,R
+family,CT-1,,4,2,0,A
 family,CT-2,,3,0,0,G
 family,CT-3,,16,0,0,G
 family,CT-4,,3,1,0,A
@@ -325,10 +327,10 @@ finding,IN-2,A,2024,eps,-14.7,-0.49,share basis differs from the SEC split chain
 finding,IN-2,A,2024,shares_basic,712091.1667,21362735,share basis differs from the SEC split chain by 0.0333333; the README selection gives 2.13627e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2024-01-01..2024-12-31 (10-K 0000950170-25-047891))
 finding,IN-2,A,2024,shares_diluted,712091.1667,21362735,share basis differs from the SEC split chain by 0.0333333; the README selection gives 2.13627e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0000950170-25-047891))
 finding,IN-2,A,2024,shares_outstanding,696846.9,20905407,share basis differs from the SEC split chain by 0.0333333; the README selection gives 2.09054e+07 (CommonStockSharesOutstanding 2024-12-31 (10-K 0000950170-25-047891))
-finding,IN-3b,A,2024,da,83486,,"AmortizationOfIntangibleAssets 4,546 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-047891)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,78675,,"AmortizationOfIntangibleAssets 4,547 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-134698)); no Depreciation fact shows whether it is inside (D13)"
-finding,CT-1,R,2021,total_assets,155422296,973175,assets vs liabilities + equity (+ minority interest): 99.37% apart
-finding,CT-1,R,2022,total_assets,156978800,1069271,assets vs liabilities + equity (+ minority interest): 99.32% apart
+finding,IN-3b,A,2024,da,83486,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,546 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-047891)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,78675,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,547 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001193125-26-134698)); no Depreciation fact shows whether it is inside (D13)"
+finding,CT-1,A,2021,total_assets,155422296,973175,"assets vs liabilities + equity (+ minority interest): 99.37% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-22-106907) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 154,449,121 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2022,total_assets,156978800,1069271,"assets vs liabilities + equity (+ minority interest): 99.32% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-23-073837) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 155,909,529 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2022,cash,-593692,-646043,CFO + CFI + CFF vs change in cash: 8.10% apart
 finding,CT-5,A,2024,eps,-14.7,-14.560299979634618,EPS vs net income to common / weighted shares: 0.95% apart
 finding,CT-6,A,2022,cfo,-488743,-3428707,"four quarters vs the year: 85.75% apart (an older year: quarters may be as first filed, the year restated)"

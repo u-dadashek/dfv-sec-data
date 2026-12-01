@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CBRGF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1270810505.5
-meta,sha256,,16629b2b69b4b61e81efa9c0935e7bc1b067d50d6fcb240839d430890a564d72
+meta,fingerprint,,1274044701.8044739
+meta,fingerprint_rows,,6220235705.6089478
+meta,fingerprint_cols,,47880247867.246071
+meta,sha256,,f4992fae6663ab8c454b3ac8b269a0595e220fa894437ab4b96f2e90acabd497
 meta,rows,,6
-meta,status,,R
-meta,counts,,258;14;2
+meta,status,,A
+meta,counts,,260;15;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,,,,
 gstat,48,,,,,,,,,,,,,,,,,,,,A,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,A,A,R,R,A,A
-gstat,52,,,,,,,,,,,,,,,,,A,,R,A,A
+gstat,51,,,,,,,,,,,,,,,,A,A,A,A,A,A
+gstat,52,,,,,,,,,,,,,,,,,A,,A,A,A
 panel,C11,mcap_plus,3809866,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,,,G
@@ -162,13 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,112,4,0,A
+family,IN-2,,114,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
-family,IN-3c,,,,,N
+family,IN-3c,,0,1,0,A
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,0,4,2,R
+family,CT-1,,0,6,0,A
 family,CT-2,,,,,N
 family,CT-3,,8,0,0,G
 family,CT-4,,3,0,0,G
@@ -285,10 +287,10 @@ inexp,short_term_debt,,,,,,,,,,,,,,,,,0,,,1250000,1412500
 instat,short_term_debt,,,,,,,,,,,,,,,,,A,,,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,,,,1431546,,,3179367,2428353
-instat,long_term_debt,,,,,,,,,,,,,,,,,A,,,A,G
+instat,long_term_debt,,,,,,,,,,,,,,,,,A,,,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,1431546,,,4429367,3840853
-instat,debt,,,,,,,,,,,,,,,,,G,,G,A,G
+instat,debt,,,,,,,,,,,,,,,,,G,,G,G,G
 insrc,debt,,,,,,,,,,,,,,,,,LongTermNotesPayable|0001410578-23-002633,,FinanceLeaseLiabilityNoncurrent|,ShortTermBorrowings+SeniorNotes+SeniorLongTermNotes+FinanceLeaseLiabilityNoncurrent|0001213900-26-120618;0001213900-26-090109;0001213900-26-038489,ShortTermBorrowings+SeniorNotes+FinanceLeaseLiabilityNoncurrent|0001213900-26-120618
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -322,12 +324,11 @@ instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2022,long_term_debt,,1431546,"blank, but the filing reports it: the README selection gives 1.43155e+06 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,2025,debt,3351301,4429367,"leaves out SeniorLongTermNotes 1,078,066 that the README total includes; the README selection gives 4.42937e+06 (ShortTermBorrowings + SeniorNotes + SeniorLongTermNotes + FinanceLeaseLiabilityNoncurrent)"
-finding,IN-2,A,2025,long_term_debt,2101301,3179367,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-3c,A,2025,debt,4429367,3351301,"SeniorLongTermNotes and SeniorNotes carry the same 1,078,066 and both are counted"
 finding,CT-1,A,2021,total_assets,236185808,236185808,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 234,600,000), which the liabilities and equity leave out"
 finding,CT-1,A,2022,total_assets,238234726,238234726,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 237,696,114), which the liabilities and equity leave out"
-finding,CT-1,R,2023,total_assets,45363280,107046,assets vs liabilities + equity (+ minority interest): 99.76% apart
-finding,CT-1,R,2024,total_assets,5442658,257598,assets vs liabilities + equity (+ minority interest): 95.27% apart
+finding,CT-1,A,2023,total_assets,45363280,107046,"assets vs liabilities + equity (+ minority interest): 99.76% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-24-000350) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 45,256,234 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2024,total_assets,5442658,257598,"assets vs liabilities + equity (+ minority interest): 95.27% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-25-056165) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 5,185,060 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2025,total_assets,1183329,1183329,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 766,224), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,851155,851155,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 792,633), which the liabilities and equity leave out"
 finding,CT-6,A,2023,cfo,-964321,-935721,"four quarters vs the year: 2.97% apart (an older year: quarters may be as first filed, the year restated)"

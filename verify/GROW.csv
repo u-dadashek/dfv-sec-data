@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GROW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,6598950914.3450203
+meta,fingerprint_rows,,55560296694.175438
+meta,fingerprint_cols,,215031890127.17725
 meta,sha256,,134b0a9e942d21ea78ad1ba5a575a399313108725e5bfe456cd293369365ef81
 meta,rows,,18
 meta,status,,A
 meta,counts,,1042;65;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -346,9 +348,9 @@ finding,IN-2,A,2026,long_term_debt,,148000,"blank, but the filing reports it: th
 finding,IN-2,A,2026,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,141000,"blank, but the filing reports it: the README selection gives 141,000 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2014,da,256000,,"AmortizationOfIntangibleAssets 4,000 is reported beside a combined D&A (DepreciationAndAmortization 2013-07-01..2014-06-30 (10-K 0001185185-16-005432)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2015,da,327000,,"AmortizationOfIntangibleAssets 45,000 is reported beside a combined D&A (DepreciationAndAmortization 2014-07-01..2015-06-30 (10-K 0001185185-16-005432)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2016,da,316000,,"AmortizationOfIntangibleAssets 41,000 is reported beside a combined D&A (DepreciationAndAmortization 2015-07-01..2016-06-30 (10-K 0001185185-16-005432)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2014,da,256000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,000 is reported beside a combined D&A (DepreciationAndAmortization 2013-07-01..2014-06-30 (10-K 0001185185-16-005432)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2015,da,327000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 45,000 is reported beside a combined D&A (DepreciationAndAmortization 2014-07-01..2015-06-30 (10-K 0001185185-16-005432)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2016,da,316000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 41,000 is reported beside a combined D&A (DepreciationAndAmortization 2015-07-01..2016-06-30 (10-K 0001185185-16-005432)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2012,debt,0,,"LongTermDebt at 2012-06-30 is not reported again by the next 10-K (filed 2013-08-28), whose comparative balance sheet re-reports 46 other balances at that date"
 finding,IN-3d,A,2013,debt,0,,"LongTermDebt at 2013-06-30 is not reported again by the next 10-K (filed 2014-08-27), whose comparative balance sheet re-reports 59 other balances at that date"
 finding,IN-3d,A,2014,debt,0,,"LongTermDebt at 2014-06-30 is not reported again by the next 10-K (filed 2015-09-17), whose comparative balance sheet re-reports 59 other balances at that date"
@@ -361,10 +363,10 @@ finding,IN-3d,A,2021,debt,0,,"NotesPayableCurrent at 2021-06-30 is not reported 
 finding,IN-3d,A,2023,debt,66000,,"FinanceLeaseLiability at 2023-06-30 is not reported again by the next 10-K (filed 2024-09-10), whose comparative balance sheet re-reports 77 other balances at that date"
 finding,IN-3d,A,2024,debt,39000,,"FinanceLeaseLiability at 2024-06-30 is not reported again by the next 10-K (filed 2025-09-08), whose comparative balance sheet re-reports 79 other balances at that date"
 finding,IN-3d,A,2025,debt,83000,,"FinanceLeaseLiability at 2025-06-30 is not reported again by the next 10-K (filed 2026-09-03), whose comparative balance sheet re-reports 83 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,3000,3000,"cash interest paid is used while InterestExpenseOperating 3,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,1000,1000,"cash interest paid is used while InterestExpenseOperating 1,000 is reported for the period"
-finding,IN-3e,A,2026,interest_expense,5000,6000,"cash interest paid is used while InterestExpenseOperating 6,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,5000,6000,"cash interest paid is used while InterestExpenseOperating 6,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,3000,3000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 3,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,1000,1000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 1,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2026,interest_expense,5000,6000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 6,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,5000,6000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 6,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2015,cash,-2184000,-2403000,CFO + CFI + CFF vs change in cash: 9.11% apart
 finding,CT-4,A,2016,cash,559000,486000,CFO + CFI + CFF vs change in cash: 13.06% apart
 finding,CT-4,A,2020,cash,470000,-1013000,CFO + CFI + CFF vs change in cash: 146.40% apart

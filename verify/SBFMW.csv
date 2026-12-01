@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SBFMW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-4762473761.2116232
+meta,fingerprint_rows,,-70578440530.911926
+meta,fingerprint_cols,,-89591070826.697403
 meta,sha256,,ed997d7c3ca711e68cb8c08700ce3651bdfb705b9cde0f813ff3162e97f74b4f
 meta,rows,,17
 meta,status,,R
 meta,counts,,999;63;43
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -364,8 +366,8 @@ finding,IN-2,A,2023,shares_basic,60.82982247,0.032066299420137064,share basis di
 finding,IN-2,A,2023,shares_diluted,60.82982247,0.032066299420137064,share basis differs from the SEC split chain by 1897; the README selection gives 0.0320663 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001683168-24-001818) x split factor 1.31787e-09)
 finding,IN-2,A,2023,shares_outstanding,70.06078543,0.036932380073800744,share basis differs from the SEC split chain by 1897; the README selection gives 0.0369324 (CommonStockSharesOutstanding 2023-12-31 (10-K 0001683168-24-001818) x split factor 1.31787e-09)
 finding,IN-3b,A,2017,debt,596577,1113444,"NotesPayableCurrent 516,867 is reported at this date but not in debt (NotesPayable)"
-finding,IN-3b,A,2018,da,49361,,"AmortizationOfIntangibleAssets 2,408 is reported beside a combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0001654954-19-004354)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2019,da,13774,,"AmortizationOfIntangibleAssets 58,918 is reported beside a combined D&A (DepreciationAndAmortization 2019-01-01..2019-12-31 (10-K 0001654954-20-004731)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2018,da,49361,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,408 is reported beside a combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0001654954-19-004354)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,13774,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 58,918 is reported beside a combined D&A (DepreciationAndAmortization 2019-01-01..2019-12-31 (10-K 0001654954-20-004731)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2018,debt,419663,,"NotesPayable at 2018-12-31 is not reported again by the next 10-K (filed 2020-05-01), whose comparative balance sheet re-reports 47 other balances at that date"
 finding,IN-3d,A,2022,debt,0,,"NotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-28), whose comparative balance sheet re-reports 40 other balances at that date"
 finding,CT-4,A,2023,cash,-6005674,-5534090,CFO + CFI + CFF vs change in cash: 7.85% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VRTS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,199300893019.1384
+meta,fingerprint_rows,,1157597327465.1982
+meta,fingerprint_cols,,6488024896751.0928
 meta,sha256,,afeb45c8d2f0b7ea8eab51a2b421205d31b62662569dc59b9a5eaa463bbe93fd
 meta,rows,,18
 meta,status,,R
 meta,counts,,1050;74;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -351,8 +353,8 @@ finding,IN-2,A,2025,long_term_debt,,389957000,"blank, but the filing reports it:
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,402962000,"blank, but the filing reports it: the README selection gives 4.02962e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2009,da,1920000,,"AmortizationOfIntangibleAssets 7,071,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001193125-12-092136)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2010,da,2007000,,"AmortizationOfIntangibleAssets 4,922,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-12-092136)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2009,da,1920000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 7,071,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001193125-12-092136)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,2007000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,922,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-12-092136)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2014,debt,0,,"LineOfCredit at 2014-12-31 is not reported again by the next 10-K (filed 2016-02-24), whose comparative balance sheet re-reports 59 other balances at that date"
 finding,CT-1,A,2010,total_assets,148911000,148911000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmount 35,921,000), which the liabilities and equity leave out"
 finding,CT-1,A,2011,total_assets,286379000,286379000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 35,217,000), which the liabilities and equity leave out"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PFX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,7367683212.673234
-meta,sha256,,0eb6cb15a192124046ea0692314e19daefc16e0acb74a40bba5b43cd9e3fd996
+meta,fingerprint,,6963420180.673234
+meta,fingerprint_rows,,20378774044.001049
+meta,fingerprint_cols,,253260237581.17096
+meta,sha256,,6fe03ccb6c309eab1a084c9b3846b0c37a3eff9ffa39448a7b473cb328833d6a
 meta,rows,,6
 meta,status,,A
-meta,counts,,264;20;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,266;18;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-05
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -109,14 +111,14 @@ gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,,
 gstat,51,,,,,,,,,,,,,,,,,G,A,A,A,G
 gstat,52,,,,,,,,,,,,,,,,,,,,,
-panel,C11,mcap_plus,212018356,,A
-panel,C22,over_ev,,,A
+panel,C11,mcap_plus,145291619,,G
+panel,C22,over_ev,,,G
 panel,C26,over_price,-1.5492413089341999,,G
 panel,C27,over_price,,,G
-panel,C28,over_price,-109.71348939933443,,A
+panel,C28,over_price,-75.18429442481215,,G
 panel,C30,over_price,1.1384376392322169,,G
 panel,C31,over_price,,,G
-panel,C34,over_ev,,,A
+panel,C34,over_ev,,,G
 panel,C35,over_price,8.02,,G
 panel,C36,over_price,7.783283561184727,,G
 panel,C37,over_price,,,G
@@ -128,7 +130,7 @@ panel,Z10,value,,,A
 panel,AA10,value,,,A
 panel,Z11,value,,,A
 panel,AA11,value,,,A
-panel,Z12,mcap_over_ev,,,A
+panel,Z12,mcap_over_ev,,,G
 panel,Z13,value,0.6866500174213165,,G
 panel,AA13,value,1,,G
 panel,Z14,value,1.9490769481395651,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,2697.27399,,G
-family,IN-2,,112,14,0,A
+family,IN-2,,114,12,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
@@ -284,12 +286,12 @@ insrc,total_liabilities,,,,,,,,,,,,,,,,,Liabilities|0001213900-23-098182,Liabili
 inexp,short_term_debt,,,,,,,,,,,,,,,,,0,0,0,0,0
 instat,short_term_debt,,,,,,,,,,,,,,,,,A,A,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,157984636,163311106,204312000,218322393,214999619
+inexp,long_term_debt,,,,,,,,,,,,,,,,,157984636,163311106,204312000,149153393,147491619
 instat,long_term_debt,,,,,,,,,,,,,,,,,A,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,157984636,163311106,204312000,218322393,214999619
-instat,debt,,,,,,,,,,,,,,,,,G,G,G,A,A
-insrc,debt,,,,,,,,,,,,,,,,,NotesPayable+OtherLongTermDebtNoncurrent|0001213900-23-098182,NotesPayable+OtherLongTermDebtNoncurrent|0001213900-23-098182,NotesPayable+OtherLongTermDebtNoncurrent|0001213900-24-109444,NotesPayable+OtherLongTermDebt+OtherLongTermDebtNoncurrent|0001213900-25-120913;0001213900-26-085667,NotesPayable+OtherLongTermDebt+OtherLongTermDebtNoncurrent|0001213900-26-085667
+inexp,debt,,,,,,,,,,,,,,,,,157984636,163311106,204312000,149153393,147491619
+instat,debt,,,,,,,,,,,,,,,,,G,G,G,G,G
+insrc,debt,,,,,,,,,,,,,,,,,NotesPayable+OtherLongTermDebtNoncurrent|0001213900-23-098182,NotesPayable+OtherLongTermDebtNoncurrent|0001213900-23-098182,NotesPayable+OtherLongTermDebtNoncurrent|0001213900-24-109444,NotesPayable+OtherLongTermDebt|0001213900-25-120913;0001213900-26-085667,NotesPayable+OtherLongTermDebt|0001213900-26-085667
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -328,11 +330,9 @@ finding,IN-2,A,2023,net_income_common,26918340,3570000,"equals net income (no co
 finding,IN-2,A,2023,short_term_debt,84253106,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,68588000,204312000,"equals OtherLongTermDebtNoncurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 2.04312e+08 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,135724000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,A,2025,debt,217181000,218322393,"leaves out OtherLongTermDebt 1,141,393 that the README total includes; the README selection gives 2.18322e+08 (NotesPayable + OtherLongTermDebt + OtherLongTermDebtNoncurrent)"
-finding,IN-2,A,2025,long_term_debt,69169000,218322393,"equals OtherLongTermDebtNoncurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 2.18322e+08 (debt - short-term debt)"
+finding,IN-2,A,2025,long_term_debt,1141393,149153393,"equals OtherLongTermDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.49153e+08 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,148012000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,A,TTM,debt,214218356,214999619,"leaves out OtherLongTermDebt 781,263 that the README total includes; the README selection gives 2.15e+08 (NotesPayable + OtherLongTermDebt + OtherLongTermDebtNoncurrent)"
-finding,IN-2,A,TTM,long_term_debt,67508000,214999619,"equals OtherLongTermDebtNoncurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 2.15e+08 (debt - short-term debt)"
+finding,IN-2,A,TTM,long_term_debt,781263,147491619,"equals OtherLongTermDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.47492e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,146710356,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,A,2022,debt,157984636,235947636,"NotesPayableCurrent 77,963,000 is reported at this date but not in debt (NotesPayable + OtherLongTermDebtNoncurrent)"
 finding,CT-7,A,2023,retained_earnings,6449718,26918340,retained earnings change vs net income - dividends: 76.04% apart

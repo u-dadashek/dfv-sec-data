@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HRMY
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,58003373610.462715
-meta,sha256,,f63c551ea62874022fb258ba4906fc674fde1270bd9f7e64ea567bf6afba5af4
+meta,fingerprint,,57809123610.462715
+meta,fingerprint_rows,,169249586675.46646
+meta,fingerprint_cols,,1669685395770.9436
+meta,sha256,,9b646148d80e840613a3d55f7e311e088ec8625e30d957033f7ac1af21ac1957
 meta,rows,,8
 meta,status,,A
-meta,counts,,528;6;0
+meta,counts,,525;8;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
 panel,C11,mcap_plus,-622034000,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,5.501286689301399,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,289,2,0,A
+family,IN-2,,287,4,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -170,7 +172,7 @@ family,IN-3d,,,,,N
 family,IN-3e,,,,,N
 family,CT-1,,7,1,0,A
 family,CT-2,,8,0,0,G
-family,CT-3,,21,0,0,G
+family,CT-3,,20,0,0,G
 family,CT-4,,6,0,0,G
 family,CT-5,,8,0,0,G
 family,CT-6,,21,0,0,G
@@ -282,14 +284,14 @@ inexp,total_liabilities,,,,,,,,,,,,,,118288000,329894000,246936000,271032000,344
 instat,total_liabilities,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,Liabilities|0001564590-21-015274,Liabilities|0001564590-21-015274,Liabilities|0001558370-22-002257,Liabilities|0001558370-23-001574,Liabilities|0001558370-24-001466,Liabilities|0001558370-25-001441,Liabilities|0001104659-26-018859,Liabilities|0001104659-26-122390
 inexp,short_term_debt,,,,,,,,,,,,,,0,0,2000000,2000000,15000000,16250000,20000000,20000000
-instat,short_term_debt,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
+instat,short_term_debt,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,97946000,194250000,189984000,189647000,178566000,163016000,143663000,129104000
-instat,long_term_debt,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
+instat,long_term_debt,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,97946000,194250000,191984000,191647000,193566000,179266000,163663000,149104000
 instat,debt,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,LongTermDebtNoncurrent|0001564590-21-015274,LongTermDebt|0001558370-21-015173,LongTermDebt|0001558370-22-006729,LongTermDebt|0001558370-23-007571,LongTermDebt|0001558370-24-001466,LongTermDebt|0001558370-25-001441,LongTermDebt|0001104659-26-018859,LongTermDebt|0001104659-26-122390
+insrc,debt,,,,,,,,,,,,,,LongTermDebtNoncurrent|0001564590-21-015274,LongTermDebtNoncurrent|0001564590-21-015274,LongTermDebtCurrent+LongTermDebtNoncurrent|0001558370-22-002257,LongTermDebtCurrent+LongTermDebtNoncurrent|0001558370-23-001574,LongTermDebt|0001558370-24-001466,LongTermDebt|0001558370-25-001441,LongTermDebt|0001104659-26-018859,LongTermDebt|0001104659-26-122390
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -322,6 +324,8 @@ instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2019,long_term_debt,,97946000,"blank, but the filing reports it: the README selection gives 9.7946e+07 (debt - short-term debt)"
 finding,IN-2,A,2019,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-2,A,2020,long_term_debt,,194250000,"blank, but the filing reports it: the README selection gives 1.9425e+08 (debt - short-term debt)"
+finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,CT-1,A,2019,total_assets,106703000,106701000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 411,275,000), which the liabilities and equity leave out"
 finding,CT-7,A,2020,retained_earnings,-65333000,-36944000,retained earnings change vs net income - dividends: 43.45% apart
 finding,SU-3,A,2020,shares_outstanding,56890569,25772419,"shares outstanding 56,890,569 is 2.21x the weighted count 25,772,419"

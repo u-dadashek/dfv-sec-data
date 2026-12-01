@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MCHX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,9648680575.0209103
+meta,fingerprint_rows,,125564590884.75743
+meta,fingerprint_cols,,272019906537.44891
 meta,sha256,,cc1dd9f4cc7a4029519db70434072469e2a7e83720754550540b859f4e2b1eec
 meta,rows,,18
 meta,status,,A
-meta,counts,,1020;39;0
+meta,counts,,1020;44;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,A,A,,,,A,G,A,A,,,A,A,A,A,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,G,G,G,G,G,
+gstat,36,,,,,,,,,,,,,,,,A,A,A,A,A,
 gstat,37,,,,,,G,G,,,,G,G,G,G,,,G,G,G,A,
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,5391666.666666667,,A
-panel,C35,over_price,-0.15333333333333335,,G
+panel,C35,over_price,-0.15333333333333335,,A
 panel,C36,over_price,,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,10,0,0,G
 family,CT-3,,43,0,0,G
 family,CT-4,,15,1,0,A
-family,CT-5,,,,,N
+family,CT-5,,0,5,0,A
 family,CT-6,,41,6,0,A
 family,CT-7,,10,5,0,A
 family,SU-1,,0,1,0,A
@@ -322,24 +324,29 @@ instat,assets_avg,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,TTM,long_term_debt,0,100000,"LineOfCredit 100,000 counted on the other side; the README does not say which side it is on; the README selection gives 100,000 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,100000,0,"equals DebtInstrumentCollateralAmount, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2009,da,11704000,,"AmortizationOfIntangibleAssets 5,493,000 is reported beside a combined D&A (DepreciationAndAmortization 2009-01-01..2009-12-31 (10-K 0001193125-12-110077)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2010,da,3000000,,"AmortizationOfIntangibleAssets 2,729,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-13-103463)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2011,da,2800000,,"AmortizationOfIntangibleAssets 5,455,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-01-01..2011-12-31 (10-K 0001193125-13-103463)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2012,da,3200000,,"AmortizationOfIntangibleAssets 4,728,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001193125-13-103463)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2013,da,3400000,,"AmortizationOfIntangibleAssets 2,926,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-01-01..2013-12-31 (10-K 0001193125-14-080613)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2014,da,3400000,,"AmortizationOfIntangibleAssets 434,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001193125-15-085312)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2018,da,1500000,,"AmortizationOfIntangibleAssets 781,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001564590-19-008264)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2019,da,1500000,,"AmortizationOfIntangibleAssets 6,263,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001564590-20-010853)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2020,da,1600000,,"AmortizationOfIntangibleAssets 5,331,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001564590-21-017049)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2021,da,1200000,,"AmortizationOfIntangibleAssets 4,481,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001564590-22-012208)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,1600000,,"AmortizationOfIntangibleAssets 2,124,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001564590-23-005061)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,1800000,,"AmortizationOfIntangibleAssets 1,987,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-24-038807)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,1399000,,"AmortizationOfIntangibleAssets 602,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-039513)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2009,da,11704000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,493,000 is reported beside a combined D&A (DepreciationAndAmortization 2009-01-01..2009-12-31 (10-K 0001193125-12-110077)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,3000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,729,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-13-103463)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2011,da,2800000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,455,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2011-01-01..2011-12-31 (10-K 0001193125-13-103463)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2012,da,3200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,728,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001193125-13-103463)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2013,da,3400000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,926,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-01-01..2013-12-31 (10-K 0001193125-14-080613)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2014,da,3400000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 434,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001193125-15-085312)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2018,da,1500000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 781,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001564590-19-008264)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,1500000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,263,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001564590-20-010853)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,1600000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,331,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001564590-21-017049)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,1200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,481,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001564590-22-012208)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,1600000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,124,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001564590-23-005061)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,1800000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,987,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0000950170-24-038807)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,1399000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 602,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-039513)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2015,debt,0,,"LineOfCredit at 2015-12-31 is not reported again by the next 10-K (filed 2017-03-08), whose comparative balance sheet re-reports 39 other balances at that date"
 finding,IN-3d,A,2023,debt,1462000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-14), whose comparative balance sheet re-reports 51 other balances at that date"
 finding,IN-3d,A,2023,debt,1462000,,"ShortTermBorrowings at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-14), whose comparative balance sheet re-reports 51 other balances at that date"
 finding,IN-3d,A,2024,debt,397000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-26), whose comparative balance sheet re-reports 48 other balances at that date"
 finding,CT-4,A,2020,cash,-7880000,-8675000,CFO + CFI + CFF vs change in cash: 9.16% apart
+finding,CT-5,A,2021,eps,-0.1,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2022,eps,-0.19,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2023,eps,-0.23,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2024,eps,-0.11,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2025,eps,-0.12,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2012,revenue,138305000,135621000,four quarters vs the year: 1.94% apart
 finding,CT-6,A,2014,revenue,182644000,176003000,"four quarters vs the year: 3.64% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2025,net_income,-5235000,-5115000,"four quarters vs the year: 2.29% apart (quarters on another basis than the row: restated after a basis break, D15)"

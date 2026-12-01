@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GCTS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,875877528.75547314
+meta,fingerprint_rows,,6611702554.9856901
+meta,fingerprint_cols,,24283449457.919685
 meta,sha256,,bf7bd7786af70f0daa8e50232ed13f617c4aa307c1c583e6e2ecbc1f2ccce6ec
 meta,rows,,5
 meta,status,,R
-meta,counts,,307;12;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,307;14;1
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,,G,G
-gstat,11,,,,,,,,,,,,,,,,,,,,R,A
-gstat,12,,,,,,,,,,,,,,,,,,,,R,A
+gstat,11,,,,,,,,,,,,,,,,,,,,A,A
+gstat,12,,,,,,,,,,,,,,,,,,,,A,A
 gstat,13,,,,,,,,,,,,,,,,,,,,,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,,,,,,G,G
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,A,A,G
 gstat,19,,,,,,,,,,,,,,,,,,,,A,G
 gstat,20,,,,,,,,,,,,,,,,,,,A,A,G
 gstat,21,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,,,R,G,G,G
+gstat,22,,,,,,,,,,,,,,,,,,A,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,,G,A,A,A
 gstat,24,,,,,,,,,,,,,,,,,,G,A,A,A
 gstat,25,,,,,,,,,,,,,,,,,,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,A,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,A,A,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,,R,R,A,G,G
-gstat,52,,,,,,,,,,,,,,,,,,R,A,A,A
+gstat,51,,,,,,,,,,,,,,,,,A,A,A,G,G
+gstat,52,,,,,,,,,,,,,,,,,,A,A,A,A
 panel,C11,mcap_plus,42468000,,G
 panel,C22,over_ev,-31700000,,G
 panel,C26,over_price,-0.43124653980177813,,G
@@ -144,9 +146,9 @@ panel,AB30,adj_shares,92.119,,A
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,1,,G
-panel,AJ18,value,201,,G
-panel,AI19,value,0,,G
-panel,AJ19,value,0,,G
+panel,AJ18,value,143.5,,G
+panel,AI19,value,1,,G
+panel,AJ19,value,57.5,,G
 panel,AI20,value,1,,G
 panel,AJ20,value,201,,G
 panel,AI21,value,1,,G
@@ -157,7 +159,7 @@ panel,AI23,value,1,,G
 panel,AJ23,value,201,,G
 panel,C12,value,0,,G
 panel,C13,value,1,,G
-panel,C14,value,0,,G
+panel,C14,value,1,,G
 panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,201,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,3,0,2,R
+family,CT-1,,3,2,0,A
 family,CT-2,,4,0,0,G
 family,CT-3,,12,0,0,G
 family,CT-4,,2,1,0,A
@@ -324,8 +326,8 @@ finding,IN-2,A,TTM,long_term_debt,,59623000,"blank, but the filing reports it: t
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2024,da,691000,700000,"Depreciation 500,000 + AmortizationOfIntangibleAssets 200,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0000950170-25-044438))"
 finding,IN-3b,A,2025,debt,62589000,119178000,"LongTermDebtCurrent 56,589,000 is reported at this date but not in debt (LongTermDebt)"
-finding,CT-1,R,2022,total_assets,357042835,1398900,assets vs liabilities + equity (+ minority interest): 99.61% apart
-finding,CT-1,R,2023,total_assets,42725824,314084,assets vs liabilities + equity (+ minority interest): 99.26% apart
+finding,CT-1,A,2022,total_assets,357042835,1398900,"assets vs liabilities + equity (+ minority interest): 99.61% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-23-000172) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 355,643,935 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2023,total_assets,42725824,314084,"assets vs liabilities + equity (+ minority interest): 99.26% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-24-000166) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 42,411,740 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2024,cash,4974000,1418629,CFO + CFI + CFF vs change in cash: 71.48% apart
 finding,CT-5,R,2023,eps,-0.94,-0.08318761202117461,EPS vs net income to common / weighted shares: 91.15% apart
 finding,CT-6,A,2023,cfo,-2677129,-8827000,"four quarters vs the year: 69.67% apart (an older year: quarters may be as first filed, the year restated)"

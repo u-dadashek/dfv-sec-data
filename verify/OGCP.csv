@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OGCP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,232435606074.5224
+meta,fingerprint_rows,,1557524428862.175
+meta,fingerprint_cols,,7397225536736.2568
 meta,sha256,,c39b55cf94d1176e85ec61d2956938cc2d73490b349ce8b5f64992dea6d50b01
 meta,rows,,15
 meta,status,,R
 meta,counts,,717;55;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,2011,2012,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -336,10 +338,10 @@ finding,IN-2,A,2017,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,2018,long_term_debt,,608567000,"blank, but the filing reports it: the README selection gives 6.08567e+08 (debt - short-term debt)"
 finding,IN-2,A,2018,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2019,long_term_debt,0,605542000,"NotesPayable 605,542,000 counted on the other side; the README does not say which side it is on; the README selection gives 6.05542e+08 (debt - short-term debt)"
-finding,IN-2,A,2019,net_income,82547000,84290000,"equals NetIncomeLossAvailableToCommonStockholdersBasic, which the README does not list for net_income (undocumented tag); the README selection gives 8.429e+07 (ProfitLoss 2019-01-01..2019-12-31 (10-K 0001628280-20-002552))"
+finding,IN-2,A,2019,net_income,82547000,84290000,"equals NetIncomeLoss four quarters to 2019-12-31, not the README selection; the README selection gives 8.429e+07 (ProfitLoss 2019-01-01..2019-12-31 (10-K 0001628280-20-002552))"
 finding,IN-2,A,2019,short_term_debt,605542000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2020,long_term_debt,0,775929000,"NotesPayable 775,929,000 counted on the other side; the README does not say which side it is on; the README selection gives 7.75929e+08 (debt - short-term debt)"
-finding,IN-2,A,2020,net_income,-27086000,-22889000,"equals NetIncomeLossAvailableToCommonStockholdersBasic, which the README does not list for net_income (undocumented tag); the README selection gives -2.2889e+07 (ProfitLoss 2020-01-01..2020-12-31 (10-K 0001628280-21-003420))"
+finding,IN-2,A,2020,net_income,-27086000,-22889000,"equals NetIncomeLoss four quarters to 2020-12-31, not the README selection; the README selection gives -2.2889e+07 (ProfitLoss 2020-01-01..2020-12-31 (10-K 0001628280-21-003420))"
 finding,IN-2,A,2020,short_term_debt,775929000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2021,long_term_debt,0,948769000,"NotesPayable 948,769,000 counted on the other side; the README does not say which side it is on; the README selection gives 9.48769e+08 (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,948769000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
@@ -353,11 +355,11 @@ finding,IN-2,A,2025,long_term_debt,0,764269000,another split of the debt total t
 finding,IN-2,A,2025,short_term_debt,764269000,0,another split of the debt total than the README export rule; the README selection gives 0 (short-term debt)
 finding,IN-2,A,TTM,long_term_debt,0,542399000,another split of the debt total than the README export rule; the README selection gives 5.42399e+08 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,542399000,0,another split of the debt total than the README export rule; the README selection gives 0 (short-term debt)
-finding,IN-3b,A,2022,da,216894000,,"AmortizationOfIntangibleAssets 11,839,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001628280-23-005414)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,189911000,,"AmortizationOfIntangibleAssets 7,421,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001628280-24-007675)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,184818000,,"AmortizationOfIntangibleAssets 5,196,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001553079-25-000005)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,194762000,,"AmortizationOfIntangibleAssets 5,794,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001553079-26-000003)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,197835000,,"AmortizationOfIntangibleAssets 8,532,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,216894000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 11,839,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001628280-23-005414)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,189911000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 7,421,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001628280-24-007675)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,184818000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,196,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001553079-25-000005)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,194762000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 5,794,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001553079-26-000003)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,197835000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 8,532,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3c,A,2019,debt,605542000,605542000,"LineOfCredit 0 is counted beside NotesPayable 605,542,000, which may already hold it"
 finding,IN-3c,A,2020,debt,775929000,775929000,"LineOfCredit 0 is counted beside NotesPayable 775,929,000, which may already hold it"
 finding,IN-3c,A,2021,debt,948769000,948769000,"LineOfCredit 0 is counted beside NotesPayable 948,769,000, which may already hold it"

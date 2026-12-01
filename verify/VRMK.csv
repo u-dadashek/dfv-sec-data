@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VRMK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,456577744976.58417
-meta,sha256,,5037ddf3a41122372aa80bd448d51a27cb750c35f02ffecc7e661b9d4d999d7d
+meta,fingerprint,,456917306976.58417
+meta,fingerprint_rows,,706703576526.12402
+meta,fingerprint_cols,,15720884789597.508
+meta,sha256,,4e4d12cd6e441045480bfc024591739c1269c2903190e46e7eab233a434abc2c
 meta,rows,,4
-meta,status,,R
-meta,counts,,160;7;1
+meta,status,,A
+meta,counts,,159;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,,,2007,2008,2009,TTM
@@ -109,7 +111,7 @@ gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,,
 gstat,51,,,,,,,,,,,,,,,,,,,,,G
 gstat,52,,,,,,,,,,,,,,,,,,,,,
-panel,C11,mcap_plus,18489519000,,G
+panel,C11,mcap_plus,18659300000,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,,,G
 panel,C27,over_price,,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,64,4,0,A
+family,IN-2,,63,4,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,0,2,0,A
@@ -175,7 +177,7 @@ family,CT-4,,2,0,0,G
 family,CT-5,,,,,N
 family,CT-6,,3,0,0,G
 family,CT-7,,,,,N
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -293,9 +295,9 @@ insrc,debt,,,,,,,,,,,,,,,,,,,NotesPayable+SecuredDebt+LineOfCredit|0001193125-10
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,17155000
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,G
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,PreferredStockValue|0001193125-26-453735
-inexp,minority_interest,,,,,,,,,,,,,,,,,,,,,560977000
+inexp,minority_interest,,,,,,,,,,,,,,,,,,,,,730758000
 instat,minority_interest,,,,,,,,,,,,,,,,,,,,,G
-insrc,minority_interest,,,,,,,,,,,,,,,,,,,,,MinorityInterest|0001193125-26-453735
+insrc,minority_interest,,,,,,,,,,,,,,,,,,,,,MinorityInterest+RedeemableNoncontrollingInterestEquityCarryingAmount|0001193125-26-453735
 inexp,equity,,,,,,,,,,,,,,,,,,,,,35857252000
 instat,equity,,,,,,,,,,,,,,,,,,,,,G
 insrc,equity,,,,,,,,,,,,,,,,,,,,,StockholdersEquity|0001193125-26-453735
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,,,-1038322000
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,,,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001193125-26-453735
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,0,773374666
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,EntityCommonStockSharesOutstanding|0001193125-10-040148,CommonStockSharesOutstanding|0001193125-26-453735
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,,773374666
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001193125-26-453735
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -326,5 +328,4 @@ finding,IN-2,A,2009,long_term_debt,4783446000,9392570000,"equals SecuredDebt, wh
 finding,IN-2,A,2009,short_term_debt,4609124000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3c,A,2008,debt,10483942000,10483942000,"LineOfCredit 0 is counted beside NotesPayable 5,447,012,000, which may already hold it"
 finding,IN-3c,A,2009,debt,9392570000,9392570000,"LineOfCredit 0 is counted beside NotesPayable 4,609,124,000, which may already hold it"
-finding,SU-1,R,2009,shares_outstanding,0,,shares_outstanding is not positive
 finding,CP-3,A,2008,cash,890794000,50831000,cash moved 17.5x from the prior year

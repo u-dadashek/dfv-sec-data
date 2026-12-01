@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VSEEW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-112193677.35676789
+meta,fingerprint_rows,,82400680.399448365
+meta,fingerprint_cols,,2763453774.4876647
 meta,sha256,,387009f4c0c05894633a6ce2f720dd84c1a4d9cce20adea9faaf9861416c04f2
 meta,rows,,5
 meta,status,,R
 meta,counts,,296;18;10
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-17
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -332,7 +334,7 @@ finding,IN-2,R,2023,shares_basic,10240882.5,51204.412500000006,"rescaled by 200 
 finding,IN-2,R,2023,shares_diluted,10240882.5,51204.412500000006,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 51,204.4 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001104659-24-046607) x split factor 0.0125)"
 finding,IN-2,R,2023,shares_outstanding,11599107.5,57995.537500000006,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 57,995.5 (CommonStockSharesOutstanding 2023-12-31 (10-Q 0001558370-24-012936) x split factor 0.0125)"
 finding,IN-2,A,2023,short_term_debt,543000,220000,"follows the published debt total, which is not the README selection (short-term debt)"
-finding,IN-3b,A,TTM,da,2484798.667,,"AmortizationOfIntangibleAssets 2,209,998 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-01-01..2026-09-30 x 4 / 3 (annualized from 3 new-basis quarters)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,2484798.667,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,209,998 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-01-01..2026-09-30 x 4 / 3 (annualized from 3 new-basis quarters)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2022,debt,292800,,"NotesPayableCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-12), whose comparative balance sheet re-reports 24 other balances at that date"
 finding,CT-1,A,2022,total_assets,7634367,7634367,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 7,395,349), which the liabilities and equity leave out"
 finding,CT-1,R,2023,total_assets,1370500,-236736,assets vs liabilities + equity (+ minority interest): 117.27% apart

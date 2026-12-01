@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FUSE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,138588970.13132262
+meta,fingerprint_rows,,222116899.70362383
+meta,fingerprint_cols,,1091766980.6472139
 meta,sha256,,6f1757db93f1c1a150d41102f39477fd84a006381411214247774b2c216b3c18
 meta,rows,,3
 meta,status,,R
-meta,counts,,189;8;2
+meta,counts,,189;9;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,,,,,-6.167447728911319,-4.663614649681529,-8.69894190
 grid,52,value,,,,,,,,,,,,,,,,,,0,0.29058651804670915,0
 gstat,5,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,7,,,,,,,,,,,,,,,,,,,G,R,G
+gstat,7,,,,,,,,,,,,,,,,,,,G,A,G
 gstat,8,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,,,A
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -77,33 +79,33 @@ gstat,17,,,,,,,,,,,,,,,,,,,,,
 gstat,18,,,,,,,,,,,,,,,,,,,,,G
 gstat,19,,,,,,,,,,,,,,,,,,,,,G
 gstat,20,,,,,,,,,,,,,,,,,,,,,G
-gstat,21,,,,,,,,,,,,,,,,,,,G,R,G
-gstat,22,,,,,,,,,,,,,,,,,,,G,R,G
-gstat,23,,,,,,,,,,,,,,,,,,,A,R,G
-gstat,24,,,,,,,,,,,,,,,,,,,A,R,G
-gstat,25,,,,,,,,,,,,,,,,,,,G,R,G
-gstat,26,,,,,,,,,,,,,,,,,,,G,R,G
+gstat,21,,,,,,,,,,,,,,,,,,,G,A,G
+gstat,22,,,,,,,,,,,,,,,,,,,G,A,G
+gstat,23,,,,,,,,,,,,,,,,,,,A,A,G
+gstat,24,,,,,,,,,,,,,,,,,,,A,A,G
+gstat,25,,,,,,,,,,,,,,,,,,,G,A,G
+gstat,26,,,,,,,,,,,,,,,,,,,G,A,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,,,,
-gstat,33,,,,,,,,,,,,,,,,,,,A,R,A
+gstat,33,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,34,,,,,,,,,,,,,,,,,,,,,A
 gstat,35,,,,,,,,,,,,,,,,,,,,,
 gstat,36,,,,,,,,,,,,,,,,,,,G,G,
 gstat,37,,,,,,,,,,,,,,,,,,,,,
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,,,,,G,R,G
+gstat,40,,,,,,,,,,,,,,,,,,,G,A,G
 gstat,41,,,,,,,,,,,,,,,,,,,,,G
 gstat,42,,,,,,,,,,,,,,,,,,,,,
-gstat,43,,,,,,,,,,,,,,,,,,,G,R,G
+gstat,43,,,,,,,,,,,,,,,,,,,G,A,G
 gstat,44,,,,,,,,,,,,,,,,,,,,,G
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
-gstat,47,,,,,,,,,,,,,,,,,,,G,R,G
+gstat,47,,,,,,,,,,,,,,,,,,,G,A,G
 gstat,48,,,,,,,,,,,,,,,,,,,,,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,G,G,G
@@ -177,7 +179,7 @@ family,CT-6,,5,0,1,R
 family,CT-7,,1,0,0,G
 family,SU-1,,,,,N
 family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-3,,0,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -325,8 +327,8 @@ finding,IN-2,A,2024,short_term_debt,10641000,9941000,"follows the published debt
 finding,IN-2,A,TTM,assets_avg,,8680825.5,"blank, but the filing reports it: the README selection gives 8.68083e+06 ((Assets 2025-09-30 + Assets 2026-09-30) / 2)"
 finding,IN-3b,A,2024,da,109000,178600,"Depreciation 108,600 + AmortizationOfIntangibleAssets 70,000 exceed the combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0001493152-26-013285))"
 finding,IN-3b,A,2025,da,96000,189800,"Depreciation 96,800 + AmortizationOfIntangibleAssets 93,000 exceed the combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001493152-26-013285))"
-finding,IN-3b,A,TTM,da,97000,,"AmortizationOfIntangibleAssets 130,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,97000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 130,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-6,R,2025,net_income,-928000,15964674,four quarters vs the year: 105.81% apart
-finding,SU-3,R,2025,shares_outstanding,28938266,11525384,"shares outstanding 28,938,266 is 2.51x the weighted count 11,525,384"
+finding,SU-3,A,2025,shares_outstanding,28938266,11525384,"shares outstanding 28,938,266 is 2.51x the weighted count 11,525,384; ruling X2: both counts are the filing's own facts as filed (0001493152-26-013285)"
 finding,CP-3,A,2025,cash,4221000,500000,cash moved 8.44x from the prior year
 finding,CP-3,A,2025,debt,642000,17365000,debt moved 0.037x from the prior year

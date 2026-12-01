@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MSGM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,383431162.63571143
+meta,fingerprint_rows,,2111518826.297833
+meta,fingerprint_cols,,14383743719.465958
 meta,sha256,,0732314e47701fadd7d4bcb6759b45da29786c2b10bdd323ab934bf229dec920
 meta,rows,,8
 meta,status,,R
-meta,counts,,451;29;5
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,452;30;4
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -66,7 +68,7 @@ gstat,6,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,A,A,A,A,A,A
-gstat,10,,,,,,,,,,,,,,,,,R,R,G,G,G
+gstat,10,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,G,A,A,A,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
 gstat,13,,,,,,,,,,,,,,,,,,R,R,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,G
 gstat,33,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,G,G
-gstat,36,,,,,,,,,,,,,,,,G,G,R,G,G,G
+gstat,36,,,,,,,,,,,,,,,,A,G,R,G,G,G
 gstat,37,,,,,,,,,,,,,,,,A,A,A,A,A,R
 gstat,38,,,,,,,,,,,,,,,,,,,,A,R
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -143,10 +145,10 @@ panel,AB25,adj_shares,,,G
 panel,AB30,adj_shares,5.141241715,,G
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
-panel,AI18,value,1,,G
-panel,AJ18,value,9.918719999999999,,G
-panel,AI19,value,2,,G
-panel,AJ19,value,21.49361,,G
+panel,AI18,value,0,,G
+panel,AJ18,value,0,,G
+panel,AI19,value,3,,G
+panel,AJ19,value,31.41233,,G
 panel,AI20,value,3,,G
 panel,AJ20,value,31.41233,,G
 panel,AI21,value,4,,G
@@ -156,13 +158,13 @@ panel,AJ22,value,31.41233,,G
 panel,AI23,value,4,,G
 panel,AJ23,value,503.49275,,G
 panel,C12,value,0,,G
-panel,C13,value,1,,G
-panel,C14,value,2,,G
+panel,C13,value,0,,G
+panel,C14,value,3,,G
 panel,C15,value,3,,G
 panel,C16,value,4,,G
 panel,C17,value,31.41233,,G
 panel,C18,value,503.49275,,G
-family,IN-2,,229,12,2,R
+family,IN-2,,230,12,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,0,1,R
 family,IN-3c,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,7,0,0,G
 family,CT-2,,8,0,0,G
 family,CT-3,,20,0,0,G
 family,CT-4,,3,3,0,A
-family,CT-5,,4,0,1,R
+family,CT-5,,4,1,1,R
 family,CT-6,,13,7,1,R
 family,CT-7,,4,1,0,A
 family,SU-1,,,,,N
@@ -317,10 +319,9 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|000
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,617288,45659,16309,-296,196703
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,G,G,G,R,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001493152-23-008878,OperatingLeaseLiabilityNoncurrent|0001493152-24-012233,OperatingLeaseLiabilityNoncurrent|0001493152-25-011033,,OperatingLeaseLiabilityNoncurrent|0001493152-26-051464
-inexp,assets_avg,,,,,,,,,,,,,,,15082142,,34800497.5,14328248,8013462.5,9118143.5,11772644.5
-instat,assets_avg,,,,,,,,,,,,,,,G,R,G,G,G,G,G
-insrc,assets_avg,,,,,,,,,,,,,,,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2021,assets_avg,34045106.5,,not the average of the start and end total assets
+inexp,assets_avg,,,,,,,,,,,,,,,15082142,34045106.5,34800497.5,14328248,8013462.5,9118143.5,11772644.5
+instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2021,long_term_debt,0,12000000,"LineOfCredit 12,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.2e+07 (debt - short-term debt)"
 finding,IN-2,A,2021,net_income,-33161991,288000,"equals NetIncomeLoss 2021-01-01..2021-12-31 (10-K 0001493152-22-008160), not the README selection; the README selection gives 288,000 (NetIncomeLoss 2021-01-24..2021-12-31 (10-K 0001493152-23-008878))"
 finding,IN-2,A,2021,net_income_common,-33161991,288000,"equals net income (no common figure), not the README selection; the README selection gives 288,000 (NetIncomeLoss 2021-01-24..2021-12-31 (10-K 0001493152-23-008878))"
@@ -338,7 +339,8 @@ finding,IN-3b,R,2022,debt,3670000,12000000,"LineOfCredit 12,000,000 is reported 
 finding,CT-4,A,2022,cash,-18100063,-16840334,CFO + CFI + CFF vs change in cash: 6.96% apart
 finding,CT-4,A,2023,cash,1231699,695904,CFO + CFI + CFF vs change in cash: 43.50% apart
 finding,CT-4,A,2025,cash,4013613,4134119,CFO + CFI + CFF vs change in cash: 2.91% apart
-finding,CT-5,R,2023,eps,5.06,-5.063583749991755,EPS vs net income to common / weighted shares: 199.93% apart
+finding,CT-5,A,2021,eps,-29.15,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,R,2023,eps,5.06,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2020,net_income,-1756647,-1670743,"four quarters vs the year: 4.89% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,-33161991,-33616290,four quarters vs the year: 1.35% apart
 finding,CT-6,A,2022,net_income,-35990805,-36902608,"four quarters vs the year: 2.47% apart (an older year: quarters may be as first filed, the year restated)"

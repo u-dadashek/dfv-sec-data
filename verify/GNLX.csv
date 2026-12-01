@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GNLX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-709540873.84098303
+meta,fingerprint_rows,,-1889144356.1363027
+meta,fingerprint_cols,,-20476189202.843456
 meta,sha256,,6a401eba933a20ba03b7f6b331ac0d8b672f2584c1a52821650181444f6f20b9
 meta,rows,,5
 meta,status,,A
-meta,counts,,284;11;0
+meta,counts,,285;10;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,143,6,0,A
+family,IN-2,,144,5,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -284,12 +286,12 @@ insrc,total_liabilities,,,,,,,,,,,,,,,,,Liabilities|0001493152-24-011946,Liabili
 inexp,short_term_debt,,,,,,,,,,,,,,,,,0,900000,,,
 instat,short_term_debt,,,,,,,,,,,,,,,,,A,G,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,23931000,0,,,
+inexp,long_term_debt,,,,,,,,,,,,,,,,,15407000,0,,,
 instat,long_term_debt,,,,,,,,,,,,,,,,,A,G,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,23931000,900000,,,
-instat,debt,,,,,,,,,,,,,,,,,A,G,,,
-insrc,debt,,,,,,,,,,,,,,,,,ConvertibleNotesPayable+ConvertibleDebtNoncurrent|0001493152-24-011946,ShortTermBorrowings|0001493152-24-011946,,,
+inexp,debt,,,,,,,,,,,,,,,,,15407000,900000,,,
+instat,debt,,,,,,,,,,,,,,,,,G,G,,,
+insrc,debt,,,,,,,,,,,,,,,,,ConvertibleNotesPayable|0001493152-24-011946,ShortTermBorrowings|0001493152-24-011946,,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,22000,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,G,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,PreferredStockValue|0001493152-24-011946,,,,
@@ -320,8 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,,,,,,,,,,,,,16712000,31304500,26871500,22799500
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2022,debt,15407000,23931000,"leaves out ConvertibleDebtNoncurrent 8,524,000 that the README total includes; the README selection gives 2.3931e+07 (ConvertibleNotesPayable + ConvertibleDebtNoncurrent)"
-finding,IN-2,A,2022,long_term_debt,,23931000,"blank, but the filing reports it: the README selection gives 2.3931e+07 (debt - short-term debt)"
+finding,IN-2,A,2022,long_term_debt,,15407000,"blank, but the filing reports it: the README selection gives 1.5407e+07 (debt - short-term debt)"
 finding,IN-2,A,2022,pretax_income,-4107000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2023,pretax_income,-28297000,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign, which the README does not list for pretax_income (undocumented tag)"

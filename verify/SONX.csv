@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SONX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-977822731.01891541
+meta,fingerprint_rows,,-3908414383.0884852
+meta,fingerprint_cols,,-27160920701.901939
 meta,sha256,,037aa534772d59c27ca6a70b3f3fe8d03242d3e9857426accf589825ef360e05
 meta,rows,,6
 meta,status,,R
-meta,counts,,384;20;6
+meta,counts,,384;21;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2025-03-26
 grid,5,value,,,,,,,,,,,,,,,2020,2021,2022,2023,2024,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,,,R,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,G,G,G,A,R,R
 gstat,9,,,,,,,,,,,,,,,,,,A,A,,
 gstat,10,,,,,,,,,,,,,,,,,,,A,,
-gstat,11,,,,,,,,,,,,,,,,,,R,G,,
-gstat,12,,,,,,,,,,,,,,,,,,R,G,,
+gstat,11,,,,,,,,,,,,,,,,,,A,G,,
+gstat,12,,,,,,,,,,,,,,,,,,A,G,,
 gstat,13,,,,,,,,,,,,,,,,,,,A,,
 gstat,14,,,,,,,,,,,,,,,,,,,A,,
 gstat,15,,,,,,,,,,,,,,,,,,G,A,,
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,R,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,G,G,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,R,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,,R,A,A,A,R,R
+gstat,51,,,,,,,,,,,,,,,,A,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,,,A,A,A,A,R,R
 panel,C11,mcap_plus,2967000,,G
 panel,C22,over_ev,-29027000,,G
 panel,C26,over_price,-57.68843750731285,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
-family,CT-1,,5,0,1,R
+family,CT-1,,5,1,0,A
 family,CT-2,,4,0,2,R
 family,CT-3,,18,0,0,G
 family,CT-4,,4,0,0,G
@@ -335,7 +337,7 @@ finding,IN-2,A,TTM,short_term_debt,10800000,10844000,"equals LongTermDebtCurrent
 finding,IN-3d,A,2021,debt,30125000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-08), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2022,debt,40217000,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-11), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,IN-3d,A,2023,debt,40184000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-26), whose comparative balance sheet re-reports 87 other balances at that date"
-finding,CT-1,R,2020,total_assets,76141000,-205201000,assets vs liabilities + equity (+ minority interest): 137.11% apart
+finding,CT-1,A,2020,total_assets,76141000,-205201000,"assets vs liabilities + equity (+ minority interest): 137.11% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000950170-22-004418) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 281,342,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-2,R,2024,gross_profit,11842000,13340000,gross profit vs revenue - cost: 11.23% apart
 finding,CT-2,R,TTM,gross_profit,11842000,13340000,gross profit vs revenue - cost: 11.23% apart
 finding,CT-6,A,2023,revenue,43865000,34628000,"four quarters vs the year: 21.06% apart (an older year: quarters may be as first filed, the year restated)"

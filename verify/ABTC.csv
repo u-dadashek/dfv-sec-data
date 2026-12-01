@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ABTC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,22667182861.243809
-meta,sha256,,266edb7faf99bce9987f99f1181b9008c49b66656dcfcd2e446b1a065efdbdd6
+meta,fingerprint,,22687583333.300854
+meta,fingerprint_rows,,51415319771.303673
+meta,fingerprint_cols,,705799507643.13953
+meta,sha256,,2b992b6344f1632616aec9969b868835b899eb87c36a7754a26a50c36102d4b1
 meta,rows,,9
 meta,status,,R
-meta,counts,,489;63;17
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,490;63;16
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,A,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,G,A,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,R,A,A,G,G,A,A,G
-gstat,52,,,,,,,,,,,,,,,A,A,A,R,A,,
+gstat,52,,,,,,,,,,,,,,,A,A,A,A,A,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,5016000,,G
 panel,C26,over_price,,,G
@@ -162,9 +164,9 @@ panel,C15,value,0,,G
 panel,C16,value,2,,G
 panel,C17,value,0,,G
 panel,C18,value,5077.68749,,G
-family,IN-2,,241,18,12,R
+family,IN-2,,242,17,12,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,5,1,R
+family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
@@ -288,7 +290,7 @@ inexp,long_term_debt,,,,,,,,,,,,,,,24331249.8,4105000,1407000,0,5000000,,
 instat,long_term_debt,,,,,,,,,,,,,,,A,G,G,G,A,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,24331249.8,17305000,14607000,5149000,5000000,,
-instat,debt,,,,,,,,,,,,,,,A,G,G,G,G,,
+instat,debt,,,,,,,,,,,,,,,G,G,G,G,G,,
 insrc,debt,,,,,,,,,,,,,,,ConvertibleNotesPayable+SecuredDebt+OtherLongTermDebt|0001213900-20-028737,LongTermDebt|0001213900-22-016675,LongTermDebt|0001213900-23-021526,LongTermDebt|0001213900-24-028732,NotesPayable|0001213900-25-026404,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -325,7 +327,6 @@ finding,IN-2,A,2019,net_income,-14419027,-12403215,"equals NetIncomeLoss 2018-07
 finding,IN-2,A,2019,net_income_common,-14419027,-12403215,"equals net income (no common figure), not the README selection; the README selection gives -1.24032e+07 (NetIncomeLoss 2018-07-01..2019-06-30 (10-K 0001213900-20-028737))"
 finding,IN-2,A,2019,shares_outstanding,10589746,65163154831.32002,share basis differs from the SEC split chain by 0.000162522; the README selection gives 6.51632e+10 (CommonStockSharesOutstanding 2019-06-30 (10-K 0001213900-19-018648) x split factor 6153.42)
 finding,IN-2,A,2019,total_liabilities,5484503,2442503,"equals Liabilities 2019-06-30 (10-Q 0001213900-21-028342), not the README selection; the README selection gives 2.4425e+06 (Liabilities 2019-06-30 (10-K 0001213900-20-028737))"
-finding,IN-2,A,2020,debt,14131013.8,24331249.8,"leaves out OtherLongTermDebt 10,200,236 that the README total includes; the README selection gives 2.43312e+07 (ConvertibleNotesPayable + SecuredDebt + OtherLongTermDebt)"
 finding,IN-2,A,2020,long_term_debt,,24331249.8,"blank, but the filing reports it: the README selection gives 2.43312e+07 (debt - short-term debt)"
 finding,IN-2,A,2020,shares_outstanding,13258707,81586392827.94002,share basis differs from the SEC split chain by 0.000162522; the README selection gives 8.15864e+10 (CommonStockSharesOutstanding 2020-06-30 (10-K 0001213900-20-028737) x split factor 6153.42)
 finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
@@ -352,7 +353,7 @@ finding,IN-2,A,2024,shares_outstanding,1127510664,28933408140,share basis differ
 finding,IN-2,A,2024,short_term_debt,5000000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,A,2020,da,1315898,1327951,"Depreciation 27,951 + AmortizationOfIntangibleAssets 1,300,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2019-07-01..2020-06-30 (10-K 0001213900-20-028737))"
 finding,IN-3b,A,2023,debt,5149000,20017000,"LongTermDebtCurrent 14,868,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,R,2023,debt,5149000,14868000,"LongTermDebtCurrent 14,868,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2023,debt,5149000,14868000,"LongTermDebtCurrent 14,868,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2023,debt,5149000,20017000,"NotesPayableCurrent 14,868,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2024,debt,5000000,5384000,"LongTermNotesPayable 5,384,000 is reported at this date, more than the whole debt total (NotesPayable)"
 finding,IN-3b,A,2024,debt,5000000,5213000,"NotesPayableCurrent 213,000 is reported at this date but not in debt (NotesPayable)"

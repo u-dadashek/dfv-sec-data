@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TH
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,52422584764.757492
+meta,fingerprint_rows,,240252108799.14926
+meta,fingerprint_cols,,1686753248508.9834
 meta,sha256,,0be258482bbeebe093d903c5b0ff32d50916d26678d7aa9129e214568abe3664
 meta,rows,,10
 meta,status,,R
 meta,counts,,600;41;5
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -338,7 +340,7 @@ finding,IN-2,A,2024,long_term_debt,3311000,1451000,"equals FinanceLeaseLiability
 finding,IN-2,A,2024,short_term_debt,180328000,182188000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.82188e+08 (short-term debt)"
 finding,IN-3b,A,2017,da,30145000,30146000,"Depreciation 25,244,000 + AmortizationOfIntangibleAssets 4,902,000 exceed the combined D&A (DepreciationAndAmortization 2017-01-01..2017-12-31 (10-K 0001558370-20-002582))"
 finding,IN-3b,A,2024,debt,183639000,365827000,"LongTermDebtAndCapitalLeaseObligationsCurrent 182,188,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent)"
-finding,IN-3b,A,2025,debt,3761000,3800000,"FinanceLeaseLiability 3,800,000 is reported at this date, more than the whole debt total (LongTermDebtAndCapitalLeaseObligationsCurrent + LongTermDebtAndCapitalLeaseObligations)"
+finding,IN-3b,A,2025,debt,3761000,3800000,"FinanceLeaseLiability 3,800,000 is reported at this date, more than the whole debt total (LongTermDebtAndCapitalLeaseObligationsCurrent + LongTermDebtAndCapitalLeaseObligations); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3d,A,2019,debt,423970000,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-31), whose comparative balance sheet re-reports 81 other balances at that date"
 finding,IN-3d,A,2021,debt,342825000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-10), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,IN-3d,A,2023,debt,180486000,,"LongTermDebtNoncurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-26), whose comparative balance sheet re-reports 81 other balances at that date"

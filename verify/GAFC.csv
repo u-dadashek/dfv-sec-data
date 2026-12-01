@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GAFC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,109332017.97529371
+meta,fingerprint_rows,,267417955.92023113
+meta,fingerprint_cols,,2501861853.3659043
 meta,sha256,,95e356e2a2724463a1d3db2ff8531990e7a9410252b9a249a00481f476ba5a9a
 meta,rows,,4
 meta,status,,R
-meta,counts,,219;0;3
+meta,counts,,219;1;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,,,2024,2025,2026,TTM
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,R,R
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,G,G,R,R
-gstat,22,,,,,,,,,,,,,,,,,,G,R,G,G
+gstat,22,,,,,,,,,,,,,,,,,,G,A,G,G
 gstat,23,,,,,,,,,,,,,,,,,,,,,
 gstat,24,,,,,,,,,,,,,,,,,,,,,
 gstat,25,,,,,,,,,,,,,,,,,,G,G,G,G
@@ -175,7 +177,7 @@ family,CT-4,,1,0,0,G
 family,CT-5,,4,0,0,G
 family,CT-6,,10,0,2,R
 family,CT-7,,2,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -322,4 +324,4 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
 finding,CT-6,R,2026,revenue,52000,39000,four quarters vs the year: 25.00% apart
 finding,CT-6,R,TTM,revenue,52000,39000,four quarters vs the year: 25.00% apart
-finding,SU-1,R,2025,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2025,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001683168-25-008439)

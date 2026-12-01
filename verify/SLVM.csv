@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SLVM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,206683045093.75742
+meta,fingerprint_rows,,872467263409.29016
+meta,fingerprint_cols,,6194039251540.1924
 meta,sha256,,f2bc12e66e964793240bb09adb931df3b203aabdb221ca588f645769834840fd
 meta,rows,,8
 meta,status,,A
 meta,counts,,488;36;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,LiabilitiesCurrent|0001856485-22-000010,
 inexp,total_liabilities,,,,,,,,,,,,,,,799000000,2415000000,2032000000,1971000000,1757000000,1797000000,2211000000
 instat,total_liabilities,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,,,,
-inexp,short_term_debt,,,,,,,,,,,,,,,2000000,20000000,32000000,30000000,24000000,26000000,40000000
-instat,short_term_debt,,,,,,,,,,,,,,,A,G,A,A,A,A,A
+inexp,short_term_debt,,,,,,,,,,,,,,,2000000,24000000,32000000,30000000,24000000,26000000,40000000
+instat,short_term_debt,,,,,,,,,,,,,,,A,A,A,A,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,22000000,1502000000,1003000000,931000000,782000000,763000000,861000000
+inexp,long_term_debt,,,,,,,,,,,,,,,22000000,1358000000,1003000000,931000000,782000000,763000000,861000000
 instat,long_term_debt,,,,,,,,,,,,,,,A,A,A,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,24000000,1522000000,1035000000,961000000,806000000,789000000,901000000
-instat,debt,,,,,,,,,,,,,,,G,A,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-22-000010,LongTermDebt+FinanceLeaseLiability|0001856485-22-000038;0001856485-22-000010,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-23-000007,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-24-000008,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-25-000008,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-26-000008,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-26-000044
+inexp,debt,,,,,,,,,,,,,,,24000000,1382000000,1035000000,961000000,806000000,789000000,901000000
+instat,debt,,,,,,,,,,,,,,,G,G,G,G,G,G,G
+insrc,debt,,,,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-22-000010,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-22-000010,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-23-000007,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-24-000008,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-25-000008,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-26-000008,LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligations+FinanceLeaseLiabilityCurrent|0001856485-26-000044
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -322,8 +324,8 @@ instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2020,long_term_debt,24000000,22000000,"equals ContractWithCustomerAssetNetCurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 2.2e+07 (debt - short-term debt)"
 finding,IN-2,A,2020,short_term_debt,0,2000000,another split of the debt total than the README export rule; the README selection gives 2e+06 (short-term debt)
-finding,IN-2,A,2021,debt,1382000000,1522000000,"a sum of reported debt balances (LongTermDebtAndCapitalLeaseObligations + LongTermDebtCurrent + FinanceLeaseLiabilityCurrent), not the README composition; the README selection gives 1.522e+09 (LongTermDebt + FinanceLeaseLiability)"
-finding,IN-2,A,2021,long_term_debt,1362000000,1502000000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2021,long_term_debt,1362000000,1358000000,another split of the debt total than the README export rule; the README selection gives 1.358e+09 (debt - short-term debt)
+finding,IN-2,A,2021,short_term_debt,20000000,24000000,"equals ContractualObligationDueInNextTwelveMonths, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.4e+07 (short-term debt)"
 finding,IN-2,A,2022,long_term_debt,1006000000,1003000000,another split of the debt total than the README export rule; the README selection gives 1.003e+09 (debt - short-term debt)
 finding,IN-2,A,2022,short_term_debt,29000000,32000000,"equals ContractualObligationDueInNextTwelveMonths, which the README does not list for short_term_debt (undocumented tag); the README selection gives 3.2e+07 (short-term debt)"
 finding,IN-2,A,2023,long_term_debt,933000000,931000000,another split of the debt total than the README export rule; the README selection gives 9.31e+08 (debt - short-term debt)
@@ -336,8 +338,8 @@ finding,IN-2,A,TTM,long_term_debt,862000000,861000000,another split of the debt 
 finding,IN-2,A,TTM,short_term_debt,39000000,40000000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 4e+07 (short-term debt)"
 finding,IN-3b,A,2019,da,192000000,193000000,"Depreciation 190,000,000 + AmortizationOfIntangibleAssets 3,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001856485-22-000010))"
 finding,IN-3b,A,2020,debt,24000000,28000000,"LongTermDebtAndCapitalLeaseObligationsCurrent 4,000,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent)"
-finding,IN-3b,A,2021,debt,1382000000,1500000000,"LongTermDebt 1,500,000,000 is reported at this date, more than the whole debt total (LongTermDebtAndCapitalLeaseObligations + LongTermDebtCurrent + FinanceLeaseLiabilityCurrent)"
-finding,IN-3b,A,2021,debt,1382000000,1424000000,"LongTermDebtAndCapitalLeaseObligationsCurrent 42,000,000 is reported at this date but not in debt (LongTermDebtAndCapitalLeaseObligations + LongTermDebtCurrent + FinanceLeaseLiabilityCurrent)"
+finding,IN-3b,A,2021,debt,1382000000,1500000000,"LongTermDebt 1,500,000,000 is reported at this date, more than the whole debt total (LongTermDebtCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
+finding,IN-3b,A,2021,debt,1382000000,1424000000,"LongTermDebtAndCapitalLeaseObligationsCurrent 42,000,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent)"
 finding,IN-3b,A,2025,debt,789000000,879000000,"LongTermDebtAndCapitalLeaseObligationsCurrent 90,000,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent)"
 finding,IN-3b,A,TTM,debt,901000000,1040000000,"LongTermDebtAndCapitalLeaseObligationsCurrent 139,000,000 is reported at this date but not in debt (LongTermDebtCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent)"
 finding,CT-4,A,2020,cash,-70000000,-40000000,CFO + CFI + CFF vs change in cash: 42.86% apart

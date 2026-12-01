@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MRTN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,109653023593.91463
+meta,fingerprint_rows,,867585113203.8667
+meta,fingerprint_cols,,3246135560490.0264
 meta,sha256,,922419dfb98de41bfd8462ce6b73ebb2f70ff10036350819254a957cd93e8b1e
 meta,rows,,18
 meta,status,,R
-meta,counts,,1053;17;30
+meta,counts,,1053;18;30
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -172,7 +174,7 @@ family,CT-1,,15,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,45,0,0,G
 family,CT-4,,15,1,0,A
-family,CT-5,,16,0,1,R
+family,CT-5,,16,1,1,R
 family,CT-6,,46,2,0,A
 family,CT-7,,15,0,0,G
 family,SU-1,,,,,N
@@ -360,6 +362,7 @@ finding,IN-2,A,2016,short_term_debt,7900000,0,"equals LineOfCredit, which the RE
 finding,IN-2,A,2017,buybacks,,0,"blank, while the filing reports zero (PaymentsForRepurchaseOfCommonStock 2017-01-01..2017-12-31 (10-K 0001437749-20-003828))"
 finding,IN-3d,A,2021,debt,0,,"LineOfCredit at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-28), whose comparative balance sheet re-reports 51 other balances at that date"
 finding,CT-4,A,2025,cash,31011000,26011000,CFO + CFI + CFF vs change in cash: 16.12% apart
+finding,CT-5,A,2009,eps,0.1973297966,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2011,eps,0.2933280761,0.19642342600891993,EPS vs net income to common / weighted shares: 33.04% apart
 finding,CT-6,A,2018,cfo,150623000,154204000,"four quarters vs the year: 2.32% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2019,cfo,153180000,156460000,"four quarters vs the year: 2.10% apart (an older year: quarters may be as first filed, the year restated)"

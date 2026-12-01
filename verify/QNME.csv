@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QNME
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,622873525.58203113
+meta,fingerprint_rows,,1671161493.2125652
+meta,fingerprint_cols,,17255821224.20031
 meta,sha256,,7dca8ad60987750c694b1251362336b6929c4c595b075730fada126ea7643382
 meta,rows,,5
 meta,status,,R
-meta,counts,,316;26;2
+meta,counts,,318;24;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,2023,2024,2025,2026,TTM
@@ -103,7 +105,7 @@ gstat,43,,,,,,,,,,,,,,,,,G,,A,G,
 gstat,44,,,,,,,,,,,,,,,,,,,,,
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,A,,
-gstat,47,,,,,,,,,,,,,,,,,G,G,A,A,
+gstat,47,,,,,,,,,,,,,,,,,G,G,A,G,
 gstat,48,,,,,,,,,,,,,,,,,,,A,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,175,8,1,R
+family,IN-2,,177,6,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -233,12 +235,12 @@ insrc,shares_diluted,,,,,,,,,,,,,,,,,WeightedAverageNumberOfDilutedSharesOutstan
 inexp,cfo,,,,,,,,,,,,,,,,,39303,-53640,-2655006,-3183694,-299673
 instat,cfo,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,cfo,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInOperatingActivities|0001213900-24-083350,NetCashProvidedByUsedInOperatingActivities|0001213900-24-083350,NetCashProvidedByUsedInOperatingActivities|0001213900-25-098720,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations|0001213900-26-103571,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations|
-inexp,cfi,,,,,,,,,,,,,,,,,-18288,-78799,-688261,,
-instat,cfi,,,,,,,,,,,,,,,,,G,G,G,A,
-insrc,cfi,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001213900-24-083350,NetCashProvidedByUsedInInvestingActivities|0001213900-24-083350,NetCashProvidedByUsedInInvestingActivities|0001213900-25-098720,,
-inexp,cff,,,,,,,,,,,,,,,,,-253088,78755,8166465,,
-instat,cff,,,,,,,,,,,,,,,,,G,G,G,A,R
-insrc,cff,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001213900-24-083350,NetCashProvidedByUsedInFinancingActivities|0001213900-24-083350,NetCashProvidedByUsedInFinancingActivities|0001213900-25-098720,,
+inexp,cfi,,,,,,,,,,,,,,,,,-18288,-78799,-688261,-9152409,
+instat,cfi,,,,,,,,,,,,,,,,,G,G,G,G,
+insrc,cfi,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001213900-24-083350,NetCashProvidedByUsedInInvestingActivities|0001213900-24-083350,NetCashProvidedByUsedInInvestingActivities|0001213900-25-098720,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations|0001213900-26-103571,
+inexp,cff,,,,,,,,,,,,,,,,,-253088,78755,8166465,7767642,
+instat,cff,,,,,,,,,,,,,,,,,G,G,G,G,R
+insrc,cff,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001213900-24-083350,NetCashProvidedByUsedInFinancingActivities|0001213900-24-083350,NetCashProvidedByUsedInFinancingActivities|0001213900-25-098720,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001213900-26-103571,
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,276365,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,G,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired|0001213900-25-098720,,
@@ -326,8 +328,6 @@ finding,IN-2,A,2024,debt,1685378,938416,"a sum of reported debt balances (LongTe
 finding,IN-2,A,2024,short_term_debt,746962,0,"equals LoansPayableCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2025,debt,2773924,1473812,"a sum of reported debt balances (LongTermDebt + LoansPayableCurrent + FinanceLeaseLiability), not the README composition; the README selection gives 1.47381e+06 (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-2,A,2025,short_term_debt,1300112,0,"equals LoansPayableCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,A,2026,cff,7767642,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
-finding,IN-2,A,2026,cfi,-9152409,,"equals NetCashProvidedByUsedInInvestingActivitiesContinuingOperations, which the README does not list for cfi (undocumented tag)"
 finding,IN-2,R,TTM,cff,8849458,,no reported fact or documented sum of facts equals this value
 finding,IN-3d,A,2024,debt,1685378,,"FinanceLeaseLiability at 2024-06-30 is not reported again by the next 10-K (filed 2025-10-14), whose comparative balance sheet re-reports 52 other balances at that date"
 finding,IN-3d,A,2024,debt,1685378,,"LongTermDebt at 2024-06-30 is not reported again by the next 10-K (filed 2025-10-14), whose comparative balance sheet re-reports 52 other balances at that date"

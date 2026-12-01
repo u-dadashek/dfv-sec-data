@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,JTAI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,275999195.73749346
-meta,sha256,,8834cccc6bbb6fc5fc6bb7885d346ed256157bedf0138d676f2aaca245d3a6bb
+meta,fingerprint,,290913378.73749346
+meta,fingerprint_rows,,1185504503.0140781
+meta,fingerprint_cols,,11219639299.331369
+meta,sha256,,6f65ded42656266a4b8ca79de92942fb310459ec409fc744dcd49e0ccbe40a0a
 meta,rows,,5
 meta,status,,R
-meta,counts,,291;20;17
+meta,counts,,292;20;16
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,R,
 gstat,33,,,,,,,,,,,,,,,,,R,R,R,R,R
 gstat,34,,,,,,,,,,,,,,,,,,,G,G,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,R,G,G,G,R
+gstat,36,,,,,,,,,,,,,,,,,A,G,G,G,R
 gstat,37,,,,,,,,,,,,,,,,,,,A,G,
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,R
 panel,C30,over_price,0.9112511189801937,,R
 panel,C31,over_price,0.6099789299449989,,R
 panel,C34,over_ev,-8430642.666666666,,G
-panel,C35,over_price,-33094.0494312,,R
+panel,C35,over_price,-33094.0494312,,A
 panel,C36,over_price,-1.1552086259342054,,R
 panel,C37,over_price,,,R
 panel,C38,over_price,8.361552948123064,,R
@@ -172,7 +174,7 @@ family,CT-1,,4,1,0,A
 family,CT-2,,5,0,0,G
 family,CT-3,,10,0,0,G
 family,CT-4,,2,1,0,A
-family,CT-5,,4,0,1,R
+family,CT-5,,5,0,0,G
 family,CT-6,,10,4,0,A
 family,CT-7,,1,2,0,A
 family,SU-1,,,,,N
@@ -215,9 +217,9 @@ insrc,income_tax,,,,,,,,,,,,,,,,,IncomeTaxExpenseBenefit|0001493152-24-012382,In
 inexp,net_income,,,,,,,,,,,,,,,,,7175980,-12616408,-12733435,4589474,1237269
 instat,net_income,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,net_income,,,,,,,,,,,,,,,,,NetIncomeLoss|0001493152-23-005793,NetIncomeLoss|0001493152-24-012382,NetIncomeLoss|0001641172-25-000794,NetIncomeLoss|0001493152-26-009165,NetIncomeLoss|
-inexp,net_income_common,,,,,,,,,,,,,,,,,-7738203,-12662995,-13382993,4589474,1237269
+inexp,net_income_common,,,,,,,,,,,,,,,,,7175980,-12662995,-13382993,4589474,1237269
 instat,net_income_common,,,,,,,,,,,,,,,,,G,G,G,G,G
-insrc,net_income_common,,,,,,,,,,,,,,,,,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-24-012382,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-24-012382,NetIncomeLossAvailableToCommonStockholdersBasic|0001641172-25-000794,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-26-009165,NetIncomeLoss|
+insrc,net_income_common,,,,,,,,,,,,,,,,,NetIncomeLoss|0001493152-23-005793,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-24-012382,NetIncomeLossAvailableToCommonStockholdersBasic|0001641172-25-000794,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-26-009165,NetIncomeLoss|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,46587,109303,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,G,G,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,PreferredStockDividendsAndOtherAdjustments|0001641172-25-000794,PreferredStockDividendsAndOtherAdjustments|0001641172-25-000794,,
@@ -333,7 +335,6 @@ finding,IN-2,R,TTM,shares_basic,4265934.926,4265932.789041096,not the share-days
 finding,IN-3d,A,2022,debt,575000,,"LongTermNotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 39 other balances at that date"
 finding,CT-1,A,2022,total_assets,13049940,13049940,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 12,834,629), which the liabilities and equity leave out"
 finding,CT-4,A,2023,cash,573152,1888825,CFO + CFI + CFF vs change in cash: 69.66% apart
-finding,CT-5,R,2022,eps,1.638,-1.767551861124317,EPS vs net income to common / weighted shares: 192.67% apart
 finding,CT-6,A,2022,cfo,-402677,-96042,"four quarters vs the year: 76.15% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,7175980,-2057933,"four quarters vs the year: 128.68% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2025,revenue,9177767,8058393,"four quarters vs the year: 12.20% apart (quarters on another basis than the row: restated after a basis break, D15)"

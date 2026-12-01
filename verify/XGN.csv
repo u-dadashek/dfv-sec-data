@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,XGN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2793024684.1731148
+meta,fingerprint_rows,,14279739240.261141
+meta,fingerprint_cols,,73319960873.642761
 meta,sha256,,35545e14f38bcb711d094d63c52b55243a0ef0e7550f4ca6955559f00e4f429b
 meta,rows,,9
 meta,status,,R
 meta,counts,,581;22;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -328,7 +330,7 @@ finding,IN-2,A,2021,long_term_debt,28065000,27478000,another split of the debt t
 finding,IN-2,A,2021,short_term_debt,0,587000,"another split of the debt total than the README export rule; the README selection gives 587,000 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,24860000,23798000,another split of the debt total than the README export rule; the README selection gives 2.3798e+07 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,453000,1515000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.515e+06 (short-term debt)"
-finding,IN-3b,A,2018,da,600000,,"AmortizationOfIntangibleAssets 141,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001274737-20-000026)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2018,da,600000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 141,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001274737-20-000026)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2019,debt,26092000,,"FinanceLeaseLiabilityCurrent at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-16), whose comparative balance sheet re-reports 64 other balances at that date"
 finding,IN-3d,A,2019,debt,26092000,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-16), whose comparative balance sheet re-reports 64 other balances at that date"
 finding,IN-3d,A,2020,debt,26659000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-22), whose comparative balance sheet re-reports 63 other balances at that date"

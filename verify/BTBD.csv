@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BTBD
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,629556563.37916362
-meta,sha256,,03ffeee56e2cad30bd1ed36d58b3d0c5c39d944a66be42956c4c03191b48140f
+meta,fingerprint,,629289955.33031976
+meta,fingerprint_rows,,3133439832.2726994
+meta,fingerprint_cols,,19125740096.981171
+meta,sha256,,575b676a674050760a763dcd6000077fb75a3cf1f65386dfa4854f47e22af79b
 meta,rows,,11
 meta,status,,R
-meta,counts,,526;31;3
+meta,counts,,527;31;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,2018,2018,2019,2019,2021,2022,2023,2023,2023,2024,TTM
@@ -119,7 +121,7 @@ panel,C31,over_price,0.2735947473161292,,G
 panel,C34,over_ev,663789.3333333334,,A
 panel,C35,over_price,,,G
 panel,C36,over_price,0.13060146257132896,,G
-panel,C37,over_price,0.08528895819225993,,R
+panel,C37,over_price,0.08528895819225993,,A
 panel,C38,over_price,-0.4741620914153431,,G
 panel,C19,scale,,,G
 panel,Z9,affine_mcap,,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,250,20,2,R
+family,IN-2,,251,20,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,4,0,0,G
 family,CT-5,,,,,N
 family,CT-6,,14,0,0,G
 family,CT-7,,2,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -254,7 +256,7 @@ insrc,issuance,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001477932-23-00
 inexp,ebitda,,,,,,,,,,,242515,,-220348,,718755,1214739,57874,-474049,-474049,-1089448,
 instat,ebitda,,,,,,,,,,,G,,G,,G,G,G,G,G,G,
 insrc,ebitda,,,,,,,,,,,,,,,,,,,,,
-inexp,capex,,,,,,,,,,,66652,,0,,-154420,-207920,-478396,,-488388,-494064,
+inexp,capex,,,,,,,,,,,-66652,,0,,-154420,-207920,-478396,,-488388,-494064,
 instat,capex,,,,,,,,,,,G,,A,,G,G,G,,G,G,
 insrc,capex,,,,,,,,,,,PaymentsToAcquirePropertyPlantAndEquipment|,,PaymentsToAcquirePropertyPlantAndEquipment|,,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|,,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|,
 inexp,cash,,,,,,,,,,,663511,663511,258101,,1321244,12385632,2150578,5300446,5300446,1951415,2827400
@@ -317,15 +319,14 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|0001
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,0,1825057,,1600622,1497300,989186
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,G,G,,G,A,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001477932-23-002705,OperatingLeaseLiabilityNoncurrent|0001477932-23-002705,,OperatingLeaseLiabilityNoncurrent|0001477932-24-001711,OperatingLeaseLiabilityNoncurrent|0001477932-25-003689,OperatingLeaseLiabilityNoncurrent|0001477932-26-006888
-inexp,assets_avg,,,,,,,,,,,,,,,3011352,8947446,15637712,,,13303004.5,
-instat,assets_avg,,,,,,,,,,,,,,,G,G,G,,R,A,
-insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,,,Assets|,
+inexp,assets_avg,,,,,,,,,,,,,,,3011352,8947446,15637712,,15689454.5,13303004.5,
+instat,assets_avg,,,,,,,,,,,,,,,G,G,G,,G,A,
+insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,,Assets|,Assets|,
 finding,IN-2,A,2018,pretax_income,34528,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2018,shares_outstanding,8086004,4043002,share basis differs from the SEC split chain by 2; the README selection gives 4.043e+06 (CommonStockSharesOutstanding 2018-12-30 (10-K 0001477932-20-001996) x split factor 0.5)
 finding,IN-2,A,2019,capex,,0,"blank, while the filing reports zero (PaymentsToAcquirePropertyPlantAndEquipment)"
 finding,IN-2,A,2019,pretax_income,-417077,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2019,shares_outstanding,8095004,4047502,share basis differs from the SEC split chain by 2; the README selection gives 4.0475e+06 (cover page 2020-04-14 (10-K 0001477932-20-001996) x split factor 0.5)
-finding,IN-2,R,2023,assets_avg,15689454.5,,not the average of the start and end total assets
 finding,IN-2,A,2023,cash,,5300446,blank; only a filing after the year's own 10-K reports 5.30045e+06 (CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents 2023-12-29 (10-Q 0001477932-25-003689)) (D11)
 finding,IN-2,A,2023,short_term_investments,,0,"blank, while the filing reports zero (zero by rule)"
 finding,IN-2,A,2024,assets_avg,,13303004.5,"blank, but the filing reports it: the README selection gives 1.3303e+07 ((Assets 2023-12-31 + Assets 2024-12-29) / 2)"
@@ -350,7 +351,6 @@ finding,IN-3d,A,2021,debt,3238494,,"LongTermDebt at 2021-01-03 is not reported a
 finding,IN-3d,A,2022,debt,3049971,,"LongTermDebt at 2022-01-02 is not reported again by the next 10-K (filed 2023-04-18), whose comparative balance sheet re-reports 52 other balances at that date"
 finding,IN-3d,A,2023,debt,2867692,,"LongTermDebt at 2023-01-01 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 66 other balances at that date"
 finding,IN-3d,A,2023,debt,2489299,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 73 other balances at that date"
-finding,SU-1,R,2018,capex,66652,,"capex is positive (66,652); outlays are negative"
 finding,CP-2,A,2019,net_income,-368577,,"restated: NetIncomeLoss first filed -368,577 (2020-04-15), latest -466,577 (2021-03-11)"
 finding,CP-3,A,2022,cash,12385632,1321244,cash moved 9.37x from the prior year
 finding,CP-3,A,2023,cash,2150578,12385632,cash moved 0.174x from the prior year

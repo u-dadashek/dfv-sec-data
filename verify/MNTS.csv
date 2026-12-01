@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MNTS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,473066871.30732232
+meta,fingerprint_rows,,5294170425.6801014
+meta,fingerprint_cols,,38587593168.940819
 meta,sha256,,c909476d2a13f99181a5fa2b378dd0119ddc4d1d36375a7822a71822bbcc6324
 meta,rows,,7
 meta,status,,R
-meta,counts,,454;25;8
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,454;26;7
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-20
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -67,8 +69,8 @@ gstat,7,,,,,,,,,,,,,,,R,A,A,R,R,R,G
 gstat,8,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,11,,,,,,,,,,,,,,,,,R,A,A,A,A
-gstat,12,,,,,,,,,,,,,,,,,R,A,A,A,
+gstat,11,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,12,,,,,,,,,,,,,,,,,A,A,A,A,
 gstat,13,,,,,,,,,,,,,,,,,G,G,,,
 gstat,14,,,,,,,,,,,,,,,,,A,G,,,
 gstat,15,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,R,A,A,R,R,R,G
 gstat,48,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,A
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,R,A,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,R,A,G,G,A,G,G
+gstat,51,,,,,,,,,,,,,,,A,A,G,G,G,G,G
+gstat,52,,,,,,,,,,,,,,,A,A,G,G,A,G,G
 panel,C11,mcap_plus,-108660000,,G
 panel,C22,over_ev,-34142000,,G
 panel,C26,over_price,-1.3134053660993308,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,6,0,1,R
+family,CT-1,,6,1,0,A
 family,CT-2,,7,0,0,G
 family,CT-3,,21,0,0,G
 family,CT-4,,3,2,0,A
@@ -333,7 +335,7 @@ finding,IN-2,A,2022,eps,-58.5,-14742,"share basis differs from the SEC split cha
 finding,IN-2,A,2022,shares_basic,1630932.96,6471.95619047619,"share basis differs from the SEC split chain by 252; the README selection gives 6,471.96 (WeightedAverageNumberOfSharesOutstandingBasic 2022-01-01..2022-12-31 (10-K 0001781162-23-000015) x split factor 7.93651e-05)"
 finding,IN-2,A,2022,shares_diluted,1630932.96,6471.95619047619,"share basis differs from the SEC split chain by 252; the README selection gives 6,471.96 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001781162-23-000015) x split factor 7.93651e-05)"
 finding,IN-2,A,2022,shares_outstanding,1688823.06,6701.67880952381,"share basis differs from the SEC split chain by 252; the README selection gives 6,701.68 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001781162-23-000015) x split factor 7.93651e-05)"
-finding,CT-1,R,2020,total_assets,173732948,14385898,assets vs liabilities + equity (+ minority interest): 91.72% apart
+finding,CT-1,A,2020,total_assets,173732948,14385898,"assets vs liabilities + equity (+ minority interest): 91.72% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001213900-21-013891) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 159,347,050 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2021,cash,137027000,159821189,CFO + CFI + CFF vs change in cash: 14.26% apart
 finding,CT-4,A,2024,cash,-920000,-546000,CFO + CFI + CFF vs change in cash: 40.65% apart
 finding,CT-5,R,2020,eps,-13651054.51,-0.1711598316025666,EPS vs net income to common / weighted shares: 100.00% apart

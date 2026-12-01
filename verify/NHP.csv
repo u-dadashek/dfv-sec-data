@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NHP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,170624682009.76437
+meta,fingerprint_rows,,1228397497213.0146
+meta,fingerprint_cols,,6144514925061.6699
 meta,sha256,,30c522cc063cc584403953b97e8931620789e3e0129c062d8bfe41c6bce5dd5e
 meta,rows,,14
 meta,status,,R
 meta,counts,,795;62;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -337,7 +339,7 @@ finding,IN-2,A,2019,long_term_debt,528284000,1138353000,"equals SecuredDebt, whi
 finding,IN-2,A,2019,short_term_debt,605269000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,R,2020,eps,-2.96,-3.16,no reported fact or documented sum of facts equals this value; the README selection gives -3.16 (EarningsPerShareBasic 2020-01-01..2020-12-31 (10-K 0001561032-22-000002) / split factor 0.25)
 finding,IN-2,A,2020,long_term_debt,547535000,1222086000,"LineOfCredit 674,551,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.22209e+09 (debt - short-term debt)"
-finding,IN-2,A,2020,net_income,-78781000,-75510000,"equals NetIncomeLossAvailableToCommonStockholdersBasic, which the README does not list for net_income (undocumented tag); the README selection gives -7.551e+07 (ProfitLoss 2020-01-01..2020-12-31 (10-K 0001561032-21-000004))"
+finding,IN-2,A,2020,net_income,-78781000,-75510000,"equals NetIncomeLoss four quarters to 2020-12-31, not the README selection; the README selection gives -7.551e+07 (ProfitLoss 2020-01-01..2020-12-31 (10-K 0001561032-21-000004))"
 finding,IN-2,R,2020,shares_basic,26529984.25,25078061.25,no reported fact or documented sum of facts equals this value; the README selection gives 2.50781e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2020-01-01..2020-12-31 (10-K 0001561032-22-000002) x split factor 0.25)
 finding,IN-2,R,2020,shares_diluted,26529984.25,25078061.25,no reported fact or documented sum of facts equals this value; the README selection gives 2.50781e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2020-01-01..2020-12-31 (10-K 0001561032-22-000002) x split factor 0.25)
 finding,IN-2,A,2020,short_term_debt,674551000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"

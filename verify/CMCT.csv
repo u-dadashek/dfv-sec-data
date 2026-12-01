@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CMCT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,96119250967.289398
+meta,fingerprint_rows,,840601972032.69165
+meta,fingerprint_cols,,3389770423328.3584
 meta,sha256,,6e618d54a50ed736cdbe9ddcbe73e8b8781e3b35bf451720ca598a7537d885c9
 meta,rows,,18
 meta,status,,R
-meta,counts,,940;102;16
+meta,counts,,940;104;14
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -68,7 +70,7 @@ gstat,8,,,,G,G,G,G,A,G,A,G,A,A,G,A,G,G,G,G,G,G
 gstat,9,,,,,,A,A,A,,,,,A,A,A,A,A,A,A,A,A
 gstat,10,,,,,,,,A,,,,,A,A,A,A,A,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
-gstat,12,,,,,,,,,,,,,A,R,R,R,R,A,A,A,A
+gstat,12,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
 gstat,13,,,,,,,G,A,,,,,A,A,A,A,A,A,G,G,G
 gstat,14,,,,,,,,A,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,,,,,,,
@@ -78,7 +80,7 @@ gstat,18,,,,,,G,G,A,,,,,A,A,A,A,A,G,G,G,G
 gstat,19,,,,,,,,A,,,,,,,,,,,,,
 gstat,20,,,,,,G,G,A,,,,,A,A,A,A,A,G,G,G,G
 gstat,21,,,,A,A,A,A,R,G,A,G,A,A,G,A,G,G,G,R,R,R
-gstat,22,,,,,A,A,A,R,G,G,G,A,A,R,R,A,A,G,R,R,R
+gstat,22,,,,,A,A,A,R,G,G,G,A,A,A,A,A,A,G,R,R,R
 gstat,23,,,,,,,,,,,,,,,,,,,,,
 gstat,24,,,,,,,,,,,,,,,,,,,,,
 gstat,25,,,,,A,A,A,R,G,G,G,G,G,G,G,G,G,G,R,R,R
@@ -107,7 +109,7 @@ gstat,47,,,,A,A,A,A,R,G,G,G,A,A,G,G,G,G,G,R,R,R
 gstat,48,,,,,,G,G,A,,,,,A,A,A,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,50,,,,,,,,,,,,,,,,,,,,,
-gstat,51,,,,,,,,G,A,A,A,A,A,R,,,,,,,
+gstat,51,,,,,,,,G,A,A,A,A,A,A,,,,,,,
 gstat,52,,,,,,,,,,,,,,,,,,,,,
 panel,C11,mcap_plus,490726000,,G
 panel,C22,over_ev,20279000,,G
@@ -168,7 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,8,0,A
 family,IN-3e,,,,,N
-family,CT-1,,10,5,2,R
+family,CT-1,,10,7,0,A
 family,CT-2,,,,,N
 family,CT-3,,32,0,0,G
 family,CT-4,,8,8,0,A
@@ -385,8 +387,8 @@ finding,IN-3d,A,2020,debt,327841000,,"LongTermDebt at 2020-12-31 is not reported
 finding,IN-3d,A,2021,debt,203541000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-31), whose comparative balance sheet re-reports 58 other balances at that date"
 finding,CT-1,A,2017,total_assets,1336388000,1336388000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 27,924,000), which the liabilities and equity leave out"
 finding,CT-1,A,2018,total_assets,1342401000,1342401000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 35,733,000), which the liabilities and equity leave out"
-finding,CT-1,R,2019,total_assets,667592000,630751000,assets vs liabilities + equity (+ minority interest): 5.52% apart
-finding,CT-1,R,2020,total_assets,685617000,639780000,assets vs liabilities + equity (+ minority interest): 6.69% apart
+finding,CT-1,A,2019,total_assets,667592000,630751000,"assets vs liabilities + equity (+ minority interest): 5.52% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001628280-20-003671) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 36,841,000 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2020,total_assets,685617000,639780000,"assets vs liabilities + equity (+ minority interest): 6.69% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000908311-21-000024) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 45,837,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2021,total_assets,660866000,660866000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 37,782,000), which the liabilities and equity leave out"
 finding,CT-1,A,2022,total_assets,690248000,690248000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 15,697,000), which the liabilities and equity leave out"
 finding,CT-1,A,2024,total_assets,889555000,889555000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 20,799,000), which the liabilities and equity leave out"
@@ -398,7 +400,7 @@ finding,CT-4,A,2021,cash,-9998000,-11325000,CFO + CFI + CFF vs change in cash: 1
 finding,CT-4,A,2023,cash,-13252000,-26900000,CFO + CFI + CFF vs change in cash: 50.74% apart
 finding,CT-4,A,2024,cash,8640000,972000,CFO + CFI + CFF vs change in cash: 88.75% apart
 finding,CT-4,A,2025,cash,-10760000,-4823000,CFO + CFI + CFF vs change in cash: 55.18% apart
-finding,CT-5,R,2012,eps,1746.791178,-1712.3323558550744,EPS vs net income to common / weighted shares: 198.03% apart
+finding,CT-5,R,2012,eps,1746.791178,,EPS has the opposite sign to net income to common
 finding,CT-5,R,2013,eps,28125,36579.75459906915,EPS vs net income to common / weighted shares: 23.11% apart
 finding,CT-5,R,2017,eps,1230750,411857.0994030054,EPS vs net income to common / weighted shares: 66.54% apart
 finding,CT-5,R,2018,eps,-73500,-24487.34928893904,EPS vs net income to common / weighted shares: 66.68% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WEWA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3311989016.2816982
+meta,fingerprint_rows,,15485337526.965597
+meta,fingerprint_cols,,76274296772.387436
 meta,sha256,,d504aba65cf322bf4d51d4129ee0c566ef30434bb5a40e43b061110c949f17d7
 meta,rows,,13
 meta,status,,A
-meta,counts,,630;4;0
+meta,counts,,630;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-15
 grid,5,value,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,G,G,G,,,,G,G,G,G,G,G,G
+gstat,36,,,,,,,,,A,A,A,,,,G,G,G,G,G,G,G
 gstat,37,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0,,G
 panel,C31,over_price,6.977818445537429e-07,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,-0.006666666666666667,,G
+panel,C35,over_price,-0.006666666666666667,,A
 panel,C36,over_price,-0.0007942463079974948,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,,,A
@@ -172,7 +174,7 @@ family,CT-1,,13,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,17,0,0,G
 family,CT-4,,0,1,0,A
-family,CT-5,,7,0,0,G
+family,CT-5,,7,3,0,A
 family,CT-6,,30,1,0,A
 family,CT-7,,11,0,0,G
 family,SU-1,,,,,N
@@ -321,6 +323,9 @@ inexp,assets_avg,,,,,,,,,4758.5,23388.5,3663758,9382925,8279459.5,4766975.5,3876
 instat,assets_avg,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,CT-4,A,2018,cash,3181912,3556037,CFO + CFI + CFF vs change in cash: 10.52% apart
+finding,CT-5,A,2015,eps,0,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2016,eps,-0.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2017,eps,-0.62,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2018,cfo,-4447501,-4073376,"four quarters vs the year: 8.41% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CP-3,A,2017,cash,7238261,46755,cash moved 155x from the prior year
 finding,CP-3,A,2017,total_assets,7280761,46755,total_assets moved 156x from the prior year

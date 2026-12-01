@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,746136930234.27002
+meta,fingerprint_rows,,4049814470452.875
+meta,fingerprint_cols,,17623572692796.559
 meta,sha256,,ad8e9cb5d20c8e720c2dc7c5f68dd7c312d897f002b8dbbda8f2f97548fa7646
 meta,rows,,12
 meta,status,,A
 meta,counts,,778;31;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -329,10 +331,10 @@ finding,IN-2,A,2023,total_liabilities,6212100000,6097900000,"equals LiabilitiesA
 finding,IN-2,A,2024,total_liabilities,6090600000,5828200000,"equals LiabilitiesAndStockholdersEquity - equity, not the README selection; the README selection gives 5.8282e+09 (LiabilitiesAndStockholdersEquity - equity - MinorityInterest)"
 finding,IN-2,A,2025,total_liabilities,6300400000,6039600000,"equals LiabilitiesAndStockholdersEquity - equity, not the README selection; the README selection gives 6.0396e+09 (LiabilitiesAndStockholdersEquity - equity - MinorityInterest)"
 finding,IN-2,A,TTM,total_liabilities,6816300000,6453900000,"equals LiabilitiesAndStockholdersEquity - equity, not the README selection; the README selection gives 6.4539e+09 (LiabilitiesAndStockholdersEquity - equity - MinorityInterest)"
-finding,IN-3b,A,2022,da,287000000,,"AmortizationOfIntangibleAssets 16,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001694426-23-000007)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,351600000,,"AmortizationOfIntangibleAssets 23,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001694426-24-000028)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,374500000,,"AmortizationOfIntangibleAssets 24,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001694426-25-000013)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,397800000,,"AmortizationOfIntangibleAssets 28,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001628280-26-012664)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,287000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 16,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001694426-23-000007)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,351600000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 23,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001694426-24-000028)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,374500000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 24,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001694426-25-000013)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,397800000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 28,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001628280-26-012664)); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-4,A,2016,cash,387000000,402000000,CFO + CFI + CFF vs change in cash: 3.73% apart
 finding,CT-4,A,2017,cash,252700000,242600000,CFO + CFI + CFF vs change in cash: 4.00% apart
 finding,CT-6,A,2016,net_income,-153700000,-149100000,"four quarters vs the year: 2.99% apart (an older year: quarters may be as first filed, the year restated)"

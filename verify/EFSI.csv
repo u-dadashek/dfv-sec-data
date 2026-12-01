@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EFSI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,77422421296.568329
+meta,fingerprint_rows,,519701321075.51733
+meta,fingerprint_cols,,2626651050623.8389
 meta,sha256,,00a9416b22791f25df8c6717159eb740a6045d995ee4e6f71431ccac77ff6cf0
 meta,rows,,18
 meta,status,,A
-meta,counts,,991;27;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,991;28;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,34,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,36,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,24.50666529719049,,G
 panel,C30,over_price,29.980259592090682,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,50810666.666666664,,G
-panel,C35,over_price,3.716666666666667,,G
+panel,C35,over_price,3.716666666666667,,A
 panel,C36,over_price,3.164512143201887,,A
 panel,C37,over_price,2.949238370505621,,A
 panel,C38,over_price,0.09033370267317561,,A
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,36,0,0,G
 family,CT-4,,16,0,0,G
-family,CT-5,,17,0,0,G
+family,CT-5,,17,1,0,A
 family,CT-6,,44,4,0,A
 family,CT-7,,2,13,0,A
 family,SU-1,,,,,N
@@ -324,9 +326,10 @@ finding,IN-2,A,2025,long_term_debt,,69579000,"blank, but the filing reports it: 
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,29630000,"blank, but the filing reports it: the README selection gives 2.963e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,2024,interest_expense,40142000,51227000,"cash interest paid is used while InterestIncomeExpenseNet 51,227,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,37233000,62614000,"cash interest paid is used while InterestIncomeExpenseNet 62,614,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,31447000,66883000,"cash interest paid is used while InterestIncomeExpenseNet 66,883,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,40142000,51227000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 51,227,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,37233000,62614000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 62,614,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,31447000,66883000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 66,883,000 is reported for the period (not an expense tag the README lists)"
+finding,CT-5,A,2009,eps,1.09,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2021,cfo,14221000,16459000,"four quarters vs the year: 13.60% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,revenue,236000,52319000,"four quarters vs the year: 99.55% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,revenue,3000,62558000,"four quarters vs the year: 100.00% apart (an older year: quarters may be as first filed, the year restated)"

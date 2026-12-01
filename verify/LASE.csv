@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LASE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,729561675.55703759
-meta,sha256,,1b2af4a09ada86f3da5c483c2d4230ee2cde46e15b25350d07aa58ea5c3c3336
+meta,fingerprint,,751279399.55703759
+meta,fingerprint_rows,,2714385485.6126652
+meta,fingerprint_cols,,22595786918.205357
+meta,sha256,,6075ee96ddad4e3601dd5207caad637e68f45dca81bf1b865812bf5b80044794
 meta,rows,,8
 meta,status,,R
-meta,counts,,478;32;4
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,480;33;2
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,A
 gstat,33,,,,,,,,,,,,,,,,A,A,G,G,G,A
 gstat,34,,,,,,,,,,,,,,,,,,,,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,G,G,G,G,R,R,G
+gstat,36,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,,A,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,A
 panel,C30,over_price,0.1258856234437029,,A
 panel,C31,over_price,0.0005386846332145493,,A
 panel,C34,over_ev,-6751483.666666667,,A
-panel,C35,over_price,-0.5366666666666667,,R
+panel,C35,over_price,-0.5366666666666667,,A
 panel,C36,over_price,-0.11535952212667142,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,-0.12350125136603449,,A
@@ -172,7 +174,7 @@ family,CT-1,,8,0,0,G
 family,CT-2,,7,0,1,R
 family,CT-3,,16,0,0,G
 family,CT-4,,6,0,0,G
-family,CT-5,,4,0,2,R
+family,CT-5,,6,1,0,A
 family,CT-6,,14,6,0,A
 family,CT-7,,1,5,0,A
 family,SU-1,,0,1,0,A
@@ -215,9 +217,9 @@ insrc,income_tax,,,,,,,,,,,,,,,,IncomeTaxExpenseBenefit|0001654954-23-004821,Inc
 inexp,net_income,,,,,,,,,,,,,,-15636,10641,584394,-997461,-3765932,-2518827,-17456046,-17910864
 instat,net_income,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,net_income,,,,,,,,,,,,,,NetIncomeLoss|0001654954-21-003360,NetIncomeLoss|0001654954-21-003360,NetIncomeLoss|0001654954-22-004455,NetIncomeLoss|0001654954-23-004821,NetIncomeLoss|0001654954-24-004797,NetIncomeLoss|0001641172-25-016194,NetIncomeLoss|0001493152-26-018110,NetIncomeLoss|
-inexp,net_income_common,,,,,,,,,,,,,,-15636,10641,584394,-997461,-3318171,-9133827,-32558770,-18933767
+inexp,net_income_common,,,,,,,,,,,,,,-15636,10641,584394,-997461,-3318171,-2518827,-17456046,-18933767
 instat,net_income_common,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-insrc,net_income_common,,,,,,,,,,,,,,NetIncomeLoss|0001654954-21-003360,NetIncomeLoss|0001654954-21-003360,NetIncomeLoss|0001654954-22-004455,NetIncomeLoss|0001654954-23-004821,NetIncomeLossAvailableToCommonStockholdersBasic|0001641172-25-016194,NetIncomeLossAvailableToCommonStockholdersBasic|0001641172-25-016194,NetIncomeLossAvailableToCommonStockholdersBasic|0001493152-26-018110,NetIncomeLossAvailableToCommonStockholdersBasic|
+insrc,net_income_common,,,,,,,,,,,,,,NetIncomeLoss|0001654954-21-003360,NetIncomeLoss|0001654954-21-003360,NetIncomeLoss|0001654954-22-004455,NetIncomeLoss|0001654954-23-004821,NetIncomeLossAvailableToCommonStockholdersBasic|0001641172-25-016194,NetIncomeLoss|0001641172-25-016194,NetIncomeLoss|0001493152-26-018110,NetIncomeLossAvailableToCommonStockholdersBasic|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
@@ -331,8 +333,7 @@ finding,IN-2,A,2024,issuance,,4449110,blank; only a filing after the year's own 
 finding,IN-2,A,2024,receivables,,973605,"blank; only a filing after the year's own 10-K reports 973,605 (AccountsReceivableNetCurrent) (D11)"
 finding,IN-3b,A,2022,da,0,345291,"Depreciation 112,192 + AmortizationOfIntangibleAssets 233,099 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001654954-24-004797))"
 finding,CT-2,R,2024,gross_profit,1481046,1433531,gross profit vs revenue - cost: 3.21% apart
-finding,CT-5,R,2024,eps,-0.22,-0.7852327875887885,EPS vs net income to common / weighted shares: 71.98% apart
-finding,CT-5,R,2025,eps,-1.02,-1.9024736246775578,EPS vs net income to common / weighted shares: 46.39% apart
+finding,CT-5,A,2020,eps,0.01,,missing compatible shares_diluted for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2020,net_income,10641,-142389.62,"four quarters vs the year: 107.47% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,revenue,2154777,2332701.86,"four quarters vs the year: 7.63% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,cfo,1311254,1375287,"four quarters vs the year: 4.66% apart (an older year: quarters may be as first filed, the year restated)"

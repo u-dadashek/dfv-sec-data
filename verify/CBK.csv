@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CBK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,31249732726.919456
+meta,fingerprint_rows,,59256993710.504005
+meta,fingerprint_cols,,1048947920990.8884
 meta,sha256,,63d89be6f761cafb394096da5756038474de50840197572b769f1142122aedf2
 meta,rows,,3
 meta,status,,A
 meta,counts,,179;3;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -141,10 +143,10 @@ panel,AB28,delever,,,G
 panel,AB29,delever,,,G
 panel,AB25,adj_shares,,,G
 panel,AB30,adj_shares,13.710195,,G
-panel,AI17,value,1,,G
-panel,AJ17,value,11.25425,,G
-panel,AI18,value,1,,G
-panel,AJ18,value,88.19642999999999,,G
+panel,AI17,value,0,,G
+panel,AJ17,value,0,,G
+panel,AI18,value,2,,G
+panel,AJ18,value,99.45067999999999,,G
 panel,AI19,value,0,,G
 panel,AJ19,value,0,,G
 panel,AI20,value,2,,G
@@ -155,8 +157,8 @@ panel,AI22,value,3,,G
 panel,AJ22,value,101.73862999999999,,G
 panel,AI23,value,4,,G
 panel,AJ23,value,277.32069,,G
-panel,C12,value,1,,G
-panel,C13,value,1,,G
+panel,C12,value,0,,G
+panel,C13,value,2,,G
 panel,C14,value,0,,G
 panel,C15,value,2,,G
 panel,C16,value,3,,G
@@ -320,6 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,2296333059.5,2328367109
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-3e,A,2024,interest_expense,44457576,77583590,"cash interest paid is used while InterestIncomeExpenseNet 77,583,590 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,42436365,80430544,"cash interest paid is used while InterestIncomeExpenseNet 80,430,544 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,36623825,85289939,"cash interest paid is used while InterestIncomeExpenseNet 85,289,939 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,44457576,77583590,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 77,583,590 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,42436365,80430544,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 80,430,544 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,36623825,85289939,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 85,289,939 is reported for the period (not an expense tag the README lists)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,APP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,473222113384.1803
-meta,sha256,,55ef0bce7b210346826529484f4d5b518b8890fc4fc5ce54857adc471f35960d
+meta,fingerprint,,473223133384.1803
+meta,fingerprint_rows,,1492561043832.5989
+meta,fingerprint_cols,,13706690174260.58
+meta,sha256,,6a1825c124b54e72ebddcf324c609be84b7245cb57dc61ece3bc6786acb7bf93
 meta,rows,,8
 meta,status,,A
-meta,counts,,525;20;0
+meta,counts,,527;20;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -21,8 +23,8 @@ grid,9,unconfirmed,,,,,,,,,,,,,,,1746098000,2353749333.3333335,2964416333.333333
 grid,10,value,,,,,,,,,,,,,,,,,0.5755091615333333,0.6312558088333333,,
 grid,11,value,,,,,,,,,,,,,,,,0.4011917233333333,0.3913524404,0.4920428975,,
 grid,12,value,,,,,,,,,,,,,,,,0.011533278805666666,0.06484242548566667,0.18867044949233333,,
-grid,13,value,,,,,,,,,,,,,,,,-0.007244221737666666,0.046544166505666666,0.17085868743566668,,
-grid,14,value,,,,,,,,,,,,,,,,0.08748345704333334,0.12190871214333333,0.24686971565666668,,
+grid,13,value,,,,,,,,,,,,,,,,-0.0072426049710000015,0.04654390712566667,0.17085868743566668,,
+grid,14,value,,,,,,,,,,,,,,,,0.08747600752666666,0.12190790459333334,0.24686971565666668,,
 grid,15,value,,,,,,,,,,,,,,,0.6735540631000001,0.6058296297666667,0.6259129751666667,0.6612440641333334,,
 grid,16,value,,,,,,,,,,,,,,,0.20995398256666667,0.1727402907,0.24388854566666665,0.3389089731666666,,
 grid,17,value,,,,,,,,,,,,,,,0.003496587786682248,-0.0334257701947682,0.02024629055926125,0.12342671271506618,,
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,290,4,0,A
+family,IN-2,,292,4,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
@@ -293,9 +295,9 @@ insrc,debt,,,,,,,,,,,,,,,ShortTermBorrowings+LongTermDebtNoncurrent+FinanceLease
 inexp,preferred_stock,,,,,,,,,,,,,,,399589000,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,,,PreferredStockValue|0001751008-22-000005,PreferredStockValue|0001751008-22-000005,PreferredStockValue|0001751008-23-000006,PreferredStockValue|0001751008-24-000012,PreferredStockValue|0001751008-25-000018,PreferredStockValue|0001751008-26-000010,PreferredStockValue|0001751008-26-000069
-inexp,minority_interest,,,,,,,,,,,,,,,,,,,,,
-instat,minority_interest,,,,,,,,,,,,,,,,,,,,,
-insrc,minority_interest,,,,,,,,,,,,,,,,,,,,,
+inexp,minority_interest,,,,,,,,,,,,,,,309000,201000,,,,,
+instat,minority_interest,,,,,,,,,,,,,,,G,G,,,,,
+insrc,minority_interest,,,,,,,,,,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount|0001751008-22-000005,RedeemableNoncontrollingInterestEquityCarryingAmount|0001751008-22-000005,,,,,
 inexp,equity,,,,,,,,,,,,,,-256567000,-158545000,2138090000,1902677000,1256329000,1089818000,2134671000,3298702000
 instat,equity,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,equity,,,,,,,,,,,,,,StockholdersEquity|0001751008-22-000005,StockholdersEquity|0001751008-22-000005,StockholdersEquity|0001751008-22-000005,StockholdersEquity|0001751008-23-000006,StockholdersEquity|0001751008-24-000012,StockholdersEquity|0001751008-25-000018,StockholdersEquity|0001751008-26-000010,StockholdersEquity|0001751008-26-000069
@@ -324,7 +326,7 @@ finding,IN-2,A,2020,long_term_debt,1589151000,1586330000,another split of the de
 finding,IN-2,A,2020,short_term_debt,15210000,18031000,"equals ShortTermBorrowings, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.8031e+07 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,3516136000,"blank, but the filing reports it: the README selection gives 3.51614e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,TTM,da,133154000,,"AmortizationOfIntangibleAssets 103,694,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,133154000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 103,694,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2021,debt,3299538000,,"FinanceLeaseLiability at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-28), whose comparative balance sheet re-reports 68 other balances at that date"
 finding,IN-3d,A,2021,debt,3299538000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-28), whose comparative balance sheet re-reports 68 other balances at that date"
 finding,IN-3d,A,2022,debt,3312072000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-26), whose comparative balance sheet re-reports 66 other balances at that date"

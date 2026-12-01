@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,COFS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,114114198679.07494
+meta,fingerprint_rows,,609288783717.26428
+meta,fingerprint_cols,,3878862449123.8403
 meta,sha256,,cb7527b50bfd8d16f6312a108983e546b4999d9a2232d6c3682188c9028db711
 meta,rows,,18
 meta,status,,A
-meta,counts,,1020;19;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,1020;20;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,,,G
 gstat,33,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,34,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,,,G
 gstat,35,,,,,,,,,,G,G,G,G,G,G,G,G,G,,,
-gstat,36,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,,,G
 gstat,38,,,,,,,,,,G,G,G,G,G,G,G,G,G,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,6.3655185094049,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,45238333.333333336,,G
-panel,C35,over_price,2.9466666666666668,,G
+panel,C35,over_price,2.9466666666666668,,A
 panel,C36,over_price,2.886720582593918,,A
 panel,C37,over_price,2.7044655957348445,,A
 panel,C38,over_price,0.03221916035929682,,A
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,36,0,0,G
 family,CT-4,,16,0,0,G
-family,CT-5,,17,0,0,G
+family,CT-5,,17,1,0,A
 family,CT-6,,40,8,0,A
 family,CT-7,,12,3,0,A
 family,SU-1,,,,,N
@@ -320,9 +322,10 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,488219000,502413500,511744000,532107500,558693000,587558500,626957500,658544000,1028336000,1652735000,2143012000,2376298500,2481310500,2649974500,3566897000,4378003500
 instat,assets_avg,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3e,A,2024,interest_expense,49902000,74442000,"cash interest paid is used while InterestIncomeExpenseNet 74,442,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,65107000,137070000,"cash interest paid is used while InterestIncomeExpenseNet 137,070,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,71094000,148614000,"cash interest paid is used while InterestIncomeExpenseNet 148,614,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,49902000,74442000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 74,442,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,65107000,137070000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 137,070,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,71094000,148614000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 148,614,000 is reported for the period (not an expense tag the README lists)"
+finding,CT-5,A,2009,eps,0.45,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2018,revenue,28984000,11000000,"four quarters vs the year: 62.05% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2019,revenue,36941000,18282000,"four quarters vs the year: 50.51% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,revenue,73769000,26293000,"four quarters vs the year: 64.36% apart (an older year: quarters may be as first filed, the year restated)"

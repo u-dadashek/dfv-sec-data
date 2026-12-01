@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VYND
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,361516630.04023361
-meta,sha256,,63fef9eaa2c6cdd0ff5cee0d2f6bfb191b4dcf4ae343ae54fcfab802fffebb9f
+meta,fingerprint,,360484114.04023361
+meta,fingerprint_rows,,1313622748.3618634
+meta,fingerprint_cols,,7873811628.9004431
+meta,sha256,,70e2041a07d2bcaeaa693d55754c653b0a64c2f29a3fdfbec83c0433cbf6c099
 meta,rows,,9
-meta,status,,R
-meta,counts,,510;1;3
+meta,status,,A
+meta,counts,,512;2;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,G,R,G,R,R,G
+gstat,36,,,,,,,,,,,,,,,,G,A,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-0.01290190995278972,,G
 panel,C30,over_price,0.0023955436253680564,,G
 panel,C31,over_price,-0.026223029127374783,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,-0.016666666666666666,,R
+panel,C35,over_price,-0.016666666666666666,,A
 panel,C36,over_price,-0.005017433676405037,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,,,G
@@ -172,7 +174,7 @@ family,CT-1,,9,0,0,G
 family,CT-2,,9,0,0,G
 family,CT-3,,17,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,3,0,3,R
+family,CT-5,,5,1,0,A
 family,CT-6,,26,0,0,G
 family,CT-7,,7,0,0,G
 family,SU-1,,,,,N
@@ -215,9 +217,9 @@ insrc,income_tax,,,,,,,,,,,,,IncomeTaxExpenseBenefit|0001553350-20-000525,Income
 inexp,net_income,,,,,,,,,,,,,-519840,-303068,-379630,-271581,-273623,-263437,-261192,-255066,-284614
 instat,net_income,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,net_income,,,,,,,,,,,,,NetIncomeLoss|0001553350-20-000525,NetIncomeLoss|0001553350-20-000525,NetIncomeLoss|0001553350-21-000278,NetIncomeLoss|0001553350-22-000284,NetIncomeLoss|0001553350-23-000194,NetIncomeLoss|0001079973-24-000407,NetIncomeLoss|0001079973-25-000452,NetIncomeLoss|0001079973-26-000408,ProfitLoss|
-inexp,net_income_common,,,,,,,,,,,,,-519840,-303068,-379630,-271581,-273623,-263437,261192,255066,284614
+inexp,net_income_common,,,,,,,,,,,,,-519840,-303068,-379630,-271581,-273623,-263437,-261192,-255066,284614
 instat,net_income_common,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-insrc,net_income_common,,,,,,,,,,,,,NetIncomeLoss|0001553350-20-000525,NetIncomeLoss|0001553350-20-000525,NetIncomeLoss|0001553350-21-000278,NetIncomeLoss|0001553350-22-000284,NetIncomeLoss|0001553350-23-000194,NetIncomeLoss|0001079973-24-000407,NetIncomeLossAvailableToCommonStockholdersBasic|0001079973-26-000408,NetIncomeLossAvailableToCommonStockholdersBasic|0001079973-26-000408,NetIncomeLossAvailableToCommonStockholdersBasic|
+insrc,net_income_common,,,,,,,,,,,,,NetIncomeLoss|0001553350-20-000525,NetIncomeLoss|0001553350-20-000525,NetIncomeLoss|0001553350-21-000278,NetIncomeLoss|0001553350-22-000284,NetIncomeLoss|0001553350-23-000194,NetIncomeLoss|0001079973-24-000407,NetIncomeLoss|0001079973-25-000452,NetIncomeLoss|0001079973-26-000408,NetIncomeLossAvailableToCommonStockholdersBasic|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
@@ -321,6 +323,4 @@ inexp,assets_avg,,,,,,,,,,,,,,142433.5,75197,31694.5,24859,30366.5,61804,70456,4
 instat,assets_avg,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2021,income_tax,,0,"blank, while the filing reports zero (IncomeTaxExpenseBenefit 2021-01-01..2021-12-31 (10-K 0001553350-23-000194))"
-finding,CT-5,R,2022,eps,-0.01,-0.023588535349224945,EPS vs net income to common / weighted shares: 57.61% apart
-finding,CT-5,R,2024,eps,-0.02,0.02042947801163155,EPS vs net income to common / weighted shares: 197.90% apart
-finding,CT-5,R,2025,eps,-0.01,0.013917222356690247,EPS vs net income to common / weighted shares: 171.85% apart
+finding,CT-5,A,2022,eps,-0.01,-0.023588535349224945,"EPS vs net income to common / weighted shares: 57.61% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001553350-23-000194); two-class or participating-security allocations are not income to common / shares"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AZR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-937519347.13678014
+meta,fingerprint_rows,,-2712612198.3771091
+meta,fingerprint_cols,,-17754177830.620285
 meta,sha256,,a8012b2c80a280081e37013a0d45124468929f5ce84fdb538664e4c0908dbdce
 meta,rows,,10
 meta,status,,R
-meta,counts,,485;10;11
+meta,counts,,484;11;11
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,R,R,R
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,G,G,,,G,G,G,R,G,
+gstat,36,,,,,,,,,,,,G,G,,,G,G,A,R,G,
 gstat,37,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,7 +174,7 @@ family,CT-1,,9,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,13,0,0,G
 family,CT-4,,4,0,0,G
-family,CT-5,,6,0,1,R
+family,CT-5,,5,1,1,R
 family,CT-6,,18,0,0,G
 family,CT-7,,8,0,0,G
 family,SU-1,,0,1,0,A
@@ -329,6 +331,7 @@ finding,IN-3d,A,2021,debt,286048,,"NotesAndLoansPayable at 2021-12-31 is not rep
 finding,IN-3d,A,2022,debt,85916,,"FinanceLeaseLiabilityCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 37 other balances at that date"
 finding,IN-3d,A,2022,debt,85916,,"NotesAndLoansPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 37 other balances at that date"
 finding,CT-1,A,TTM,total_assets,22528000,22528000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 38,533,000), which the liabilities and equity leave out"
+finding,CT-5,A,2023,eps,-90,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2024,eps,-68,-1700.1853817653396,EPS vs net income to common / weighted shares: 96.00% apart
 finding,SU-1,A,2021,acquisitions,30589,,"acquisitions is positive (30,589); outlays are negative"
 finding,SU-2,R,2017,shares,278.8512,,"shares 279 is more than 100x away from the company median 40,060"

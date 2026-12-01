@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MDLN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,972985200125.59863
+meta,fingerprint_rows,,2287170750368.8057
+meta,fingerprint_cols,,28184188980232.617
 meta,sha256,,f2c96d8e4c572a6c2115d5b15cb366345a349cba7bbe786ee727d14e28eb0010
 meta,rows,,5
 meta,status,,R
 meta,counts,,247;5;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,,,2023,2024,2025,2025,TTM
@@ -320,9 +322,9 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurr
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,37231000000,
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,
-finding,IN-3b,A,TTM,da,1030000000,,"AmortizationOfIntangibleAssets 705,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-26 + FY 2025-12-31 - YTD 2025-09-27); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,1030000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 705,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-26 + FY 2025-12-31 - YTD 2025-09-27); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-4,A,2024,cash,-1337000000,-1386000000,CFO + CFI + CFF vs change in cash: 3.54% apart
-finding,CT-5,R,2025,eps,-0.01,1.4308641975308642,EPS vs net income to common / weighted shares: 100.70% apart
+finding,CT-5,R,2025,eps,-0.01,,EPS has the opposite sign to net income to common
 finding,SU-1,A,2025,acquisitions,6000000,,"acquisitions is positive (6,000,000); outlays are negative"
 finding,SU-4,A,2025,period_end,,,fiscal year end 12-16 differs from the newest (12-31)
 finding,CP-3,A,2024,cash,199000000,1585000000,cash moved 0.126x from the prior year

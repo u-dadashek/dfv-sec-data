@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GTM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,308418263317.37079
+meta,fingerprint_rows,,1195733816511.865
+meta,fingerprint_cols,,11722389129831.746
 meta,sha256,,755ab06cb6e9fb5fa3ed702ff9bae202931fc8dc9459a581722849c8324ff759
 meta,rows,,9
 meta,status,,A
-meta,counts,,553;4;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,553;6;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,G,G
 gstat,33,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,36,,,,,,,,,,,,,,,G,G,G,G,G,G,G
+gstat,36,,,,,,,,,,,,,,,A,A,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,A,A,A,A,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-3.727825874551375,,G
 panel,C30,over_price,0.47946313499053056,,G
 panel,C31,over_price,-15.107883383551616,,G
 panel,C34,over_ev,279233333.3333333,,G
-panel,C35,over_price,0.2966666666666667,,G
+panel,C35,over_price,0.2966666666666667,,A
 panel,C36,over_price,1.449462720232087,,G
 panel,C37,over_price,1.2582482556822923,,G
 panel,C38,over_price,1.4003748278401995,,G
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,23,0,0,G
 family,CT-4,,7,0,0,G
-family,CT-5,,5,0,0,G
+family,CT-5,,5,2,0,A
 family,CT-6,,19,3,0,A
 family,CT-7,,6,0,0,G
 family,SU-1,,,,,N
@@ -320,6 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,,,,1944650000,4590150000,6994650000,7002350000,6667950000,6453550000,6019150000
 instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,CT-5,A,2020,eps,-0.1,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2021,eps,0.46,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2019,net_income,0,-40200000,"four quarters vs the year: 100.00% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,net_income,-4000000,-9900000,"four quarters vs the year: 59.60% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,116800000,94900000,"four quarters vs the year: 18.75% apart (an older year: quarters may be as first filed, the year restated)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VWFB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,4556471661.3423862
+meta,fingerprint_rows,,10896561650.868786
+meta,fingerprint_cols,,154893596528.40988
 meta,sha256,,acbc783fa0d3c68128a27f3d32827eb202785cbd2ef8ac69c75ebb44b7846d15
 meta,rows,,5
 meta,status,,A
 meta,counts,,254;13;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2025-05-13
 grid,5,value,,,,,,,,,,,,,,,,2021,2022,2023,2024,TTM
@@ -326,8 +328,8 @@ finding,IN-2,A,2024,long_term_debt,,62000000,"blank, but the filing reports it: 
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,30500000,"blank, but the filing reports it: the README selection gives 3.05e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3e,A,2024,interest_expense,6005063,5296170,"cash interest paid is used while InterestIncomeExpenseNet 5,296,170 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,10412257,7040327,"cash interest paid is used while InterestIncomeExpenseNet 7,040,327 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,6005063,5296170,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 5,296,170 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,10412257,7040327,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 7,040,327 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2024,retained_earnings,-2072699,-2019533,retained earnings change vs net income - dividends: 2.57% apart
 finding,CP-3,A,2023,cash,5515728,36711842,cash moved 0.15x from the prior year
 finding,CP-3,A,2024,cash,31630525,5515728,cash moved 5.73x from the prior year

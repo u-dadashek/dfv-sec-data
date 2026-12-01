@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PRK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,657020232155.3407
+meta,fingerprint_rows,,5627265590717.9141
+meta,fingerprint_cols,,21984594236700.855
 meta,sha256,,dabf4c3be9d6fa459752593174779f19794e2b3ae31b47523aaf005b8bb90dcd
 meta,rows,,19
-meta,status,,R
-meta,counts,,1008;73;1
+meta,status,,A
+meta,counts,,1009;74;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -66,7 +68,7 @@ gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,G,G,A,G,G,G,G,G,A,A,G,G,G,G,A,A,G,G,G
 gstat,9,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
-gstat,10,,,,,,,R,G,G,G,A,A,A,A,G,G,A,A,A,A,G
+gstat,10,,,,,,,A,G,G,G,A,A,A,A,G,G,A,A,A,A,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
 gstat,13,,,,,,,,,,,,,,,,,,,,,
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,A,A,A,A,A,G,G,G,G,A,A,A,A,A,A,A,A,
 gstat,34,,,,,A,A,A,A,A,A,G,G,A,A,A,A,A,A,A,A,
 gstat,35,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,
-gstat,36,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,A,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,A,A,A,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,90.02409917517822,,G
 panel,C30,over_price,97.53940271587766,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,310189333.3333333,,A
-panel,C35,over_price,9.466666666666667,,G
+panel,C35,over_price,9.466666666666667,,A
 panel,C36,over_price,9.733673161143875,,A
 panel,C37,over_price,9.306730163761646,,A
 panel,C38,over_price,12.153275063223349,,A
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,514,19,1,R
+family,IN-2,,515,19,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,13,0,A
 family,IN-3c,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,2,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,38,0,0,G
 family,CT-4,,17,0,0,G
-family,CT-5,,18,0,0,G
+family,CT-5,,18,1,0,A
 family,CT-6,,36,15,0,A
 family,CT-7,,0,16,0,A
 family,SU-1,,0,1,0,A
@@ -317,10 +319,9 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
-inexp,assets_avg,,,,,,7127253000,6807524000,6640575000,6820801500,7156276500,7389470000,7502603000,7670964000,8181342500,8918699000,9419637500,9707623500,9845723000,9820901500,9805181500,11254156500
-instat,assets_avg,,,,,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2010,assets_avg,7169353000,,not the average of the start and end total assets
+inexp,assets_avg,,,,,7169353000,7127253000,6807524000,6640575000,6820801500,7156276500,7389470000,7502603000,7670964000,8181342500,8918699000,9419637500,9707623500,9845723000,9820901500,9805181500,11254156500
+instat,assets_avg,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2010,cfi,-352080000,-353291000,"equals NetCashProvidedByUsedInInvestingActivities 2010-01-01..2010-12-31 (10-K 0001144204-11-011555), not the README selection; the README selection gives -3.53291e+08 (NetCashProvidedByUsedInInvestingActivities 2009-12-31..2010-12-31 (10-K 0000805676-13-000024))"
 finding,IN-2,A,2010,cfo,126134000,127345000,"equals NetCashProvidedByUsedInOperatingActivities 2010-01-01..2010-12-31 (10-K 0001144204-11-011555), not the README selection; the README selection gives 1.27345e+08 (NetCashProvidedByUsedInOperatingActivities 2009-12-31..2010-12-31 (10-K 0000805676-13-000024))"
 finding,IN-2,A,2010,ebitda,178104000,153310000,"equals operating income + D&A, not the README selection; the README selection gives 1.5331e+08 (operating income + D&A)"
@@ -342,7 +343,7 @@ finding,IN-2,A,2023,goodwill_intangibles,164247000,,"equals IntangibleAssetsNetI
 finding,IN-2,A,2024,goodwill_intangibles,163032000,,"equals IntangibleAssetsNetIncludingGoodwill, which the README does not list for goodwill_intangibles (undocumented tag)"
 finding,IN-3b,A,2009,da,7500000,11219000,"Depreciation 7,473,000 + AmortizationOfIntangibleAssets 3,746,000 exceed the combined D&A (DepreciationAndAmortization 2009-01-01..2009-12-31 (10-K 0001144204-12-012083))"
 finding,IN-3b,A,2010,da,7100000,10548000,"Depreciation 7,126,000 + AmortizationOfIntangibleAssets 3,422,000 exceed the combined D&A (DepreciationAndAmortization 2009-12-31..2010-12-31 (10-K 0000805676-13-000024))"
-finding,IN-3b,A,2011,da,7600000,,"AmortizationOfIntangibleAssets 3,534,000 is reported beside a combined D&A (DepreciationAndAmortization 2010-12-31..2011-12-31 (10-K 0000805676-13-000024)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2011,da,7600000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,534,000 is reported beside a combined D&A (DepreciationAndAmortization 2010-12-31..2011-12-31 (10-K 0000805676-13-000024)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2012,da,7000000,9126000,"Depreciation 6,954,000 + AmortizationOfIntangibleAssets 2,172,000 exceed the combined D&A (DepreciationAndAmortization 2012-01-01..2012-12-31 (10-K 0000805676-13-000024))"
 finding,IN-3b,A,2013,da,7300000,7652000,"Depreciation 7,315,000 + AmortizationOfIntangibleAssets 337,000 exceed the combined D&A (DepreciationAndAmortization 2013-01-01..2013-12-31 (10-K 0000805676-14-000010))"
 finding,IN-3b,A,2018,da,8600000,9163000,"Depreciation 8,585,000 + AmortizationOfIntangibleAssets 578,000 exceed the combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0000805676-19-000040))"
@@ -356,9 +357,10 @@ finding,IN-3b,A,2025,da,11200000,12233000,"Depreciation 11,191,000 + Amortizatio
 finding,IN-3d,A,2020,debt,374730000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-24), whose comparative balance sheet re-reports 153 other balances at that date"
 finding,IN-3d,A,2021,debt,238786000,,"SecuredDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-01), whose comparative balance sheet re-reports 148 other balances at that date"
 finding,IN-3d,A,2022,debt,416009000,,"DebtCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2025-02-24), whose comparative balance sheet re-reports 20 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,123947000,398019000,"cash interest paid is used while InterestIncomeExpenseNet 398,019,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,111012000,437311000,"cash interest paid is used while InterestIncomeExpenseNet 437,311,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,121716000,518306000,"cash interest paid is used while InterestIncomeExpenseNet 518,306,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,123947000,398019000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 398,019,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,111012000,437311000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 437,311,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,121716000,518306000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 518,306,000 is reported for the period (not an expense tag the README lists)"
+finding,CT-5,A,2008,eps,0.97,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2010,net_income,74217000,58101000,"four quarters vs the year: 21.71% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2010,revenue,351540000,348924000,four quarters vs the year: 0.74% apart
 finding,CT-6,A,2011,cfo,126731000,123536000,"four quarters vs the year: 2.52% apart (an older year: quarters may be as first filed, the year restated)"

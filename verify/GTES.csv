@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GTES
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,649368307958.56653
+meta,fingerprint_rows,,3578183835016.6011
+meta,fingerprint_cols,,21428047038567.793
 meta,sha256,,79c3dac91070b0757057d7da52d50fe91a3edb6bcc71e5d95d5a6be1d67bcd9b
 meta,rows,,11
-meta,status,,R
-meta,counts,,719;17;3
+meta,status,,A
+meta,counts,,717;22;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2021,2022,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,33,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,A
 gstat,34,,,,,,,,,,,,,G,G,G,G,G,G,G,G,A
 gstat,35,,,,,,,,,,,,,,,,,G,G,G,G,A
-gstat,36,,,,,,,,,,,G,R,R,A,G,R,A,A,A,A,G
+gstat,36,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,G
 gstat,37,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-5.535367981057534,,G
 panel,C30,over_price,3.308239492599524,,G
 panel,C31,over_price,-2.9203934086091614,,G
 panel,C34,over_ev,684933333.3333334,,G
-panel,C35,over_price,1.2866666666666666,,R
+panel,C35,over_price,1.2866666666666666,,A
 panel,C36,over_price,1.7768978529702226,,G
 panel,C37,over_price,1.488203385934275,,G
 panel,C38,over_price,1.371796467501849,,G
@@ -172,7 +174,7 @@ family,CT-1,,10,0,0,G
 family,CT-2,,11,0,0,G
 family,CT-3,,31,0,0,G
 family,CT-4,,3,6,0,A
-family,CT-5,,3,5,3,R
+family,CT-5,,1,10,0,A
 family,CT-6,,30,0,0,G
 family,CT-7,,3,5,0,A
 family,SU-1,,,,,N
@@ -320,21 +322,23 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,,6788150000,7066950000,7418800000,7479650000,7362300000,7223050000,7020400000,6968850000,7292100000
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3b,A,TTM,da,223900000,,"AmortizationOfIntangibleAssets 138,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-26 + FY 2025-12-31 - YTD 2025-09-27); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,223900000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 138,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-26 + FY 2025-12-31 - YTD 2025-09-27); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-4,A,2017,cash,17600000,37200000,CFO + CFI + CFF vs change in cash: 52.69% apart
 finding,CT-4,A,2018,cash,-129000000,-141000000,CFO + CFI + CFF vs change in cash: 8.51% apart
 finding,CT-4,A,2021,cash,-122300000,-113900000,CFO + CFI + CFF vs change in cash: 6.87% apart
 finding,CT-4,A,2022,cash,147800000,136800000,CFO + CFI + CFF vs change in cash: 7.44% apart
 finding,CT-4,A,2024,cash,-11500000,-38600000,CFO + CFI + CFF vs change in cash: 70.21% apart
 finding,CT-4,A,2025,cash,108000000,130100000,CFO + CFI + CFF vs change in cash: 16.99% apart
-finding,CT-5,R,2017,eps,0.62,0.604014131806854,EPS vs net income to common / weighted shares: 2.58% apart
-finding,CT-5,R,2018,eps,0.86,0.8409374436028971,EPS vs net income to common / weighted shares: 2.22% apart
-finding,CT-5,A,2019,eps,2.38,2.3663752296632996,EPS vs net income to common / weighted shares: 0.57% apart
-finding,CT-5,A,2022,eps,0.78,0.7677697758873765,EPS vs net income to common / weighted shares: 1.57% apart
-finding,CT-5,R,2022,eps,1.02,0.9993471951972134,EPS vs net income to common / weighted shares: 2.02% apart
-finding,CT-5,A,2023,eps,0.86,0.8449171511027631,EPS vs net income to common / weighted shares: 1.75% apart
-finding,CT-5,A,2024,eps,0.75,0.7363732245688293,EPS vs net income to common / weighted shares: 1.82% apart
-finding,CT-5,A,2025,eps,0.98,0.9649380323819616,EPS vs net income to common / weighted shares: 1.54% apart
+finding,CT-5,A,2016,eps,0.23,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2017,eps,0.62,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2018,eps,0.86,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2019,eps,2.38,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2021,eps,0.27,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2022,eps,0.78,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2022,eps,1.02,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2023,eps,0.86,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2024,eps,0.75,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2025,eps,0.98,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-7,A,2022,retained_earnings,286500000,297100000,retained earnings change vs net income - dividends: 3.57% apart
 finding,CT-7,A,2022,retained_earnings,45000000,220800000,retained earnings change vs net income - dividends: 79.62% apart
 finding,CT-7,A,2023,retained_earnings,-20600000,232900000,retained earnings change vs net income - dividends: 108.84% apart

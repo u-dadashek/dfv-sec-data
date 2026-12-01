@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CHRW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1153228066535.4695
+meta,fingerprint_rows,,10369431078495.021
+meta,fingerprint_cols,,25231796068241.086
 meta,sha256,,993a580bc62046eb497ffa57d04942cafaca03cda6a3a5ecd12e0a7424d6d49f
 meta,rows,,20
 meta,status,,A
 meta,counts,,1323;14;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -324,7 +326,7 @@ finding,IN-2,A,2017,long_term_debt,35000000,750000000,another split of the debt 
 finding,IN-2,A,2017,short_term_debt,715000000,0,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,A,2017,debt,750000000,1465000000,"DebtCurrent 715,000,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2017,debt,750000000,1465000000,"LongTermDebtCurrent 715,000,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,TTM,da,97675000,,"AmortizationOfIntangibleAssets 9,285,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,97675000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 9,285,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-4,A,2014,cash,-19107000,-33107000,CFO + CFI + CFF vs change in cash: 42.29% apart
 finding,CT-4,A,2015,cash,56149000,39289000,CFO + CFI + CFF vs change in cash: 30.03% apart
 finding,CT-4,A,2017,cash,74333000,86224000,CFO + CFI + CFF vs change in cash: 13.79% apart

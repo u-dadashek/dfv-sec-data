@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CCNE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,303116564240.44525
+meta,fingerprint_rows,,1934078646016.3726
+meta,fingerprint_cols,,10402911373094.211
 meta,sha256,,71b18ae045095190f5d8082b4f00fc6cb82eb72cea7ca0ae0973ad7768d31e2a
 meta,rows,,18
 meta,status,,A
-meta,counts,,1069;32;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,1069;33;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,A
 gstat,34,,,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,A
 gstat,35,,,,,,,,,,A,G,G,G,G,G,G,G,G,G,G,A
-gstat,36,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,A,A,G
+gstat,36,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,A,A,G
 gstat,37,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,50,0,0,G
 family,CT-4,,16,0,0,G
-family,CT-5,,15,2,0,A
+family,CT-5,,15,3,0,A
 family,CT-6,,46,2,0,A
 family,CT-7,,9,6,0,A
 family,SU-1,,,,,N
@@ -324,8 +326,8 @@ finding,IN-2,A,2012,debt,141936000,118426000,"a sum of reported debt balances (L
 finding,IN-2,A,2012,short_term_debt,23510000,0,"equals OtherShortTermBorrowings, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2019,long_term_debt,,299156000,"blank, but the filing reports it: the README selection gives 2.99156e+08 (debt - short-term debt)"
 finding,IN-2,A,2019,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2009,da,1997000,,"AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001193125-12-106809)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,15026000,,"AmortizationOfIntangibleAssets 4,081,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2009,da,1997000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001193125-12-106809)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,15026000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,081,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2012,debt,141936000,,"LongTermDebt at 2012-12-31 is not reported again by the next 10-K (filed 2014-03-07), whose comparative balance sheet re-reports 116 other balances at that date"
 finding,IN-3d,A,2013,debt,121520000,,"LongTermDebt at 2013-12-31 is not reported again by the next 10-K (filed 2015-03-06), whose comparative balance sheet re-reports 116 other balances at that date"
 finding,IN-3d,A,2014,debt,168295000,,"LongTermDebt at 2014-12-31 is not reported again by the next 10-K (filed 2016-03-04), whose comparative balance sheet re-reports 114 other balances at that date"
@@ -337,9 +339,10 @@ finding,IN-3d,A,2018,debt,315737000,,"ShortTermBorrowings at 2018-12-31 is not r
 finding,IN-3d,A,2019,debt,299156000,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-04), whose comparative balance sheet re-reports 96 other balances at that date"
 finding,IN-3d,A,2020,debt,71170000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-03), whose comparative balance sheet re-reports 96 other balances at that date"
 finding,IN-3d,A,2023,debt,84561000,,"ShortTermBorrowings at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-06), whose comparative balance sheet re-reports 107 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,134399000,187469000,"cash interest paid is used while InterestIncomeExpenseNet 187,469,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,150137000,242036000,"cash interest paid is used while InterestIncomeExpenseNet 242,036,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,157094000,300251000,"cash interest paid is used while InterestIncomeExpenseNet 300,251,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,134399000,187469000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 187,469,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,150137000,242036000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 242,036,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,157094000,300251000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 300,251,000 is reported for the period (not an expense tag the README lists)"
+finding,CT-5,A,2009,eps,0.98,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,A,2024,eps,2.39,2.4125635857567906,EPS vs net income to common / weighted shares: 0.94% apart
 finding,CT-5,A,2025,eps,2.5,2.5148051736760757,EPS vs net income to common / weighted shares: 0.59% apart
 finding,CT-6,A,2015,revenue,89506000,91801000,"four quarters vs the year: 2.50% apart (an older year: quarters may be as first filed, the year restated)"

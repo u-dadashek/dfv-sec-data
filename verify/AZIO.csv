@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AZIO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-408082669.91113424
+meta,fingerprint_rows,,-604208804.53466749
+meta,fingerprint_cols,,2040402109.2970972
 meta,sha256,,aaa97bc3a21de3095f11d5e1fbc58a1148f90ecc5a8732d9cafd277476bd08f1
 meta,rows,,12
 meta,status,,R
 meta,counts,,731;53;10
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-18
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -341,7 +343,7 @@ finding,IN-3b,A,2023,debt,279664,548909,"NotesPayableCurrent 269,245 is reported
 finding,IN-3b,A,2024,debt,3383247,6980052,"NotesPayableCurrent 3,596,805 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2024,debt,3383247,3596805,"NotesPayableCurrent 3,596,805 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,2025,debt,485773,991532,"DebtCurrent 505,759 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2025,debt,485773,505759,"DebtCurrent 505,759 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2025,debt,485773,505759,"DebtCurrent 505,759 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2025,debt,485773,991532,"NotesPayableCurrent 505,759 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,TTM,debt,13807878,22098741,"DebtCurrent 8,290,863 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,TTM,debt,13807878,21012734,"NotesPayableCurrent 7,204,856 is reported at this date but not in debt (LongTermDebt)"
@@ -351,7 +353,7 @@ finding,IN-3d,A,2023,debt,279664,,"LongTermDebt at 2023-12-31 is not reported ag
 finding,IN-3d,A,2024,debt,3383247,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-04-13), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,CT-3,R,2025,short_term_debt,505759,485773,short-term debt above total debt
 finding,CT-4,A,2021,cash,2976393,710490,CFO + CFI + CFF vs change in cash: 76.13% apart
-finding,CT-5,A,2024,eps,-5.5,-5.459259918696342,EPS vs net income to common / weighted shares: 0.74% apart
+finding,CT-5,A,2024,eps,-5.5,-5.459259918696342,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,2020,cfo,-2961000,1526333,"four quarters vs the year: 151.55% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,net_income,-4386000,-279521,"four quarters vs the year: 93.63% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,revenue,618000,88735,"four quarters vs the year: 85.64% apart (an older year: quarters may be as first filed, the year restated)"

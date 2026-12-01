@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INTI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,7434437952.4302282
+meta,fingerprint_rows,,42035859813.355423
+meta,fingerprint_cols,,154725640482.05481
 meta,sha256,,954056b8efbf137abb61828b3cd14f6884f483881c341f05387e525fc8a892e9
 meta,rows,,15
 meta,status,,A
-meta,counts,,729;22;0
+meta,counts,,732;19;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,336,6,0,A
+family,IN-2,,339,3,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -236,9 +238,9 @@ insrc,cfo,,,,,,,NetCashProvidedByUsedInOperatingActivities|0001193125-14-144186,
 inexp,cfi,,,,,,,,,,,,,,,,,,,,,
 instat,cfi,,,,,,,,,,,,,,,,,,,,,
 insrc,cfi,,,,,,,,,,,,,,,,,,,,,
-inexp,cff,,,,,,,,366130,,,,-3628227,4472866,2400822,96600,176000,180000,-411000,,,
-instat,cff,,,,,,,,G,A,A,A,G,G,G,G,G,G,G,,,
-insrc,cff,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001193125-14-144186,,,,NetCashProvidedByUsedInFinancingActivities|0001193125-19-066503,NetCashProvidedByUsedInFinancingActivities|0001193125-19-066503,NetCashProvidedByUsedInFinancingActivities|0001193125-20-090201,NetCashProvidedByUsedInFinancingActivities|0001193125-21-095516,NetCashProvidedByUsedInFinancingActivities|0001193125-22-088832,NetCashProvidedByUsedInFinancingActivities|0001493152-23-010383,NetCashProvidedByUsedInFinancingActivities|0001493152-24-011973,,,
+inexp,cff,,,,,,,,366130,1668468,2500000,10042525,-3628227,4472866,2400822,96600,176000,180000,-411000,,,
+instat,cff,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,,,
+insrc,cff,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001193125-14-144186,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001193125-15-050220,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001193125-16-446037,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001193125-17-048025,NetCashProvidedByUsedInFinancingActivities|0001193125-19-066503,NetCashProvidedByUsedInFinancingActivities|0001193125-19-066503,NetCashProvidedByUsedInFinancingActivities|0001193125-20-090201,NetCashProvidedByUsedInFinancingActivities|0001193125-21-095516,NetCashProvidedByUsedInFinancingActivities|0001193125-22-088832,NetCashProvidedByUsedInFinancingActivities|0001493152-23-010383,NetCashProvidedByUsedInFinancingActivities|0001493152-24-011973,,,
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -320,10 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,473326,236597.5,674418.5,4111977,4053073.5,1000526.5,1066483.5,515862.5,95271.5,6016954,10462139.5,7321906.5,4102982.5,1691257.5
 instat,assets_avg,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2014,cff,1668468,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
-finding,IN-2,A,2015,cff,2500000,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2015,interest_expense,,0,"blank, while the filing reports zero (InterestPaid 2015-01-01..2015-12-31 (10-K 0001193125-17-048025) [cash paid])"
-finding,IN-2,A,2016,cff,10042525,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2020,long_term_debt,0,55000,"LineOfCredit 55,000 counted on the other side; the README does not say which side it is on; the README selection gives 55,000 (debt - short-term debt)"
 finding,IN-2,A,2020,short_term_debt,55000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3d,A,2021,debt,0,,"LineOfCredit at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-31), whose comparative balance sheet re-reports 31 other balances at that date"

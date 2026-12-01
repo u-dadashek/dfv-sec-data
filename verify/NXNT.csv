@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NXNT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,137431276.2057234
-meta,sha256,,31b0f187c872fe8c771919209c30c6aad6b11459ced3cfc5e380a1b977a13b3b
+meta,fingerprint,,137582508.2057234
+meta,fingerprint_rows,,195840268.2057234
+meta,fingerprint_cols,,3824372851.4967489
+meta,sha256,,59fba56aa84d847f49ff7638e8089e7377fcceb0300e6272dd2d0a6c7a9e8944
 meta,rows,,3
 meta,status,,R
-meta,counts,,148;8;1
+meta,counts,,149;7;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -60,7 +62,7 @@ grid,48,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,49,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,50,value,,,,,,,,,,,,,,,,,,2.3439723807510746,LAF,LAF
 grid,51,value,,,,,,,,,,,,,,,,,,-8.291792286727286,-5.175265797857704,-0.563795024494587
-grid,52,value,,,,,,,,,,,,,,,,,,,,0
+grid,52,value,,,,,,,,,,,,,,,,,,0.4630938311505592,,0
 gstat,5,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,,,G
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,51,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,,,,,A
+gstat,52,,,,,,,,,,,,,,,,,,,R,,A
 panel,C11,mcap_plus,1314523,,A
 panel,C22,over_ev,,,A
 panel,C26,over_price,,,G
@@ -162,9 +164,9 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,68,8,1,R
+family,IN-2,,69,7,1,R
 family,IN-3a,,,,,N
-family,IN-3b,,,,,N
+family,IN-3b,,0,0,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
@@ -288,7 +290,7 @@ inexp,long_term_debt,,,,,,,,,,,,,,,,,,,0,480000,1367245
 instat,long_term_debt,,,,,,,,,,,,,,,,,,,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,,,0,480000,3224704
-instat,debt,,,,,,,,,,,,,,,,,,,A,A,A
+instat,debt,,,,,,,,,,,,,,,,,,,G,A,A
 insrc,debt,,,,,,,,,,,,,,,,,,,ConvertibleDebtNoncurrent|0001477932-25-000919,ConvertibleDebtNoncurrent|0001477932-26-000409,DebtCurrent+LoansPayableCurrent+NotesPayableCurrent+ConvertibleNotesPayableCurrent+LongTermDebtAndCapitalLeaseObligations|0001477932-26-007046
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,G,G,G
@@ -320,7 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncu
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,163421,213011,2400059.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
-finding,IN-2,A,2024,debt,,0,"blank, while the filing reports zero (ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2024,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,R,2024,operating_lease_noncurrent,0,-11827,"no reported fact or documented sum of facts equals this value; the README selection gives -11,827 (OperatingLeaseLiability - current)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
@@ -329,3 +330,4 @@ finding,IN-2,A,2025,long_term_debt,,480000,"blank, but the filing reports it: th
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,debt,1914523,3224704,"leaves out LoansPayableCurrent 668,573, NotesPayableCurrent 261,914, ConvertibleNotesPayableCurrent 379,694 that the README total includes; the README selection gives 3.2247e+06 (DebtCurrent + LoansPayableCurrent + NotesPayableCurrent + ConvertibleNotesPayableCurrent + LongTermDebtAndCapitalLeaseObligations)"
 finding,IN-2,A,TTM,long_term_debt,57064,1367245,"equals LongTermDebtAndCapitalLeaseObligations, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.36724e+06 (debt - short-term debt)"
+finding,IN-3b,R,2024,debt,0,24579,"CapitalLeaseObligations 24,579 is reported at this date, more than the whole debt total (ConvertibleDebtNoncurrent)"

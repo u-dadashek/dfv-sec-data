@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RCEL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1772321123.4157722
+meta,fingerprint_rows,,8744810520.6521568
+meta,fingerprint_cols,,56186389689.942688
 meta,sha256,,1939d9729d50f51230dc5da505ec150db137ff3a62300d27c689aab443133fcd
 meta,rows,,9
 meta,status,,R
 meta,counts,,568;14;7
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -326,12 +328,12 @@ finding,IN-3d,A,2020,debt,11000,,"FinanceLeaseLiability at 2020-06-30 is not rep
 finding,CT-1,A,2022,total_assets,98264000,97707000,assets vs liabilities + equity (+ minority interest): 0.57% apart
 finding,CT-1,A,2023,total_assets,111640000,110947000,assets vs liabilities + equity (+ minority interest): 0.62% apart
 finding,CT-4,A,2022,cash,-37522000,-92582000,CFO + CFI + CFF vs change in cash: 59.47% apart
-finding,CT-5,R,2018,eps,1.37,-1.3654186157968267,EPS vs net income to common / weighted shares: 199.67% apart
-finding,CT-5,R,2019,eps,1.56,-1.5625673064257857,EPS vs net income to common / weighted shares: 199.84% apart
-finding,CT-5,R,2020,eps,2.07,-2.07136515826797,EPS vs net income to common / weighted shares: 199.93% apart
-finding,CT-5,R,2021,eps,1.17,-1.1723839218414247,EPS vs net income to common / weighted shares: 199.80% apart
-finding,CT-5,R,2022,eps,1.07,-1.066592320535292,EPS vs net income to common / weighted shares: 199.68% apart
-finding,CT-5,R,2023,eps,1.4,-1.3967325120451943,EPS vs net income to common / weighted shares: 199.77% apart
+finding,CT-5,R,2018,eps,1.37,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2019,eps,1.56,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2020,eps,2.07,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2021,eps,1.17,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2022,eps,1.07,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2023,eps,1.4,,EPS has the opposite sign to net income to common
 finding,CT-7,A,2022,retained_earnings,-41092000,-26665000,retained earnings change vs net income - dividends: 35.11% apart
 finding,SU-1,R,TTM,capex,436000,,"capex is positive (436,000); outlays are negative"
 finding,SU-4,A,2018,period_end,,,fiscal year end 06-30 differs from the newest (12-31)

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NFTM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,186841597.96318674
+meta,fingerprint_rows,,304832116.05246562
+meta,fingerprint_cols,,4361384791.1255264
 meta,sha256,,119db2b4dc05bedf9834caab81e00a3d57c4b92802f9899bbf55caa56ac56a15
 meta,rows,,4
 meta,status,,A
-meta,counts,,188;9;0
+meta,counts,,189;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2023-12-01
 grid,5,value,,,,,,,,,,,,,,,,,2010,2011,2012,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,87,7,0,A
+family,IN-2,,88,5,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -236,9 +238,9 @@ insrc,cfo,,,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuing
 inexp,cfi,,,,,,,,,,,,,,,,,,,,,
 instat,cfi,,,,,,,,,,,,,,,,,,,,,
 insrc,cfi,,,,,,,,,,,,,,,,,,,,,
-inexp,cff,,,,,,,,,,,,,,,,,,609914,355851,,
-instat,cff,,,,,,,,,,,,,,,,,,G,G,A,
-insrc,cff,,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001295345-12-000022,NetCashProvidedByUsedInFinancingActivities|0001295345-12-000022,,
+inexp,cff,,,,,,,,,,,,,,,,,,609914,355851,1486449,
+instat,cff,,,,,,,,,,,,,,,,,,G,G,G,
+insrc,cff,,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001295345-12-000022,NetCashProvidedByUsedInFinancingActivities|0001295345-12-000022,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001493152-23-043326,
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -248,9 +250,9 @@ insrc,dividends_paid,,,,,,,,,,,,,,,,,,,,,
 inexp,buybacks,,,,,,,,,,,,,,,,,,,,,
 instat,buybacks,,,,,,,,,,,,,,,,,,,,,
 insrc,buybacks,,,,,,,,,,,,,,,,,,,,,
-inexp,issuance,,,,,,,,,,,,,,,,,,,70000,1486750,0
-instat,issuance,,,,,,,,,,,,,,,,,,,G,G,A
-insrc,issuance,,,,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001493152-23-043326,ProceedsFromIssuanceOfCommonStock|0001493152-23-043326,ProceedsFromIssuanceOfCommonStock|
+inexp,issuance,,,,,,,,,,,,,,,,,,,70000,1486750,
+instat,issuance,,,,,,,,,,,,,,,,,,,G,G,
+insrc,issuance,,,,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001493152-23-043326,ProceedsFromIssuanceOfCommonStock|0001493152-23-043326,
 inexp,ebitda,,,,,,,,,,,,,,,,,,,-596573,-1379032,
 instat,ebitda,,,,,,,,,,,,,,,,,,,G,G,
 insrc,ebitda,,,,,,,,,,,,,,,,,,,,,
@@ -325,7 +327,5 @@ finding,IN-2,A,2011,net_income,-860465,-873113,"equals NetIncomeLoss 2010-12-01.
 finding,IN-2,A,2011,net_income_common,-860465,-873113,"equals net income (no common figure), not the README selection; the README selection gives -873,113 (NetIncomeLoss 2010-12-01..2011-11-30 (10-Q 0001144204-12-039669))"
 finding,IN-2,A,2011,shares_basic,8397013,1049626.625,share basis differs from the SEC split chain by 8; the README selection gives 1.04963e+06 (WeightedAverageNumberOfSharesOutstandingBasic 2010-12-01..2011-11-30 (10-K 0001493152-23-043326) x split factor 0.125)
 finding,IN-2,A,2011,shares_diluted,8397013,1049626.625,share basis differs from the SEC split chain by 8; the README selection gives 1.04963e+06 (WeightedAverageNumberOfDilutedSharesOutstanding 2010-12-01..2011-11-30 (10-K 0001493152-23-043326) x split factor 0.125)
-finding,IN-2,A,2012,cff,1486449,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
-finding,IN-2,A,TTM,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock four quarters to 2013-05-31)"
 finding,CT-7,A,2012,retained_earnings,2265697,1223593,retained earnings change vs net income - dividends: 45.99% apart
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-11-09 0001144204-12-060652 first period 2012-08-31 (discontinued_operations, 2011-06-01..2011-08-31 16,566 > 0)"

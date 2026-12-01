@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LESLQ
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,77282840828.488327
+meta,fingerprint_rows,,328629151461.53717
+meta,fingerprint_cols,,2248344641258.7871
 meta,sha256,,50fbed89b28ab7bf64a07be210d4eff38ad1d758e19a5bb38dc20ef71104f501
 meta,rows,,8
-meta,status,,R
-meta,counts,,525;14;2
+meta,status,,A
+meta,counts,,525;16;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-12
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,33,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
 gstat,34,,,,,,,,,,,,,,,,A,A,A,A,A,A
 gstat,35,,,,,,,,,,,,,,,,,,,,A,A
-gstat,36,,,,,,,,,,,,,,R,A,G,G,A,R,G,G
+gstat,36,,,,,,,,,,,,,,A,A,G,G,A,A,G,G
 gstat,37,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-79.20708773447156,,G
 panel,C30,over_price,4.902153921717798,,G
 panel,C31,over_price,-92.22020239229724,,G
 panel,C34,over_ev,225838000,,A
-panel,C35,over_price,12.733333333333334,,R
+panel,C35,over_price,12.733333333333334,,A
 panel,C36,over_price,12.087409697141183,,A
 panel,C37,over_price,9.194265818516058,,A
 panel,C38,over_price,8.244038164997859,,A
@@ -172,7 +174,7 @@ family,CT-1,,7,0,0,G
 family,CT-2,,8,0,0,G
 family,CT-3,,23,0,0,G
 family,CT-4,,5,0,0,G
-family,CT-5,,4,2,2,R
+family,CT-5,,4,4,0,A
 family,CT-6,,20,1,0,A
 family,CT-7,,4,1,0,A
 family,SU-1,,,,,N
@@ -321,18 +323,18 @@ inexp,assets_avg,,,,,,,,,,,,,,,,895114500,1075931500,1072033000,1042380000,89590
 instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2021,acquisitions,-8868000,-8900000,"equals PaymentsToAcquireBusinessesNetOfCashAcquired 2020-10-04..2021-10-02 (10-K 0000950170-21-005153), not the README selection; the README selection gives -8.9e+06 (PaymentsToAcquireBusinessesNetOfCashAcquired 2020-10-03..2021-10-02 (10-Q 0000950170-22-015125))"
-finding,IN-3b,A,2019,da,27900000,,"AmortizationOfIntangibleAssets 2,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-09-30..2019-09-28 (10-K 0000950170-21-005153)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2020,da,28900000,,"AmortizationOfIntangibleAssets 2,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-09-29..2020-10-03 (10-K 0000950170-21-005153)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2021,da,26600000,,"AmortizationOfIntangibleAssets 2,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-10-04..2021-10-02 (10-K 0000950170-21-005153)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,27800000,,"AmortizationOfIntangibleAssets 3,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-10-03..2022-10-01 (10-K 0000950170-22-025883)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,29800000,,"AmortizationOfIntangibleAssets 4,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-10-02..2023-09-30 (10-K 0000950170-23-066773)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,29200000,,"AmortizationOfIntangibleAssets 3,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-10-01..2024-09-28 (10-K 0000950170-24-131476)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,29300000,,"AmortizationOfIntangibleAssets 3,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-09-29..2025-10-04 (10-K 0001193125-25-323811)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,31353000,,"AmortizationOfIntangibleAssets 3,600,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-07-04 + FY 2025-10-04 - YTD 2025-06-28); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,27900000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-09-30..2019-09-28 (10-K 0000950170-21-005153)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,28900000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-09-29..2020-10-03 (10-K 0000950170-21-005153)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,26600000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-10-04..2021-10-02 (10-K 0000950170-21-005153)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,27800000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-10-03..2022-10-01 (10-K 0000950170-22-025883)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,29800000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-10-02..2023-09-30 (10-K 0000950170-23-066773)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,29200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-10-01..2024-09-28 (10-K 0000950170-24-131476)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,29300000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,700,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-09-29..2025-10-04 (10-K 0001193125-25-323811)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,31353000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,600,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-07-04 + FY 2025-10-04 - YTD 2025-06-28); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2024,debt,784111000,,"FinanceLeaseLiability at 2024-09-28 is not reported again by the next 10-K (filed 2025-12-18), whose comparative balance sheet re-reports 71 other balances at that date"
-finding,CT-5,R,2019,eps,0,0.08971246006389777,EPS vs net income to common / weighted shares: 100.00% apart
-finding,CT-5,A,2020,eps,7.4,7.483833865814696,EPS vs net income to common / weighted shares: 1.12% apart
-finding,CT-5,A,2023,eps,3,2.963680176676331,EPS vs net income to common / weighted shares: 1.21% apart
-finding,CT-5,R,2024,eps,-2.6,-2.53164694034457,EPS vs net income to common / weighted shares: 2.63% apart
+finding,CT-5,A,2019,eps,0,0.08971246006389777,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2020,eps,7.4,7.483833865814696,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2023,eps,3,2.963680176676331,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2024,eps,-2.6,-2.53164694034457,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-6,A,2020,cfo,103409000,102138000,four quarters vs the year: 1.23% apart
 finding,CT-7,A,2022,retained_earnings,134391000,159029000,retained earnings change vs net income - dividends: 15.49% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FBIZ
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,167994491996.51492
+meta,fingerprint_rows,,1145827021913.3687
+meta,fingerprint_cols,,5681367966564.832
 meta,sha256,,33d7ffcf1f17146339453daa1e16964d72a097b7bb9af9377db06010bfff3728
 meta,rows,,17
-meta,status,,R
-meta,counts,,988;10;3
+meta,status,,A
+meta,counts,,988;14;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,
 gstat,34,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,
 gstat,35,,,,,,,,,,,,,G,G,G,G,G,G,G,G,
-gstat,36,,,,,G,G,G,G,G,G,G,G,G,G,G,G,R,R,R,A,G
+gstat,36,,,,,A,G,G,G,G,G,G,G,G,G,G,G,A,A,A,A,G
 gstat,37,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,11.040849239768308,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,155110333.33333334,,G
-panel,C35,over_price,5.156666666666667,,R
+panel,C35,over_price,5.156666666666667,,A
 panel,C36,over_price,6.839096007261577,,A
 panel,C37,over_price,6.691449161765147,,A
 panel,C38,over_price,-4.1690491770483105,,A
@@ -172,7 +174,7 @@ family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,33,0,0,G
 family,CT-4,,15,0,0,G
-family,CT-5,,12,1,3,R
+family,CT-5,,12,5,0,A
 family,CT-6,,47,1,0,A
 family,CT-7,,13,2,0,A
 family,SU-1,,,,,N
@@ -322,12 +324,13 @@ instat,assets_avg,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-3d,A,2012,debt,22720000,,"LongTermDebt at 2012-12-31 is not reported again by the next 10-K (filed 2014-03-07), whose comparative balance sheet re-reports 134 other balances at that date"
 finding,IN-3d,A,2012,debt,22720000,,"ShortTermBorrowings at 2012-12-31 is not reported again by the next 10-K (filed 2014-03-07), whose comparative balance sheet re-reports 134 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,109610000,124206000,"cash interest paid is used while InterestIncomeExpenseNet 124,206,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,111378000,136690000,"cash interest paid is used while InterestIncomeExpenseNet 136,690,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,110224000,147500000,"cash interest paid is used while InterestIncomeExpenseNet 147,500,000 is reported for the period"
-finding,CT-5,R,2022,eps,4.75,4.883344882783313,EPS vs net income to common / weighted shares: 2.73% apart
-finding,CT-5,R,2023,eps,4.33,4.446056332537269,EPS vs net income to common / weighted shares: 2.61% apart
-finding,CT-5,R,2024,eps,5.2,5.32260940650021,EPS vs net income to common / weighted shares: 2.30% apart
+finding,IN-3e,A,2024,interest_expense,109610000,124206000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 124,206,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,111378000,136690000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 136,690,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,110224000,147500000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 147,500,000 is reported for the period (not an expense tag the README lists)"
+finding,CT-5,A,2010,eps,0.185,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2022,eps,4.75,4.883344882783313,"EPS vs net income to common / weighted shares: 2.73% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001521951-23-000028); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2023,eps,4.33,4.446056332537269,"EPS vs net income to common / weighted shares: 2.61% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001521951-24-000020); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2024,eps,5.2,5.32260940650021,"EPS vs net income to common / weighted shares: 2.30% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0000950170-25-027715); two-class or participating-security allocations are not income to common / shares"
 finding,CT-5,A,2025,eps,5.94,6.0606446905987195,EPS vs net income to common / weighted shares: 1.99% apart
 finding,CT-6,A,2018,cfo,25694000,25281000,four quarters vs the year: 1.61% apart
 finding,CT-7,A,2019,retained_earnings,18795000,18108000,retained earnings change vs net income - dividends: 3.66% apart

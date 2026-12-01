@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FTDR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,170431536541.90109
+meta,fingerprint_rows,,846304663911.87244
+meta,fingerprint_cols,,4742514417678.5303
 meta,sha256,,e6328f4df4da501fc0c2355a1e971c22731c69ff3ce9dca1975c0962b11e8637
 meta,rows,,11
 meta,status,,A
 meta,counts,,714;12;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,,G,G,G,G,G,G,A,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,9000000,984000000,980000000,975000000,625000000,609000000,593000000,1199000000,1173000000,1154000000
 instat,debt,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent|0001727263-19-000003,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001727263-19-000003,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001562762-20-000077,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001562762-21-000052,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001562762-22-000056,LongTermDebt|0001562762-23-000206,LongTermDebt|0001562762-24-000041,LongTermDebt|0000950170-25-028375,LongTermDebt|0001193125-26-076548,LongTermDebt|0001727263-26-000022
+insrc,debt,,,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent|0001727263-19-000003,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001727263-19-000003,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001562762-20-000077,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001562762-21-000052,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001562762-22-000056,LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations|0001562762-23-000062,LongTermDebt|0001562762-24-000041,LongTermDebt|0000950170-25-028375,LongTermDebt|0001193125-26-076548,LongTermDebt|0001727263-26-000022
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -324,7 +326,7 @@ finding,IN-2,A,2022,acquisitions,,0,"blank, while the filing reports zero (Payme
 finding,IN-2,A,2023,long_term_debt,577000000,576000000,"equals LongTermDebtAndCapitalLeaseObligations, which the README does not list for long_term_debt (undocumented tag); the README selection gives 5.76e+08 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,16000000,17000000,"equals OperatingLeaseLiabilityNoncurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 1.7e+07 (short-term debt)"
 finding,IN-3b,A,2023,debt,593000000,610000000,"LongTermDebtAndCapitalLeaseObligationsCurrent 17,000,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,TTM,da,84000000,,"AmortizationOfIntangibleAssets 52,000,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,84000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 52,000,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-6,A,2018,net_income,125000000,124000000,four quarters vs the year: 0.80% apart
 finding,CT-6,A,2021,net_income,128000000,127000000,four quarters vs the year: 0.78% apart
 finding,CT-7,A,2019,retained_earnings,148000000,153000000,retained earnings change vs net income - dividends: 3.27% apart

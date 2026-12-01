@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GOAI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,522332879.81455362
+meta,fingerprint_rows,,1601416401.0654132
+meta,fingerprint_cols,,18261228534.423592
 meta,sha256,,491a03a32de4ec88b01add391b7c387ab2eac154a1ee61588ee4094a251c0258
 meta,rows,,6
 meta,status,,R
-meta,counts,,311;25;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,312;25;2
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,82.57453,,G
 panel,C18,value,82.57453,,G
-family,IN-2,,150,15,1,R
+family,IN-2,,151,15,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,0,2,0,A
@@ -204,8 +206,8 @@ inexp,da,,,,,,,,,,,,,,,,217778,217778,193498,,98395,50194
 instat,da,,,,,,,,,,,,,,,,G,G,G,,G,G
 insrc,da,,,,,,,,,,,,,,,,DepreciationAndAmortization|0001493152-24-014165,DepreciationAndAmortization|0001493152-24-014165,DepreciationAndAmortization|0001493152-24-014165,,DepreciationAndAmortization|0001493152-26-010305,DepreciationAndAmortization|
 inexp,interest_expense,,,,,,,,,,,,,,,,2508,,,,,2913944
-instat,interest_expense,,,,,,,,,,,,,,,,G,,,,R,G
-insrc,interest_expense,,,,,,,,,,,,,,,,InterestExpense|0001493152-24-014165,,,,,InterestExpenseNonoperating|
+instat,interest_expense,,,,,,,,,,,,,,,,G,,,,G,G
+insrc,interest_expense,,,,,,,,,,,,,,,,InterestExpense|0001493152-24-014165,,,,InterestExpenseNonoperating four quarters to 2025-12-31|,InterestExpenseNonoperating|
 inexp,pretax_income,,,,,,,,,,,,,,,,-9779964,-3592907,-6044504,-3753268,8127313,-63508829
 instat,pretax_income,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,pretax_income,,,,,,,,,,,,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest|0001493152-24-014165,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest|0001493152-24-014165,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest|0001493152-24-014165,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest|0001641172-25-004026,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest|0001493152-26-010305,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest|
@@ -335,7 +337,6 @@ finding,IN-2,A,2024,eps,-0.12,-0.03,share basis differs from the SEC split chain
 finding,IN-2,A,2024,shares_basic,31019544.25,124078177,share basis differs from the SEC split chain by 0.25; the README selection gives 1.24078e+08 (WeightedAverageNumberOfSharesOutstandingBasic 2024-01-01..2024-12-31 (10-K 0001641172-25-004026))
 finding,IN-2,A,2024,shares_diluted,31019544.25,124078177,share basis differs from the SEC split chain by 0.25; the README selection gives 1.24078e+08 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0001641172-25-004026))
 finding,IN-2,A,2024,shares_outstanding,31341184.25,125364737,share basis differs from the SEC split chain by 0.25; the README selection gives 1.25365e+08 (CommonStockSharesOutstanding 2024-12-31 (10-K 0001641172-25-004026))
-finding,IN-2,R,2025,interest_expense,55361,,no reported fact or documented sum of facts equals this value
 finding,IN-3c,A,2025,debt,1970660,985330,"ConvertibleNotesPayableCurrent and LongTermDebtCurrent carry the same 985,330 and both are counted"
 finding,IN-3c,A,TTM,debt,4729056,3374721,"ConvertibleNotesPayableCurrent and LongTermDebtCurrent carry the same 1,354,335 and both are counted"
 finding,CT-5,A,2021,eps,-1.32,-1.339849941734123,EPS vs net income to common / weighted shares: 1.48% apart

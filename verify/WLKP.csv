@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WLKP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,133227151343.27214
+meta,fingerprint_rows,,947648581811.49268
+meta,fingerprint_cols,,3385037282638.9102
 meta,sha256,,99412108268d1d49a0a9a2ae6ee4d67972010c781907c93451b4b0ebf4e8ebc3
 meta,rows,,15
 meta,status,,R
 meta,counts,,696;21;8
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -332,14 +334,14 @@ finding,IN-2,A,2014,assets_avg,,1068954500,"blank, but the filing reports it: th
 finding,IN-2,A,2014,goodwill_intangibles,5814000,,"equals Goodwill, which the README does not list for goodwill_intangibles (undocumented tag)"
 finding,IN-2,A,2014,net_income,509820000,13577000,"equals ProfitLoss 2014-01-01..2014-12-31 (10-K 0001604665-15-000007), not the README selection; the README selection gives 1.3577e+07 (NetIncomeLoss 2014-01-01..2014-12-31 (10-K 0001604665-17-000008))"
 finding,IN-2,A,2014,net_income_common,509820000,13577000,"equals net income (no common figure), not the README selection; the README selection gives 1.3577e+07 (NetIncomeLoss 2014-01-01..2014-12-31 (10-K 0001604665-17-000008))"
-finding,IN-3e,A,2014,interest_expense,1366000,10499000,"cash interest paid is used while InterestExpenseRelatedParty 10,499,000 is reported for the period"
-finding,IN-3e,A,2015,interest_expense,9538000,4967000,"cash interest paid is used while InterestExpenseRelatedParty 4,967,000 is reported for the period"
-finding,IN-3e,A,2016,interest_expense,9901000,12607000,"cash interest paid is used while InterestExpenseRelatedParty 12,607,000 is reported for the period"
-finding,IN-3e,A,2017,interest_expense,23063000,21861000,"cash interest paid is used while InterestExpenseRelatedParty 21,861,000 is reported for the period"
-finding,IN-3e,A,2018,interest_expense,20551000,21433000,"cash interest paid is used while InterestExpenseRelatedParty 21,433,000 is reported for the period"
-finding,IN-3e,A,2019,interest_expense,20837000,19623000,"cash interest paid is used while InterestExpenseRelatedParty 19,623,000 is reported for the period"
-finding,IN-3e,A,2020,interest_expense,13887000,12038000,"cash interest paid is used while InterestExpenseRelatedParty 12,038,000 is reported for the period"
-finding,IN-3e,A,2021,interest_expense,8976000,8816000,"cash interest paid is used while InterestExpenseRelatedParty 8,816,000 is reported for the period"
+finding,IN-3e,A,2014,interest_expense,1366000,10499000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 10,499,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2015,interest_expense,9538000,4967000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 4,967,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2016,interest_expense,9901000,12607000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 12,607,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2017,interest_expense,23063000,21861000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 21,861,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2018,interest_expense,20551000,21433000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 21,433,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2019,interest_expense,20837000,19623000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 19,623,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2020,interest_expense,13887000,12038000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 12,038,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2021,interest_expense,8976000,8816000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 8,816,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-6,A,2020,net_income,66167000,207707000,"four quarters vs the year: 68.14% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,revenue,966670000,738447000,"four quarters vs the year: 23.61% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,82547000,239218000,"four quarters vs the year: 65.49% apart (an older year: quarters may be as first filed, the year restated)"

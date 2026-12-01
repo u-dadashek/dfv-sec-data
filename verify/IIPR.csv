@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IIPR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,96861895775.863052
+meta,fingerprint_rows,,379240014907.37756
+meta,fingerprint_cols,,3301687044906.4736
 meta,sha256,,5c38f73532f9a1e77e3f965090f50ad83f8a570fa1a19ed8ea83b8eb30e5a774
 meta,rows,,10
 meta,status,,R
-meta,counts,,546;15;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,546;17;1
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,33,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,34,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,36,,,,,,,,,,,,R,R,A,A,G,G,A,A,R,G
+gstat,36,,,,,,,,,,,,R,A,A,A,G,G,A,A,A,G
 gstat,37,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,7 +174,7 @@ family,CT-1,,10,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,21,0,0,G
 family,CT-4,,6,2,0,A
-family,CT-5,,3,4,3,R
+family,CT-5,,3,6,1,R
 family,CT-6,,30,0,0,G
 family,CT-7,,0,1,0,A
 family,SU-1,,,,,N
@@ -329,12 +331,12 @@ finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (sho
 finding,CT-4,A,2019,cash,104266000,69194000,CFO + CFI + CFF vs change in cash: 33.64% apart
 finding,CT-4,A,2020,cash,8690000,43762000,CFO + CFI + CFF vs change in cash: 80.14% apart
 finding,CT-5,R,2017,eps,-0.13,-0.11702718941576472,EPS vs net income to common / weighted shares: 9.98% apart
-finding,CT-5,R,2018,eps,0.76,0.7890513901760371,EPS vs net income to common / weighted shares: 3.68% apart
+finding,CT-5,A,2018,eps,0.76,0.7890513901760371,"EPS vs net income to common / weighted shares: 3.68% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001144204-19-013981); two-class or participating-security allocations are not income to common / shares"
 finding,CT-5,A,2019,eps,2.06,2.0977590020724413,EPS vs net income to common / weighted shares: 1.80% apart
 finding,CT-5,A,2020,eps,3.28,3.3110120233894933,EPS vs net income to common / weighted shares: 0.94% apart
 finding,CT-5,A,2023,eps,5.82,5.870224210210615,EPS vs net income to common / weighted shares: 0.86% apart
 finding,CT-5,A,2024,eps,5.58,5.663385648656177,EPS vs net income to common / weighted shares: 1.47% apart
-finding,CT-5,R,2025,eps,3.98,4.086201333551007,EPS vs net income to common / weighted shares: 2.60% apart
+finding,CT-5,A,2025,eps,3.98,4.086201333551007,"EPS vs net income to common / weighted shares: 2.60% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001677576-26-000001); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2018,retained_earnings,4464000,343000,retained earnings change vs net income - dividends: 92.32% apart
 finding,CP-3,A,2019,cash,82244000,13050000,cash moved 6.3x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-03-29 0001144204-18-017926 first period 2017-12-31 (recast, 2016-06-15..2016-12-31 321,000 > 267,000)"

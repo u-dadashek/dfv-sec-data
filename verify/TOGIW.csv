@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TOGIW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3062642639.7592669
+meta,fingerprint_rows,,9538807876.3141479
+meta,fingerprint_cols,,59636201871.770004
 meta,sha256,,69a73364cba46c42c9e0d56865a672bb921802e26571a614bd5fbb1443490d6d
 meta,rows,,7
 meta,status,,R
-meta,counts,,436;24;3
+meta,counts,,436;25;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,-124.22460663891991,-290.5147396455138,-5.44897038929
 grid,52,value,,,,,,,,,,,,,,0.2887160694345752,5.1083088437873085,0,0,0,0,0
 gstat,5,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,7,,,,,,,,,,,,,,,,,R,G,G,G,G
+gstat,7,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
@@ -77,33 +79,33 @@ gstat,17,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,18,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,19,,,,,,,,,,,,,,,,,,,G,G,R
 gstat,20,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,21,,,,,,,,,,,,,,,,,R,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,,R,A,A,A,A
-gstat,23,,,,,,,,,,,,,,,,,R,G,G,G,G
-gstat,24,,,,,,,,,,,,,,,,,R,G,G,G,G
-gstat,25,,,,,,,,,,,,,,,,,R,G,G,G,G
-gstat,26,,,,,,,,,,,,,,,,,R,G,G,G,G
+gstat,21,,,,,,,,,,,,,,,,,A,G,G,G,G
+gstat,22,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,23,,,,,,,,,,,,,,,,,A,G,G,G,G
+gstat,24,,,,,,,,,,,,,,,,,A,G,G,G,G
+gstat,25,,,,,,,,,,,,,,,,,A,G,G,G,G
+gstat,26,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,,,G,G
-gstat,33,,,,,,,,,,,,,,,,,R,G,G,G,G
+gstat,33,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
 gstat,36,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,,,R,G,G,G,G
+gstat,40,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,41,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,42,,,,,,,,,,,,,,,,,,,,,
-gstat,43,,,,,,,,,,,,,,,,,R,G,G,G,R
+gstat,43,,,,,,,,,,,,,,,,,A,G,G,G,R
 gstat,44,,,,,,,,,,,,,,,,,,,G,G,R
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
-gstat,47,,,,,,,,,,,,,,,,,R,G,G,G,G
+gstat,47,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
@@ -177,7 +179,7 @@ family,CT-6,,15,3,0,A
 family,CT-7,,3,2,0,A
 family,SU-1,,0,0,1,R
 family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-3,,0,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -340,7 +342,7 @@ finding,CT-6,A,2022,net_income,-4859000,-4220000,"four quarters vs the year: 13.
 finding,CT-7,A,2022,retained_earnings,-29925170,-4859000,retained earnings change vs net income - dividends: 83.76% apart
 finding,CT-7,A,2023,retained_earnings,-6862000,-4834000,retained earnings change vs net income - dividends: 29.55% apart
 finding,SU-1,R,TTM,capex,7000,,"capex is positive (7,000); outlays are negative"
-finding,SU-3,R,2022,shares_outstanding,172694837,54273016,"shares outstanding 172,694,837 is 3.18x the weighted count 54,273,016"
+finding,SU-3,A,2022,shares_outstanding,172694837,54273016,"shares outstanding 172,694,837 is 3.18x the weighted count 54,273,016; ruling X2: both counts are the filing's own facts as filed (0001214659-23-004976)"
 finding,CP-2,A,2021,net_income,-208147,,"restated: NetIncomeLoss first filed -208,147 (2022-04-07), latest -1,827,000 (2023-04-05)"
 finding,CP-2,A,2021,revenue,25,,"restated: Revenues first filed 25 (2022-04-07), latest 5,346,000 (2023-04-05)"
 finding,CP-2,A,2022,net_income,-4859000,,"restated: NetIncomeLoss first filed -4,859,000 (2023-04-05), latest -4,220,000 (2024-04-11)"

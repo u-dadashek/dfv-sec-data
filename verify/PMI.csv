@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PMI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-182682588.17831311
+meta,fingerprint_rows,,-315333697.75785857
+meta,fingerprint_cols,,-2040577616.9722483
 meta,sha256,,9116fd492c1ab96fdabb6768aff4c8e582f9035f18bf4b3c84152c03b4937e93
 meta,rows,,3
 meta,status,,A
 meta,counts,,186;7;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -323,7 +325,7 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
 finding,IN-2,A,2024,debt,14987000,14891000,"a sum of reported debt balances (ConvertibleNotesPayableCurrent + FinanceLeaseLiability + FinanceLeaseLiabilityNoncurrent), not the README composition; the README selection gives 1.4891e+07 (ConvertibleNotesPayableCurrent + ConvertibleDebtNoncurrent + FinanceLeaseLiability)"
 finding,IN-2,A,2024,long_term_debt,159000,63000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,CT-1,A,2024,total_assets,12106000,12106000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 20,265,000), which the liabilities and equity leave out"
-finding,CT-5,A,2025,eps,-37.5,-37.26152595787872,EPS vs net income to common / weighted shares: 0.64% apart
+finding,CT-5,A,2025,eps,-37.5,-37.26152595787872,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,SU-3,A,2025,shares_outstanding,1474023.52,724661.68,"shares outstanding 1,474,024 is 2.03x the weighted count 724,662"
 finding,CP-3,A,2025,cash,7451000,96000,cash moved 77.6x from the prior year
 finding,CP-3,A,2025,debt,107000,14987000,debt moved 0.00714x from the prior year

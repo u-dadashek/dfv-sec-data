@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CYCU
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,794931457.17709839
+meta,fingerprint_rows,,2331936239.146708
+meta,fingerprint_cols,,27586241062.076656
 meta,sha256,,93a09d7cde04a80e84a859faf4cd96d46bdb581f87feb71ff86c9d6c22fff651
 meta,rows,,5
 meta,status,,R
-meta,counts,,286;25;17
+meta,counts,,286;28;14
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -67,7 +69,7 @@ gstat,7,,,,,,,,,,,,,,,,,,R,R,A,G
 gstat,8,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,,G,G
-gstat,11,,,,,,,,,,,,,,,,,,,,R,A
+gstat,11,,,,,,,,,,,,,,,,,,,,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
 gstat,13,,,,,,,,,,,,,,,,,,,,,A
 gstat,14,,,,,,,,,,,,,,,,,,,,,R
@@ -107,8 +109,8 @@ gstat,47,,,,,,,,,,,,,,,,,,R,R,A,G
 gstat,48,,,,,,,,,,,,,,,,,,,A,A,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,,,R,R,A,G,G
-gstat,52,,,,,,,,,,,,,,,,,,R,A,G,A
+gstat,51,,,,,,,,,,,,,,,,,A,A,A,G,G
+gstat,52,,,,,,,,,,,,,,,,,,A,A,G,A
 panel,C11,mcap_plus,2442727,,A
 panel,C22,over_ev,-12242857,,A
 panel,C26,over_price,-3.072353670008822,,G
@@ -164,11 +166,11 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,149,6,10,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,1,R
+family,IN-3b,,0,2,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
-family,CT-1,,2,1,2,R
+family,CT-1,,2,3,0,A
 family,CT-2,,4,0,0,G
 family,CT-3,,13,0,0,G
 family,CT-4,,2,1,0,A
@@ -336,12 +338,12 @@ finding,IN-2,A,2024,long_term_debt,0,3249067,"LineOfCredit 3,249,067 counted on 
 finding,IN-2,R,2024,shares_basic,69130.23405,11.88632790165809,rescaled by 5816 with no split or unit slip in the SEC filings; the README selection gives 11.8863 (WeightedAverageNumberOfSharesOutstandingBasic 2024-01-01..2024-12-31 (10-K 0001641172-25-005155) x split factor 7.94105e-07)
 finding,IN-2,R,2024,shares_diluted,413333.5144,71.06901562797789,rescaled by 5816 with no split or unit slip in the SEC filings; the README selection gives 71.069 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0001641172-25-005155) x split factor 7.94105e-07)
 finding,IN-2,R,2024,shares_outstanding,48921.625,8.41163760243949,rescaled by 5816 with no split or unit slip in the SEC filings; the README selection gives 8.41164 (CommonStockSharesOutstanding 2024-12-31 (10-K 0001641172-25-005155) x split factor 7.94105e-07)
-finding,IN-3b,R,2023,debt,204222,2996753,"LinesOfCreditCurrent 2,996,753 is reported at this date, more than the whole debt total (DebtCurrent)"
+finding,IN-3b,A,2023,debt,204222,2996753,"LinesOfCreditCurrent 2,996,753 is reported at this date, more than the whole debt total (DebtCurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2023,debt,204222,1765333,"NotesPayableCurrent 1,561,111 is reported at this date but not in debt (DebtCurrent)"
 finding,IN-3c,A,TTM,debt,10202603,7781298,"LinesOfCreditCurrent 2,421,305 is counted beside NotesPayableCurrent 4,620,227, which may already hold it"
 finding,IN-3d,A,2023,debt,204222,,"DebtCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-17), whose comparative balance sheet re-reports 48 other balances at that date"
-finding,CT-1,R,2022,total_assets,118286967,986992,assets vs liabilities + equity (+ minority interest): 99.17% apart
-finding,CT-1,R,2023,total_assets,3411916,103552,assets vs liabilities + equity (+ minority interest): 96.96% apart
+finding,CT-1,A,2022,total_assets,118286967,986992,"assets vs liabilities + equity (+ minority interest): 99.17% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-23-000570) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 117,299,975 between them is redeemable or temporary equity the identity leaves out"
+finding,CT-1,A,2023,total_assets,3411916,103552,"assets vs liabilities + equity (+ minority interest): 96.96% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001410578-24-000540) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 3,308,364 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2024,total_assets,25562849,25562849,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 1,917,309), which the liabilities and equity leave out"
 finding,CT-4,A,2024,cash,-567079,38742,CFO + CFI + CFF vs change in cash: 106.83% apart
 finding,CT-5,A,2023,eps,-13.42319372,-13.601373328313047,EPS vs net income to common / weighted shares: 1.31% apart

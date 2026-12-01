@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CIFR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,98201155216.977234
-meta,sha256,,4eb124240fe5e49247e8672d92013deecc743ac3d08eb2bf6b5732c5940384db
+meta,fingerprint,,98479481825.98233
+meta,fingerprint_rows,,181542742571.89532
+meta,fingerprint_cols,,3766842793234.3271
+meta,sha256,,1c9e185ed1f47ccb5e22cc46fedf744094f179e94b8a574970970857a86b0fb7
 meta,rows,,7
 meta,status,,A
-meta,counts,,426;22;0
+meta,counts,,431;20;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-02
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -21,8 +23,8 @@ grid,9,unconfirmed,,,,,,,,,,,,,,,,,,93716333.33333333,167351333.33333334,1737663
 grid,10,value,,,,,,,,,,,,,,,,,,0.15944412940233332,0.18582780027333334,0.10921311036999999
 grid,11,value,,,,,,,,,,,,,,,,,,0.08989200668933334,0.10100096651666667,0.05136165828666667
 grid,12,value,,,,,,,,,,,,,,,,,-0.19481174991999997,-0.19543871375333333,-0.21031865816666664,-0.11873115798666667
-grid,13,value,,,,,,,,,,,,,,,,,,-0.06820756551666667,-0.07278115731666666,-0.09002351114333333
-grid,14,value,,,,,,,,,,,,,,,,,,-0.23812680919999998,-0.2462245164,-0.3362810185666667
+grid,13,value,,,,,,,,,,,,,,,,,,-0.06820756551666667,-0.07244825811666666,-0.08956451054999999
+grid,14,value,,,,,,,,,,,,,,,,,,-0.23812680919999998,-0.24567387283333333,-0.3350437004
 grid,15,value,,,,,,,,,,,,,,,,,,0.6482691871333334,0.6094793049666666,0.5765470851
 grid,16,value,,,,,,,,,,,,,,,,,,-3.3948258012666663,-0.09943174876666665,-1.243626431
 grid,17,value,,,,,,,,,,,,,,,,-12.21738502908572,-0.35998214051076666,-0.24121328309204293,-1.3287011815559386,-4.452424468524464
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,19,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,20,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,21,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,22,,,,,,,,,,,,,,,,G,G,G,G,A,G
+gstat,22,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,A,A,A,A,G
 gstat,24,,,,,,,,,,,,,,,,,A,A,A,A,G
 gstat,25,,,,,,,,,,,,,,,,G,G,G,G,G,G
@@ -107,9 +109,9 @@ gstat,47,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,A,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,A,G,G,G,G,A,G
+gstat,51,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,52,,,,,,,,,,,,,,,,,A,A,A,A,G
-panel,C11,mcap_plus,4926188000,,G
+panel,C11,mcap_plus,4951858000,,G
 panel,C22,over_ev,-456564000,,A
 panel,C26,over_price,-0.8133746951660752,,G
 panel,C27,over_price,-7.420311348431523,,G
@@ -162,13 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,227,4,0,A
+family,IN-2,,230,4,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
-family,CT-1,,5,2,0,A
+family,CT-1,,7,0,0,G
 family,CT-2,,5,0,0,G
 family,CT-3,,17,0,0,G
 family,CT-4,,3,2,0,A
@@ -293,9 +295,9 @@ insrc,debt,,,,,,,,,,,,,,,,,FinanceLeaseLiability|,ShortTermBorrowings+FinanceLea
 inexp,preferred_stock,,,,,,,,,,,,,,,,,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,,,,,PreferredStockValue|0000950170-24-025442,PreferredStockValue|0000950170-24-025442,PreferredStockValue|0001819989-25-000005,PreferredStockValue|0001819989-26-000009,PreferredStockValue|0001819989-26-000050
-inexp,minority_interest,,,,,,,,,,,,,,,,,,,,,
-instat,minority_interest,,,,,,,,,,,,,,,,,,,,,
-insrc,minority_interest,,,,,,,,,,,,,,,,,,,,,
+inexp,minority_interest,,,,,,,,,,,,,,,,,,,,30319000,25670000
+instat,minority_interest,,,,,,,,,,,,,,,G,,,,,G,G
+insrc,minority_interest,,,,,,,,,,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount 2020-12-31 (10-K/A 0001213900-21-032312)|,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount|0001819989-26-000009,RedeemableNoncontrollingInterestEquityCarryingAmount|0001819989-26-000050
 inexp,equity,,,,,,,,,,,,,,,5000010,353531167,342892000,491336000,681953000,805535000,600255000
 instat,equity,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,equity,,,,,,,,,,,,,,,StockholdersEquity|0001213900-21-009990,StockholdersEquity|0000950170-22-002861,StockholdersEquity|0000950170-23-007793,StockholdersEquity|0000950170-24-025442,StockholdersEquity|0001819989-25-000005,StockholdersEquity|0001819989-26-000009,StockholdersEquity|0001819989-26-000050
@@ -329,8 +331,6 @@ finding,IN-3b,A,TTM,da,109071000,109698000,"Depreciation 108,997,000 + Amortizat
 finding,IN-3d,A,2022,debt,14796000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-05), whose comparative balance sheet re-reports 57 other balances at that date"
 finding,IN-3d,A,2023,debt,14532000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-25), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2024,debt,43459000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-24), whose comparative balance sheet re-reports 78 other balances at that date"
-finding,CT-1,A,2020,total_assets,171601077,171601077,"balances only with redeemable or temporary equity (RedeemableNoncontrollingInterestEquityCarryingAmount 166,348,609), which the liabilities and equity leave out"
-finding,CT-1,A,2025,total_assets,4291908000,4291908000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 30,319,000), which the liabilities and equity leave out"
 finding,CT-4,A,2024,cash,-66128000,-80520000,CFO + CFI + CFF vs change in cash: 17.87% apart
 finding,CT-4,A,2025,cash,2644654000,622678000,CFO + CFI + CFF vs change in cash: 76.46% apart
 finding,CT-6,A,2021,net_income,-72152564,-73055511,four quarters vs the year: 1.24% apart

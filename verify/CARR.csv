@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CARR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1892591985444.5564
+meta,fingerprint_rows,,8190473875827.6006
+meta,fingerprint_cols,,56667265650248.867
 meta,sha256,,ac8fb833d30dec9234cb9824d942a62373e7c94451e3b76e284a12e4d7d71b73
 meta,rows,,9
 meta,status,,R
-meta,counts,,551;14;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,551;15;2
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -166,7 +168,7 @@ family,IN-2,,312,0,0,G
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
-family,IN-3d,,0,1,0,A
+family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
 family,CT-1,,1,0,0,G
 family,CT-2,,3,0,0,G
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,319000000,10227000000,9696000000,8842000000,14293000000,12362000000,11833000000,11474000000
 instat,debt,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,LongTermDebt|0001783180-21-000011,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0001783180-22-000010,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0001783180-22-000010,LongTermDebtCurrent+LongTermDebtNoncurrent|0001783180-23-000012;0001783180-23-000038,LongTermDebtCurrent+LongTermDebtNoncurrent|0001783180-24-000009;0001783180-24-000044,DebtCurrent+LongTermDebtNoncurrent|0001783180-25-000066;0001783180-25-000030,DebtCurrent+LongTermDebtNoncurrent|0001783180-26-000008,DebtCurrent+LongTermDebtNoncurrent|0001783180-26-000037
+insrc,debt,,,,,,,,,,,,,,LongTermDebt|0001783180-21-000011,LongTermDebt|0001783180-21-000011,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0001783180-22-000010,LongTermDebtCurrent+LongTermDebtNoncurrent|0001783180-23-000012;0001783180-23-000038,LongTermDebtCurrent+LongTermDebtNoncurrent|0001783180-24-000009;0001783180-24-000044,DebtCurrent+LongTermDebtNoncurrent|0001783180-25-000066;0001783180-25-000030,DebtCurrent+LongTermDebtNoncurrent|0001783180-26-000008,DebtCurrent+LongTermDebtNoncurrent|0001783180-26-000037
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,6 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,,,,23749500000,25632500000,26129000000,29454000000,35112500000,37296500000,35835500000
 instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-3d,A,2020,debt,10227000000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-08), whose comparative balance sheet re-reports 84 other balances at that date"
 finding,IN-3d,A,2021,debt,9696000000,,"LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-07), whose comparative balance sheet re-reports 82 other balances at that date"
 finding,CT-4,A,2020,cash,2117000000,2163000000,CFO + CFI + CFF vs change in cash: 2.13% apart
 finding,CT-4,A,2021,cash,-17000000,-128000000,CFO + CFI + CFF vs change in cash: 86.72% apart

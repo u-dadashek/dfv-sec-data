@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WNFT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,9312907232.9337006
+meta,fingerprint_rows,,24817704838.866241
+meta,fingerprint_cols,,216138415522.95349
 meta,sha256,,6d3f62b07a6b7acda4069aefd98c39e96704cfc0aef514695919a32062c970d3
 meta,rows,,6
 meta,status,,R
-meta,counts,,231;7;3
+meta,counts,,233;5;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2024-02-13
 grid,5,value,,,,,,,,,,,,,,,2011,2012,2021,2022,2023,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,89,4,1,R
+family,IN-2,,91,2,1,R
 family,IN-3a,,0,0,1,R
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -236,9 +238,9 @@ insrc,cfo,,,,,,,,,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuingOpe
 inexp,cfi,,,,,,,,,,,,,,,,,,,,,
 instat,cfi,,,,,,,,,,,,,,,,,,,,,
 insrc,cfi,,,,,,,,,,,,,,,,,,,,,
-inexp,cff,,,,,,,,,,,,,,,,,,,50000,,50000
-instat,cff,,,,,,,,,,,,,,,,A,A,,G,,G
-insrc,cff,,,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001493152-22-027142,,NetCashProvidedByUsedInFinancingActivities|
+inexp,cff,,,,,,,,,,,,,,,,29175,3000,,50000,,50000
+instat,cff,,,,,,,,,,,,,,,,G,G,,G,,G
+insrc,cff,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001165527-12-001029,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations|0001165527-12-001029,,NetCashProvidedByUsedInFinancingActivities|0001493152-22-027142,,NetCashProvidedByUsedInFinancingActivities|
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -320,9 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,13162,,,,
 instat,assets_avg,,,,,,,,,,,,,,,,,G,,,,
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,,,,
-finding,IN-2,A,2011,cff,29175,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2011,shares_outstanding,286000000,858000000,share basis differs from the SEC split chain by 0.333333; the README selection gives 8.58e+08 (CommonStockSharesOutstanding 2011-06-30 (10-K 0001165527-12-001029) x split factor 75)
-finding,IN-2,A,2012,cff,3000,,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag)"
 finding,IN-2,A,2012,shares_outstanding,286000000,858000000,share basis differs from the SEC split chain by 0.333333; the README selection gives 8.58e+08 (CommonStockSharesOutstanding 2012-06-30 (10-K 0001165527-12-001029) x split factor 75)
 finding,IN-2,R,TTM,shares_diluted,635328082,,no complete twelve-month share count in the filings (README: blank)
 finding,IN-3a,R,TTM,period_end,,,"a 10-Q reports the quarter ending 2023-12-31, but the history has no TTM row ending there (its TTM ends 2022-06-30)"

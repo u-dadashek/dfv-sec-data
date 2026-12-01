@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EFOR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,421831645082.17517
+meta,fingerprint_rows,,2796136367428.647
+meta,fingerprint_cols,,12197299645821.379
 meta,sha256,,cd709977332dfede57e2c6378fd5f0cd5d42ca0c26da1c7380ae880a972a6e45
 meta,rows,,18
 meta,status,,A
 meta,counts,,1172;49;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -334,7 +336,7 @@ finding,IN-2,A,2020,receivables,602800000,678700000,"equals ReceivablesNetCurren
 finding,IN-2,A,TTM,long_term_debt,,1391000000,"blank, but the filing reports it: the README selection gives 1.391e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2010,da,5900000,7996000,"Depreciation 5,881,000 + AmortizationOfIntangibleAssets 2,115,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0000890564-13-000008))"
-finding,IN-3b,A,2011,debt,81750000,86750000,"SecuredDebt 86,750,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent)"
+finding,IN-3b,A,2011,debt,81750000,86750000,"SecuredDebt 86,750,000 is reported at this date, more than the whole debt total (LongTermDebtNoncurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2012,da,6700000,24702000,"Depreciation 6,686,000 + AmortizationOfIntangibleAssets 18,016,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0000890564-13-000008))"
 finding,IN-3b,A,2015,debt,755508000,774000000,"SecuredDebt 774,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,2016,debt,640355000,656000000,"SecuredDebt 656,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
@@ -342,7 +344,7 @@ finding,IN-3b,A,2017,da,58604000,58644000,"Depreciation 25,200,000 + Amortizatio
 finding,IN-3b,A,2017,debt,575213000,588000000,"SecuredDebt 588,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,2018,da,94975000,95006000,"Depreciation 36,500,000 + AmortizationOfIntangibleAssets 58,506,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0000890564-19-000019))"
 finding,IN-3b,A,2018,debt,1100424000,1124000000,"SecuredDebt 1,124,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
-finding,IN-3b,A,TTM,da,118000000,,"AmortizationOfIntangibleAssets 65,900,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,118000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 65,900,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2012,debt,426588000,,"LongTermDebt at 2012-12-31 is not reported again by the next 10-K (filed 2014-03-03), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2013,debt,399813000,,"LongTermDebt at 2013-12-31 is not reported again by the next 10-K (filed 2015-03-02), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,CT-4,A,2010,cash,-6334000,-7565000,CFO + CFI + CFF vs change in cash: 16.27% apart

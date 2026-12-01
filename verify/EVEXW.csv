@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EVEXW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,12830094637.416162
+meta,fingerprint_rows,,43360696949.483772
+meta,fingerprint_cols,,447870005052.96155
 meta,sha256,,4a27836c53c9c8fd2fdab617ec6bdb3ace16eaff0620a1dba061c4fcb777e8c3
 meta,rows,,7
 meta,status,,R
-meta,counts,,384;17;7
+meta,counts,,384;18;6
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -68,7 +70,7 @@ gstat,8,,,,,,,,,,,,,,,,,,,,,
 gstat,9,,,,,,,,,,,,,,,,,,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
-gstat,12,,,,,,,,,,,,,,,,,,R,A,A,A
+gstat,12,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,13,,,,,,,,,,,,,,,,,,,G,A,A
 gstat,14,,,,,,,,,,,,,,,,,,,G,A,A
 gstat,15,,,,,,,,,,,,,,,,,,,,,
@@ -78,7 +80,7 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
-gstat,22,,,,,,,,,,,,,,,R,R,G,G,G,G,G
+gstat,22,,,,,,,,,,,,,,,R,A,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,A,G,G,A,G
 gstat,24,,,,,,,,,,,,,,,,,A,G,G,A,G
 gstat,25,,,,,,,,,,,,,,,A,A,G,G,G,G,G
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,G,A,G,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,A,A,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,A
 gstat,50,,,,,,,,,,,,,,,R,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,,,,R,R,A,G,G,G,G
+gstat,51,,,,,,,,,,,,,,,R,A,A,G,G,G,G
 gstat,52,,,,,,,,,,,,,,,,,A,G,G,A,G
 panel,C11,mcap_plus,-25637000,,G
 panel,C22,over_ev,-223022000,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,5,0,1,R
+family,CT-1,,5,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,18,0,0,G
 family,CT-4,,2,3,0,A
@@ -333,11 +335,11 @@ finding,IN-2,A,2021,shares_outstanding,220000000,235582132,"equals CommonStockSh
 finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2025,debt,179785000,183159000,"LongTermDebtCurrent 3,374,000 is reported at this date but not in debt (LongTermDebt)"
-finding,CT-1,R,2021,total_assets,237494610,594610,assets vs liabilities + equity (+ minority interest): 99.75% apart
+finding,CT-1,A,2021,total_assets,237494610,594610,"assets vs liabilities + equity (+ minority interest): 99.75% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-22-042665) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 236,900,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2021,cash,-1496472,475339,CFO + CFI + CFF vs change in cash: 131.76% apart
 finding,CT-4,A,2022,cash,34769540,48670724,CFO + CFI + CFF vs change in cash: 28.56% apart
 finding,CT-4,A,2025,cash,55954000,46867000,CFO + CFI + CFF vs change in cash: 16.24% apart
-finding,CT-5,R,2021,eps,-0.08,0.06600819545454545,EPS vs net income to common / weighted shares: 182.51% apart
+finding,CT-5,R,2021,eps,-0.08,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2021,cfo,-1496472,-14886000,"four quarters vs the year: 89.95% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,14521803,-18256000,"four quarters vs the year: 179.55% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2022,retained_earnings,-181236091,-174030358,retained earnings change vs net income - dividends: 3.98% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BTLN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,5030202.6348846219
-meta,sha256,,9ce721cacf9174eea4784bfc42643e926fedfedeeead1b12c587165120ed8885
+meta,fingerprint,,7808602.8365508597
+meta,fingerprint_rows,,753766263.67915332
+meta,fingerprint_cols,,2616526989.1154656
+meta,sha256,,359abd39af08a134e6f2ebff72617c1684108e0cb9743fb97b80b45e2091fe65
 meta,rows,,8
-meta,status,,R
-meta,counts,,452;27;1
+meta,status,,A
+meta,counts,,454;26;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -33,8 +35,8 @@ grid,21,value,,,,,,,,,,,,,,0.47132905897014965,0.6195018098036693,7.743403448957
 grid,22,value,,,,,,,,,,,,,,0.4437153209650199,3.2730227970564085,13.94395674964741,7.461607696409031,7.855630316011909,1.3946736199192074,1.1217202233787362
 grid,23,value,,,,,,,,,,,,,,0,,,,,,
 grid,24,value,,,,,,,,,,,,,,0.043539896482404715,,,,,,
-grid,25,value,,,,,,,,,,,,,,-0.16141862608652768,2.456391459,6.446247811,5.533636181,6.900857693,1.099321786,0.9529200086
-grid,26,value,,,,,,,,,,,,,,-0.16141862608652768,0.9622585845,-2.467895961,0.0925677321,2.451977128,1.099321786,0.9529200086
+grid,25,value,,,,,,,,,,,,,,-0.1614186261,2.456391459,6.446247811,5.533636181,6.900857693,1.099321786,0.9529200086
+grid,26,value,,,,,,,,,,,,,,-0.1614186261,0.9622585845,-2.467895961,0.0925677321,2.451977128,1.099321786,0.9529200086
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,G,A,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,R,A,,,,,,
+gstat,52,,,,,,,,,,,,,,A,A,,,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,-1.4789310140677916,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,227,13,1,R
+family,IN-2,,229,12,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
@@ -284,12 +286,12 @@ insrc,total_liabilities,,,,,,,,,,,,,,Liabilities|0001493152-21-023976,Liabilitie
 inexp,short_term_debt,,,,,,,,,,,,,,0,0,,,,,,
 instat,short_term_debt,,,,,,,,,,,,,,A,A,,,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,1183535,2859906,,,,,,
+inexp,long_term_debt,,,,,,,,,,,,,,1183535,1429953,,,,,,
 instat,long_term_debt,,,,,,,,,,,,,,A,A,,,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,1183535,2859906,,,,,,
-instat,debt,,,,,,,,,,,,,,R,A,,,,,,
-insrc,debt,,,,,,,,,,,,,,ConvertibleDebtNoncurrent|0001493152-21-023976,ConvertibleNotesPayable+ConvertibleDebtNoncurrent|0001493152-21-023976,,,,,,
+inexp,debt,,,,,,,,,,,,,,1183535,1429953,,,,,,
+instat,debt,,,,,,,,,,,,,,G,G,,,,,,
+insrc,debt,,,,,,,,,,,,,,ConvertibleDebtNoncurrent|0001493152-21-023976,ConvertibleNotesPayable|0001493152-21-023976,,,,,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -320,13 +322,11 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,,,,,,,,,,2609137.5,20809062,31337745.5,19918505,17418834.5,11482984,10821277
 instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2020,debt,,1183535,"blank, but the filing reports it: the README selection gives 1.18354e+06 (ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2020,long_term_debt,,1183535,"blank, but the filing reports it: the README selection gives 1.18354e+06 (debt - short-term debt)"
 finding,IN-2,A,2020,shares_outstanding,7035771,879471.375,"share basis differs from the SEC split chain by 8; the README selection gives 879,471 (CommonStockSharesOutstanding 2020-06-30 (10-K 0001493152-21-023976) x split factor 0.125)"
 finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,2021,debt,1429953,2859906,"leaves out ConvertibleDebtNoncurrent 1,429,953 that the README total includes; the README selection gives 2.85991e+06 (ConvertibleNotesPayable + ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2021,eps,-0.84,-6.72,share basis differs from the SEC split chain by 8; the README selection gives -6.72 (EarningsPerShareBasic 2020-07-01..2021-06-30 (10-K 0001493152-22-027032) / split factor 0.125)
-finding,IN-2,A,2021,long_term_debt,,2859906,"blank, but the filing reports it: the README selection gives 2.85991e+06 (debt - short-term debt)"
+finding,IN-2,A,2021,long_term_debt,,1429953,"blank, but the filing reports it: the README selection gives 1.42995e+06 (debt - short-term debt)"
 finding,IN-2,A,2021,shares_basic,7259249,907406.125,"share basis differs from the SEC split chain by 8; the README selection gives 907,406 (WeightedAverageNumberOfSharesOutstandingBasic 2020-07-01..2021-06-30 (10-K 0001493152-22-027032) x split factor 0.125)"
 finding,IN-2,A,2021,shares_outstanding,7579285,947410.625,"share basis differs from the SEC split chain by 8; the README selection gives 947,411 (CommonStockSharesOutstanding 2021-06-30 (10-K 0001493152-21-023976) x split factor 0.125)"
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
@@ -334,12 +334,12 @@ finding,IN-2,A,2022,eps,-0.51,-4.08,share basis differs from the SEC split chain
 finding,IN-2,A,2022,shares_basic,11731383,1466422.875,share basis differs from the SEC split chain by 8; the README selection gives 1.46642e+06 (WeightedAverageNumberOfSharesOutstandingBasic 2021-07-01..2022-06-30 (10-K 0001493152-22-027032) x split factor 0.125)
 finding,IN-2,A,2022,shares_diluted,11731383,1466422.875,share basis differs from the SEC split chain by 8; the README selection gives 1.46642e+06 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-07-01..2022-06-30 (10-K 0001493152-23-034624) x split factor 0.125)
 finding,IN-2,A,2022,shares_outstanding,12747624,1593453,share basis differs from the SEC split chain by 8; the README selection gives 1.59345e+06 (CommonStockSharesOutstanding 2022-06-30 (10-K 0001493152-22-027032) x split factor 0.125)
-finding,IN-3b,A,2022,da,540196,,"AmortizationOfIntangibleAssets 482,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-07-01..2022-06-30 (10-K 0001493152-22-027032)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2026,da,52810,,"AmortizationOfIntangibleAssets 24,445 is reported beside a combined D&A (DepreciationAndAmortization 2025-07-01..2026-06-30 (10-K 0001493152-26-044574)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,540196,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 482,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-07-01..2022-06-30 (10-K 0001493152-22-027032)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2026,da,52810,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 24,445 is reported beside a combined D&A (DepreciationAndAmortization 2025-07-01..2026-06-30 (10-K 0001493152-26-044574)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2021,debt,1429953,,"ConvertibleNotesPayable at 2021-06-30 is not reported again by the next 10-K (filed 2022-09-28), whose comparative balance sheet re-reports 43 other balances at that date"
 finding,CT-4,A,2022,cash,16477737,14477737,CFO + CFI + CFF vs change in cash: 12.14% apart
 finding,CT-4,A,2023,cash,-12630583,-10630583,CFO + CFI + CFF vs change in cash: 15.83% apart
-finding,CT-5,A,2024,eps,-3.04,-3.066581285293402,EPS vs net income to common / weighted shares: 0.87% apart
+finding,CT-5,A,2024,eps,-3.04,-3.066581285293402,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,A,2026,eps,-6.33,-6.292647903829648,EPS vs net income to common / weighted shares: 0.59% apart
 finding,CT-6,A,2025,cfo,-273774,-540393,"four quarters vs the year: 49.34% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CP-2,A,2025,revenue,10527925,,"restated: RevenueFromContractWithCustomerExcludingAssessedTax first filed 10,527,925 (2025-09-29), latest 5,266,686 (2026-09-28)"

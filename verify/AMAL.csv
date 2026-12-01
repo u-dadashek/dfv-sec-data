@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AMAL
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,250555694287.34573
+meta,fingerprint_rows,,1011573930796.4381
+meta,fingerprint_cols,,8510219231412.4473
 meta,sha256,,a05e48977f040445215c84297959983c36318d55c4d9626d419bc1ba2e2f678f
 meta,rows,,9
 meta,status,,A
 meta,counts,,512;20;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -330,11 +332,11 @@ finding,IN-3b,A,2020,da,6194000,7570000,"Depreciation 6,200,000 + AmortizationOf
 finding,IN-3b,A,2021,da,3638000,4807000,"Depreciation 3,600,000 + AmortizationOfIntangibleAssets 1,207,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001823608-22-000044))"
 finding,IN-3b,A,2022,da,3547000,4546000,"Depreciation 3,500,000 + AmortizationOfIntangibleAssets 1,046,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001823608-23-000031))"
 finding,IN-3b,A,2023,da,3526000,4388000,"Depreciation 3,500,000 + AmortizationOfIntangibleAssets 888,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001823608-24-000076))"
-finding,IN-3b,A,TTM,da,6459000,,"AmortizationOfIntangibleAssets 458,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,6459000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 458,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2020,debt,0,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-11), whose comparative balance sheet re-reports 114 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,128780000,282430000,"cash interest paid is used while InterestIncomeExpenseNet 282,430,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,124394000,297784000,"cash interest paid is used while InterestIncomeExpenseNet 297,784,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,122006000,332003000,"cash interest paid is used while InterestIncomeExpenseNet 332,003,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,128780000,282430000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 282,430,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,124394000,297784000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 297,784,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,122006000,332003000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 332,003,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2023,retained_earnings,57758000,75645000,retained earnings change vs net income - dividends: 23.65% apart
 finding,SU-1,A,2018,acquisitions,31744000,,"acquisitions is positive (31,744,000); outlays are negative"
 finding,CP-3,A,2021,cash,330485000,38769000,cash moved 8.52x from the prior year

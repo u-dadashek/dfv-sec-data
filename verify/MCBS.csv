@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MCBS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,123574565455.83638
+meta,fingerprint_rows,,503177543735.62567
+meta,fingerprint_cols,,4117696850749.6963
 meta,sha256,,502a666e1c0a00c3a2967dc0e4b6ba8e8238451b729d484ddb484437fcff7c49
 meta,rows,,10
 meta,status,,A
 meta,counts,,553;21;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -333,9 +335,9 @@ finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,2023,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2023,debt,0,,"SecuredDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-10), whose comparative balance sheet re-reports 88 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,95402000,118146000,"cash interest paid is used while InterestIncomeExpenseNet 118,146,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,91444000,130449000,"cash interest paid is used while InterestIncomeExpenseNet 130,449,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,109433000,168011000,"cash interest paid is used while InterestIncomeExpenseNet 168,011,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,95402000,118146000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 118,146,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,91444000,130449000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 130,449,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,109433000,168011000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 168,011,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-6,A,2022,revenue,138815000,137729000,four quarters vs the year: 0.78% apart
 finding,CT-7,A,2023,retained_earnings,29524000,33413000,retained earnings change vs net income - dividends: 11.64% apart
 finding,CP-3,A,2020,debt,483000,3100000,debt moved 0.156x from the prior year

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ASII
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,6342453620.7073326
-meta,sha256,,d25681bbf8296006aec3c71ac4212c73a9f160c171f59e62b8442b01400606b6
+meta,fingerprint,,6342453616.7073326
+meta,fingerprint_rows,,12183128203.922281
+meta,fingerprint_cols,,171914201559.75418
+meta,sha256,,07b181ecbffeb71ca7bcb6f41c7214e66abba55a12cba3621d7206eb3766febb
 meta,rows,,17
 meta,status,,R
-meta,counts,,768;27;20
+meta,counts,,769;31;15
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2024-12-05
 grid,5,value,,,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,342,12,10,R
+family,IN-2,,343,13,9,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,5,3,0,A
 family,CT-5,,,,,N
 family,CT-6,,21,4,0,A
 family,CT-7,,7,3,0,A
-family,SU-1,,0,0,4,R
+family,SU-1,,0,3,0,A
 family,SU-2,,0,0,4,R
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -245,7 +247,7 @@ insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
 inexp,dividends_paid,,,,,,,,,,,,,,,,,,,,,
 instat,dividends_paid,,,,,,,,,,,,,,,,,,,,,
 insrc,dividends_paid,,,,,,,,,,,,,,,,,,,,,
-inexp,buybacks,,,,,,,,0,2,,,,,,,,,,,,
+inexp,buybacks,,,,,,,,0,-2,,,,,,,,,,,,
 instat,buybacks,,,,,,,,G,G,,,,,,,,,,,,
 insrc,buybacks,,,,,,,,PaymentsForRepurchaseOfCommonStock|0001214782-13-000177,PaymentsForRepurchaseOfCommonStock|0001214782-13-000177,,,,,,,,,,,,
 inexp,issuance,,,,,,,300000,1100000,,419063,,,,,,,0,283000,,,
@@ -317,17 +319,17 @@ insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
-inexp,assets_avg,,,,,,,,295234.5,253552.5,,,,,,,,1170863.5,1304411,418574,522240.5,425559
-instat,assets_avg,,,,,,,,G,G,,R,,,,,,G,G,G,G,G
-insrc,assets_avg,,,,,,,,Assets|,Assets|,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
+inexp,assets_avg,,,,,,,,295234.5,253552.5,108902.5,0,,,,,,1170863.5,1304411,418574,522240.5,425559
+instat,assets_avg,,,,,,,,G,G,A,G,,,,,,G,G,G,G,G
+insrc,assets_avg,,,,,,,,Assets|,Assets|,Assets|,Assets|,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2010,shares_outstanding,121299920,1212999.2,share basis differs from the SEC split chain by 100; the README selection gives 1.213e+06 (CommonStockSharesOutstanding 2010-12-31 (10-K 0001144204-12-017460) x split factor 0.01)
 finding,IN-2,A,2011,shares_outstanding,116791068,1167910.68,share basis differs from the SEC split chain by 100; the README selection gives 1.16791e+06 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001144204-12-017460) x split factor 0.01)
 finding,IN-2,A,2012,long_term_debt,0,50000,"NotesPayable 50,000 counted on the other side; the README does not say which side it is on; the README selection gives 50,000 (debt - short-term debt)"
 finding,IN-2,A,2012,pretax_income,-1975487,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2012,shares_outstanding,89994663,899946.63,"share basis differs from the SEC split chain by 100; the README selection gives 899,947 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001214782-13-000177) x split factor 0.01)"
 finding,IN-2,A,2012,short_term_debt,50000,0,"equals LongTermNotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
+finding,IN-2,A,2013,assets_avg,,108902.5,"blank, but the filing reports it: the README selection gives 108,902 ((Assets 2012-12-31 + Assets 2013-12-31) / 2)"
 finding,IN-2,R,2013,shares_outstanding,1541.950914,1096837,rescaled by 0.00140647 with no split or unit slip in the SEC filings; the README selection gives 1.09684e+06 (CommonStockSharesOutstanding 2013-12-31 (10-K/A 0001477932-19-004208))
-finding,IN-2,R,2014,assets_avg,0,,not the average of the start and end total assets
 finding,IN-2,R,2014,shares_outstanding,2014,1432620,rescaled by 0.00140647 with no split or unit slip in the SEC filings; the README selection gives 1.43262e+06 (CommonStockSharesOutstanding 2014-12-31 (10-K/A 0001477932-19-004208))
 finding,IN-2,R,2015,shares_outstanding,61684.37886,14326.2,"no reported fact or documented sum of facts equals this value; the README selection gives 14,326.2 (CommonStockSharesOutstanding 2015-12-31 (10-K/A 0001477932-19-004211) x split factor 0.01)"
 finding,IN-2,R,2016,shares_outstanding,61684.37886,14326.2,"no reported fact or documented sum of facts equals this value; the README selection gives 14,326.2 (CommonStockSharesOutstanding 2016-12-31 (10-K/A 0001477932-19-004214) x split factor 0.01)"
@@ -355,10 +357,9 @@ finding,CT-6,A,2021,revenue,1222067,529341,"four quarters vs the year: 56.68% ap
 finding,CT-7,A,2015,retained_earnings,-805919,-24728,retained earnings change vs net income - dividends: 96.93% apart
 finding,CT-7,A,2018,retained_earnings,831484,-101118,retained earnings change vs net income - dividends: 112.16% apart
 finding,CT-7,A,2022,retained_earnings,6796371,-31688,retained earnings change vs net income - dividends: 100.47% apart
-finding,SU-1,R,2012,buybacks,2,,buybacks is positive (2); outlays are negative
-finding,SU-1,R,2013,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2014,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2017,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2013,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001127855-18-000182)
+finding,SU-1,A,2014,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001127855-18-000184)
+finding,SU-1,A,2017,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001127855-18-000139)
 finding,SU-2,R,2013,shares_outstanding,1541.950914,,"shares_outstanding 1,542 is more than 100x away from the company median 89,994,663"
 finding,SU-2,R,2014,shares_outstanding,2014,,"shares_outstanding 2,014 is more than 100x away from the company median 89,994,663"
 finding,SU-2,R,2015,shares_outstanding,61684.37886,,"shares_outstanding 61,684 is more than 100x away from the company median 89,994,663"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DRS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,230298062106.47617
+meta,fingerprint_rows,,877704719660.59033
+meta,fingerprint_cols,,6220613853667.7422
 meta,sha256,,661be6a59cbbf7863044f0ae959b154e0305d292ac4dfc7465e23adcc115bdf2
 meta,rows,,8
 meta,status,,R
-meta,counts,,526;20;10
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,526;21;10
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -172,7 +174,7 @@ family,CT-1,,7,0,0,G
 family,CT-2,,8,0,0,G
 family,CT-3,,23,0,0,G
 family,CT-4,,6,0,0,G
-family,CT-5,,5,0,2,R
+family,CT-5,,5,1,2,R
 family,CT-6,,21,0,0,G
 family,CT-7,,5,0,0,G
 family,SU-1,,0,1,0,A
@@ -347,6 +349,7 @@ finding,IN-3d,A,2023,debt,553000000,,"FinanceLeaseLiability at 2023-12-31 is not
 finding,IN-3d,A,2023,debt,553000000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-03), whose comparative balance sheet re-reports 93 other balances at that date"
 finding,IN-3d,A,2024,debt,504000000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-27), whose comparative balance sheet re-reports 89 other balances at that date"
 finding,IN-3d,A,2024,debt,504000000,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-27), whose comparative balance sheet re-reports 89 other balances at that date"
+finding,CT-5,A,2019,eps,0.2897391979,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2020,eps,0.3287425515,0.2255295954614488,EPS vs net income to common / weighted shares: 31.40% apart
 finding,CT-5,R,2021,eps,0.5906222112,0.4086065611889778,EPS vs net income to common / weighted shares: 30.82% apart
 finding,SU-1,A,2022,acquisitions,19000000,,"acquisitions is positive (19,000,000); outlays are negative"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NBBK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,111761398260.32503
-meta,sha256,,15b361048503bec4ad3286d4676ef6649aad211b184b1ca83745c519dec0fff3
+meta,fingerprint_rows,,284971620169.4397
+meta,fingerprint_cols,,3747283512536.8867
+meta,sha256,,10535d6b8620e26dd77bc6dc5d06cf74eed165e83504740390e5ee09bc6654c8
 meta,rows,,5
-meta,status,,R
-meta,counts,,270;5;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,269;5;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,2,,G
 panel,C17,value,0,,G
 panel,C18,value,759.7382799999999,,G
-family,IN-2,,134,0,0,G
+family,IN-2,,133,0,0,G
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -175,7 +177,7 @@ family,CT-4,,3,0,0,G
 family,CT-5,,4,0,0,G
 family,CT-6,,11,2,0,A
 family,CT-7,,1,2,0,A
-family,SU-1,,0,0,1,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,358466000,366173000,400473000,445200000,495082000
 instat,retained_earnings,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001558370-24-004193,RetainedEarningsAccumulatedDeficit|0001558370-24-004193,RetainedEarningsAccumulatedDeficit|0001558370-25-002457,RetainedEarningsAccumulatedDeficit|0001104659-26-022367,RetainedEarningsAccumulatedDeficit|0001104659-26-122645
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,0,42705729,42705729,45770128,43818490
-instat,shares_outstanding,,,,,,,,,,,,,,,,,G,G,G,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001558370-24-004193,CommonStockSharesOutstanding|0001558370-24-004193,CommonStockSharesOutstanding|0001558370-25-002457,CommonStockSharesOutstanding|0001104659-26-022367,CommonStockSharesOutstanding|0001104659-26-122645
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,42705729,42705729,45770128,43818490
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,G,G,G,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001558370-24-004193,CommonStockSharesOutstanding|0001558370-25-002457,CommonStockSharesOutstanding|0001104659-26-022367,CommonStockSharesOutstanding|0001104659-26-122645
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -320,9 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,4062873500,4845564000,6081933500,6563193000
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
-finding,IN-3e,A,TTM,interest_expense,165834000,264203000,"cash interest paid is used while InterestIncomeExpenseNet 264,203,000 is reported for the period"
+finding,IN-3e,A,TTM,interest_expense,165834000,264203000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 264,203,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-6,A,2023,revenue,145634000,147072000,four quarters vs the year: 0.98% apart
 finding,CT-6,A,2024,revenue,172730000,173756000,four quarters vs the year: 0.59% apart
 finding,CT-7,A,2023,retained_earnings,7707000,9825000,retained earnings change vs net income - dividends: 21.56% apart
 finding,CT-7,A,2024,retained_earnings,34300000,42149000,retained earnings change vs net income - dividends: 18.62% apart
-finding,SU-1,R,2022,shares_outstanding,0,,shares_outstanding is not positive

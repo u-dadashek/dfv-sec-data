@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LUCY
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,57619067.406042054
+meta,fingerprint_rows,,78210989.144643486
+meta,fingerprint_cols,,827262260.50022733
 meta,sha256,,2cabe5349216cdeda243ea3f56b74b56304963fc69c705f14c05f026a1890c44
 meta,rows,,6
 meta,status,,R
-meta,counts,,321;7;10
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,320;8;10
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,6,0,0,G
 family,CT-3,,6,0,0,G
 family,CT-4,,4,0,0,G
-family,CT-5,,4,0,1,R
+family,CT-5,,3,1,1,R
 family,CT-6,,16,0,0,G
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
@@ -330,6 +332,7 @@ finding,IN-2,R,2023,shares_diluted,608475.4582,618587.9411764706,"no reported fa
 finding,IN-2,A,2023,shares_outstanding,747416,759837.5882352941,"equals CommonStockSharesOutstanding 2023-12-31 (10-Q 0001829126-24-005415), not the README selection; the README selection gives 759,838 (CommonStockSharesOutstanding 2023-12-31 (10-K 0001829126-24-001847) x split factor 0.0588235)"
 finding,IN-3b,A,2021,da,498,7679,"Depreciation 500 + AmortizationOfIntangibleAssets 7,179 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001829126-23-002253))"
 finding,IN-3b,A,2022,da,22101,32566,"Depreciation 22,100 + AmortizationOfIntangibleAssets 10,466 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001829126-23-002253))"
+finding,CT-5,A,2022,eps,-15.03580058,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2023,eps,-10.88799353,-187.86442149791358,EPS vs net income to common / weighted shares: 94.20% apart
 finding,SU-3,R,2023,shares_diluted,608475.4582,,"diluted 608,475 vs basic 35,469: not the same split basis"
 finding,SU-3,R,2023,shares_outstanding,747416,35469.34511,"shares outstanding 747,416 is 21.07x the weighted count 35,469"

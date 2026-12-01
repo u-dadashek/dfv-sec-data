@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ULS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,128305108593.08086
+meta,fingerprint_rows,,317001273883.40875
+meta,fingerprint_cols,,3356425698660.2549
 meta,sha256,,e9b665912cc4c7b6cadea33c1f5b240453196aef1ea02cfd20d0f7fd01803d6a
 meta,rows,,5
 meta,status,,A
 meta,counts,,320;4;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -322,5 +324,5 @@ instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
 finding,IN-2,A,TTM,long_term_debt,,764000000,"blank, but the filing reports it: the README selection gives 7.64e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,TTM,da,193000000,,"AmortizationOfIntangibleAssets 16,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,193000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 16,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-4,A,2024,cash,6000000,-17000000,CFO + CFI + CFF vs change in cash: 135.29% apart

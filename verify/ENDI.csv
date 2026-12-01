@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ENDI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,600032153.87049985
+meta,fingerprint_rows,,1249156251.4149609
+meta,fingerprint_cols,,16463177529.02611
 meta,sha256,,b1edb426605d2e4aadab02ecc69420a3f9ccaa83275de3af6d64f127f2244200
 meta,rows,,4
 meta,status,,A
-meta,counts,,233;4;0
+meta,counts,,233;5;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2024-04-01
 grid,5,value,,,,,,,,,,,,,,,,,2021,2022,2023,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,34,,,,,,,,,,,,,,,,,,,,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,,G,G,G,G
+gstat,36,,,,,,,,,,,,,,,,,,A,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,1.6435781419525288,,G
 panel,C31,over_price,2.8443202338980136,,G
 panel,C34,over_ev,1578867.6666666667,,G
-panel,C35,over_price,0.5833333333333334,,G
+panel,C35,over_price,0.5833333333333334,,A
 panel,C36,over_price,0.3435476483650253,,G
 panel,C37,over_price,,,G
 panel,C38,over_price,0.6936326949805726,,G
@@ -172,7 +174,7 @@ family,CT-1,,4,0,0,G
 family,CT-2,,4,0,0,G
 family,CT-3,,8,0,0,G
 family,CT-4,,2,0,0,G
-family,CT-5,,3,0,0,G
+family,CT-5,,3,1,0,A
 family,CT-6,,10,0,0,G
 family,CT-7,,2,0,0,G
 family,SU-1,,,,,N
@@ -320,7 +322,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,12762661,23494241.5,23494241.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
-finding,SU-3,A,2022,shares_outstanding,1800000,3588098,"shares outstanding 1,800,000 is 0.50x the weighted count 3,588,098"
+finding,CT-5,A,2021,eps,0.63,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,SU-3,A,2022,shares_outstanding,1800000,3588098,"accepted by exception EX2 (raw A): shares outstanding 1,800,000 is 0.50x the weighted count 3,588,098 (a cover-page count, dated after the period end)"
 finding,CP-3,A,2022,cash,10690398,1272924,cash moved 8.4x from the prior year
 finding,CP-3,A,2022,equity,20382693,591909,equity moved 34.4x from the prior year
 finding,CP-3,A,2022,total_assets,21471495,4053827,total_assets moved 5.3x from the prior year

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FWFW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,927411466.02975893
-meta,sha256,,4b9a602c69e06a42e4adfa03aba42da796fc8821a2fd5c3add38599d5fdfdc45
+meta,fingerprint,,926801282.02975893
+meta,fingerprint_rows,,4991483342.3672304
+meta,fingerprint_cols,,19119356388.697495
+meta,sha256,,8f1fa45b6153646849233e5f3f8fce6d1eb1329bbf1be5ed38e0f2918f145edb
 meta,rows,,10
 meta,status,,R
-meta,counts,,465;19;8
+meta,counts,,465;22;4
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-14
 grid,5,value,,,,,,,,,,,2011,2012,2013,2020,2021,2022,2023,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,-28.513255698711596,,,,-0.8268641467574983,-0.83540880
 grid,52,value,,,,,,,,,,,,,,,,,0,,,
 gstat,5,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-gstat,7,,,,,,,,,,,,,,,,R,R,G,G,G,G
+gstat,7,,,,,,,,,,,,,,,,R,A,G,G,G,G
 gstat,8,,,,,,,,,,,,G,,G,G,,,G,,,
 gstat,9,,,,,,,,,,,,,,,,,,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -81,8 +83,8 @@ gstat,21,,,,,,,,,,,,,,,,,,G,,,
 gstat,22,,,,,,,,,,,,,,,,R,,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,,A,,,
 gstat,24,,,,,,,,,,,,,,,,,,A,,,
-gstat,25,,,,,,,,,,,,,,,,,R,G,G,G,G
-gstat,26,,,,,,,,,,,,,,,,,R,G,G,G,G
+gstat,25,,,,,,,,,,,,,,,,,A,G,G,G,G
+gstat,26,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
@@ -96,7 +98,7 @@ gstat,36,,,,,,,,,,,,,,,,G,G,G,R,G,G
 gstat,37,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,,R,R,G,G,G,G
+gstat,40,,,,,,,,,,,,,,,,R,A,G,G,G,G
 gstat,41,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,42,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,43,,,,,,,,,,,,,,,,,,,G,,
@@ -175,9 +177,9 @@ family,CT-4,,2,1,0,A
 family,CT-5,,5,0,1,R
 family,CT-6,,18,0,0,G
 family,CT-7,,5,1,0,A
-family,SU-1,,0,0,3,R
+family,SU-1,,0,2,0,A
 family,SU-2,,0,0,2,R
-family,SU-3,,0,0,2,R
+family,SU-3,,0,1,1,R
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,,,,N
@@ -245,7 +247,7 @@ insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
 inexp,dividends_paid,,,,,,,,,,,,,,,,,,,,,
 instat,dividends_paid,,,,,,,,,,,,,,,,,,,,,
 insrc,dividends_paid,,,,,,,,,,,,,,,,,,,,,
-inexp,buybacks,,,,,,,,,,,,,,305092,,,,,,,
+inexp,buybacks,,,,,,,,,,,,,,-305092,,,,,,,
 instat,buybacks,,,,,,,,,,,,,,G,,,,,,,
 insrc,buybacks,,,,,,,,,,,,,,PaymentsForRepurchaseOfCommonStock|0001493152-14-000079,,,,,,,
 inexp,issuance,,,,,,,,,,,,5000,,,,,,,,,
@@ -332,15 +334,14 @@ finding,IN-2,A,2021,tangible_equity,,0,"blank, while the filing reports zero (eq
 finding,IN-2,A,2021,total_liabilities,,0,"blank, while the filing reports zero (Liabilities 2021-09-30 (10-Q 0001640334-22-000354))"
 finding,IN-3d,A,2023,debt,104608,,"LoansPayableCurrent at 2023-09-30 is not reported again by the next 10-K (filed 2025-01-14), whose comparative balance sheet re-reports 34 other balances at that date"
 finding,CT-4,A,2020,cash,0,-7186,CFO + CFI + CFF vs change in cash: 100.00% apart
-finding,CT-5,R,2024,eps,0.12,-0.02393918393816446,EPS vs net income to common / weighted shares: 119.95% apart
+finding,CT-5,R,2024,eps,0.12,,EPS has the opposite sign to net income to common
 finding,CT-7,A,2020,retained_earnings,86138,-22670,retained earnings change vs net income - dividends: 126.32% apart
-finding,SU-1,R,2013,buybacks,305092,,"buybacks is positive (305,092); outlays are negative"
-finding,SU-1,R,2020,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2021,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2020,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001829126-21-002803)
+finding,SU-1,A,2021,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001640334-22-000354)
 finding,SU-2,R,2021,shares,16225.5,,"shares 16,226 is more than 100x away from the company median 29,662,164"
 finding,SU-2,R,2021,shares_basic,16225.5,,"shares_basic 16,226 is more than 100x away from the company median 29,662,164"
 finding,SU-3,R,2021,shares_outstanding,1622550,16225.5,"shares outstanding 1,622,550 is 100.00x the weighted count 16,226"
-finding,SU-3,R,2022,shares_outstanding,17822564,5874306,"shares outstanding 17,822,564 is 3.03x the weighted count 5,874,306"
+finding,SU-3,A,2022,shares_outstanding,17822564,5874306,"shares outstanding 17,822,564 is 3.03x the weighted count 5,874,306; ruling X2: both counts are the filing's own facts as filed (0001493152-22-036631)"
 finding,CP-1,A,2020,period_end,,,2557 days between fiscal years 2013-09-30 and 2020-09-30: a year is missing inside the run
 finding,CP-3,A,2025,total_assets,5825,5426487,total_assets moved 0.00107x from the prior year
 finding,CP-4,A,2013,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest

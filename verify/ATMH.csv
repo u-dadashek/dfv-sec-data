@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ATMH
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1614351847.9970562
+meta,fingerprint_rows,,3678552748.997056
+meta,fingerprint_cols,,36806105582.830734
 meta,sha256,,c9ae93cd544f4f6fea84fe4e3ab759156f947bcd247a8ce77206b1e1b5572fae
 meta,rows,,6
 meta,status,,R
-meta,counts,,221;13;4
+meta,counts,,221;12;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2014-07-07
 grid,5,value,,,,,,,,,,,,,,,2010,2011,2012,2013,2014,TTM
@@ -33,8 +35,8 @@ grid,21,value,,,,,,,,,,,,,,,,,,,,
 grid,22,value,,,,,,,,,,,,,,,,,,,,
 grid,23,value,,,,,,,,,,,,,,,,,,,,0
 grid,24,value,,,,,,,,,,,,,,,,,,,,3.218668184664974e-05
-grid,25,value,,,,,,,,,,,,,,,,,,,,-0.0014718938466643124
-grid,26,value,,,,,,,,,,,,,,,,,,,,-0.0014718938466643124
+grid,25,value,,,,,,,,,,,,,,,,,,,,-0.001471893847
+grid,26,value,,,,,,,,,,,,,,,,,,,,-0.001471893847
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,82,6,4,R
+family,IN-2,,82,5,3,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -233,12 +235,12 @@ insrc,shares_diluted,,,,,,,,,,,,,,,,,,,,,
 inexp,cfo,,,,,,,,,,,,,,,,,-10303,-60910,-107886,-32897,-56862
 instat,cfo,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,cfo,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInOperatingActivities|0001294606-12-000175,NetCashProvidedByUsedInOperatingActivities|0001294606-12-000175,NetCashProvidedByUsedInOperatingActivities|0001294606-13-000171,NetCashProvidedByUsedInOperatingActivities|0001294606-14-000157,NetCashProvidedByUsedInOperatingActivities|
-inexp,cfi,,,,,,,,,,,,,,,,,,-100000,-60000,,0
-instat,cfi,,,,,,,,,,,,,,,,,,G,G,,A
-insrc,cfi,,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001294606-12-000175,NetCashProvidedByUsedInInvestingActivities|0001294606-13-000171,,NetCashProvidedByUsedInInvestingActivities|
-inexp,cff,,,,,,,,,,,,,,,,,32582,125000,167396,63890,18731
-instat,cff,,,,,,,,,,,,,,,,,G,G,G,G,R
-insrc,cff,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001294606-12-000175,NetCashProvidedByUsedInFinancingActivities|0001294606-12-000175,NetCashProvidedByUsedInFinancingActivities|0001294606-13-000171,NetCashProvidedByUsedInFinancingActivities|0001294606-14-000157,NetCashProvidedByUsedInFinancingActivities|
+inexp,cfi,,,,,,,,,,,,,,,,,,-100000,-60000,,
+instat,cfi,,,,,,,,,,,,,,,,,,G,G,,
+insrc,cfi,,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInInvestingActivities|0001294606-12-000175,NetCashProvidedByUsedInInvestingActivities|0001294606-13-000171,,
+inexp,cff,,,,,,,,,,,,,,,,,32582,125000,167396,63890,
+instat,cff,,,,,,,,,,,,,,,,,G,G,G,G,
+insrc,cff,,,,,,,,,,,,,,,,,NetCashProvidedByUsedInFinancingActivities|0001294606-12-000175,NetCashProvidedByUsedInFinancingActivities|0001294606-12-000175,NetCashProvidedByUsedInFinancingActivities|0001294606-13-000171,NetCashProvidedByUsedInFinancingActivities|0001294606-14-000157,
 inexp,acquisitions,,,,,,,,,,,,,,,,,,,,,
 instat,acquisitions,,,,,,,,,,,,,,,,,,,,,
 insrc,acquisitions,,,,,,,,,,,,,,,,,,,,,
@@ -328,8 +330,6 @@ finding,IN-2,R,2010,tangible_equity,,-8897,"blank, but the filing reports it: th
 finding,IN-2,A,2013,current_assets,,0,"blank, while the filing reports zero (AssetsCurrent 2013-01-31 (10-Q 0001294606-13-000199))"
 finding,IN-2,A,2013,equity,-536831,-492652,"equals StockholdersEquity 2013-01-31 (10-K 0001294606-14-000157), not the README selection; the README selection gives -492,652 (StockholdersEquity 2013-01-31 (10-Q 0001294606-13-000199))"
 finding,IN-2,A,2013,tangible_equity,-536831,-492652,"equals equity - goodwill and intangibles, not the README selection; the README selection gives -492,652 (equity - goodwill and intangibles)"
-finding,IN-2,R,TTM,cff,,18731,"blank, but the filing reports it: the README selection gives 18,731 (NetCashProvidedByUsedInFinancingActivities four quarters to 2014-04-30)"
-finding,IN-2,A,TTM,cfi,,0,"blank, while the filing reports zero (NetCashProvidedByUsedInInvestingActivities four quarters to 2014-04-30)"
 finding,CT-6,A,2012,cfo,-60910,-89944,"four quarters vs the year: 32.28% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2013,cfo,-107886,-92990,"four quarters vs the year: 13.81% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2013,net_income,-1720124,-1764303,"four quarters vs the year: 2.50% apart (an older year: quarters may be as first filed, the year restated)"

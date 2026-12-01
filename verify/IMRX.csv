@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IMRX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2295870986.6769738
+meta,fingerprint_rows,,8829054279.6638222
+meta,fingerprint_cols,,83203015082.023651
 meta,sha256,,ccb56737889f8c4a872ca06395049c38e49be94c352f8ee06fe11e2ba4218410
 meta,rows,,7
 meta,status,,A
 meta,counts,,404;7;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -321,8 +323,8 @@ inexp,assets_avg,,,,,,,,,,,,,,,,102563925,144536057.5,112475910.5,77649475.5,142
 instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2022,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2022-01-01..2022-12-31 (10-K 0001790340-24-000024))"
-finding,IN-3b,A,2025,da,324517,,"AmortizationOfIntangibleAssets 29,267 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001790340-26-000042)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,327872,,"AmortizationOfIntangibleAssets 29,267 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,324517,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 29,267 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001790340-26-000042)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,327872,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 29,267 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-1,A,2020,total_assets,38423018,38423018,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 58,103,850), which the liabilities and equity leave out"
 finding,CP-3,A,2025,equity,218483968,41386226,equity moved 5.28x from the prior year
 finding,CP-4,A,2022,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)

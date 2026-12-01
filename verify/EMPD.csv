@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EMPD
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-200975964.51069677
+meta,fingerprint_rows,,-2453788080.5292425
+meta,fingerprint_cols,,55782510906.276657
 meta,sha256,,d97b18a53ec6f40f872eb890629aca098ce5d2ec1d44fd86b84ac2044de7f035
 meta,rows,,6
 meta,status,,R
-meta,counts,,396;34;23
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,396;35;22
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,G,G,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,,A,A,R,A,A,G
+gstat,52,,,,,,,,,,,,,,,,A,A,A,A,A,G
 panel,C11,mcap_plus,-43083785,,G
 panel,C22,over_ev,-214834347,,G
 panel,C26,over_price,-1.0068024944930083,,R
@@ -164,7 +166,7 @@ panel,C17,value,535.11,,G
 panel,C18,value,11748.506700000004,,G
 family,IN-2,,214,18,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,4,1,R
+family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
@@ -340,7 +342,7 @@ finding,IN-2,A,2023,shares_outstanding,161.375,0.20093437890137328,share basis d
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2021,debt,103373,120574,"NotesPayableCurrent 17,201 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2022,debt,79688,98358,"NotesPayableCurrent 18,670 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,R,2023,debt,107035,30149579,"ConvertibleNotesPayableCurrent 30,149,579 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3b,A,2023,debt,107035,30149579,"ConvertibleNotesPayableCurrent 30,149,579 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2023,debt,107035,122313,"NotesPayableCurrent 15,278 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2025,debt,49925482,49933529,"NotesPayableCurrent 8,047 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt)"
 finding,IN-3d,A,2021,debt,103373,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-07), whose comparative balance sheet re-reports 55 other balances at that date"

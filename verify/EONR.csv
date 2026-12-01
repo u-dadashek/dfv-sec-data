@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EONR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2197304515.3314066
+meta,fingerprint_rows,,5457235325.064887
+meta,fingerprint_cols,,81104954671.654144
 meta,sha256,,41bdd891fca5d22ed7ccf808be16283f4504f3ac5bb565c6ec119851c0a3af05
 meta,rows,,5
 meta,status,,R
 meta,counts,,261;31;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-23
 grid,5,value,,,,,,,,,,,,,,,,2021,2022,2024,2025,TTM
@@ -330,8 +332,8 @@ finding,IN-2,A,2025,long_term_debt,0,2261486,another split of the debt total tha
 finding,IN-2,A,2025,short_term_debt,4538177,2276691,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 2.27669e+06 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,6248930,4996454,another split of the debt total than the README export rule; the README selection gives 4.99645e+06 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,4817119,6069595,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 6.0696e+06 (short-term debt)"
+finding,IN-3b,A,2024,debt,43802149,44093512,"DebtCurrent 44,093,512 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,2024,debt,43802149,87895662,"DebtCurrent 44,093,513 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2024,debt,43802149,44093513,"DebtCurrent 44,093,513 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3c,A,2022,debt,53500000,26750000,"LongTermDebt and LongTermDebtCurrent carry the same 26,750,000 and both are counted"
 finding,CT-1,A,2022,total_assets,89400888,89400888,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 89,043,362), which the liabilities and equity leave out"
 finding,CT-1,A,2025,total_assets,86938586,86138586,assets vs liabilities + equity (+ minority interest): 0.92% apart

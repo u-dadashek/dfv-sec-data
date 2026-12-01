@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MDLK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,59338081073.289474
+meta,fingerprint_rows,,118289812720.26572
+meta,fingerprint_cols,,1279137839185.2827
 meta,sha256,,4edca94d28eec9788046ef00fe50b72936cf8a78ca302c3c13495dedb4b5745b
 meta,rows,,6
 meta,status,,R
-meta,counts,,341;12;7
+meta,counts,,341;14;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,2014,2015,2016,2024,2025,TTM
@@ -63,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,,-0.7809087024138371,-1.7550679284646031,-0.683868902
 grid,52,value,,,,,,,,,,,,,,,,0.0510688836104513,0,0.24243986361728717,0.01115688199373904,0
 gstat,5,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,7,,,,,,,,,,,,,,,,,,,R,R,R
+gstat,7,,,,,,,,,,,,,,,,,,,A,A,R
 gstat,8,,,,,,,,,,,,,,,,G,A,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,,,,,,A,A
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -77,33 +79,33 @@ gstat,17,,,,,,,,,,,,,,,,,,,,G,G
 gstat,18,,,,,,,,,,,,,,,,,,,,,G
 gstat,19,,,,,,,,,,,,,,,,,,,,,R
 gstat,20,,,,,,,,,,,,,,,,,,,,,G
-gstat,21,,,,,,,,,,,,,,,,,,,R,R,R
-gstat,22,,,,,,,,,,,,,,,,,,,R,R,R
-gstat,23,,,,,,,,,,,,,,,,,,,R,R,R
-gstat,24,,,,,,,,,,,,,,,,,,,R,R,R
-gstat,25,,,,,,,,,,,,,,,,,,,R,R,
-gstat,26,,,,,,,,,,,,,,,,,,,R,R,
+gstat,21,,,,,,,,,,,,,,,,,,,A,A,R
+gstat,22,,,,,,,,,,,,,,,,,,,A,A,R
+gstat,23,,,,,,,,,,,,,,,,,,,A,A,R
+gstat,24,,,,,,,,,,,,,,,,,,,A,A,R
+gstat,25,,,,,,,,,,,,,,,,,,,A,A,
+gstat,26,,,,,,,,,,,,,,,,,,,A,A,
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,,,,
-gstat,33,,,,,,,,,,,,,,,,,,,R,R,R
+gstat,33,,,,,,,,,,,,,,,,,,,A,A,R
 gstat,34,,,,,,,,,,,,,,,,,,,,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
 gstat,36,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,,,,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,,,,,R,R,R
+gstat,40,,,,,,,,,,,,,,,,,,,A,A,R
 gstat,41,,,,,,,,,,,,,,,,,,,,,G
 gstat,42,,,,,,,,,,,,,,,,,,,,,
-gstat,43,,,,,,,,,,,,,,,,,,,R,R,R
+gstat,43,,,,,,,,,,,,,,,,,,,A,A,R
 gstat,44,,,,,,,,,,,,,,,,,,,,,R
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
-gstat,47,,,,,,,,,,,,,,,,,,,R,R,R
+gstat,47,,,,,,,,,,,,,,,,,,,A,A,R
 gstat,48,,,,,,,,,,,,,,,,,,,,,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,G,G,G,G,G,G
@@ -177,7 +179,7 @@ family,CT-6,,9,2,0,A
 family,CT-7,,3,1,0,A
 family,SU-1,,0,0,1,R
 family,SU-2,,0,0,3,R
-family,SU-3,,0,0,3,R
+family,SU-3,,0,2,1,R
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,0,2,0,A
@@ -332,8 +334,8 @@ finding,SU-1,R,TTM,capex,16511,,"capex is positive (16,511); outlays are negativ
 finding,SU-2,R,2014,shares_outstanding,12210337,,"shares_outstanding 12,210,337 is more than 100x away from the company median 3,969,933,920"
 finding,SU-2,R,2015,shares_outstanding,12470338,,"shares_outstanding 12,470,338 is more than 100x away from the company median 3,969,933,920"
 finding,SU-2,R,2016,shares_outstanding,12470338,,"shares_outstanding 12,470,338 is more than 100x away from the company median 3,969,933,920"
-finding,SU-3,R,2024,shares_diluted,7827772401,,"diluted 7,827,772,401 vs basic 3,827,772,401: not the same split basis"
-finding,SU-3,R,2025,shares_diluted,7969933920,,"diluted 7,969,933,920 vs basic 3,969,933,920: not the same split basis"
+finding,SU-3,A,2024,shares_diluted,7827772401,,"diluted 7,827,772,401 vs basic 3,827,772,401: not the same split basis; ruling X2: both counts are the filing's own facts as filed (0001683168-26-002455)"
+finding,SU-3,A,2025,shares_diluted,7969933920,,"diluted 7,969,933,920 vs basic 3,969,933,920: not the same split basis; ruling X2: both counts are the filing's own facts as filed (0001683168-26-002455)"
 finding,SU-3,R,TTM,shares_diluted,8057892824,,"diluted 8,057,892,824 vs basic 3,969,933,920: not the same split basis"
 finding,CP-1,A,2024,period_end,,,2922 days between fiscal years 2016-12-31 and 2024-12-31: a year is missing inside the run
 finding,CP-2,A,2015,net_income,-102045,,"restated: NetIncomeLoss first filed -102,045 (2016-04-15), latest -72,045 (2017-08-03)"

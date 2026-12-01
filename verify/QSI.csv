@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QSI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,6038986354.9407721
+meta,fingerprint_rows,,24328565913.233158
+meta,fingerprint_cols,,240530757938.08282
 meta,sha256,,0adce8d777d1a84476c5f44a16b1e495b0c18525dee4bbb3a422071b36c87a2d
 meta,rows,,8
-meta,status,,R
-meta,counts,,465;18;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,466;21;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,20,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,21,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,A,G,G,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,A,A,R,,,,
-gstat,24,,,,,,,,,,,,,,,A,A,R,,,,
+gstat,23,,,,,,,,,,,,,,,A,A,A,,,,
+gstat,24,,,,,,,,,,,,,,,A,A,A,,,,
 gstat,25,,,,,,,,,,,,,,G,A,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,G,A,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,A,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,A,A,R,,,,
+gstat,52,,,,,,,,,,,,,,,A,A,A,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-89755000,,G
 panel,C26,over_price,-0.3725021145148317,,G
@@ -162,11 +164,11 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,564.25045,,G
-family,IN-2,,238,12,1,R
+family,IN-2,,239,14,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
-family,IN-3d,,0,1,0,A
+family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
 family,CT-1,,6,1,0,A
 family,CT-2,,6,0,0,G
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,LiabilitiesCurrent|0001104659-21-044037,
 inexp,total_liabilities,,,,,,,,,,,,,,,4171558,26192000,32779000,26631000,32451000,25381000,12668000
 instat,total_liabilities,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,Liabilities|0001104659-21-044037,Liabilities|0001140361-22-007334,Liabilities|0001140361-23-012126,Liabilities|0001140361-24-010438,Liabilities|0001816431-25-000014,Liabilities|0001816431-26-000011,Liabilities|0001816431-26-000074
-inexp,short_term_debt,,,,,,,,,,,,,,,0,0,,,,,
-instat,short_term_debt,,,,,,,,,,,,,,,A,A,,,,,
+inexp,short_term_debt,,,,,,,,,,,,,,,0,0,0,,,,
+instat,short_term_debt,,,,,,,,,,,,,,,A,A,A,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,1749000,0,,,,,
-instat,long_term_debt,,,,,,,,,,,,,,,A,A,,,,,
+inexp,long_term_debt,,,,,,,,,,,,,,,1749000,0,0,,,,
+instat,long_term_debt,,,,,,,,,,,,,,,A,A,A,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,1749000,0,,,,,
-instat,debt,,,,,,,,,,,,,,,G,G,R,,,,
-insrc,debt,,,,,,,,,,,,,,,LongTermNotesPayable|0001140361-21-028466,LongTermNotesPayable+FinanceLeaseLiability|0001140361-22-007334,,,,,
+inexp,debt,,,,,,,,,,,,,,,1749000,0,0,,,,
+instat,debt,,,,,,,,,,,,,,,G,G,G,,,,
+insrc,debt,,,,,,,,,,,,,,,LongTermNotesPayable|0001140361-21-028466,LongTermNotesPayable+FinanceLeaseLiability|0001140361-22-007334,FinanceLeaseLiability|0001140361-23-012126,,,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -332,10 +334,12 @@ finding,IN-2,A,2020,total_assets,40592000,116186042,"equals Assets 2020-12-31 (1
 finding,IN-2,A,2020,total_liabilities,4503000,4171558,"equals Liabilities 2020-12-31 (10-Q 0001140361-21-028466), not the README selection; the README selection gives 4.17156e+06 (Liabilities 2020-12-31 (10-K 0001104659-21-044037))"
 finding,IN-2,A,2021,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,R,2022,debt,0,,no reported fact or documented sum of facts equals this value
-finding,IN-3b,A,2023,da,4156000,,"AmortizationOfIntangibleAssets 200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001140361-24-010438)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2024,da,4600000,,"AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001816431-25-000014)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-3b,A,2023,da,4156000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001140361-24-010438)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,4600000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 600,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001816431-25-000014)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2021,debt,0,,"LongTermNotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-17), whose comparative balance sheet re-reports 46 other balances at that date"
+finding,IN-3d,A,2022,debt,0,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-29), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,CT-1,A,2020,total_assets,40592000,40592000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 195,814,000), which the liabilities and equity leave out"
 finding,CT-6,A,2020,net_income,-36613000,-30079703,"four quarters vs the year: 17.84% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CP-3,A,2021,total_assets,503226000,40592000,total_assets moved 12.4x from the prior year

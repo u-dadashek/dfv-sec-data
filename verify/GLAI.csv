@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GLAI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2129260246.7811301
+meta,fingerprint_rows,,9130096555.8603935
+meta,fingerprint_cols,,48796231395.317322
 meta,sha256,,f3c2a189561f6e7104bbde996f1ad632eddeff076314ea4d34e91e52d876c02f
 meta,rows,,18
 meta,status,,A
-meta,counts,,867;23;0
+meta,counts,,867;25;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-23
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,
 gstat,33,,,,,,,,,,,,,,,,,,,,G,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,G,G,,G,G,G,G,G,G,
+gstat,36,,,,,,,,,,,,A,A,,G,G,G,G,G,G,
 gstat,37,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,,,G
 panel,C31,over_price,,,G
 panel,C34,over_ev,,,G
-panel,C35,over_price,0,,G
+panel,C35,over_price,0,,A
 panel,C36,over_price,,,A
 panel,C37,over_price,,,A
 panel,C38,over_price,,,A
@@ -172,7 +174,7 @@ family,CT-1,,18,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,24,0,0,G
 family,CT-4,,2,0,0,G
-family,CT-5,,6,0,0,G
+family,CT-5,,6,2,0,A
 family,CT-6,,45,4,0,A
 family,CT-7,,15,1,0,A
 family,SU-1,,,,,N
@@ -323,6 +325,8 @@ insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Ass
 finding,IN-2,A,2013,cff,,55089,"blank; only a filing after the year's own 10-K reports 55,089 (NetCashProvidedByUsedInFinancingActivities 2012-10-01..2013-09-30 (10-K 0001493152-14-004282)) (D11)"
 finding,IN-2,A,2023,assets_avg,,100490.5,"blank, but the filing reports it: the README selection gives 100,490 ((Assets 2022-12-31 + Assets 2023-12-31) / 2)"
 finding,IN-3d,A,2011,debt,308192,,"ConvertibleNotesPayable at 2011-09-30 is not reported again by the next 10-K (filed 2012-12-31), whose comparative balance sheet re-reports 26 other balances at that date"
+finding,CT-5,A,2018,eps,0,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2019,eps,0,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2013,cfo,-2292,-57381,"four quarters vs the year: 96.01% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2016,cfo,-50325,10555,"four quarters vs the year: 120.97% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,cfo,-7362,4274,"four quarters vs the year: 158.05% apart (an older year: quarters may be as first filed, the year restated)"

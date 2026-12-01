@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RBOT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,801223672.55318081
+meta,fingerprint_rows,,7885758800.5154915
+meta,fingerprint_cols,,59929211416.1129
 meta,sha256,,4978a164f3871fd53419681aee1e03195a27f38262e9a5d246dd0470a9ff679e
 meta,rows,,7
 meta,status,,R
-meta,counts,,372;23;3
+meta,counts,,372;25;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-03-09
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,R,A,R,A,G,G,G
+gstat,36,,,,,,,,,,,,,,,A,A,A,A,G,G,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,1.5552995015864544,,G
 panel,C30,over_price,1.5972200020487217,,G
 panel,C31,over_price,0.3007836686864627,,G
 panel,C34,over_ev,-43234000,,G
-panel,C35,over_price,-4.8,,R
+panel,C35,over_price,-4.8,,A
 panel,C36,over_price,-5.793130431586504,,G
 panel,C37,over_price,-6.160736791671316,,G
 panel,C38,over_price,-5.436289647495895,,G
@@ -172,7 +174,7 @@ family,CT-1,,6,0,1,R
 family,CT-2,,,,,N
 family,CT-3,,16,0,0,G
 family,CT-4,,5,0,0,G
-family,CT-5,,3,2,2,R
+family,CT-5,,3,4,0,A
 family,CT-6,,12,0,0,G
 family,CT-7,,5,0,0,G
 family,SU-1,,,,,N
@@ -338,10 +340,10 @@ finding,IN-2,A,TTM,long_term_debt,0,257000,"LineOfCredit 257,000 counted on the 
 finding,IN-2,A,TTM,short_term_debt,257000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3d,A,2023,debt,2000000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-17), whose comparative balance sheet re-reports 52 other balances at that date"
 finding,CT-1,R,2020,total_assets,17788000,36688000,assets vs liabilities + equity (+ minority interest): 51.52% apart
-finding,CT-5,R,2020,eps,-4.8,-4.905592833698448,EPS vs net income to common / weighted shares: 2.15% apart
-finding,CT-5,A,2021,eps,-10.8,-10.923592704502923,EPS vs net income to common / weighted shares: 1.13% apart
-finding,CT-5,R,2022,eps,1.2,1.2702817505392041,EPS vs net income to common / weighted shares: 5.53% apart
-finding,CT-5,A,2023,eps,-14.7,-14.602991206110792,EPS vs net income to common / weighted shares: 0.66% apart
+finding,CT-5,A,2020,eps,-4.8,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2021,eps,-10.8,-10.923592704502923,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2022,eps,1.2,1.2702817505392041,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2023,eps,-14.7,-14.602991206110792,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CP-3,A,2021,cash,173507000,16867000,cash moved 10.3x from the prior year
 finding,CP-3,A,2021,total_assets,181679000,17788000,total_assets moved 10.2x from the prior year
 finding,CP-3,A,2024,cash,9737000,52822000,cash moved 0.184x from the prior year

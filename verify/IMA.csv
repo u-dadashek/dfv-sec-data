@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IMA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,3511128214.5459085
+meta,fingerprint_rows,,14450086627.421286
+meta,fingerprint_cols,,134789369060.82968
 meta,sha256,,7d6bc60a323bd07bfcbecbb2de4c92b9ec55f76b20a1b0c8b887b4f1b7c892e8
 meta,rows,,7
-meta,status,,R
-meta,counts,,395;14;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,status,,A
+meta,counts,,395;15;0
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,G,A,A
 gstat,33,,,,,,,,,,,,,,,,G,G,G,G,A,G
 gstat,34,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,G
-gstat,36,,,,,,,,,,,,,,,,G,G,G,A,R,G
+gstat,36,,,,,,,,,,,,,,,,G,G,G,A,A,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,A,A,A
 gstat,38,,,,,,,,,,,,,,,,,,,,,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,,,G
 panel,C30,over_price,10.16330636728571,,G
 panel,C31,over_price,9.328145375012012,,G
 panel,C34,over_ev,-49322000,,G
-panel,C35,over_price,-38.54666666666667,,R
+panel,C35,over_price,-38.54666666666667,,A
 panel,C36,over_price,-4.60776909790865,,A
 panel,C37,over_price,-4.713659451538278,,A
 panel,C38,over_price,-4.018427865160288,,A
@@ -172,7 +174,7 @@ family,CT-1,,6,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,16,0,0,G
 family,CT-4,,3,1,0,A
-family,CT-5,,4,1,1,R
+family,CT-5,,4,2,0,A
 family,CT-6,,17,2,0,A
 family,CT-7,,4,1,0,A
 family,SU-1,,,,,N
@@ -328,10 +330,10 @@ finding,IN-3d,A,2024,debt,8561000,,"OtherLongTermDebtNoncurrent at 2024-12-31 is
 finding,CT-1,A,2020,total_assets,168404000,168404000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 205,979,000), which the liabilities and equity leave out"
 finding,CT-4,A,2025,cash,81810000,55139000,CFO + CFI + CFF vs change in cash: 32.60% apart
 finding,CT-5,A,2024,eps,-40.8,-40.10434639681608,EPS vs net income to common / weighted shares: 1.71% apart
-finding,CT-5,R,2025,eps,-9.64,-10.756725750815146,EPS vs net income to common / weighted shares: 10.38% apart
+finding,CT-5,A,2025,eps,-9.64,-10.756725750815146,"EPS vs net income to common / weighted shares: 10.38% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001193125-26-099434); two-class or participating-security allocations are not income to common / shares"
 finding,CT-6,A,2024,cfo,-46004000,-21319000,"four quarters vs the year: 53.66% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,net_income,-49234000,-36568000,"four quarters vs the year: 25.73% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2025,retained_earnings,101566000,-45349000,retained earnings change vs net income - dividends: 144.65% apart
-finding,SU-3,A,2025,shares_outstanding,11279130,4870906,"shares outstanding 11,279,130 is 2.32x the weighted count 4,870,906"
+finding,SU-3,A,2025,shares_outstanding,11279130,4870906,"accepted by exception EX2 (raw A): shares outstanding 11,279,130 is 2.32x the weighted count 4,870,906 (a cover-page count, dated after the period end)"
 finding,CP-2,A,2024,net_income,-49234000,,"restated: NetIncomeLoss first filed -49,234,000 (2025-03-06), latest -36,568,000 (2026-03-10)"
 finding,CP-3,A,2024,debt,8561000,950000,debt moved 9.01x from the prior year

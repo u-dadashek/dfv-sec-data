@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CARE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,132660332751.46504
+meta,fingerprint_rows,,500128096908.00189
+meta,fingerprint_cols,,4533632389245.9053
 meta,sha256,,dd1ccf7db9b306cb2ef98c6404c3919078a0eb072b28361bd05962dd4831aa41
 meta,rows,,8
 meta,status,,R
 meta,counts,,441;19;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -323,9 +325,9 @@ insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-3b,A,2025,da,7859000,8061000,"Depreciation 7,900,000 + AmortizationOfIntangibleAssets 161,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001829576-26-000018))"
 finding,IN-3d,A,2023,debt,7287000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-07), whose comparative balance sheet re-reports 90 other balances at that date"
 finding,IN-3d,A,2024,debt,10103000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-05), whose comparative balance sheet re-reports 93 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,106342000,114457000,"cash interest paid is used while InterestIncomeExpenseNet 114,457,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,102649000,130820000,"cash interest paid is used while InterestIncomeExpenseNet 130,820,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,91803000,151720000,"cash interest paid is used while InterestIncomeExpenseNet 151,720,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,106342000,114457000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 114,457,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,102649000,130820000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 130,820,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,91803000,151720000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 151,720,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-6,A,2019,revenue,12782000,129217000,"four quarters vs the year: 90.11% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,revenue,17991000,131695000,"four quarters vs the year: 86.34% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,revenue,19902000,140064000,"four quarters vs the year: 85.79% apart (an older year: quarters may be as first filed, the year restated)"

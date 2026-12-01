@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CAHO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,711668592.59652328
+meta,fingerprint_rows,,2160132040.5680146
+meta,fingerprint_cols,,18648883170.39946
 meta,sha256,,859a84d39c03d918adb2ce8b5aaf9b4540fbe4127e7eb6f5dbaa03f8d3dc528e
 meta,rows,,11
 meta,status,,R
-meta,counts,,534;19;7
+meta,counts,,534;21;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-23
 grid,5,value,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,,,R,G,G,G,G
 gstat,48,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,G,G,R,G,G,,G,G,G,G,G
+gstat,51,,,,,,,,,,,G,G,A,G,G,,G,G,G,G,G
 gstat,52,,,,,,,,,,,,,,,,,A,A,A,A,A
 panel,C11,mcap_plus,809477,,G
 panel,C22,over_ev,,,G
@@ -168,14 +170,14 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
-family,CT-1,,10,0,1,R
+family,CT-1,,10,1,0,A
 family,CT-2,,2,0,0,G
 family,CT-3,,17,0,0,G
 family,CT-4,,2,3,0,A
 family,CT-5,,5,0,0,G
 family,CT-6,,26,0,0,G
 family,CT-7,,9,0,0,G
-family,SU-1,,0,0,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -340,9 +342,9 @@ finding,IN-2,A,TTM,long_term_debt,0,28900,"NotesPayable 28,900 counted on the ot
 finding,IN-2,A,TTM,short_term_debt,830400,801500,"NotesPayable 28,900 counted on the other side; the README does not say which side it is on; the README selection gives 801,500 (short-term debt)"
 finding,IN-3d,A,2024,debt,764232,,"ConvertibleNotesPayable at 2024-03-31 is not reported again by the next 10-K (filed 2025-07-15), whose comparative balance sheet re-reports 37 other balances at that date"
 finding,IN-3d,A,2024,debt,764232,,"NotesPayable at 2024-03-31 is not reported again by the next 10-K (filed 2025-07-15), whose comparative balance sheet re-reports 37 other balances at that date"
-finding,CT-1,R,2019,total_assets,2470,-1030,assets vs liabilities + equity (+ minority interest): 141.70% apart
+finding,CT-1,A,2019,total_assets,2470,-1030,"assets vs liabilities + equity (+ minority interest): 141.70% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001640334-19-001506) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 3,500 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2023,cash,6444,2279,CFO + CFI + CFF vs change in cash: 64.63% apart
 finding,CT-4,A,2025,cash,4542,-6228,CFO + CFI + CFF vs change in cash: 172.93% apart
 finding,CT-4,A,2026,cash,-1603,-13543,CFO + CFI + CFF vs change in cash: 88.16% apart
-finding,SU-1,R,2022,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2022,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001640334-22-002244)
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest

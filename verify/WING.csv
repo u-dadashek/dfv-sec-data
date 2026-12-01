@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WING
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,55057486952.421822
+meta,fingerprint_rows,,257626047116.81958
+meta,fingerprint_cols,,1847052669200.6494
 meta,sha256,,9f8bcf26e587a8c67da172ee30e92fb3b37a5d8adff78651e6967ee0af5b9d64
 meta,rows,,14
-meta,status,,R
-meta,counts,,909;45;1
+meta,status,,A
+meta,counts,,910;45;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-28
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -66,7 +68,7 @@ gstat,6,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,G,G,G,A,G,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,A,A,A,,,A,A,A,A,A,A,A
-gstat,10,,,,,,,,,,,,A,,,G,G,G,R,R,R,G
+gstat,10,,,,,,,,,,,,A,,,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,G,G,,,A,A,A,A,A,,
 gstat,12,,,,,,,,,,,A,A,,,A,A,A,A,A,A,A
 gstat,13,,,,,,,,,,,A,A,,,A,A,A,A,A,A,A
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,509,2,1,R
+family,IN-2,,510,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,7,0,A
 family,IN-3c,,,,,N
@@ -317,10 +319,9 @@ insrc,operating_lease_current,,,,,,,,,,,,,OperatingLeaseLiabilityCurrent|0001636
 inexp,operating_lease_noncurrent,,,,,,,,,,,,,,7975000,5476000,13786000,14342000,17807000,58169000,58080000,60698000
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001636222-20-000036,OperatingLeaseLiabilityNoncurrent|0001636222-21-000011,OperatingLeaseLiabilityNoncurrent|0001636222-22-000008,OperatingLeaseLiabilityNoncurrent|0001636222-23-000009,OperatingLeaseLiabilityNoncurrent|0001636222-24-000011,OperatingLeaseLiabilityNoncurrent|0001636222-25-000008,OperatingLeaseLiabilityNoncurrent|0001636222-26-000008,OperatingLeaseLiabilityNoncurrent|0001628280-26-067883
-inexp,assets_avg,,,,,,,,,,119984500,116225000,115818000,129792500,152931000,188839000,230384000,336696500,,547035500,704827500,703819000
-instat,assets_avg,,,,,,,,,,G,G,G,G,G,G,G,G,R,G,G,G
-insrc,assets_avg,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|
-finding,IN-2,R,2023,assets_avg,401007500,,not the average of the start and end total assets
+inexp,assets_avg,,,,,,,,,,119984500,116225000,115818000,129792500,152931000,188839000,230384000,336696500,401007500,547035500,704827500,703819000
+instat,assets_avg,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
+insrc,assets_avg,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,TTM,long_term_debt,,1211349000,"blank, but the filing reports it: the README selection gives 1.21135e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2015,da,2682000,2700000,"Depreciation 1,300,000 + AmortizationOfIntangibleAssets 1,400,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2014-12-28..2015-12-26 (10-K 0001636222-16-000029))"

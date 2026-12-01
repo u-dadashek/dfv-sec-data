@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NSLR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,7409013791.2545118
+meta,fingerprint_rows,,25998884883.215359
+meta,fingerprint_cols,,236522422667.39249
 meta,sha256,,4f33208a9b3fe874fe240cea4564f3c3c650d6b36487b28e1003823cecc3be46
 meta,rows,,7
 meta,status,,A
 meta,counts,,289;15;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -331,7 +333,7 @@ finding,IN-2,A,2025,long_term_debt,0,35642149,"NotesPayable 35,642,149 counted o
 finding,IN-2,A,2025,short_term_debt,35642149,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,0,35733362,"NotesPayable 35,733,362 counted on the other side; the README does not say which side it is on; the README selection gives 3.57334e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,35733362,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3e,A,2024,interest_expense,4359287,4843570,"cash interest paid is used while InterestExpenseOperating 4,843,570 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,4641476,5088054,"cash interest paid is used while InterestExpenseOperating 5,088,054 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,4288600,4983466,"cash interest paid is used while InterestExpenseOperating 4,983,466 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,4359287,4843570,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 4,843,570 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,4641476,5088054,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 5,088,054 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,4288600,4983466,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 4,983,466 is reported for the period (not an expense tag the README lists)"
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid

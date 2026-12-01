@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FVR
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,13051901301.441469
+meta,fingerprint_rows,,23060450054.597378
+meta,fingerprint_cols,,470394241168.58386
 meta,sha256,,13e5e9faabf3b918ab8e1277ec2ae3294d931ee322b85bf21482c5c68ff20dc1
 meta,rows,,3
 meta,status,,R
-meta,counts,,145;9;6
+meta,counts,,145;9;5
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,,,,,2023,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,70,6,4,R
+family,IN-2,,70,6,3,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -308,9 +310,9 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,,,-28149000,-40736000
 instat,retained_earnings,,,,,,,,,,,,,,,,,,,,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001193125-26-072181,RetainedEarningsAccumulatedDeficit|0001193125-26-449771
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,100,22111165,26627909
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,,R,G,G
-insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0000950170-24-127114,CommonStockSharesOutstanding|0001193125-26-072181,CommonStockSharesOutstanding|0001193125-26-449771
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,,22111165,26627909
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,,G,G
+insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001193125-26-072181,CommonStockSharesOutstanding|0001193125-26-449771
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -323,7 +325,6 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
 finding,IN-2,R,2023,equity,,1000,"blank, but the filing reports it: the README selection gives 1,000 (StockholdersEquity 2023-12-31 (10-Q 0000950170-24-127114))"
 finding,IN-2,R,2023,goodwill_intangibles,,119432000,"blank, but the filing reports it: the README selection gives 1.19432e+08 (FiniteLivedIntangibleAssetsNet)"
 finding,IN-2,A,2023,long_term_debt,,436452000,"blank, but the filing reports it: the README selection gives 4.36452e+08 (debt - short-term debt)"
-finding,IN-2,R,2023,shares_outstanding,,100,"blank, but the filing reports it: the README selection gives 100 (CommonStockSharesOutstanding 2023-12-31 (10-Q 0000950170-24-127114))"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,R,2023,tangible_equity,,-119431000,"blank, but the filing reports it: the README selection gives -1.19431e+08 (equity - goodwill and intangibles)"
 finding,IN-2,A,2025,long_term_debt,,314251000,"blank, but the filing reports it: the README selection gives 3.14251e+08 (debt - short-term debt)"

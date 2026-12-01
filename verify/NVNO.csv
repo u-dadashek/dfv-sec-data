@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NVNO
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-141499445.02958721
+meta,fingerprint_rows,,-781912100.41797817
+meta,fingerprint_cols,,999371021.78834665
 meta,sha256,,b072339e17c623781039249f4e02a07cd17268826cd4a5434d48afcab00580aa
 meta,rows,,10
-meta,status,,R
-meta,counts,,521;27;1
+meta,status,,A
+meta,counts,,521;28;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -107,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,,A,A,A,G,G,G
 gstat,48,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,50,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-gstat,51,,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G
+gstat,51,,,,,,,,,,,,A,G,G,G,G,G,G,G,G,G
 gstat,52,,,,,,,,,,,,,,,A,,,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,,,G
@@ -168,7 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
-family,CT-1,,9,0,1,R
+family,CT-1,,9,1,0,A
 family,CT-2,,1,0,0,G
 family,CT-3,,21,0,0,G
 family,CT-4,,5,2,0,A
@@ -338,7 +340,7 @@ finding,IN-2,A,2023,shares_basic,12301000,351457.14285714284,"share basis differ
 finding,IN-2,A,2023,shares_diluted,12301000,351457.14285714284,"share basis differs from the SEC split chain by 35; the README selection gives 351,457 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001493152-24-008336) x split factor 0.0285714)"
 finding,IN-2,A,2023,shares_outstanding,13317000,380485.71428571426,"share basis differs from the SEC split chain by 35; the README selection gives 380,486 (CommonStockSharesOutstanding 2023-12-31 (10-K 0001493152-24-008336) x split factor 0.0285714)"
 finding,IN-3b,A,2018,da,133419,133420,"Depreciation 10,112 + AmortizationOfIntangibleAssets 123,308 exceed the combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0001493152-19-003283))"
-finding,CT-1,R,2017,total_assets,2214888,-2955867,assets vs liabilities + equity (+ minority interest): 174.93% apart
+finding,CT-1,A,2017,total_assets,2214888,-2955867,"assets vs liabilities + equity (+ minority interest): 174.93% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001493152-19-003283) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 5,170,755 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2019,cash,-623359,-1433414,CFO + CFI + CFF vs change in cash: 56.51% apart
 finding,CT-4,A,2020,cash,7217298,8027353,CFO + CFI + CFF vs change in cash: 10.09% apart
 finding,CP-3,A,2018,cash,2740645,77688,cash moved 35.3x from the prior year

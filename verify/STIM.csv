@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,STIM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,5617466256.9694519
+meta,fingerprint_rows,,20452591277.32732
+meta,fingerprint_cols,,160453274135.97327
 meta,sha256,,2797e142a3ccb9f0e2dc6a040e93660cfd98dd93a89169428229e4932e150fbd
 meta,rows,,11
 meta,status,,R
 meta,counts,,692;8;1
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -320,9 +322,9 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,,77980000,108595000,89412500,109940000,129053500,116357500,128367000,141227000,138711500
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3b,A,2024,da,2073000,,"AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001558370-25-003833)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,3465000,,"AmortizationOfIntangibleAssets 1,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-029004)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,2983000,,"AmortizationOfIntangibleAssets 1,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,2073000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001558370-25-003833)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,3465000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001104659-26-029004)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,2983000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-1,A,2017,total_assets,38938000,38938000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 187,136,000), which the liabilities and equity leave out"
 finding,CT-4,A,2024,cash,-40218000,-41218000,CFO + CFI + CFF vs change in cash: 2.43% apart
 finding,CT-4,A,2025,cash,14675000,9675000,CFO + CFI + CFF vs change in cash: 34.07% apart

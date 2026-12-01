@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INBP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,5421509914.6187315
+meta,fingerprint_rows,,43500490797.08667
+meta,fingerprint_cols,,118396503347.32553
 meta,sha256,,66c16550cfd19b438475f67711211bf961aca3debbc8afe9ecffd8f7d175afb4
 meta,rows,,17
 meta,status,,A
 meta,counts,,1096;36;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -345,7 +347,7 @@ finding,IN-2,A,2022,debt,287000,186000,"a sum of reported debt balances (LongTer
 finding,IN-2,A,2022,short_term_debt,234000,133000,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,IN-2,A,2023,long_term_debt,49000,7000,"equals FinanceLeaseLiabilityPaymentsDue, which the README does not list for long_term_debt (undocumented tag); the README selection gives 7,000 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,0,42000,"another split of the debt total than the README export rule; the README selection gives 42,000 (short-term debt)"
-finding,IN-3b,A,2011,da,354000,,"AmortizationOfIntangibleAssets 138,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-07-01..2011-06-30 (10-K 0001016504-12-000022)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2011,da,354000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 138,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-07-01..2011-06-30 (10-K 0001016504-12-000022)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2012,da,359000,499000,"Depreciation 359,000 + AmortizationOfIntangibleAssets 140,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2011-07-01..2012-06-30 (10-K 0001016504-12-000022))"
 finding,IN-3b,A,2013,da,289000,425000,"Depreciation 288,000 + AmortizationOfIntangibleAssets 137,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2012-07-01..2013-06-30 (10-K 0001016504-13-000011))"
 finding,IN-3d,A,2023,debt,49000,,"LongTermDebt at 2023-06-30 is not reported again by the next 10-K (filed 2024-09-20), whose comparative balance sheet re-reports 51 other balances at that date"

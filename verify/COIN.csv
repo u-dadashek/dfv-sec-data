@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,COIN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2577448792983.375
+meta,fingerprint_rows,,10115760849267.799
+meta,fingerprint_cols,,81184764910555.203
 meta,sha256,,e7d44d8f6452f63d83de9adda4f7b30512c3ff3b184246e4c66bb4d4cef3f9d4
 meta,rows,,8
 meta,status,,A
 meta,counts,,477;25;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -289,7 +291,7 @@ instat,long_term_debt,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,0,3404855000,3413967000,2979957000,4608349000,7658724000,6648778000
 instat,debt,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,,LongTermDebtNoncurrent|0001679788-22-000031,ShortTermBorrowings+LongTermDebt|0001679788-22-000048;0001679788-22-000085,ShortTermBorrowings+LongTermDebt|0001679788-23-000031,ShortTermBorrowings+LongTermDebt|0001679788-24-000022,ShortTermBorrowings+LongTermDebt|0001679788-26-000015;0001679788-25-000022,ShortTermBorrowings+LongTermDebt|0001679788-26-000015,ShortTermBorrowings+LongTermDebt|0001679788-26-000122
+insrc,debt,,,,,,,,,,,,,,,LongTermDebtNoncurrent|0001679788-22-000031,ShortTermBorrowings+LongTermDebtNoncurrent|0001679788-22-000048;0001679788-22-000031,ShortTermBorrowings+LongTermDebt|0001679788-23-000031,ShortTermBorrowings+LongTermDebt|0001679788-24-000022,ShortTermBorrowings+LongTermDebt|0001679788-26-000015;0001679788-25-000022,ShortTermBorrowings+LongTermDebt|0001679788-26-000015,ShortTermBorrowings+LongTermDebt|0001679788-26-000122
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,0,0,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,G,G,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,PreferredStockValue|0001679788-25-000022,PreferredStockValue|0001679788-25-000022,,
@@ -326,7 +328,7 @@ finding,IN-3b,A,2019,da,16878000,16900000,"Depreciation 7,200,000 + Amortization
 finding,IN-3b,A,2020,da,30962000,31000000,"Depreciation 14,300,000 + AmortizationOfIntangibleAssets 16,700,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001679788-22-000031))"
 finding,IN-3b,A,2021,da,63651000,63700000,"Depreciation 18,400,000 + AmortizationOfIntangibleAssets 45,300,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001679788-22-000031))"
 finding,IN-3b,A,2022,da,154069000,154100000,"Depreciation 48,000,000 + AmortizationOfIntangibleAssets 106,100,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001679788-23-000031))"
-finding,IN-3b,A,TTM,da,264739000,,"AmortizationOfIntangibleAssets 140,153,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,264739000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 140,153,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2023,debt,2979957000,,"ShortTermBorrowings at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-13), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,CT-1,A,2020,total_assets,5855414000,5855414000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 562,467,000), which the liabilities and equity leave out"
 finding,CT-4,A,2020,cash,3073693000,512905000,CFO + CFI + CFF vs change in cash: 83.31% apart

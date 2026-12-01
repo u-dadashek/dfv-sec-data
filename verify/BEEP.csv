@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BEEP
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,11887280738.459517
+meta,fingerprint_rows,,34776816103.708878
+meta,fingerprint_cols,,439138828595.99774
 meta,sha256,,db007959f14b565a2cc294e1b3fe8c80ab589523e9992cc0a965c82d91f526f2
 meta,rows,,5
 meta,status,,R
 meta,counts,,262;35;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
@@ -332,14 +334,14 @@ finding,IN-2,A,2025,short_term_debt,25900000,0,"equals LinesOfCreditCurrent, whi
 finding,IN-2,A,TTM,debt,211395000,188495000,"a sum of reported debt balances (LongTermDebt + LinesOfCreditCurrent), not the README composition; the README selection gives 1.88495e+08 (LongTermDebt)"
 finding,IN-2,A,TTM,long_term_debt,182495000,188495000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,28900000,0,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-3b,A,2022,da,8248000,,"AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001437749-24-008931)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2023,da,8512000,,"AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001437749-24-008931)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,8248000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001437749-24-008931)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2023,da,8512000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001437749-24-008931)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2023,debt,135206000,231506000,"DebtCurrent 96,300,000 is reported at this date but not in debt (LongTermDebt)"
-finding,IN-3b,A,2024,da,8403000,,"AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001437749-25-007028)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2024,da,8403000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 800,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001437749-25-007028)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2024,debt,215359000,245259000,"DebtCurrent 29,900,000 is reported at this date but not in debt (LongTermDebt + LinesOfCreditCurrent)"
 finding,IN-3b,A,2024,debt,215359000,218059000,"NotesPayableCurrent 2,700,000 is reported at this date but not in debt (LongTermDebt + LinesOfCreditCurrent)"
-finding,IN-3b,A,2025,da,10577000,,"AmortizationOfIntangibleAssets 3,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001437749-26-007063)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,TTM,da,8120000,,"AmortizationOfIntangibleAssets 1,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2025,da,10577000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001437749-26-007063)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,8120000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,debt,211395000,240295000,"DebtCurrent 28,900,000 is reported at this date but not in debt (LongTermDebt + LinesOfCreditCurrent)"
 finding,IN-3b,A,TTM,debt,211395000,217395000,"NotesPayableCurrent 6,000,000 is reported at this date but not in debt (LongTermDebt + LinesOfCreditCurrent)"
 finding,IN-3c,A,2022,debt,219679000,146948000,"LineOfCredit 72,731,000 is counted beside NotesPayable 146,948,000, which may already hold it"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FHTX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,8471011303.6048384
-meta,sha256,,377bbb9bb0a2750ae5b10552da9cd9624d709912a10ee4e5a659bbde382b0962
+meta,fingerprint,,8451357303.6048384
+meta,fingerprint_rows,,38905913959.424911
+meta,fingerprint_cols,,365574173338.29553
+meta,sha256,,097189d1ede96f1eaa1ad30172e9641c7bbfc6833eb7395caad7430a4e47f910
 meta,rows,,8
 meta,status,,R
-meta,counts,,470;8;1
+meta,counts,,467;9;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -69,8 +71,8 @@ gstat,9,,,,,,,,,,,,,,,,,A,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
-gstat,13,,,,,,,,,,,,,,,,A,,,,,
-gstat,14,,,,,,,,,,,,,,,,A,,,,,
+gstat,13,,,,,,,,,,,,,,,,G,,,,,
+gstat,14,,,,,,,,,,,,,,,,G,,,,,
 gstat,15,,,,,,,,,,,,,,,,,,,,,
 gstat,16,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,17,,,,,,,,,,,,,,,,G,G,G,G,G,G
@@ -162,15 +164,15 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,242,2,0,A
+family,IN-2,,240,4,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,0,A
+family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
 family,CT-1,,7,1,0,A
 family,CT-2,,,,,N
-family,CT-3,,18,0,0,G
+family,CT-3,,17,0,0,G
 family,CT-4,,6,0,0,G
 family,CT-5,,7,0,0,G
 family,CT-6,,21,0,0,G
@@ -282,14 +284,14 @@ inexp,total_liabilities,,,,,,,,,,,,,,23814000,109407000,422903000,404771000,3631
 instat,total_liabilities,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,Liabilities|0001193125-21-085777,Liabilities|0001193125-21-085777,Liabilities|0001628280-22-005753,Liabilities|0001628280-23-007297,Liabilities|0001628280-24-009539,Liabilities|0001628280-25-010933,Liabilities|0001628280-26-016814,Liabilities|0001628280-26-071873
 inexp,short_term_debt,,,,,,,,,,,,,,4152000,0,0,,,,,
-instat,short_term_debt,,,,,,,,,,,,,,G,G,A,,,,,
+instat,short_term_debt,,,,,,,,,,,,,,G,A,A,,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,10960000,19654000,0,,,,,
-instat,long_term_debt,,,,,,,,,,,,,,G,G,A,,,,,
+instat,long_term_debt,,,,,,,,,,,,,,G,A,A,,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,15112000,19654000,0,,,,,
 instat,debt,,,,,,,,,,,,,,G,G,G,,,,,
-insrc,debt,,,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-21-085777,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001628280-21-009813,LongTermDebtNoncurrent|0001628280-22-005753,,,,,
+insrc,debt,,,,,,,,,,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001193125-21-085777,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001628280-21-009813;0001193125-21-085777,LongTermDebtNoncurrent|0001628280-22-005753,,,,,
 inexp,preferred_stock,,,,,,,,,,,,,,86544000,0,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,,PreferredStockValueOutstanding|0001193125-21-085777,PreferredStockValue|0001628280-21-009813,PreferredStockValue|0001628280-22-005753,PreferredStockValue|0001628280-23-007297,PreferredStockValue|0001628280-24-009539,PreferredStockValue|0001628280-25-010933,PreferredStockValue|0001628280-26-016814,PreferredStockValue|0001628280-26-071873
@@ -320,9 +322,10 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,,,,138968000,387684000,462328500,345399500,284949000,241042500,197957000
 instat,assets_avg,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-2,A,2020,long_term_debt,,19654000,"blank, but the filing reports it: the README selection gives 1.9654e+07 (debt - short-term debt)"
+finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2021,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2020,debt,19654000,20000000,"LongTermDebtNoncurrent 20,000,000 is reported at this date, more than the whole debt total (LongTermDebt + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
 finding,CT-1,A,2019,total_assets,22342000,22342000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 86,544,000), which the liabilities and equity leave out"
 finding,SU-3,R,2020,shares_outstanding,36790946,11046802,"shares outstanding 36,790,946 is 3.33x the weighted count 11,046,802"
 finding,CP-3,A,2020,cash,92795000,14981000,cash moved 6.19x from the prior year

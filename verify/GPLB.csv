@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GPLB
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,665240700.75567889
+meta,fingerprint_rows,,6233665408.7734709
+meta,fingerprint_cols,,14539569504.622677
 meta,sha256,,f37ac4d3c942712144754e9afbe7792704570e2dc15780ae3b624f69effd05c0
 meta,rows,,17
 meta,status,,R
-meta,counts,,733;30;6
+meta,counts,,733;33;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -175,7 +177,7 @@ family,CT-4,,8,1,0,A
 family,CT-5,,6,0,1,R
 family,CT-6,,27,4,0,A
 family,CT-7,,13,0,0,G
-family,SU-1,,0,0,3,R
+family,SU-1,,0,3,0,A
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -310,7 +312,7 @@ instat,retained_earnings,,,,,G,G,G,G,G,G,G,G,G,G,G,G,A,G,G,G,G
 insrc,retained_earnings,,,,,RetainedEarningsAccumulatedDeficit|0001354488-12-001668,RetainedEarningsAccumulatedDeficit|0001354488-12-001668,RetainedEarningsAccumulatedDeficit|0001354488-13-002036,RetainedEarningsAccumulatedDeficit|0001354488-14-001902,RetainedEarningsAccumulatedDeficit|0001354488-15-001495,RetainedEarningsAccumulatedDeficit|0001354488-16-006797,RetainedEarningsAccumulatedDeficit|0001654954-17-001883,RetainedEarningsAccumulatedDeficit|0001654954-18-002291,RetainedEarningsAccumulatedDeficit|0001654954-19-002154,RetainedEarningsAccumulatedDeficit|0001654954-20-002496,RetainedEarningsAccumulatedDeficit|0001654954-21-003636,RetainedEarningsAccumulatedDeficit|0001654954-22-003076,RetainedEarningsAccumulatedDeficit|0001654954-23-003905,RetainedEarningsAccumulatedDeficit|0001654954-24-003942,RetainedEarningsAccumulatedDeficit|0001654954-25-002462,RetainedEarningsAccumulatedDeficit|0001654954-26-003081,RetainedEarningsAccumulatedDeficit|0001654954-26-009779
 inexp,shares_outstanding,,,,,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402,20006402
 instat,shares_outstanding,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,shares_outstanding,,,,,CommonStockSharesOutstanding|0001354488-12-001668,CommonStockSharesOutstanding|0001354488-12-001668,CommonStockSharesOutstanding|0001354488-13-002036,CommonStockSharesOutstanding|0001354488-14-001902,CommonStockSharesOutstanding|0001354488-15-001495,CommonStockSharesOutstanding|0001354488-16-006797,CommonStockSharesOutstanding|0001654954-17-001883,CommonStockSharesOutstanding|0001654954-18-002291,CommonStockSharesOutstanding|0001654954-19-002154,CommonStockSharesOutstanding|0001654954-20-002496,CommonStockSharesOutstanding|0001654954-21-003636,CommonStockSharesOutstanding|0001654954-22-003076,CommonStockSharesOutstanding|0001654954-23-003905,CommonStockSharesOutstanding|0001654954-24-003942,CommonStockSharesOutstanding|0001654954-25-002462,CommonStockSharesOutstanding|0001654954-26-003081,CommonStockSharesOutstanding|0001654954-26-009779
+insrc,shares_outstanding,,,,,CommonStockSharesOutstanding|0001354488-12-001668,CommonStockSharesOutstanding|0001354488-12-001668,CommonStockSharesOutstanding|0001354488-13-002036,CommonStockSharesOutstanding|0001354488-14-001902,CommonStockSharesOutstanding|0001354488-15-001495,CommonStockSharesOutstanding|0001354488-16-006797,CommonStockSharesOutstanding|0001654954-17-001883,CommonStockSharesOutstanding|0001654954-18-002291,CommonStockSharesOutstanding|0001654954-19-002154,CommonStockSharesOutstanding|0001654954-20-002496,CommonStockSharesOutstanding|0001654954-21-003636,CommonStockSharesOutstanding|0001654954-22-003076,EntityCommonStockSharesOutstanding|0001654954-23-003905,CommonStockSharesOutstanding|0001654954-24-003942,CommonStockSharesOutstanding|0001654954-25-002462,CommonStockSharesOutstanding|0001654954-26-003081,CommonStockSharesOutstanding|0001654954-26-009779
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -346,13 +348,13 @@ finding,IN-2,A,2022,retained_earnings,,-1011540,blank; only a filing after the y
 finding,IN-2,R,2022,tangible_equity,,-381920,"blank, but the filing reports it: the README selection gives -381,920 (equity - goodwill and intangibles)"
 finding,IN-2,R,2022,total_liabilities,,381920,"blank, but the filing reports it: the README selection gives 381,920 (LiabilitiesAndStockholdersEquity - equity)"
 finding,CT-4,A,2024,cash,35044,0,CFO + CFI + CFF vs change in cash: 100.00% apart
-finding,CT-5,R,2010,eps,-0.01,0.04011530908956043,EPS vs net income to common / weighted shares: 124.93% apart
+finding,CT-5,R,2010,eps,-0.01,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2012,net_income,-43492,-29850,"four quarters vs the year: 31.37% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,cfo,0,-40239,"four quarters vs the year: 100.00% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,cfo,-33813,-32533,"four quarters vs the year: 3.79% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,-33599,-32533,"four quarters vs the year: 3.17% apart (an older year: quarters may be as first filed, the year restated)"
-finding,SU-1,R,2016,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2017,total_assets,0,,total_assets is not positive
-finding,SU-1,R,2018,total_assets,0,,total_assets is not positive
+finding,SU-1,A,2016,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001654954-17-006960)
+finding,SU-1,A,2017,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001654954-18-005094)
+finding,SU-1,A,2018,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001654954-19-009223)
 finding,CP-2,A,2022,net_income,-33599,,"restated: NetIncomeLoss first filed -33,599 (2022-03-14), latest -32,533 (2024-03-29)"
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BRZE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,33789069874.494312
-meta,sha256,,1418fc4ebfe0508108036afed306b91b54de285418eef9690f7d2f8af0fec090
+meta,fingerprint,,33800916874.494564
+meta,fingerprint_rows,,102189461276.09779
+meta,fingerprint_cols,,984015740656.3291
+meta,sha256,,a2e11ebd2b192df070e989e72f2a0336b9a8e57722ddd24873b7d42c91077e56
 meta,rows,,8
-meta,status,,R
-meta,counts,,480;9;1
+meta,status,,A
+meta,counts,,489;11;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-09
 grid,5,value,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,20,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,21,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,A,G,G,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,,,,,,R,G
-gstat,24,,,,,,,,,,,,,,,,,,,,R,G
+gstat,23,,,,,,,,,,,,,,,,,,,,A,G
+gstat,24,,,,,,,,,,,,,,,,,,,,A,G
 gstat,25,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,8 +110,8 @@ gstat,48,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,G,G
 gstat,50,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,A,G,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,,,,R,G
-panel,C11,mcap_plus,-151508000,,G
+gstat,52,,,,,,,,,,,,,,,,,,,,A,G
+panel,C11,mcap_plus,-149475000,,G
 panel,C22,over_ev,-90791000,,A
 panel,C26,over_price,0.8159569269121726,,G
 panel,C27,over_price,0.706117925831505,,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,253,0,1,R
+family,IN-2,,262,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
@@ -281,21 +283,21 @@ insrc,current_liabilities,,,,,,,,,,,,,,,LiabilitiesCurrent|0001676238-22-000005,
 inexp,total_liabilities,,,,,,,,,,,,,,,103439000,161444000,258648000,366516000,396249000,489601000,529136000
 instat,total_liabilities,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,Liabilities|0001676238-22-000005,Liabilities|0001676238-22-000005,Liabilities|0001676238-23-000031,Liabilities|0001676238-24-000049,Liabilities|0001676238-25-000054,Liabilities|0001676238-26-000013,Liabilities|0001676238-26-000040
-inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,short_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,short_term_debt,,,,,,,,,,,,,,,,,,,,0,
+instat,short_term_debt,,,,,,,,,,,,,,,,,,,,A,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-instat,long_term_debt,,,,,,,,,,,,,,,,,,,,,
+inexp,long_term_debt,,,,,,,,,,,,,,,,,,,,0,
+instat,long_term_debt,,,,,,,,,,,,,,,,,,,,A,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,,,,,
-instat,debt,,,,,,,,,,,,,,,,,,,,R,G
-insrc,debt,,,,,,,,,,,,,,,,,,,,,FinanceLeaseLiability|
+inexp,debt,,,,,,,,,,,,,,,,,,,,0,
+instat,debt,,,,,,,,,,,,,,,,,,,,G,G
+insrc,debt,,,,,,,,,,,,,,,,,,,,FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001676238-26-000040,FinanceLeaseLiability|
 inexp,preferred_stock,,,,,,,,,,,,,,,0,0,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,G,G,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,PreferredStockValue|0001676238-22-000005,PreferredStockValue|0001676238-22-000005,,,,,
-inexp,minority_interest,,,,,,,,,,,,,,,,,,,,,
-instat,minority_interest,,,,,,,,,,,,,,,,,,,,,
-insrc,minority_interest,,,,,,,,,,,,,,,,,,,,,
+inexp,minority_interest,,,,,,,,,,,,,,0,2233000,3235000,1455000,192000,-112000,389000,2033000
+instat,minority_interest,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
+insrc,minority_interest,,,,,,,,,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-22-000005,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-22-000005,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-22-000005,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-23-000031,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-24-000049,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-25-000054,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-26-000013,RedeemableNoncontrollingInterestEquityCarryingAmount|0001676238-26-000040
 inexp,equity,,,,,,,,,,,,,,-86876000,-108507000,501583000,445303000,444233000,474861000,623767000,600196000
 instat,equity,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 insrc,equity,,,,,,,,,,,,,,StockholdersEquity|0001676238-22-000005,StockholdersEquity|0001676238-22-000005,StockholdersEquity|0001676238-22-000005,StockholdersEquity|0001676238-23-000031,StockholdersEquity|0001676238-24-000049,StockholdersEquity|0001676238-25-000054,StockholdersEquity|0001676238-26-000013,StockholdersEquity|0001676238-26-000040
@@ -320,11 +322,12 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurren
 inexp,assets_avg,,,,,,,,,,,,,,,,418828000,685834000,758173500,840969500,992377500,1076951000
 instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2026,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2026,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2026,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2025,da,10115000,10600000,"Depreciation 10,000,000 + AmortizationOfIntangibleAssets 600,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-02-01..2025-01-31 (10-K 0001676238-25-000054))"
 finding,IN-3b,A,2026,da,19328000,19400000,"Depreciation 11,200,000 + AmortizationOfIntangibleAssets 8,200,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2025-02-01..2026-01-31 (10-K 0001676238-26-000013))"
-finding,IN-3b,A,TTM,da,20628000,,"AmortizationOfIntangibleAssets 12,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-07-31 + FY 2026-01-31 - YTD 2025-07-31); no Depreciation fact shows whether it is inside (D13)"
-finding,CT-1,A,2021,total_assets,171394000,171394000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 174,229,000, RedeemableNoncontrollingInterestEquityCarryingAmount 2,233,000), which the liabilities and equity leave out"
+finding,IN-3b,A,TTM,da,20628000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 12,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-07-31 + FY 2026-01-31 - YTD 2025-07-31); no Depreciation fact shows whether it is inside (D13)"
+finding,CT-1,A,2021,total_assets,171394000,171394000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 174,229,000), which the liabilities and equity leave out"
 finding,CT-4,A,2021,cash,21258000,16907000,CFO + CFI + CFF vs change in cash: 20.47% apart
 finding,CT-4,A,2025,cash,11905000,14834000,CFO + CFI + CFF vs change in cash: 19.75% apart
 finding,CT-4,A,2026,cash,43491000,41280000,CFO + CFI + CFF vs change in cash: 5.08% apart

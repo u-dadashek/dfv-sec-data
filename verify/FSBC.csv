@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FSBC
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,107269177679.48918
+meta,fingerprint_rows,,360712640977.68195
+meta,fingerprint_cols,,3539871857462.4761
 meta,sha256,,4654a5807a16497ce1d73d5360ff109b15c139d79649dd6f1513f0fa621840be
 meta,rows,,7
 meta,status,,A
 meta,counts,,401;11;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -325,9 +327,9 @@ finding,IN-2,A,2020,short_term_debt,293500000,0,"equals LineOfCredit, which the 
 finding,IN-2,A,2021,long_term_debt,0,420500000,"LineOfCredit 420,500,000 counted on the other side; the README does not say which side it is on; the README selection gives 4.205e+08 (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,420500000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3d,A,2021,debt,420500000,,"LineOfCredit at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-24), whose comparative balance sheet re-reports 124 other balances at that date"
-finding,IN-3e,A,2024,interest_expense,87113000,119711000,"cash interest paid is used while InterestIncomeExpenseNet 119,711,000 is reported for the period"
-finding,IN-3e,A,2025,interest_expense,97581000,151905000,"cash interest paid is used while InterestIncomeExpenseNet 151,905,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,105630000,182531000,"cash interest paid is used while InterestIncomeExpenseNet 182,531,000 is reported for the period"
+finding,IN-3e,A,2024,interest_expense,87113000,119711000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 119,711,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2025,interest_expense,97581000,151905000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 151,905,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,105630000,182531000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 182,531,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-7,A,2021,retained_earnings,-5180000,-9501000,retained earnings change vs net income - dividends: 45.48% apart
 finding,CT-7,A,2023,retained_earnings,30300000,34791000,retained earnings change vs net income - dividends: 12.91% apart
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid

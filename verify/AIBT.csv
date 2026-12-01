@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AIBT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,2333235913.309866
+meta,fingerprint_rows,,3329579930.5886078
+meta,fingerprint_cols,,63513465706.212181
 meta,sha256,,098e53f29e73ba9852bf481ebf8b0fdd6fea3814300cd4e7e3b9cec76f1c2c6c
 meta,rows,,9
 meta,status,,R
-meta,counts,,463;30;1
+meta,counts,,465;28;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-20
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,230,16,1,R
+family,IN-2,,232,14,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -284,12 +286,12 @@ insrc,total_liabilities,,,,,,,,,,,,,Liabilities|0001445866-20-000291,Liabilities
 inexp,short_term_debt,,,,,,,,,,,,,,,,0,0,0,0,0,0
 instat,short_term_debt,,,,,,,,,,,,,,,,A,A,A,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,,,1131125,1614230,1100000,1265000,1283269,1190918
+inexp,long_term_debt,,,,,,,,,,,,,,,,1007500,1100000,1100000,1265000,1283269,1190918
 instat,long_term_debt,,,,,,,,,,,,,,,,A,A,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,1131125,1614230,1100000,1265000,1283269,1190918
-instat,debt,,,,,,,,,,,,,,,,A,A,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,,,ConvertibleNotesPayable+ConvertibleDebtNoncurrent|0001096906-22-001262;0001096906-23-002096,ConvertibleNotesPayable+ConvertibleDebtNoncurrent|0001096906-23-000683;0001096906-23-002096,ConvertibleNotesPayable|0001096906-24-000907,ConvertibleNotesPayable|0001096906-25-000487,ConvertibleNotesPayable|0001096906-26-000555,ConvertibleNotesPayable|0001096906-26-001860
+inexp,debt,,,,,,,,,,,,,,,,1007500,1100000,1100000,1265000,1283269,1190918
+instat,debt,,,,,,,,,,,,,,,,G,G,G,G,G,G
+insrc,debt,,,,,,,,,,,,,,,,ConvertibleNotesPayable|0001096906-22-001262,ConvertibleNotesPayable|0001096906-23-000683,ConvertibleNotesPayable|0001096906-24-000907,ConvertibleNotesPayable|0001096906-25-000487,ConvertibleNotesPayable|0001096906-26-000555,ConvertibleNotesPayable|0001096906-26-001860
 inexp,preferred_stock,,,,,,,,,,,,,0,0,0,0,,,,,
 instat,preferred_stock,,,,,,,,,,,,,G,G,G,G,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,PreferredStockValue|0001445866-20-000291,PreferredStockValue|0001445866-20-000291,PreferredStockValue|0001096906-21-000766,PreferredStockValue|0001096906-22-000867,,,,,
@@ -323,11 +325,9 @@ insrc,assets_avg,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,As
 finding,IN-2,R,2020,ebitda,,-13675,"blank, but the filing reports it: the README selection gives -13,675 (operating income + D&A)"
 finding,IN-2,A,2020,operating_income,,-14223,"blank; only a filing after the year's own 10-K reports -14,223 (OperatingIncomeLoss 2020-01-01..2020-12-31 (10-K 0001096906-22-000867)) (D11)"
 finding,IN-2,A,2020,pretax_income,,-16029,"blank; only a filing after the year's own 10-K reports -16,029 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2020-01-01..2020-12-31 (10-K 0001096906-22-000867)) (D11)"
-finding,IN-2,A,2021,debt,1007500,1131125,"leaves out ConvertibleDebtNoncurrent 123,625 that the README total includes; the README selection gives 1.13112e+06 (ConvertibleNotesPayable + ConvertibleDebtNoncurrent)"
-finding,IN-2,A,2021,long_term_debt,,1131125,"blank, but the filing reports it: the README selection gives 1.13112e+06 (debt - short-term debt)"
+finding,IN-2,A,2021,long_term_debt,,1007500,"blank, but the filing reports it: the README selection gives 1.0075e+06 (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,2022,debt,1100000,1614230,"leaves out ConvertibleDebtNoncurrent 514,230 that the README total includes; the README selection gives 1.61423e+06 (ConvertibleNotesPayable + ConvertibleDebtNoncurrent)"
-finding,IN-2,A,2022,long_term_debt,,1614230,"blank, but the filing reports it: the README selection gives 1.61423e+06 (debt - short-term debt)"
+finding,IN-2,A,2022,long_term_debt,,1100000,"blank, but the filing reports it: the README selection gives 1.1e+06 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2023,long_term_debt,,1100000,"blank, but the filing reports it: the README selection gives 1.1e+06 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NODK
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,34946939662.382187
-meta,sha256,,888c227fea279d7813ab6f0e8ecae9db8ff949cbf50a6ac5b7273508a036bcc7
+meta,fingerprint,,34969699662.382187
+meta,fingerprint_rows,,214234085343.05994
+meta,fingerprint_cols,,1105947615141.9534
+meta,sha256,,3eaa4adfce58b5c96562f59ba48c11ced7b4d73a11cf5b3464c5c0ee85b4167a
 meta,rows,,13
-meta,status,,R
-meta,counts,,646;63;1
+meta,status,,A
+meta,counts,,647;62;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,310,27,0,A
+family,IN-2,,311,26,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,0,6,0,A
@@ -175,7 +177,7 @@ family,CT-4,,8,1,0,A
 family,CT-5,,10,0,0,G
 family,CT-6,,30,5,0,A
 family,CT-7,,5,5,0,A
-family,SU-1,,0,1,1,R
+family,SU-1,,0,1,0,A
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -309,7 +311,7 @@ inexp,retained_earnings,,,,,,,,,,135040000,139591000,152865000,183946000,2184800
 instat,retained_earnings,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001174947-17-000571,RetainedEarningsAccumulatedDeficit|0001174947-17-000571,RetainedEarningsAccumulatedDeficit|0001174947-18-000312,RetainedEarningsAccumulatedDeficit|0001174947-19-000367,RetainedEarningsAccumulatedDeficit|0001174947-20-000354,RetainedEarningsAccumulatedDeficit|0001174947-21-000255,RetainedEarningsAccumulatedDeficit|0001174947-22-000353,RetainedEarningsAccumulatedDeficit|0001174947-23-000312,RetainedEarningsAccumulatedDeficit|0001174947-24-000361,RetainedEarningsAccumulatedDeficit|0001174947-25-000304,RetainedEarningsAccumulatedDeficit|0001174947-26-000305,RetainedEarningsAccumulatedDeficit|0001174947-26-000964
 inexp,shares_outstanding,,,,,,,,,,,22760000,22337644,22192894,22119380,21318638,21219808,21076255,20599908,20673268,20554144,20342935
-instat,shares_outstanding,,,,,,,,,,,A,G,G,G,G,G,G,G,G,G,G
+instat,shares_outstanding,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 insrc,shares_outstanding,,,,,,,,,,,CommonStockSharesOutstanding|0001174947-17-000865,CommonStockSharesOutstanding|0001174947-18-000312,CommonStockSharesOutstanding|0001174947-19-000367,CommonStockSharesOutstanding|0001174947-20-000354,CommonStockSharesOutstanding|0001174947-21-000255,CommonStockSharesOutstanding|0001174947-22-000353,CommonStockSharesOutstanding|0001174947-23-000312,CommonStockSharesOutstanding|0001174947-24-000361,CommonStockSharesOutstanding|0001174947-25-000304,CommonStockSharesOutstanding|0001174947-26-000305,CommonStockSharesOutstanding|0001174947-26-000964
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -323,7 +325,6 @@ insrc,assets_avg,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Asset
 finding,IN-2,A,2015,long_term_debt,0,3000000,"LineOfCredit 3,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 3e+06 (debt - short-term debt)"
 finding,IN-2,A,2015,short_term_debt,6000000,3000000,"LineOfCredit 3,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 3e+06 (short-term debt)"
 finding,IN-2,A,2016,long_term_debt,0,3000000,"LineOfCredit 3,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 3e+06 (debt - short-term debt)"
-finding,IN-2,A,2016,shares_outstanding,0,22760000,"equals CommonStockSharesOutstanding 2016-12-31 (10-Q 0001174947-17-001200), not the README selection; the README selection gives 2.276e+07 (CommonStockSharesOutstanding 2016-12-31 (10-Q 0001174947-17-000865))"
 finding,IN-2,A,2016,short_term_debt,6000000,3000000,"LineOfCredit 3,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 3e+06 (short-term debt)"
 finding,IN-2,A,2017,long_term_debt,0,3000000,"LineOfCredit 3,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 3e+06 (debt - short-term debt)"
 finding,IN-2,A,2017,short_term_debt,6000000,3000000,"LineOfCredit 3,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 3e+06 (short-term debt)"
@@ -376,7 +377,6 @@ finding,CT-7,A,2023,retained_earnings,-5745000,-5476000,retained earnings change
 finding,CT-7,A,2024,retained_earnings,-6792000,-14333000,retained earnings change vs net income - dividends: 52.61% apart
 finding,CT-7,A,2025,retained_earnings,-10510000,-17143000,retained earnings change vs net income - dividends: 38.69% apart
 finding,SU-1,A,2014,acquisitions,336000,,"acquisitions is positive (336,000); outlays are negative"
-finding,SU-1,R,2016,shares_outstanding,0,,shares_outstanding is not positive
 finding,CP-2,A,2022,revenue,324437000,,"restated: Revenues first filed 324,437,000 (2023-03-08), latest 267,782,000 (2025-03-07)"
 finding,CP-2,A,2023,revenue,365695000,,"restated: Revenues first filed 365,695,000 (2024-03-15), latest 304,020,000 (2026-03-06)"
 finding,CP-4,A,2017,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag

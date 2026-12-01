@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SCDA
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,69144156.647566795
-meta,sha256,,855c8f813076aea67db8fa5e9efa47bd4f162b5fba22dd68a2f69269303cc1b3
+meta,fingerprint,,69079632.647566795
+meta,fingerprint_rows,,196308885.70740423
+meta,fingerprint_cols,,1375623215.4321563
+meta,sha256,,4452d70153877fc2608e000855e0bd6683164c0e4eb1b9c0b6ebba48041d48ef
 meta,rows,,7
-meta,status,,R
-meta,counts,,382;9;4
+meta,status,,A
+meta,counts,,382;11;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,2010,2011,2012,2013,2014,2015,TTM
@@ -51,7 +53,7 @@ grid,39,value,,,,,,,,,,,,,,,,,,,,
 grid,40,value,,,,,,,,,,,,,,,,0.0537982529721794,0.17163363955886343,0.08104787246420926,,
 grid,41,per_adj_share,,,,,,,,,,,,,,,,-6059,130080,,,
 grid,42,per_adj_share,,,,,,,,,,,,,,,,,,,,
-grid,43,value,,,,,,,,,,,,,,,,0.056064521461058246,0.16813662296385617,0.04339136826112482,,
+grid,43,value,,,,,,,,,,,,,,,,0.05153198448330054,0.16813662296385617,0.04339136826112482,,
 grid,44,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,45,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,46,value,,,,,,,,,,,,,,,,,,,,
@@ -92,14 +94,14 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,G,G,G,,
 gstat,34,,,,,,,,,,,,,,,,,G,G,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,R,R,G,,
+gstat,36,,,,,,,,,,,,,,,,,A,A,G,,
 gstat,37,,,,,,,,,,,,,,,,,G,G,,,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,,,,,,,,,,,,,G,G,G,,
 gstat,41,,,,,,,,,,,,,,,,,G,G,,,
 gstat,42,,,,,,,,,,,,,,,,,,,,,
-gstat,43,,,,,,,,,,,,,,,,,R,G,G,,
+gstat,43,,,,,,,,,,,,,,,,,G,G,G,,
 gstat,44,,,,,,,,,,,,,,,,,,,,,
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
@@ -117,9 +119,9 @@ panel,C28,over_price,,,G
 panel,C30,over_price,0.028375919517651924,,G
 panel,C31,over_price,0.02737866828003045,,G
 panel,C34,over_ev,245821,,G
-panel,C35,over_price,,,R
+panel,C35,over_price,,,A
 panel,C36,over_price,0.026741381362564657,,G
-panel,C37,over_price,,,R
+panel,C37,over_price,,,G
 panel,C38,over_price,,,G
 panel,C19,scale,,,G
 panel,Z9,affine_mcap,,,G
@@ -172,10 +174,10 @@ family,CT-1,,7,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,17,0,0,G
 family,CT-4,,3,1,0,A
-family,CT-5,,1,0,2,R
+family,CT-5,,1,2,0,A
 family,CT-6,,16,0,0,G
 family,CT-7,,5,0,0,G
-family,SU-1,,0,0,2,R
+family,SU-1,,,,,N
 family,SU-2,,,,,N
 family,SU-3,,,,,N
 family,SU-4,,,,,N
@@ -254,7 +256,7 @@ insrc,issuance,,,,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001393905-15
 inexp,ebitda,,,,,,,,,,,,,,,-166548,70059,182516,484888,553180,-541897,
 instat,ebitda,,,,,,,,,,,,,,,G,G,G,G,G,G,
 insrc,ebitda,,,,,,,,,,,,,,,,,,,,,
-inexp,capex,,,,,,,,,,,,,,,10559,,5572,-8598,-95309,-19283,
+inexp,capex,,,,,,,,,,,,,,,-10559,,-5572,-8598,-95309,-19283,
 instat,capex,,,,,,,,,,,,,,,G,,G,G,G,G,
 insrc,capex,,,,,,,,,,,,,,,PaymentsToAcquirePropertyPlantAndEquipment|,,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|,PaymentsToAcquirePropertyPlantAndEquipment|,
 inexp,cash,,,,,,,,,,,,,,,67980,13958,94831,252571,1144915,840777,138031
@@ -328,8 +330,6 @@ finding,IN-2,A,2012,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,2013,pretax_income,464504,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-3d,A,2014,debt,118491,,"LongTermDebt at 2014-10-31 is not reported again by the next 10-K (filed 2016-01-28), whose comparative balance sheet re-reports 38 other balances at that date"
 finding,CT-4,A,2015,cash,-282731,-304138,CFO + CFI + CFF vs change in cash: 7.04% apart
-finding,CT-5,R,2012,eps,0.1,0.06197382061305409,EPS vs net income to common / weighted shares: 38.03% apart
-finding,CT-5,R,2013,eps,0.4,0.35435784070328835,EPS vs net income to common / weighted shares: 11.41% apart
-finding,SU-1,R,2010,capex,10559,,"capex is positive (10,559); outlays are negative"
-finding,SU-1,R,2012,capex,5572,,"capex is positive (5,572); outlays are negative"
+finding,CT-5,A,2012,eps,0.1,0.06197382061305409,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2013,eps,0.4,0.35435784070328835,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-06-12 0001393905-14-000359 first period 2014-01-31 (recast, 2013-11-01..2014-01-31 455,169 > 335,772)"

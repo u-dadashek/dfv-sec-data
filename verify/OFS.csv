@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OFS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,13828758961.636881
-meta,sha256,,a1ff61572fdd185bea7ef9fa203a418c3f1ad397a2cb19c7cbdee0e6aa9150c3
+meta,fingerprint,,14284644961.636881
+meta,fingerprint_rows,,57263957551.475014
+meta,fingerprint_cols,,507601955909.22589
+meta,sha256,,3cae2908fb165ed8d8cb2e1a0dc73f92854de26f131c5c97a4e50d70550edd32
 meta,rows,,7
 meta,status,,R
-meta,counts,,314;18;5
+meta,counts,,317;18;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,R,R,R,R,R,G,G
+gstat,36,,,,,,,,,,,,,,,A,A,R,R,A,G,G
 gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,137,15,0,A
+family,IN-2,,140,12,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -172,7 +174,7 @@ family,CT-1,,6,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,13,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,2,0,5,R
+family,CT-5,,2,3,2,R
 family,CT-6,,10,0,0,G
 family,CT-7,,3,1,0,A
 family,SU-1,,,,,N
@@ -288,7 +290,7 @@ inexp,long_term_debt,,,,,,,,,,,,,,,,169365000,155397000,122400000,68350000,55450
 instat,long_term_debt,,,,,,,,,,,,,,,,A,A,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,169365000,155397000,122400000,68350000,55450000,25400000
-instat,debt,,,,,,,,,,,,,,,,A,A,A,G,G,G
+instat,debt,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,debt,,,,,,,,,,,,,,,,LineOfCredit+OtherLongTermDebt|0001487918-23-000011,LineOfCredit+OtherLongTermDebt|0001487918-23-000011,LineOfCredit+OtherLongTermDebt|0001487918-24-000006,LineOfCredit+OtherLongTermDebt|0001487918-25-000009,LineOfCredit|0001487918-26-000021,LineOfCredit|0001487918-26-000091
 inexp,preferred_stock,,,,,,,,,,,,,,,,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,G,G,G,G,G,G
@@ -320,14 +322,11 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,544882500,495267500,448970500,387414500,319529500
 instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2021,debt,100000000,169365000,"leaves out OtherLongTermDebt 69,365,000 that the README total includes; the README selection gives 1.69365e+08 (LineOfCredit + OtherLongTermDebt)"
-finding,IN-2,A,2021,long_term_debt,0,169365000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2021,long_term_debt,69365000,169365000,"equals OtherLongTermDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.69365e+08 (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,100000000,0,"equals CommonStockSharesAuthorized, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,A,2022,debt,104700000,155397000,"leaves out OtherLongTermDebt 50,697,000 that the README total includes; the README selection gives 1.55397e+08 (LineOfCredit + OtherLongTermDebt)"
-finding,IN-2,A,2022,long_term_debt,0,155397000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2022,long_term_debt,50697000,155397000,"equals OtherLongTermDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.55397e+08 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,104700000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,A,2023,debt,90500000,122400000,"leaves out OtherLongTermDebt 31,900,000 that the README total includes; the README selection gives 1.224e+08 (LineOfCredit + OtherLongTermDebt)"
-finding,IN-2,A,2023,long_term_debt,0,122400000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2023,long_term_debt,31900000,122400000,"equals OtherLongTermDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.224e+08 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,90500000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,0,68350000,"LineOfCredit 68,350,000 counted on the other side; the README does not say which side it is on; the README selection gives 6.835e+07 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,68350000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
@@ -336,10 +335,10 @@ finding,IN-2,A,2025,short_term_debt,55450000,0,"equals LineOfCredit, which the R
 finding,IN-2,A,TTM,long_term_debt,0,25400000,"LineOfCredit 25,400,000 counted on the other side; the README does not say which side it is on; the README selection gives 2.54e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,25400000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3d,A,2024,debt,68350000,,"OtherLongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-03), whose comparative balance sheet re-reports 44 other balances at that date"
-finding,CT-5,R,2020,eps,0.92,0.2757950291940312,EPS vs net income to common / weighted shares: 70.02% apart
-finding,CT-5,R,2021,eps,1,4.2391970514678805,EPS vs net income to common / weighted shares: 76.41% apart
-finding,CT-5,R,2022,eps,1.37,-0.5653848246420137,EPS vs net income to common / weighted shares: 141.27% apart
-finding,CT-5,R,2023,eps,1.5,-0.034706470584810745,EPS vs net income to common / weighted shares: 102.31% apart
-finding,CT-5,R,2024,eps,1.25,2.1228417986520154,EPS vs net income to common / weighted shares: 41.12% apart
+finding,CT-5,A,2020,eps,0.92,0.2757950291940312,"EPS vs net income to common / weighted shares: 70.02% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001487918-23-000011); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,A,2021,eps,1,4.2391970514678805,"EPS vs net income to common / weighted shares: 76.41% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001487918-23-000011); two-class or participating-security allocations are not income to common / shares"
+finding,CT-5,R,2022,eps,1.37,,EPS has the opposite sign to net income to common
+finding,CT-5,R,2023,eps,1.5,,EPS has the opposite sign to net income to common
+finding,CT-5,A,2024,eps,1.25,2.1228417986520154,"EPS vs net income to common / weighted shares: 41.12% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001487918-25-000009); two-class or participating-security allocations are not income to common / shares"
 finding,CT-7,A,2025,retained_earnings,-38320000,-49037000,retained earnings change vs net income - dividends: 21.85% apart
 finding,CP-3,A,2024,cash,6068000,45349000,cash moved 0.134x from the prior year

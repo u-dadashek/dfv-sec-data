@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WORX
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,12592980.275471093
+meta,fingerprint_rows,,304789711.25544173
+meta,fingerprint_cols,,5626234745.6671352
 meta,sha256,,144fbd22fd1d3c4bf458cb5d4ff7a076bd8d95d56490975dced6babe7164505a
 meta,rows,,12
 meta,status,,R
 meta,counts,,648;29;28
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-23
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -346,9 +348,9 @@ finding,IN-2,R,2025,eps,-108.6836512,-109.80000000000001,no reported fact or doc
 finding,IN-2,R,2025,shares_basic,40833.52003,40418.36111111111,"no reported fact or documented sum of facts equals this value; the README selection gives 40,418.4 (WeightedAverageNumberOfSharesOutstandingBasic 2025-01-01..2025-12-31 (10-K 0001213900-26-037303) x split factor 0.00555556)"
 finding,IN-2,R,2025,shares_diluted,40833.52003,40418.36111111111,"no reported fact or documented sum of facts equals this value; the README selection gives 40,418.4 (WeightedAverageNumberOfDilutedSharesOutstanding 2025-01-01..2025-12-31 (10-K 0001213900-26-037303) x split factor 0.00555556)"
 finding,IN-2,A,2025,shares_outstanding,88830,87926.85555555555,"equals CommonStockSharesOutstanding 2025-12-31 (10-Q 0001213900-26-123205), not the README selection; the README selection gives 87,926.9 (CommonStockSharesOutstanding 2025-12-31 (10-K 0001213900-26-037303) x split factor 0.00555556)"
-finding,IN-3b,A,2016,da,12950,,"AmortizationOfIntangibleAssets 384,487 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001144204-17-020758)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2017,da,149583,,"AmortizationOfIntangibleAssets 680,535 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001144204-18-020741)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2018,da,0,,"AmortizationOfIntangibleAssets 40,833 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001213900-20-014867)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2016,da,12950,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 384,487 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001144204-17-020758)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2017,da,149583,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 680,535 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001144204-18-020741)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2018,da,0,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 40,833 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001213900-20-014867)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2018,debt,1128300,,"NotesPayableCurrent at 2018-12-31 is not reported again by the next 10-K (filed 2020-06-12), whose comparative balance sheet re-reports 37 other balances at that date"
 finding,IN-3d,A,2019,debt,53000,,"FinanceLeaseLiability at 2019-12-31 is not reported again by the next 10-K (filed 2021-05-19), whose comparative balance sheet re-reports 39 other balances at that date"
 finding,CT-4,A,2018,cash,5388163,-318186,CFO + CFI + CFF vs change in cash: 105.91% apart

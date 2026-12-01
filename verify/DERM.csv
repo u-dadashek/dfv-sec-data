@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DERM
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,4631226707.2774496
+meta,fingerprint_rows,,17232275936.753212
+meta,fingerprint_cols,,129393757970.99654
 meta,sha256,,f08cb31627132e558a07a736837317ac034a2929045d88f9587a9516b0c96467
 meta,rows,,7
 meta,status,,R
 meta,counts,,442;6;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -322,8 +324,8 @@ instat,assets_avg,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2022,debt,30713000,27765000,"a sum of reported debt balances (LongTermDebt + LinesOfCreditCurrent), not the README composition; the README selection gives 2.7765e+07 (LongTermDebt)"
 finding,IN-2,A,2022,short_term_debt,10887000,7939000,"follows the published debt total, which is not the README selection (short-term debt)"
-finding,IN-3b,A,2020,da,5000,,"AmortizationOfIntangibleAssets 1,420,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001410578-22-000558)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2021,da,0,,"AmortizationOfIntangibleAssets 2,474,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001410578-22-000558)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,5000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,420,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001410578-22-000558)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,0,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,474,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001410578-22-000558)); no Depreciation fact shows whether it is inside (D13)"
 finding,SU-3,R,2020,shares_outstanding,3151333,9135985,"shares outstanding 3,151,333 is 0.34x the weighted count 9,135,985"
 finding,CP-3,A,2021,cash,49081000,8246000,cash moved 5.95x from the prior year
 finding,CP-3,A,2022,debt,30713000,812000,debt moved 37.8x from the prior year

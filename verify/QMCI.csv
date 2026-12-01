@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QMCI
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,4802296550.1393261
+meta,fingerprint_rows,,31660798392.467152
+meta,fingerprint_cols,,100235588947.12978
 meta,sha256,,c7be86b1b048446627fdf441f7a27cd3936a3ac5ea48a145b8e46ea8b293809a
 meta,rows,,17
 meta,status,,R
-meta,counts,,991;18;2
+meta,counts,,992;21;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -79,8 +81,8 @@ gstat,19,,,,,,,G,,,,,A,A,A,G,G,G,G,G,G,G
 gstat,20,,,,,,,G,,,,,A,A,A,G,G,G,G,G,G,G
 gstat,21,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,22,,,,,,,,,,,,G,G,G,G,,G,G,G,G,G
-gstat,23,,,,,,,,,,,,,G,G,G,,R,,,,
-gstat,24,,,,,,,,,,,,,G,G,G,,R,,,,
+gstat,23,,,,,,,,,,,,,G,G,G,,A,,,,
+gstat,24,,,,,,,,,,,,,G,G,G,,A,,,,
 gstat,25,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -108,7 +110,7 @@ gstat,48,,,,,,,G,G,G,G,G,A,A,A,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,G,A,A,A,A,A,A,A,G,G,G
 gstat,50,,,,,G,G,G,G,G,G,G,G,G,G,G,,G,G,G,G,G
 gstat,51,,,,,G,G,G,G,G,G,G,G,G,G,G,,G,G,G,G,G
-gstat,52,,,,,,,,,,,,,G,G,G,,R,,,,
+gstat,52,,,,,,,,,,,,,G,G,G,,A,,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,876815,,G
 panel,C26,over_price,0.007682370872907407,,G
@@ -162,11 +164,11 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,515,7,2,R
+family,IN-2,,516,9,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
-family,IN-3d,,,,,N
+family,IN-3d,,0,1,0,A
 family,IN-3e,,0,8,0,A
 family,CT-1,,16,0,0,G
 family,CT-2,,10,0,0,G
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,LiabilitiesCurrent|0001137171-12-000123,Liabilitie
 inexp,total_liabilities,,,,,6557906,7638976,8296451,9182556,10207033,11353693,12996711,5355002,5317436,5236948,6372442,6756163,7790768,8036183,6145933,6613572,6841795
 instat,total_liabilities,,,,,G,G,G,G,G,G,G,G,G,G,G,R,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,,,Liabilities|0001654954-26-009735,Liabilities|0001654954-26-009735
-inexp,short_term_debt,,,,,,,,,,,,,,0,133257,,,,,,
-instat,short_term_debt,,,,,,,,,,,,,,G,G,,,,,,
+inexp,short_term_debt,,,,,,,,,,,,,,0,133257,,0,,,,
+instat,short_term_debt,,,,,,,,,,,,,,G,G,,A,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,,,,47863,14059,,,,,,
-instat,long_term_debt,,,,,,,,,,,,,,G,G,,,,,,
+inexp,long_term_debt,,,,,,,,,,,,,,47863,14059,,0,,,,
+instat,long_term_debt,,,,,,,,,,,,,,G,G,,A,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,47863,147316,,,,,,
-instat,debt,,,,,,,,,,,,,G,G,G,G,R,,,,
-insrc,debt,,,,,,,,,,,,,FinanceLeaseLiability|,NotesAndLoansPayable+FinanceLeaseLiability|0001654954-20-008897;0001654954-20-003374,NotesAndLoansPayable+FinanceLeaseLiability|0001654954-21-003312,FinanceLeaseLiability|,,,,,
+inexp,debt,,,,,,,,,,,,,,47863,147316,,0,,,,
+instat,debt,,,,,,,,,,,,,G,G,G,G,G,,,,
+insrc,debt,,,,,,,,,,,,,FinanceLeaseLiability|,NotesAndLoansPayable+FinanceLeaseLiability|0001654954-20-008897;0001654954-20-003374,NotesAndLoansPayable+FinanceLeaseLiability|0001654954-21-003312,FinanceLeaseLiability|,FinanceLeaseLiability|0001654954-23-004087,,,,
 inexp,preferred_stock,,,,,0,0,,,,,,0,0,0,0,2983857,2983857,2983857,2983857,2983857,2983857
 instat,preferred_stock,,,,,G,G,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,PreferredStockValue|0001137171-12-000123,PreferredStockValue|0001137171-12-000123,,,,,,PreferredStockValue|0001654954-18-008792,PreferredStockValue|0001654954-19-003649,PreferredStockValue|0001654954-20-003374,PreferredStockValue|0001654954-21-003312,PreferredStockValue|0001654954-22-014931,PreferredStockValue|0001654954-23-004087,PreferredStockValue|0001654954-24-004360,PreferredStockValue|0001654954-25-009655,PreferredStockValue|0001654954-26-003294,PreferredStockValue|0001654954-26-009735
@@ -328,15 +330,17 @@ finding,IN-2,A,2021,receivables,,624127,"blank; only a filing after the year's o
 finding,IN-2,A,2021,retained_earnings,,-20903146,blank; only a filing after the year's own 10-K reports -2.09031e+07 (RetainedEarningsAccumulatedDeficit 2021-12-31 (10-Q 0001654954-22-006641)) (D11)
 finding,IN-2,A,2021,total_assets,,5581255,blank; only a filing after the year's own 10-K reports 5.58126e+06 (Assets 2021-12-31 (10-Q 0001654954-22-006641)) (D11)
 finding,IN-2,R,2021,total_liabilities,,6756163,"blank, but the filing reports it: the README selection gives 6.75616e+06 (LiabilitiesAndStockholdersEquity - equity)"
-finding,IN-2,R,2022,debt,0,,no reported fact or documented sum of facts equals this value
-finding,IN-3e,A,2011,interest_expense,7726,546439,"cash interest paid is used while InterestExpenseRelatedParty 546,439 is reported for the period"
-finding,IN-3e,A,2012,interest_expense,2594,630176,"cash interest paid is used while InterestExpenseRelatedParty 630,176 is reported for the period"
-finding,IN-3e,A,2013,interest_expense,1807,691357,"cash interest paid is used while InterestExpenseRelatedParty 691,357 is reported for the period"
-finding,IN-3e,A,2014,interest_expense,1424,780699,"cash interest paid is used while InterestExpenseRelatedParty 780,699 is reported for the period"
-finding,IN-3e,A,2015,interest_expense,1065,881137,"cash interest paid is used while InterestExpenseRelatedParty 881,137 is reported for the period"
-finding,IN-3e,A,2016,interest_expense,1214,1014379,"cash interest paid is used while InterestExpenseRelatedParty 1,014,379 is reported for the period"
-finding,IN-3e,A,2017,interest_expense,1261,1063769,"cash interest paid is used while InterestExpenseRelatedParty 1,063,769 is reported for the period"
-finding,IN-3e,A,2018,interest_expense,7289,0,cash interest paid is used while InterestExpenseRelatedParty 0 is reported for the period
+finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-3d,A,2022,debt,0,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-08), whose comparative balance sheet re-reports 46 other balances at that date"
+finding,IN-3e,A,2011,interest_expense,7726,546439,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 546,439 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2012,interest_expense,2594,630176,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 630,176 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2013,interest_expense,1807,691357,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 691,357 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2014,interest_expense,1424,780699,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 780,699 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2015,interest_expense,1065,881137,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 881,137 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2016,interest_expense,1214,1014379,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 1,014,379 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2017,interest_expense,1261,1063769,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 1,063,769 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,2018,interest_expense,7289,0,accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 0 is reported for the period (not an expense tag the README lists)
 finding,CT-4,A,2017,cash,131670,179451,CFO + CFI + CFF vs change in cash: 26.63% apart
 finding,CT-6,A,2017,cfo,1058804,1106585,"four quarters vs the year: 4.32% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CP-4,A,2021,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest

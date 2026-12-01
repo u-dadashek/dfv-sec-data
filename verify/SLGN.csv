@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SLGN
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,965030198845.99207
+meta,fingerprint_rows,,7087880083488.7412
+meta,fingerprint_cols,,29076658041003.738
 meta,sha256,,4411b989cead7203ba7cfc057d67f000eba55520cca93498ef9cc5d8264897ea
 meta,rows,,19
 meta,status,,R
-meta,counts,,1250;19;2
+meta,counts,,1250;20;2
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,33,,,,A,A,G,G,G,A,A,G,A,G,G,A,A,A,A,G,G,G
 gstat,34,,,,,A,A,A,G,A,A,A,A,A,A,A,A,A,A,A,A,G
 gstat,35,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A
-gstat,36,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -117,7 +119,7 @@ panel,C28,over_price,-39.95958820620575,,G
 panel,C30,over_price,3.0751588586213625,,G
 panel,C31,over_price,-36.13143465652909,,G
 panel,C34,over_ev,855559333.3333334,,A
-panel,C35,over_price,3.1133333333333333,,G
+panel,C35,over_price,3.1133333333333333,,A
 panel,C36,over_price,6.159612896624548,,A
 panel,C37,over_price,3.9348352097483876,,A
 panel,C38,over_price,1.5791017872923574,,A
@@ -172,7 +174,7 @@ family,CT-1,,11,0,0,G
 family,CT-2,,17,0,2,R
 family,CT-3,,48,0,0,G
 family,CT-4,,14,3,0,A
-family,CT-5,,18,0,0,G
+family,CT-5,,18,1,0,A
 family,CT-6,,50,1,0,A
 family,CT-7,,14,2,0,A
 family,SU-1,,,,,N
@@ -320,7 +322,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,2195186000,2577552500,3136315000,3307312500,3312503000,3233407500,3171034500,3897419500,4612371500,4755176500,5721322500,7141216000,7558301500,7478496500,8097952000,8990875500,9447116500
 instat,assets_avg,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-3b,A,2010,da,142949000,,"AmortizationOfIntangibleAssets 3,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-11-049364)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,142949000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001193125-11-049364)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2013,debt,1685898000,1832072000,"LongTermDebtCurrent 146,174,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2014,da,148089000,148100000,"Depreciation 134,600,000 + AmortizationOfIntangibleAssets 13,500,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0000849869-15-000010))"
 finding,IN-3b,A,2015,da,142192000,142200000,"Depreciation 129,000,000 + AmortizationOfIntangibleAssets 13,200,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0000849869-16-000051))"
@@ -337,6 +339,7 @@ finding,CT-2,R,2017,gross_profit,661116000,634548000,gross profit vs revenue - c
 finding,CT-4,A,2023,cash,47392000,57301000,CFO + CFI + CFF vs change in cash: 17.29% apart
 finding,CT-4,A,2024,cash,208101000,179931000,CFO + CFI + CFF vs change in cash: 13.54% apart
 finding,CT-4,A,2025,cash,225037000,257805000,CFO + CFI + CFF vs change in cash: 12.71% apart
+finding,CT-5,A,2008,eps,0.825,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2014,cfo,344988000,348244000,four quarters vs the year: 0.93% apart
 finding,CT-7,A,2017,retained_earnings,251251000,229166000,retained earnings change vs net income - dividends: 8.79% apart
 finding,CT-7,A,2018,retained_earnings,187940000,179445000,retained earnings change vs net income - dividends: 4.52% apart

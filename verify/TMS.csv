@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TMS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,6127462162.1979809
-meta,sha256,,0971fa799d66af9210e67a5a0fa80e091b2231fa36eac47f498bede91c2b97cf
+meta,fingerprint,,6130660162.197998
+meta,fingerprint_rows,,7628826605.6630116
+meta,fingerprint_cols,,218009516074.19644
+meta,sha256,,f18f08f2e7fb2137a0ad2691bc71d2f5234448235b1502749214585364f1c8ca
 meta,rows,,2
 meta,status,,R
 meta,counts,,99;3;3
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,,,2025,TTM
@@ -109,7 +111,7 @@ gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,,,G,G
 gstat,51,,,,,,,,,,,,,,,,,,,,R,A
 gstat,52,,,,,,,,,,,,,,,,,,,,R,A
-panel,C11,mcap_plus,-8215000,,G
+panel,C11,mcap_plus,-6616000,,G
 panel,C22,over_ev,,,G
 panel,C26,over_price,0.21805470875132996,,G
 panel,C27,over_price,,,G
@@ -141,10 +143,10 @@ panel,AB28,delever,,,A
 panel,AB29,delever,72.416056,0,A
 panel,AB25,adj_shares,,,A
 panel,AB30,adj_shares,72.416056,,A
-panel,AI17,value,1,,G
-panel,AJ17,value,128.0576,,G
+panel,AI17,value,0,,G
+panel,AJ17,value,0,,G
 panel,AI18,value,3,,G
-panel,AJ18,value,1052.4038999999998,,G
+panel,AJ18,value,1180.4615,,G
 panel,AI19,value,0,,G
 panel,AJ19,value,0,,G
 panel,AI20,value,3,,G
@@ -155,7 +157,7 @@ panel,AI22,value,3,,G
 panel,AJ22,value,1180.4615,,G
 panel,AI23,value,3,,G
 panel,AJ23,value,1180.4615,,G
-panel,C12,value,1,,G
+panel,C12,value,0,,G
 panel,C13,value,3,,G
 panel,C14,value,0,,G
 panel,C15,value,3,,G
@@ -293,9 +295,9 @@ insrc,debt,,,,,,,,,,,,,,,,,,,,DebtCurrent+LongTermDebtNoncurrent|0002048951-26-0
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
-inexp,minority_interest,,,,,,,,,,,,,,,,,,,,-2308000,-3928000
+inexp,minority_interest,,,,,,,,,,,,,,,,,,,,-2308000,-2329000
 instat,minority_interest,,,,,,,,,,,,,,,,,,,,G,G
-insrc,minority_interest,,,,,,,,,,,,,,,,,,,,MinorityInterest|0002048951-26-000015,MinorityInterest|0002048951-26-000041
+insrc,minority_interest,,,,,,,,,,,,,,,,,,,,MinorityInterest|0002048951-26-000015,MinorityInterest+RedeemableNoncontrollingInterestEquityCarryingAmount|0002048951-26-000041
 inexp,equity,,,,,,,,,,,,,,,,,,,,-28754395,101677000
 instat,equity,,,,,,,,,,,,,,,,,,,,G,G
 insrc,equity,,,,,,,,,,,,,,,,,,,,StockholdersEquity|0001213900-26-036511,StockholdersEquity|0002048951-26-000041
@@ -323,6 +325,6 @@ insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
 finding,IN-2,A,TTM,long_term_debt,182694000,174124000,another split of the debt total than the README export rule; the README selection gives 1.74124e+08 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,80241000,88811000,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 8.8811e+07 (short-term debt)"
 finding,CT-1,R,2025,total_assets,240473275,-877020,assets vs liabilities + equity (+ minority interest): 100.36% apart
-finding,CT-1,A,TTM,total_assets,799135000,797536000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 216,977,000), which the liabilities and equity leave out"
+finding,CT-1,A,TTM,total_assets,799135000,799135000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 216,977,000), which the liabilities and equity leave out"
 finding,CT-6,R,2025,net_income,-16495381,-1470144,four quarters vs the year: 91.09% apart
 finding,CT-6,R,TTM,net_income,837619,23585316,four quarters vs the year: 96.45% apart

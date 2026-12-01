@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CERT
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,78504597813.428818
+meta,fingerprint_rows,,316008658620.96057
+meta,fingerprint_cols,,2726303671479.5547
 meta,sha256,,8dad252e20ada60f27a9043519500af05932812d99bd82c3ca118250fe1bbb34
 meta,rows,,8
 meta,status,,A
 meta,counts,,518;22;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -323,10 +325,10 @@ insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2020,long_term_debt,294693000,294418000,another split of the debt total than the README export rule; the README selection gives 2.94418e+08 (debt - short-term debt)
 finding,IN-2,A,2020,short_term_debt,4680000,4955000,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 4.955e+06 (short-term debt)"
 finding,IN-2,A,2022,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2022-01-01..2022-12-31 (10-K 0001827090-24-000006))"
-finding,IN-3b,A,2019,da,2596000,,"AmortizationOfIntangibleAssets 38,964,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001558370-22-002608)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2020,da,2443000,,"AmortizationOfIntangibleAssets 40,310,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001558370-22-002608)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2021,da,2135000,,"AmortizationOfIntangibleAssets 42,980,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001558370-22-002608)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2022,da,1731000,,"AmortizationOfIntangibleAssets 50,739,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001558370-23-002605)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,2596000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 38,964,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001558370-22-002608)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2020,da,2443000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 40,310,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001558370-22-002608)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2021,da,2135000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 42,980,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001558370-22-002608)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2022,da,1731000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 50,739,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001558370-23-002605)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2025,da,75162000,75163000,"Depreciation 2,163,000 + AmortizationOfIntangibleAssets 73,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001827090-26-000011))"
 finding,IN-3d,A,2021,debt,295084000,,"FinanceLeaseLiability at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-01), whose comparative balance sheet re-reports 92 other balances at that date"
 finding,IN-3d,A,2022,debt,293033000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-29), whose comparative balance sheet re-reports 100 other balances at that date"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BHE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,351611830920.09631
+meta,fingerprint_rows,,3158741683786.9907
+meta,fingerprint_cols,,8682039628111.9424
 meta,sha256,,473296f7757e6f5e13c9cd8b17b83dc80bae01ff868d7d88185112b275b1e932
 meta,rows,,19
 meta,status,,R
 meta,counts,,1222;65;9
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-28
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -333,8 +335,8 @@ finding,IN-2,A,2023,short_term_debt,3928000,4283000,another split of the debt to
 finding,IN-2,A,2024,long_term_debt,250631000,250457000,another split of the debt total than the README export rule; the README selection gives 2.50457e+08 (debt - short-term debt)
 finding,IN-2,A,2024,short_term_debt,6563000,6737000,another split of the debt total than the README export rule; the README selection gives 6.737e+06 (short-term debt)
 finding,IN-2,A,2024,total_liabilities,1029872000,1026151000,"equals Liabilities 2024-12-31 (10-K 0001193125-26-064849), not the README selection; the README selection gives 1.02615e+09 (Liabilities 2024-12-31 (10-Q 0000950170-25-061313))"
-finding,IN-3b,A,2009,da,39807000,,"AmortizationOfIntangibleAssets 3,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001144204-11-011119)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2010,da,39830000,,"AmortizationOfIntangibleAssets 4,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001144204-11-011119)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2009,da,39807000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2009-01-01..2009-12-31 (10-K 0001144204-11-011119)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2010,da,39830000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 4,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2010-01-01..2010-12-31 (10-K 0001144204-11-011119)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2019,debt,147738000,156563000,"LongTermDebtAndCapitalLeaseObligationsCurrent 8,825,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2020,debt,140212000,149373000,"LongTermDebtAndCapitalLeaseObligationsCurrent 9,161,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2021,debt,130274000,131259000,"LongTermDebtAndCapitalLeaseObligationsCurrent 985,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ELVG
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-275627172.61425883
+meta,fingerprint_rows,,-1315112790.0730968
+meta,fingerprint_cols,,-7581341262.8899479
 meta,sha256,,1c5467972f45d95f54c4ad657cba1f1c21ac7ea783874ec3f335046740a9605e
 meta,rows,,9
 meta,status,,R
-meta,counts,,489;20;7
+meta,counts,,489;21;6
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -169,7 +171,7 @@ family,IN-3c,,0,1,0,A
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
 family,CT-1,,9,0,0,G
-family,CT-2,,4,0,3,R
+family,CT-2,,4,1,2,R
 family,CT-3,,15,0,0,G
 family,CT-4,,1,0,0,G
 family,CT-5,,2,1,3,R
@@ -332,7 +334,7 @@ finding,IN-3d,A,2020,debt,546153,,"FinanceLeaseLiabilityNoncurrent at 2020-12-31
 finding,IN-3d,A,2022,debt,21653,,"FinanceLeaseLiabilityCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 31 other balances at that date"
 finding,IN-3d,A,2022,debt,21653,,"FinanceLeaseLiabilityNoncurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 31 other balances at that date"
 finding,CT-2,R,2020,gross_profit,337878,349657,gross profit vs revenue - cost: 3.37% apart
-finding,CT-2,R,2021,gross_profit,1367249,2016827,gross profit vs revenue - cost: 32.21% apart
+finding,CT-2,A,2021,gross_profit,1367249,2016827,"gross profit vs revenue - cost: 32.21% apart; ruling X3: the filer reports this gross profit itself (0001213900-22-016855), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
 finding,CT-2,R,2022,gross_profit,1976053,2075943,gross profit vs revenue - cost: 4.81% apart
 finding,CT-5,A,2021,eps,-69.99860779,-70.4462180005236,EPS vs net income to common / weighted shares: 0.64% apart
 finding,CT-5,R,2022,eps,0,-0.2884288863663407,EPS vs net income to common / weighted shares: 100.00% apart

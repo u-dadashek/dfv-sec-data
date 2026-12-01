@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,STRS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,40556285337.109184
+meta,fingerprint_rows,,336136654662.98895
+meta,fingerprint_cols,,1360053032463.2432
 meta,sha256,,7cd7068b37e3c7e3dbc2c72646871a87def235616914286371033d788971a5b4
 meta,rows,,17
-meta,status,,R
-meta,counts,,959;30;1
+meta,status,,A
+meta,counts,,960;32;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-05-12
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -69,7 +71,7 @@ gstat,9,,,,,,,,,A,,,A,A,,,,,A,A,A,A
 gstat,10,,,,,,,,,A,,,G,G,,,,,G,G,G,G
 gstat,11,,,,,,,,,G,,,G,A,,,,,A,A,A,
 gstat,12,,,,,,,,,,,,,,,,,,A,A,A,
-gstat,13,,,,,,,,,,,,A,,,,,,R,G,G,
+gstat,13,,,,,,,,,,,,A,,,,,,G,G,G,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,A,,,G,G,,,,,G,G,G,
 gstat,16,,,,,,,,,,,,,,,,,,G,G,G,G
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,485,6,1,R
+family,IN-2,,486,8,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -281,15 +283,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,,,,,,,
 inexp,total_liabilities,,,,,242386000,203923000,170233000,177627000,227601000,295953000,321149000,278603000,349842000,427286000,434252000,332613000,173067000,223161000,235039000,216349000,182065000
 instat,total_liabilities,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,Liabilities|0000885508-12-000011,Liabilities|0000885508-12-000011,Liabilities|0000885508-13-000007,Liabilities|0000885508-14-000004,Liabilities|0000885508-15-000007,Liabilities|0000885508-16-000052,Liabilities|0000885508-17-000008,Liabilities|0000885508-18-000011,Liabilities|0000885508-19-000008,Liabilities|0000885508-20-000008,Liabilities|0000885508-21-000016,Liabilities|0000885508-22-000018,Liabilities|0000885508-23-000017,Liabilities|0000885508-24-000029,Liabilities|0000885508-25-000022,Liabilities|0000885508-26-000017,Liabilities|0000885508-26-000024
-inexp,short_term_debt,,,,,,,,,,0,0,0,,,,,,,,,
-instat,short_term_debt,,,,,,,,,,A,A,A,,,,,,,,,
+inexp,short_term_debt,,,,,,,,,,0,0,0,,,,0,,,,,
+instat,short_term_debt,,,,,,,,,,A,A,A,,,,A,,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,260592000,291102000,221470000,,,,,,,,,
-instat,long_term_debt,,,,,,,,,,A,A,A,,,,,,,,,
+inexp,long_term_debt,,,,,,,,,,260592000,291102000,221470000,,,,0,,,,,
+instat,long_term_debt,,,,,,,,,,A,A,A,,,,A,,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,260592000,291102000,221470000,,,,,,,,,
-instat,debt,,,,,,,,,,G,G,G,,,,R,G,G,G,G,
-insrc,debt,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0000885508-17-000008,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0000885508-17-000008,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0000885508-18-000011,,,,,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,
+inexp,debt,,,,,,,,,,260592000,291102000,221470000,,,,0,,,,,
+instat,debt,,,,,,,,,,G,G,G,,,,G,G,G,G,G,
+insrc,debt,,,,,,,,,,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0000885508-17-000008,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0000885508-17-000008,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities|0000885508-18-000011,,,,FinanceLeaseLiability|0000885508-23-000017,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,
 inexp,preferred_stock,,,,,0,0,0,0,,,,,,,,,,,,,
 instat,preferred_stock,,,,,G,G,G,G,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,PreferredStockValue|0000885508-12-000011,PreferredStockValue|0000885508-12-000011,PreferredStockValue|0000885508-13-000007,PreferredStockValue|0000885508-14-000004,,,,,,,,,,,,,
@@ -326,7 +328,8 @@ finding,IN-2,A,2016,long_term_debt,,291102000,"blank, but the filing reports it:
 finding,IN-2,A,2016,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2017,long_term_debt,,221470000,"blank, but the filing reports it: the README selection gives 2.2147e+08 (debt - short-term debt)"
 finding,IN-2,A,2017,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,R,2021,debt,0,,no reported fact or documented sum of facts equals this value
+finding,IN-2,A,2021,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
+finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2017,debt,221470000,,"LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities at 2017-12-31 is not reported again by the next 10-K (filed 2019-03-18), whose comparative balance sheet re-reports 45 other balances at that date"
 finding,CT-4,A,2018,cash,-471000,4393000,CFO + CFI + CFF vs change in cash: 110.72% apart
 finding,CT-4,A,2019,cash,-327000,-10239000,CFO + CFI + CFF vs change in cash: 96.81% apart

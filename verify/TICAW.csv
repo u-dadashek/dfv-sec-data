@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TICAW
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,71800096108.43158
+meta,fingerprint_rows,,109168319185.87189
+meta,fingerprint_cols,,2392045524363.9326
 meta,sha256,,bdbc6e0e14a86b546afa8cc834e8e62780e0fdea8f43a440492732c115ab47f1
 meta,rows,,3
 meta,status,,A
 meta,counts,,156;3;0
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,,,,,2023,2025,TTM
@@ -320,6 +322,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncu
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,3302024000,4310514000
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-3e,A,2025,interest_expense,80804000,87621000,"cash interest paid is used while InterestExpenseOperating 87,621,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,106872000,116279000,"cash interest paid is used while InterestExpenseOperating 116,279,000 is reported for the period"
+finding,IN-3e,A,2025,interest_expense,80804000,87621000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 87,621,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,106872000,116279000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 116,279,000 is reported for the period (not an expense tag the README lists)"
 finding,CP-1,A,2025,period_end,,,731 days between fiscal years 2023-12-31 and 2025-12-31: a year is missing inside the run

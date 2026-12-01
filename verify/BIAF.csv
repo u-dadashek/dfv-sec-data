@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BIAF
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-313453576.03578001
+meta,fingerprint_rows,,-683481578.50651622
+meta,fingerprint_cols,,-6079246889.7382746
 meta,sha256,,d4133926b0975795d6a6d2abe994b0990175651138f9eee8beebd2d607972cc1
 meta,rows,,6
 meta,status,,R
-meta,counts,,349;26;2
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,counts,,349;25;2
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -162,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,1039.67082,,G
 panel,C18,value,1039.67082,,G
-family,IN-2,,179,16,0,A
+family,IN-2,,179,15,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
@@ -248,9 +250,9 @@ insrc,dividends_paid,,,,,,,,,,,,,,,,,,,,,
 inexp,buybacks,,,,,,,,,,,,,,,,,,,,,
 instat,buybacks,,,,,,,,,,,,,,,,,,,,,
 insrc,buybacks,,,,,,,,,,,,,,,,,,,,,
-inexp,issuance,,,,,,,,,,,,,,,,,,,,,0
-instat,issuance,,,,,,,,,,,,,,,,,,,,,A
-insrc,issuance,,,,,,,,,,,,,,,,,,,,,ProceedsFromIssuanceOfCommonStock|
+inexp,issuance,,,,,,,,,,,,,,,,,,,,,
+instat,issuance,,,,,,,,,,,,,,,,,,,,,
+insrc,issuance,,,,,,,,,,,,,,,,,,,,,
 inexp,ebitda,,,,,,,,,,,,,,,,-2202005,-4000876,-7723636,-8347808,-10067672,-13232900
 instat,ebitda,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,ebitda,,,,,,,,,,,,,,,,,,,,,
@@ -335,7 +337,6 @@ finding,IN-2,A,2024,eps,-337.5,-10462.5,"share basis differs from the SEC split 
 finding,IN-2,A,2024,shares_basic,26944.50889,869.17770609319,share basis differs from the SEC split chain by 31; the README selection gives 869.178 (WeightedAverageNumberOfSharesOutstandingBasic 2024-01-01..2024-12-31 (10-K 0001641172-25-001840) x split factor 7.16846e-05)
 finding,IN-2,A,2024,shares_diluted,26944.50889,869.17770609319,share basis differs from the SEC split chain by 31; the README selection gives 869.178 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0001641172-25-001840) x split factor 7.16846e-05)
 finding,IN-2,A,2024,shares_outstanding,34614.83111,1116.6074551971326,"share basis differs from the SEC split chain by 31; the README selection gives 1,116.61 (CommonStockSharesOutstanding 2024-12-31 (10-K 0001641172-25-001840) x split factor 7.16846e-05)"
-finding,IN-2,A,TTM,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock four quarters to 2026-09-30)"
 finding,IN-3b,A,TTM,debt,748656,893371,"NotesPayableCurrent 144,715 is reported at this date but not in debt (ShortTermBorrowings + LongTermNotesPayable + FinanceLeaseLiability)"
 finding,CT-1,A,2021,total_assets,1453308,1453308,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 4,044,318), which the liabilities and equity leave out"
 finding,CT-2,R,2022,gross_profit,4336,6899533,gross profit vs revenue - cost: 99.94% apart

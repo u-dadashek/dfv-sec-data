@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SLE
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,-1499097264.5394959
+meta,fingerprint_rows,,-5849590730.0651798
+meta,fingerprint_cols,,-31008258801.390354
 meta,sha256,,985a734ccf7da292d3292276f87a90f65ee2d960567dcfad13bc854307c0f72c
 meta,rows,,9
 meta,status,,R
-meta,counts,,551;24;1
+meta,counts,,551;27;1
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,34,,,,,,,,,,,,,,,A,A,A,A,A,A,A
 gstat,35,,,,,,,,,,,,,,,,,,,A,A,A
-gstat,36,,,,,,,,,,,,,,,,G,G,G,R,G,G
+gstat,36,,,,,,,,,,,,,,,,A,A,A,R,G,G
 gstat,37,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -172,7 +174,7 @@ family,CT-1,,9,0,0,G
 family,CT-2,,9,0,0,G
 family,CT-3,,21,0,0,G
 family,CT-4,,7,0,0,G
-family,CT-5,,2,0,1,R
+family,CT-5,,2,3,1,R
 family,CT-6,,27,0,0,G
 family,CT-7,,4,3,0,A
 family,SU-1,,,,,N
@@ -326,13 +328,16 @@ finding,IN-2,A,2020,long_term_debt,,1208000,"blank, but the filing reports it: t
 finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2021,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2018,da,861214,,"AmortizationOfIntangibleAssets 245,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001654954-20-002946)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2019,da,365000,,"AmortizationOfIntangibleAssets 497,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001654954-20-002946)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2018,da,861214,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 245,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001654954-20-002946)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,2019,da,365000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 497,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001654954-20-002946)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2020,da,110000,1368000,"Depreciation 110,000 + AmortizationOfIntangibleAssets 1,258,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001654954-21-003010))"
 finding,IN-3b,A,2022,da,5403000,5735000,"Depreciation 106,000 + AmortizationOfIntangibleAssets 5,629,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001437749-23-008795))"
 finding,IN-3b,A,2024,da,2612000,2614000,"Depreciation 70,000 + AmortizationOfIntangibleAssets 2,544,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001437749-25-010233))"
-finding,IN-3b,A,TTM,da,2365000,,"AmortizationOfIntangibleAssets 2,348,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,2365000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,348,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2021,debt,0,,"LongTermNotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-31), whose comparative balance sheet re-reports 45 other balances at that date"
+finding,CT-5,A,2021,eps,-6623.955498,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2022,eps,-22079.85166,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
+finding,CT-5,A,2023,eps,-6561.555918,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2024,eps,-1127.992422,-539.3421109241374,EPS vs net income to common / weighted shares: 52.19% apart
 finding,CT-7,A,2023,retained_earnings,-38271000,-30330000,retained earnings change vs net income - dividends: 20.75% apart
 finding,CT-7,A,2024,retained_earnings,-21021000,-16635000,retained earnings change vs net income - dividends: 20.86% apart

@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ZTS
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1852331413036.5566
+meta,fingerprint_rows,,12198294351038.961
+meta,fingerprint_cols,,57255157429845
 meta,sha256,,20ac721bc286ed537a3ab76054377d51e8f866c81bc8eb5e7f9544e9fb42368b
 meta,rows,,16
 meta,status,,A
 meta,counts,,1075;26;0
-meta,insider_as_of,,2026-11-30
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,insider_as_of,,2026-12-01
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -322,7 +324,7 @@ instat,assets_avg,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-3b,A,2015,debt,4468000000,4868000000,"LongTermDebtCurrent 400,000,000 is reported at this date but not in debt (DebtCurrent + LongTermDebtNoncurrent)"
 finding,IN-3b,A,2018,da,308000000,309000000,"Depreciation 152,000,000 + AmortizationOfIntangibleAssets 157,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001555280-19-000041))"
-finding,IN-3b,A,TTM,da,479000000,,"AmortizationOfIntangibleAssets 154,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3b,A,TTM,da,479000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 154,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2016,debt,4468000000,,"DebtCurrent at 2016-12-31 is not reported again by the next 10-K (filed 2018-02-15), whose comparative balance sheet re-reports 93 other balances at that date"
 finding,IN-3d,A,2017,debt,4953000000,,"LongTermDebtCurrent at 2017-12-31 is not reported again by the next 10-K (filed 2019-02-14), whose comparative balance sheet re-reports 92 other balances at that date"
 finding,IN-3d,A,2023,debt,6576000000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-13), whose comparative balance sheet re-reports 95 other balances at that date"

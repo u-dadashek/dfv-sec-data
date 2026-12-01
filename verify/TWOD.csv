@@ -1,16 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TWOD
-meta,layout_version,,2
-meta,verifier_commit,,cce3b0c59208
+meta,layout_version,,3
+meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
 meta,fingerprint,,1181311093132.7192
+meta,fingerprint_rows,,10144106395584.648
+meta,fingerprint_cols,,40727739427962.867
 meta,sha256,,bf78eb637aed365002b72ac016ec351503f5433813b80a32cac13e255acd43a0
 meta,rows,,18
 meta,status,,R
 meta,counts,,910;47;3
 meta,insider_as_of,,
-meta,checked_at,,2026-11-30
-meta,run_id,,2026-11-30-cce3b0c59208
+meta,checked_at,,2026-12-01
+meta,run_id,,2026-12-01-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-04-29
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -352,8 +354,8 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,TTM,long_term_debt,,8286052000,"blank, but the filing reports it: the README selection gives 8.28605e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2019,debt,679456000,,"NotesPayable at 2019-12-31 is not reported again by the next 10-K (filed 2021-02-25), whose comparative balance sheet re-reports 116 other balances at that date"
-finding,IN-3e,A,2025,interest_expense,487747000,78945000,"cash interest paid is used while InterestIncomeExpenseNet -78,945,000 is reported for the period"
-finding,IN-3e,A,TTM,interest_expense,493353000,65124000,"cash interest paid is used while InterestIncomeExpenseNet -65,124,000 is reported for the period"
+finding,IN-3e,A,2025,interest_expense,487747000,78945000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet -78,945,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3e,A,TTM,interest_expense,493353000,65124000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet -65,124,000 is reported for the period (not an expense tag the README lists)"
 finding,CT-4,A,2017,cash,239800000,12276000,CFO + CFI + CFF vs change in cash: 94.88% apart
 finding,CT-4,A,2019,cash,519062000,148378000,CFO + CFI + CFF vs change in cash: 71.41% apart
 finding,CT-4,A,2021,cash,-557761000,-230908000,CFO + CFI + CFF vs change in cash: 58.60% apart
@@ -361,7 +363,7 @@ finding,CT-4,A,2022,cash,-962165000,-470377000,CFO + CFI + CFF vs change in cash
 finding,CT-4,A,2023,cash,-331672000,46253000,CFO + CFI + CFF vs change in cash: 113.95% apart
 finding,CT-4,A,2024,cash,22808000,-225119000,CFO + CFI + CFF vs change in cash: 110.13% apart
 finding,CT-4,A,2025,cash,244311000,337706000,CFO + CFI + CFF vs change in cash: 27.66% apart
-finding,CT-5,A,2014,eps,3.68,3.653193145489433,EPS vs net income to common / weighted shares: 0.73% apart
+finding,CT-5,A,2014,eps,3.68,3.653193145489433,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,R,2016,eps,16.24,8.190837935145739,EPS vs net income to common / weighted shares: 49.56% apart
 finding,CT-6,A,2012,cfo,163134000,162178000,four quarters vs the year: 0.59% apart
 finding,CT-6,A,2014,cfo,-764147000,-667283000,"four quarters vs the year: 12.68% apart (an older year: quarters may be as first filed, the year restated)"
