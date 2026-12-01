@@ -3,13 +3,13 @@ meta,ticker,,WWR
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,3687780390.236516
-meta,fingerprint_rows,,6499827969.8231802
-meta,fingerprint_cols,,136997162041.65384
-meta,sha256,,44616ae2a47e8480152b2d1ad365fe01ce2fa4f39afcea2fe4760167c954b2ea
+meta,fingerprint,,3686280390.2275791
+meta,fingerprint_rows,,6477327969.689126
+meta,fingerprint_cols,,136942662041.15781
+meta,sha256,,d764f9498e3ad1eb30afe6d9b0f0d270ecea93b14770f0bef5a9cca9e66f599c
 meta,rows,,18
 meta,status,,R
-meta,counts,,875;76;4
+meta,counts,,876;75;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-01
 meta,run_id,,2026-12-01-0b5a14f57996
@@ -23,8 +23,8 @@ grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
-grid,13,value,,,,,,-0.48455721746666663,-0.5728440774333333,-0.45045033016666663,,,,,,,,,,,,
-grid,14,value,,,,,,-0.4417387086,-0.5145474797333334,,,,,,,,,,,,,
+grid,13,value,,,,,,-0.4860351275666666,-0.5743219875333333,-0.45192824026666667,,,,,,,,,,,,
+grid,14,value,,,,,,-0.4432397706333333,-0.5160485417666666,,,,,,,,,,,,,
 grid,15,value,,,,,,,,,,,,,,,,,,,,
 grid,16,value,,,,,,,,,,,,,,,,,,,,
 grid,17,value,,,,,,,,,,,,,,,,,,,,
@@ -164,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,401,61,0,A
+family,IN-2,,402,60,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -287,7 +287,7 @@ inexp,short_term_debt,,,,,0,65161,5112140,10543,0,,,,,,,,,,,,
 instat,short_term_debt,,,,,A,G,A,G,A,,,,,,,,,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,450000,450000,450000,3004495,4345000,,,,,,,,,,,,
-instat,long_term_debt,,,,,A,G,A,G,A,,,,,,,,,,,,
+instat,long_term_debt,,,,,A,G,G,G,A,,,,,,,,,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,450000,515161,5562140,3015038,4345000,,,,,,,,,,,,
 instat,debt,,,,,G,G,A,G,G,,,,,,,,,G,G,,G
@@ -352,10 +352,9 @@ finding,IN-2,A,2012,cash,4666000,4664596,"equals CashAndCashEquivalentsAtCarryin
 finding,IN-2,A,2012,cfi,-4794044,-8530524,"equals NetCashProvidedByUsedInInvestingActivitiesContinuingOperations, which the README does not list for cfi (undocumented tag); the README selection gives -8.53052e+06 (NetCashProvidedByUsedInInvestingActivitiesContinuingOperations 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,cfo,-18600651,-14864171,"equals NetCashProvidedByUsedInOperatingActivitiesContinuingOperations 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.48642e+07 (NetCashProvidedByUsedInOperatingActivitiesContinuingOperations 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,cost_of_revenue,9012951,5276471,"equals CostOfRevenue 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives 5.27647e+06 (CostOfRevenue 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
-finding,IN-2,A,2012,debt,11062140,5562140,"a sum of reported debt balances (LongTermDebtNoncurrent + LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent), not the README composition; the README selection gives 5.56214e+06 (LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent + LongTermDebtNoncurrent)"
+finding,IN-2,A,2012,debt,10562140,5562140,"a sum of reported debt balances (LongTermDebtNoncurrent + LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent), not the README composition; the README selection gives 5.56214e+06 (LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent + LongTermDebtNoncurrent)"
 finding,IN-2,A,2012,ebitda,-19015789,-15279309,"equals operating income + D&A, not the README selection; the README selection gives -1.52793e+07 (operating income + D&A)"
 finding,IN-2,A,2012,equity,36170000,45143377,"equals StockholdersEquity 2012-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives 4.51434e+07 (StockholdersEquity 2012-12-31 (10-K 0001047469-13-002966))"
-finding,IN-2,A,2012,long_term_debt,950000,450000,"equals DeferredCreditsAndOtherLiabilitiesNoncurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 450,000 (debt - short-term debt)"
 finding,IN-2,A,2012,net_income_common,-19360853,-15624373,"equals NetIncomeLossAvailableToCommonStockholdersBasic 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.56244e+07 (NetIncomeLossAvailableToCommonStockholdersBasic 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,operating_income,-19572782,-15836302,"equals OperatingIncomeLoss 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.58363e+07 (OperatingIncomeLoss 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,pretax_income,-19360853,-15624373,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.56244e+07 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
@@ -395,7 +394,7 @@ finding,SU-2,R,2015,shares_outstanding,90443.72,,"shares_outstanding 90,444 is m
 finding,SU-2,R,2016,shares_outstanding,333347.88,,"shares_outstanding 333,348 is more than 100x away from the company median 44,909,500"
 finding,SU-3,A,2020,shares_outstanding,19171859,8799190,"shares outstanding 19,171,859 is 2.18x the weighted count 8,799,190"
 finding,CP-3,A,2011,cash,2890263,15386472,cash moved 0.188x from the prior year
-finding,CP-3,A,2012,debt,11062140,515161,debt moved 21.5x from the prior year
+finding,CP-3,A,2012,debt,10562140,515161,debt moved 20.5x from the prior year
 finding,CP-3,A,2015,cash,865000,5570000,cash moved 0.155x from the prior year
 finding,CP-3,A,2020,cash,50315000,1870000,cash moved 26.9x from the prior year
 finding,CP-3,A,2023,cash,10852000,75196000,cash moved 0.144x from the prior year

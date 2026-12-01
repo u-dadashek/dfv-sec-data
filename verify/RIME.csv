@@ -9,7 +9,7 @@ meta,fingerprint_cols,,70270590207.764053
 meta,sha256,,98819107002e7246340bce0d2a045c5b31293594d88a11e20963c38bdd1cc35e
 meta,rows,,17
 meta,status,,R
-meta,counts,,1012;105;9
+meta,counts,,1012;105;10
 meta,insider_as_of,,
 meta,checked_at,,2026-12-01
 meta,run_id,,2026-12-01-0b5a14f57996
@@ -185,7 +185,7 @@ family,CP-1,,0,1,0,A
 family,CP-2,,0,3,0,A
 family,CP-3,,0,5,0,A
 family,CP-4,,0,6,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,340,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -393,7 +393,7 @@ finding,CT-4,A,2024,cash,847000,4655426,CFO + CFI + CFF vs change in cash: 81.81
 finding,CT-4,A,2025,cash,607000,-5918000,CFO + CFI + CFF vs change in cash: 110.26% apart
 finding,CT-5,R,2020,eps,-2.1,-2.2243336081611567,EPS vs net income to common / weighted shares: 5.59% apart
 finding,CT-5,R,2021,eps,1.8,1.6813930674670758,EPS vs net income to common / weighted shares: 6.59% apart
-finding,CT-6,A,2020,revenue,41418304,38500570,"four quarters vs the year: 7.04% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2020,revenue,41418304,1559000,"four quarters vs the year: 96.24% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,cfo,-8556000,-7284000,"four quarters vs the year: 14.87% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,revenue,23494000,5163000,"four quarters vs the year: 78.02% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2013,retained_earnings,37016237,3140935,retained earnings change vs net income - dividends: 91.51% apart
@@ -435,4 +435,5 @@ finding,CP-4,A,2017,revenue,,,revenue changes definition from goods and services
 finding,CP-4,A,2021,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-4,A,2025,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
+finding,CP-5,R,2020,basis,2,3,"quarter 2020-03-31: basis 2, the README gives 3 (4 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-08-14 0001493152-18-011591 first period 2018-06-30 (recast, 2018-04-01..2018-06-30 3,940,000 > 1,836,511); 2020-08-19 0001493152-20-016260 first period 2020-06-30 (recast, 2019-04-01..2020-03-31 41,418,304 > 1,559,000); 2021-07-14 0001493152-21-016798 first period 2021-03-31 (recast, 2019-04-01..2020-03-31 1,559,000 > 38,500,570); 2025-11-19 0001493152-25-024305 first period 2025-09-30 (discontinued_operations, 2024-07-01..2024-09-30 10,622,000 > 127,000)"

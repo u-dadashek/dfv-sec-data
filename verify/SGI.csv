@@ -3,13 +3,13 @@ meta,ticker,,SGI
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,734877521962.37439
-meta,fingerprint_rows,,4875731938154.2939
-meta,fingerprint_cols,,22303044043730.512
-meta,sha256,,c1e45f1effb9bb222b34878b3d021400fb70c9c9ab4300a3fcb33daf3060e0d4
+meta,fingerprint,,734877521952.37439
+meta,fingerprint_rows,,4875731938099.2939
+meta,fingerprint_cols,,22303044043040.512
+meta,sha256,,228ed05899e2de1696b62d0e2f2818416b44ea0bd3a85f1ce180dc5ad22c86f5
 meta,rows,,19
-meta,status,,A
-meta,counts,,1243;49;0
+meta,status,,R
+meta,counts,,1243;49;56
 meta,insider_as_of,,2026-12-01
 meta,checked_at,,2026-12-01
 meta,run_id,,2026-12-01-0b5a14f57996
@@ -155,15 +155,15 @@ panel,AI21,value,1,,G
 panel,AJ21,value,1885.314,,G
 panel,AI22,value,0,,G
 panel,AJ22,value,0,,G
-panel,AI23,value,2,,G
-panel,AJ23,value,4874.06052,,G
+panel,AI23,value,1,,G
+panel,AJ23,value,1885.314,,G
 panel,C12,value,0,,G
 panel,C13,value,0,,G
 panel,C14,value,0,,G
 panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,0,,G
-panel,C18,value,4874.06052,,G
+panel,C18,value,1885.314,,G
 family,IN-2,,700,12,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
@@ -185,7 +185,7 @@ family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
 family,CP-3,,0,1,0,A
 family,CP-4,,0,2,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,56,R
 family,DV-1,,380,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -357,7 +357,7 @@ finding,CT-6,A,2014,net_income,108900000,109500000,four quarters vs the year: 0.
 finding,CT-6,A,2015,cfo,234200000,367400000,"four quarters vs the year: 36.25% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2015,net_income,73500000,149300000,"four quarters vs the year: 50.77% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2015,revenue,3151200000,5538500000,"four quarters vs the year: 43.10% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2016,net_income,202100000,190600000,"four quarters vs the year: 5.69% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2016,net_income,202100000,188100000,"four quarters vs the year: 6.93% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,net_income,151400000,148800000,four quarters vs the year: 1.72% apart
 finding,CT-6,A,2017,revenue,2754400000,2700600000,four quarters vs the year: 1.95% apart
 finding,CT-7,A,2017,retained_earnings,103800000,151400000,retained earnings change vs net income - dividends: 31.44% apart
@@ -370,4 +370,60 @@ finding,CP-2,A,2016,net_income,202100000,,"restated: NetIncomeLoss first filed 2
 finding,CP-3,A,2013,equity,118600000,22300000,equity moved 5.32x from the prior year
 finding,CP-4,A,2018,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2020,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
+finding,CP-5,R,2015,basis,1,2,"quarter 2015-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2016,basis,1,2,"quarter 2016-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2016,basis,1,2,"quarter 2016-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2016,basis,1,2,"quarter 2016-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2016,basis,1,2,"quarter 2016-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2017,basis,1,2,"FY 2017-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2017,basis,1,2,"quarter 2017-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2017,basis,1,2,"quarter 2017-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2017,basis,1,2,"quarter 2017-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2017,basis,1,2,"quarter 2017-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2018,basis,1,2,"FY 2018-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2018,basis,1,2,"quarter 2018-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2018,basis,1,2,"quarter 2018-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2018,basis,1,2,"quarter 2018-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2018,basis,1,2,"quarter 2018-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2019,basis,1,2,"FY 2019-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2019,basis,1,2,"quarter 2019-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2019,basis,1,2,"quarter 2019-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2019,basis,1,2,"quarter 2019-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2019,basis,1,2,"quarter 2019-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2020,basis,1,2,"FY 2020-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2020,basis,1,2,"quarter 2020-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2020,basis,1,2,"quarter 2020-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2020,basis,1,2,"quarter 2020-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2020,basis,1,2,"quarter 2020-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2021,basis,1,2,"FY 2021-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2021,basis,1,2,"quarter 2021-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2021,basis,1,2,"quarter 2021-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2021,basis,1,2,"quarter 2021-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2021,basis,1,2,"quarter 2021-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2022,basis,1,2,"FY 2022-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2022,basis,1,2,"quarter 2022-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2022,basis,1,2,"quarter 2022-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2022,basis,1,2,"quarter 2022-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2022,basis,1,2,"quarter 2022-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2023,basis,1,2,"FY 2023-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2023,basis,1,2,"quarter 2023-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2023,basis,1,2,"quarter 2023-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2023,basis,1,2,"quarter 2023-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2023,basis,1,2,"quarter 2023-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2024,basis,1,2,"FY 2024-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2024,basis,1,2,"quarter 2024-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2024,basis,1,2,"quarter 2024-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2024,basis,1,2,"quarter 2024-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2024,basis,1,2,"quarter 2024-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2025,basis,1,2,"FY 2025-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2025,basis,1,2,"quarter 2025-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2025,basis,1,2,"quarter 2025-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2025,basis,1,2,"quarter 2025-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2025,basis,1,2,"quarter 2025-12-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2026,basis,1,2,"quarter 2026-03-31: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2026,basis,1,2,"quarter 2026-06-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,2026,basis,1,2,"quarter 2026-09-30: basis 1, the README gives 2 (2 break(s))"
+finding,CP-5,R,TTM,basis,1,2,"TTM 2026-09-30: basis 1, the README gives 2 (2 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-03-01 0001206264-18-000033 first period 2017-12-31 (recast, 2015-10-01..2015-12-31 767,300,000 > 3,154,600,000); 2019-02-25 0001206264-19-000047 first period 2018-12-31 (discontinued_operations, 2017-10-01..2017-12-31 648,200,000 > 631,400,000)"
+finding,CP-5,R,annual,basis_break,,,"annual flags basis_break:2017:discontinued_operations, the README gives basis_break:2017:recast"
+finding,CP-5,R,quarterly,basis_break,,,"quarterly flags basis_break:2018q4:discontinued_operations, the README gives basis_break:2017q4:recast;basis_break:2018q4:discontinued_operations"
