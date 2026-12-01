@@ -3,13 +3,13 @@ meta,ticker,,BXBL
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,-23333185.606061812
-meta,fingerprint_rows,,389955132.94667369
-meta,fingerprint_cols,,-8695398380.9293633
-meta,sha256,,704c93b40089508779277cb6925ce44d73bbbd1b3943d71c112c10fb1a3e554c
+meta,fingerprint,,-163170018.60606188
+meta,fingerprint_rows,,208673220.9466736
+meta,fingerprint_cols,,-11609045340.929363
+meta,sha256,,5a4d0cd2080b3246628fd90ace243c3e716ad9baaba1122f70a49ad4e2e7683a
 meta,rows,,3
 meta,status,,R
-meta,counts,,135;15;3
+meta,counts,,138;13;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-01
 meta,run_id,,2026-12-01-0b5a14f57996
@@ -47,7 +47,7 @@ grid,33,value,,,,,,,,,,,,,,,,,,,,
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,36,value,,,,,,,,,,,,,,,,,,-0.01,,
-grid,37,per_adj_share,,,,,,,,,,,,,,,,,,,,6272703.333333333
+grid,37,per_adj_share,,,,,,,,,,,,,,,,,,,,-10125887
 grid,38,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,39,value,,,,,,,,,,,,,,,,,,,,
 grid,40,value,,,,,,,,,,,,,,,,,,-0.00451255116987538,,
@@ -164,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,60,10,0,A
+family,IN-2,,62,8,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -175,7 +175,7 @@ family,CT-2,,,,,N
 family,CT-3,,5,0,0,G
 family,CT-4,,0,1,0,A
 family,CT-5,,1,0,0,G
-family,CT-6,,4,0,2,R
+family,CT-6,,5,0,1,R
 family,CT-7,,0,1,0,A
 family,SU-1,,,,,N
 family,SU-2,,0,0,1,R
@@ -215,10 +215,10 @@ inexp,income_tax,,,,,,,,,,,,,,,,,,,0,637747,
 instat,income_tax,,,,,,,,,,,,,,,,,,,G,G,
 insrc,income_tax,,,,,,,,,,,,,,,,,,,IncomeTaxExpenseBenefit|0001410578-25-000183,IncomeTaxExpenseBenefit|0001104659-26-037797,
 inexp,net_income,,,,,,,,,,,,,,,,,,,-25850,1427086,-31778897
-instat,net_income,,,,,,,,,,,,,,,,,,,G,A,A
+instat,net_income,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,net_income,,,,,,,,,,,,,,,,,,,NetIncomeLoss|0001410578-25-000183,NetIncomeLoss|0001104659-26-037797,NetIncomeLoss|
 inexp,net_income_common,,,,,,,,,,,,,,,,,,,-25850,1426980,-31778897
-instat,net_income_common,,,,,,,,,,,,,,,,,,,G,G,A
+instat,net_income_common,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,net_income_common,,,,,,,,,,,,,,,,,,,NetIncomeLoss|0001410578-25-000183,NetIncomeLossAvailableToCommonStockholdersBasic|0001104659-26-037797,NetIncomeLoss|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
@@ -320,23 +320,20 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,3648000,9807000
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,G,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001493152-26-052442,OperatingLeaseLiabilityNoncurrent|0001493152-26-052442
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,169976.5,41445185,73228179
-instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
+instat,assets_avg,,,,,,,,,,,,,,,,,,,G,A,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
 finding,IN-2,A,2024,eps,-0.01,-9.80392156862745e-05,share basis differs from the SEC split chain by 0.00980392; the README selection gives -9.80392e-05 (EarningsPerShareBasic 2024-01-01..2024-12-31 (10-K 0001410578-25-000183) / split factor 102)
 finding,IN-2,A,2024,shares_basic,2207842,225199884,share basis differs from the SEC split chain by 0.00980392; the README selection gives 2.252e+08 (WeightedAverageNumberOfSharesOutstandingBasic 2024-01-01..2024-12-31 (10-K 0001410578-25-000183) x split factor 102)
 finding,IN-2,A,2024,shares_diluted,2207842,225199884,share basis differs from the SEC split chain by 0.00980392; the README selection gives 2.252e+08 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0001410578-25-000183) x split factor 102)
 finding,IN-2,A,2024,shares_outstanding,2300000,234600000,share basis differs from the SEC split chain by 0.00980392; the README selection gives 2.346e+08 (CommonStockSharesOutstanding 2024-12-31 (10-K 0001410578-25-000183) x split factor 102)
+finding,IN-2,A,2025,assets_avg,,41445185,"blank, but the filing reports it: the README selection gives 4.14452e+07 ((Assets 2024-12-31 + Assets 2025-12-31) / 2)"
 finding,IN-2,A,2025,current_liabilities,11594000,194918,"equals LiabilitiesCurrent 2025-12-31 (10-Q 0001493152-26-052442), not the README selection; the README selection gives 194,918 (LiabilitiesCurrent 2025-12-31 (10-Q 0001493152-26-039614))"
-finding,IN-2,A,2025,net_income,1426980,1427086,"equals NetIncomeLoss 2025-01-01..2025-12-31 (10-K 0001104659-26-037797), not the README selection; the README selection gives 1.42709e+06 (NetIncomeLoss 2025-01-31..2025-12-31 (10-K 0001104659-26-037797))"
 finding,IN-2,A,TTM,debt,4000000,7700000,"leaves out LineOfCredit 3,700,000 that the README total includes; the README selection gives 7.7e+06 (LinesOfCreditCurrent + LineOfCredit)"
 finding,IN-2,A,TTM,long_term_debt,0,3700000,"LineOfCredit 3,700,000 counted on the other side; the README does not say which side it is on; the README selection gives 3.7e+06 (debt - short-term debt)"
-finding,IN-2,A,TTM,net_income,17416980,-31778897,"equals NetIncomeLoss YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30, not the README selection; the README selection gives -3.17789e+07 (NetIncomeLoss four quarters to 2026-09-30)"
-finding,IN-2,A,TTM,net_income_common,17416980,-31778897,"equals net income (no common figure), not the README selection; the README selection gives -3.17789e+07 (NetIncomeLoss four quarters to 2026-09-30)"
 finding,CT-1,A,2025,total_assets,82721335,82721335,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 82,136,888), which the liabilities and equity leave out"
 finding,CT-4,A,2025,cash,440615,28975715,CFO + CFI + CFF vs change in cash: 98.48% apart
-finding,CT-6,R,2025,net_income,1426980,-9432289,four quarters vs the year: 115.13% apart
-finding,CT-6,R,TTM,net_income,17416980,-31778897,four quarters vs the year: 154.81% apart
-finding,CT-7,A,2025,retained_earnings,418568,1426980,retained earnings change vs net income - dividends: 70.67% apart
+finding,CT-6,R,2025,net_income,1427086,-9432289,four quarters vs the year: 115.13% apart
+finding,CT-7,A,2025,retained_earnings,418568,1427086,retained earnings change vs net income - dividends: 70.67% apart
 finding,SU-2,R,2025,shares_outstanding,233777290,,"shares_outstanding 233,777,290 is more than 100x away from the company median 2,300,000"
 finding,CP-3,A,2025,cash,29022000,46285,cash moved 627x from the prior year
 finding,CP-3,A,2025,total_assets,82721335,169035,total_assets moved 489x from the prior year

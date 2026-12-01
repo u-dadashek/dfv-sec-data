@@ -3,13 +3,13 @@ meta,ticker,,DOGP
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,165282034.97516716
-meta,fingerprint_rows,,-2488110684.0336995
-meta,fingerprint_cols,,101746555.10892178
-meta,sha256,,fdb6735d05c82ad0c47ab3b687a9828d1cbd1c83481e7ff77facd85f0613737b
+meta,fingerprint,,168170384.61274862
+meta,fingerprint_rows,,-2470780586.2082105
+meta,fingerprint_cols,,225945593.35041639
+meta,sha256,,eb03d3c86252729bdefb73dc2e75e50e43a347a4a8a08f1386365a88fa8ad273
 meta,rows,,16
 meta,status,,R
-meta,counts,,975;49;1
+meta,counts,,976;48;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-01
 meta,run_id,,2026-12-01-0b5a14f57996
@@ -20,7 +20,7 @@ grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-
 grid,7,value,,,,,1.3,1.3,1.311233,,,,,,,,,38.068401,54.554226,,,166.905766
 grid,8,value,,,,,172771,183337,152375,7151,11610,29168,317985,505705,1159737,2035283,1841558,1558752,1173830,802704,738907,695235
 grid,9,unconfirmed,,,,,,,169494.33333333334,114287.66666666667,57045.333333333336,,,284286,661142.3333333334,,,1811864.3333333333,1524713.3333333333,1178428.6666666667,905147,745615.3333333334
-grid,10,value,,,,,,,,6.171945444362667,3.546212862578667,,,0.04824662846766667,0.14378443885,,,,,0.5163016912666667,0.43896997000000004,0.3817583781666667
+grid,10,value,,,,,,,,6.171945444362667,3.546212862578667,,,0.04824662846766667,0.14378443885,,,0.6339628294333334,0.5854019182666667,0.5163016912666667,0.43896997000000004,0.3817583781666667
 grid,11,value,,,,,,,13.897823281333332,11.992268990009999,7.717241541358667,,,0.0282999930462,0.11592119221333334,,,0.4218505718666667,0.42329875899999997,0.36044750100000006,0.30272269626666665,0.2436089192666667
 grid,12,value,,,,,,,,,,,,-0.17050481141333332,-0.19792542796666668,,,-0.14342002873333334,-0.12841898657,-0.09458457966,-0.048555734190000005,-0.017336098283333334
 grid,13,value,,,,,,,,,,,,,,,,-1.0969642072333332,-0.9670267342333333,-0.6068962575666667,-1.5157476690666665,
@@ -68,7 +68,7 @@ gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,G,G,,,,,,,,,G,G,,,G
 gstat,8,,,,,,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G
 gstat,9,,,,,,,,A,A,A,,,A,A,,,A,A,A,A,A
-gstat,10,,,,,,,,,G,G,,,G,G,,,,,G,G,G
+gstat,10,,,,,,,,,G,G,,,G,G,,,A,G,G,G,G
 gstat,11,,,,,,,,G,A,A,,,A,A,,,G,G,G,G,G
 gstat,12,,,,,,,,,,,,,A,A,,,A,A,A,A,A
 gstat,13,,,,,,,,,,,,,,,,,A,G,A,A,
@@ -164,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,517,11,0,A
+family,IN-2,,518,10,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,8,0,A
 family,IN-3c,,,,,N
@@ -320,7 +320,7 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,0,15421,0,10232,0,6222,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,G,G,G,G,G,G,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001445866-20-000913,OperatingLeaseLiabilityNoncurrent|0001096906-21-000807,OperatingLeaseLiabilityNoncurrent|0001096906-22-000849,OperatingLeaseLiabilityNoncurrent|0001096906-23-000879,OperatingLeaseLiabilityNoncurrent|0001096906-24-001118,,,
 inexp,assets_avg,,,,,,,23264.5,14332.5,1854196,3465806.5,3351416.5,5711711,6292662,3927097,3097816.5,2888349,2566686.5,2295672.5,1865535,1968811.5,2046686
-instat,assets_avg,,,,,,,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G
+instat,assets_avg,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2019,long_term_debt,0,1018520,"NotesPayable 1,018,520 counted on the other side; the README does not say which side it is on; the README selection gives 1.01852e+06 (debt - short-term debt)"
 finding,IN-2,A,2019,short_term_debt,1018520,0,"equals DueToRelatedPartiesCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
@@ -328,7 +328,6 @@ finding,IN-2,A,2020,long_term_debt,0,1166021,"NotesPayable 1,166,021 counted on 
 finding,IN-2,A,2020,net_income,-2173192,-2458544,"equals NetIncomeLoss 2020-01-01..2020-12-31 (10-K 0001096906-21-000807), not the README selection; the README selection gives -2.45854e+06 (NetIncomeLoss 2020-01-02..2020-12-31 (10-K 0001096906-22-000849))"
 finding,IN-2,A,2020,net_income_common,-2173192,-2458544,"equals net income (no common figure), not the README selection; the README selection gives -2.45854e+06 (NetIncomeLoss 2020-01-02..2020-12-31 (10-K 0001096906-22-000849))"
 finding,IN-2,A,2020,short_term_debt,1166021,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,A,2021,assets_avg,,2888349,"blank, but the filing reports it: the README selection gives 2.88835e+06 ((Assets 2020-12-31 + Assets 2021-12-31) / 2)"
 finding,IN-2,A,2023,long_term_debt,0,777747,"NotesPayable 777,747 counted on the other side; the README does not say which side it is on; the README selection gives 777,747 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,896565,118818,"NotesPayable 777,747 counted on the other side; the README does not say which side it is on; the README selection gives 118,818 (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,0,1123639,"NotesPayable 1,123,639 counted on the other side; the README does not say which side it is on; the README selection gives 1.12364e+06 (debt - short-term debt)"

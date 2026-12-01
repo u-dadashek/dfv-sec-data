@@ -3,13 +3,13 @@ meta,ticker,,LGNYZ
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,108089827703.56821
-meta,fingerprint_rows,,622820472707.60522
-meta,fingerprint_cols,,3625999903862.2354
-meta,sha256,,d0f70cf51eb66ca4a1a3f0cb88589b207629f1bbe37ebb5c5184ef3255ba0a03
+meta,fingerprint,,108493797703.52982
+meta,fingerprint_rows,,627668112707.14453
+meta,fingerprint_cols,,3642562673860.1006
+meta,sha256,,4b9b57c11d7f4efc181bab16586b4a094c9f822ce09900af961acc6a57bbddb4
 meta,rows,,18
 meta,status,,R
-meta,counts,,1101;130;1
+meta,counts,,1101;129;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-01
 meta,run_id,,2026-12-01-0b5a14f57996
@@ -23,8 +23,8 @@ grid,9,unconfirmed,,,,,30838333.333333332,28321000,36799333.333333336,43111333.3
 grid,10,value,,,,,,,0.3504815032,0.40553422003333334,,,0.20022096383333332,,,,0.14205582151666668,,,0.1844285259,0.19234775856666667,0.18142371826666667
 grid,11,value,,,,,,,0.34278428106666664,0.4256837157333333,,,0.2372719314,,,,,,,,,
 grid,12,value,,,,,,-0.248548306136,0.029139970163999995,0.15221325109733333,,,-0.016831217666666676,,,,0.13731401712,,,0.12571495969666666,0.06952481199,0.06899759143666667
-grid,13,value,,,,,,,0.07894535907666667,0.09578577416,,,0.025844604476666668,,,,0.1815843955366667,,,0.00480114229,0.012112907316666666,0.01136045309
-grid,14,value,,,,,,,0.10192384016066668,0.128020040764,,,0.11281116238666666,,,,0.027307370863333333,,,0.12702280803666666,0.07126147359333333,0.06381378985
+grid,13,value,,,,,,,0.07894535907666667,0.09578577416,,,0.020773214136666666,,,,0.1815843955366667,,,0.00480114229,0.012112907316666666,0.01136045309
+grid,14,value,,,,,,,0.10192384016066668,0.128020040764,,,0.10508522051333334,,,,0.027307370863333333,,,0.12702280803666666,0.07126147359333333,0.06381378985
 grid,15,value,,,,,,,0.8682662580666666,0.8837288187333333,,,0.9433662631666667,,,,,,,,,
 grid,16,value,,,,,-0.4060989142566667,-0.3253916247233334,0.17810641047666664,0.27472533773333335,,,0.49611621329999994,,,,2.5359778096,,,0.24090810885,0.24119218708333334,0.19825101608333331
 grid,17,value,,,,,-0.023803975097379897,-0.007688713308695467,0.14340554999693708,0.15187280065886646,,,0.6336432746051319,,,,0.8220541520978496,,,0.029439627921076825,0.2145758652974594,0.2257219812444434
@@ -166,7 +166,7 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,599,71,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,11,0,A
+family,IN-3b,,0,10,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,9,0,A
 family,IN-3e,,,,,N
@@ -359,7 +359,7 @@ finding,IN-2,A,2014,shares_basic,20312395,20312.395,"share basis differs from th
 finding,IN-2,A,2014,shares_diluted,20745454,20745.454,"share basis differs from the SEC split chain by 1000; the README selection gives 20,745.5 (WeightedAverageNumberOfDilutedSharesOutstanding 2014-01-01..2014-12-31 (10-K 0000886163-14-000119) x split factor 0.001)"
 finding,IN-2,A,2014,shares_outstanding,20468521,20468.521,"share basis differs from the SEC split chain by 1000; the README selection gives 20,468.5 (CommonStockSharesOutstanding 2014-12-31 (10-K 0000886163-14-000119) x split factor 0.001)"
 finding,IN-2,A,2014,short_term_debt,196242000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
-finding,IN-2,A,2015,debt,205372000,609342000,"leaves out NotesPayableCurrent 201,985,000, ConvertibleDebtNoncurrent 201,985,000 that the README total includes; the README selection gives 6.09342e+08 (NotesPayableCurrent + LongTermNotesPayable + ConvertibleDebtNoncurrent)"
+finding,IN-2,A,2015,debt,407357000,609342000,"leaves out ConvertibleDebtNoncurrent 201,985,000 that the README total includes; the README selection gives 6.09342e+08 (NotesPayableCurrent + LongTermNotesPayable + ConvertibleDebtNoncurrent)"
 finding,IN-2,A,2015,eps,13,13000,"share basis differs from the SEC split chain by 1000; the README selection gives 13,000 (EarningsPerShareBasic 2015-01-01..2015-12-31 (10-K 0000886163-16-000149) / split factor 0.001)"
 finding,IN-2,A,2015,long_term_debt,,407357000,"blank, but the filing reports it: the README selection gives 4.07357e+08 (debt - short-term debt)"
 finding,IN-2,A,2015,shares_basic,19789991,19789.991,"share basis differs from the SEC split chain by 1000; the README selection gives 19,790 (WeightedAverageNumberOfSharesOutstandingBasic 2015-01-01..2015-12-31 (10-K 0000886163-16-000149) x split factor 0.001)"
@@ -400,12 +400,11 @@ finding,IN-3b,A,2013,debt,9109000,23944000,"NotesPayableCurrent 14,835,000 is re
 finding,IN-3b,A,2013,debt,9109000,14835000,"NotesPayableCurrent 14,835,000 is reported at this date, more than the whole debt total (NotesPayable + ConvertibleDebtNoncurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2014,da,2663000,2700000,"Depreciation 300,000 + AmortizationOfIntangibleAssets 2,400,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0000886163-14-000119))"
 finding,IN-3b,A,2014,debt,392150000,401259000,"NotesPayableCurrent 9,109,000 is reported at this date but not in debt (NotesPayable + ConvertibleDebtNoncurrent)"
-finding,IN-3b,A,2015,debt,205372000,407357000,"NotesPayableCurrent 201,985,000 is reported at this date but not in debt (LongTermNotesPayable)"
 finding,IN-3b,A,2018,da,14718000,16700000,"Depreciation 900,000 + AmortizationOfIntangibleAssets 15,800,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0000886163-19-000041))"
 finding,IN-3b,A,2019,da,18361000,18400000,"Depreciation 1,500,000 + AmortizationOfIntangibleAssets 16,900,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0000886163-20-000025))"
 finding,IN-3b,A,2021,da,51071000,51100000,"Depreciation 3,900,000 + AmortizationOfIntangibleAssets 47,200,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0000886163-22-000030))"
 finding,IN-3d,A,2012,debt,27500000,,"LongTermDebt at 2012-12-31 is not reported again by the next 10-K (filed 2014-02-24), whose comparative balance sheet re-reports 68 other balances at that date"
-finding,IN-3d,A,2015,debt,205372000,,"LongTermNotesPayable at 2015-12-31 is not reported again by the next 10-K (filed 2016-11-14), whose comparative balance sheet re-reports 89 other balances at that date"
+finding,IN-3d,A,2015,debt,407357000,,"LongTermNotesPayable at 2015-12-31 is not reported again by the next 10-K (filed 2016-11-14), whose comparative balance sheet re-reports 89 other balances at that date"
 finding,IN-3d,A,2017,debt,224529000,,"NotesPayableCurrent at 2017-12-31 is not reported again by the next 10-K (filed 2019-02-28), whose comparative balance sheet re-reports 69 other balances at that date"
 finding,IN-3d,A,2020,debt,448998000,,"FinanceLeaseLiability at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-28), whose comparative balance sheet re-reports 81 other balances at that date"
 finding,IN-3d,A,2021,debt,320821000,,"FinanceLeaseLiability at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-28), whose comparative balance sheet re-reports 88 other balances at that date"
