@@ -3,16 +3,16 @@ meta,ticker,,BTCS
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1895548325.338469
-meta,fingerprint_rows,,-3463792640.6214209
-meta,fingerprint_cols,,71023498631.255493
-meta,sha256,,d69bd55fefddc042f071ff6053ff473561532fc264fe6879ccbddc35cc585f2c
+meta,fingerprint,,1914080458.4107556
+meta,fingerprint_rows,,-3389664108.3322725
+meta,fingerprint_cols,,71820380353.797546
+meta,sha256,,d2fc1d8b94af8c39c830fec787ece5f5289fffe65075397c9e759ec373f7ce78
 meta,rows,,18
 meta,status,,R
-meta,counts,,950;58;4
+meta,counts,,951;57;4
 meta,insider_as_of,,
-meta,checked_at,,2026-12-01
-meta,run_id,,2026-12-01-0b5a14f57996
+meta,checked_at,,2026-12-02
+meta,run_id,,2026-12-02-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -20,7 +20,7 @@ grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31
 grid,7,value,,,,,,,,,,,,,,,6.840665,12.732914,14.092233,16.263702,33.190938,53.110329
 grid,8,value,,,4058148,7155762,1595943,1287709,1610704,38214,506190,355212,4480,,,,1213284,1692454,1339628,4073518,16491584,15774881
 grid,9,unconfirmed,,,,,4269951,3346471.3333333335,1498118.6666666667,978875.6666666666,718369.3333333334,299872,288627.3333333333,,,,,,1415122,,,12113327.666666666
-grid,10,value,,,,,,,2.226920418,1.8832710047333334,1.0815127502000002,0.2496762108,0.17007625820499997,,,,,,,,,0.10714847681
+grid,10,value,,,,,,,2.226920418,1.8832710047333334,1.0815127502000002,0.2496762108,0.17007625820499997,,,,,,0.12274116319,,,0.10714847681
 grid,11,value,,,,,0.5915139363,0.6883844415333332,0.8027404031333334,0.5566697048,0.34909195833333334,10.201337671166668,10.5072354889,,,,,,0.09252838433333332,,,0.024910779510333336
 grid,12,value,,,,,,,,,,,,,,,,,,,,
 grid,13,value,,,,,,,,,,,,,,,,,,,,
@@ -68,7 +68,7 @@ gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,A,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,A,G,G,G,,,,G,G,G,G,G,G
 gstat,9,,,,,,A,A,A,A,A,A,A,,,,,,A,,,A
-gstat,10,,,,,,,,G,A,A,A,G,,,,,,,,,G
+gstat,10,,,,,,,,G,A,A,A,G,,,,,,G,,,G
 gstat,11,,,,,,R,R,R,R,G,G,R,,,,,,G,,,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
 gstat,13,,,,,,,,,,,,,,,,,,,,,
@@ -164,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,462,24,0,A
+family,IN-2,,463,23,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
@@ -320,7 +320,7 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,1449592,1248788.5,477995.5,594621,154684.5,1753327.5,1665462,543364,326288.5,242253,986622.5,7826942.5,12009784,18532133,32696040,126438605.5,237479192.5
-instat,assets_avg,,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,A,G,G,G
+instat,assets_avg,,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2010,assets_avg,,1449592,"blank, but the filing reports it: the README selection gives 1.44959e+06 ((Assets 2009-12-31 + Assets 2010-12-31) / 2)"
 finding,IN-2,A,2011,equity,-480086,-356820,"equals StockholdersEquity 2011-12-31 (10-K 0001415889-14-000991), not the README selection; the README selection gives -356,820 (StockholdersEquity 2011-12-31 (10-Q 0001213900-13-002504))"
@@ -343,7 +343,6 @@ finding,IN-2,A,2016,shares_outstanding,16095929,53653.09666666667,"share basis d
 finding,IN-2,A,2017,shares_outstanding,12101458.97,1210145.8966666667,share basis differs from the SEC split chain by 10; the README selection gives 1.21015e+06 (CommonStockSharesOutstanding 2017-12-31 (10-K 0001493152-18-003362) x split factor 0.00333333)
 finding,IN-2,A,2018,shares_outstanding,12515199.53,1251519.9533333334,share basis differs from the SEC split chain by 10; the README selection gives 1.25152e+06 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001493152-19-001464) x split factor 0.00333333)
 finding,IN-2,A,2022,issuance,,11126331,blank; only a filing after the year's own 10-K reports 1.11263e+07 (ProceedsFromIssuanceOfCommonStock 2022-01-01..2022-12-31 (10-K 0001493152-24-010797)) (D11)
-finding,IN-2,A,2023,assets_avg,,18532133,"blank, but the filing reports it: the README selection gives 1.85321e+07 ((Assets 2022-12-31 + Assets 2023-12-31) / 2)"
 finding,IN-2,A,TTM,debt,80868226,17860526,"a sum of reported debt balances (LongTermDebt + LoansPayableCurrent), not the README composition; the README selection gives 1.78605e+07 (LongTermDebt)"
 finding,IN-2,A,TTM,short_term_debt,63007700,0,"equals LoansPayableCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,A,2015,da,298797,299000,"Depreciation 294,000 + AmortizationOfIntangibleAssets 5,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0001493152-16-007517))"
