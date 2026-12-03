@@ -3,16 +3,16 @@ meta,ticker,,TMDX
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,38150984831.388145
-meta,fingerprint_rows,,88169968249.318588
-meta,fingerprint_cols,,1196659160508.0383
-meta,sha256,,a51cea5fa58c3f2a7e4f6584b38f5f786428c942a6196dd7008f718f8cf8b1eb
+meta,fingerprint,,38022322331.167755
+meta,fingerprint_rows,,87269330747.775848
+meta,fingerprint_cols,,1191126672997.2393
+meta,sha256,,6382b64f734388f6ebb210d117f47a49d9789c4264eac993c5984e6eb9400f72
 meta,rows,,9
 meta,status,,R
-meta,counts,,565;26;4
-meta,insider_as_of,,2026-12-02
-meta,checked_at,,2026-12-02
-meta,run_id,,2026-12-02-0b5a14f57996
+meta,counts,,564;27;4
+meta,insider_as_of,,2026-12-03
+meta,checked_at,,2026-12-03
+meta,run_id,,2026-12-03-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -20,7 +20,7 @@ grid,6,value,,,,,,,,,,,,12-29,12-28,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,24.702764,27.616839,29.556633,32.517372,33.229953,33.993468,34.722408
 grid,8,value,,,,,,,,,,,,14657000,25844000,28356000,31385000,93459000,241623000,441540000,605494000,727650000
 grid,9,unconfirmed,,,,,,,,,,,,,,22952333.333333332,28528333.333333332,51066666.666666664,122155666.66666667,258874000,429552333.3333333,591561333.3333334
-grid,10,value,,,,,,,,,,,,,,,0.26323159543333335,0.2976011752,0.38797307433333333,0.5099734118666667,0.5743399968333333,0.6073820557333334
+grid,10,value,,,,,,,,,,,,,,,,,0.38797307433333333,0.5099734118666667,0.5743399968333333,0.6073820557333334
 grid,11,value,,,,,,,,,,,,,,0.4851386,0.5641104648666667,0.6627614971333333,0.6176301694666667,0.6383431331,0.5604372097333333,0.5340830909333333
 grid,12,value,,,,,,,,,,,,,,-1.1123527573333334,,,,-0.1814271354366667,0.07379502899666666,0.09526919294666668
 grid,13,value,,,,,,,,,,,,,,-0.41597958086666664,-0.3021415853666667,-0.23359822586666668,-0.18500360183333334,-0.040679799253333336,0.03863267924666666,0.07392232629666666
@@ -68,7 +68,7 @@ gstat,6,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,A,A,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,A,A,A,A,A,A,A
-gstat,10,,,,,,,,,,,,,,,,A,G,G,G,G,G
+gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,R,R,R,R,G,G,G
 gstat,12,,,,,,,,,,,,,,,A,,,,A,A,A
 gstat,13,,,,,,,,,,,,,,,G,G,A,A,A,G,G
@@ -164,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,1,,G
 panel,C17,value,109.05767999999999,,G
 panel,C18,value,109.05767999999999,,G
-family,IN-2,,306,14,0,A
+family,IN-2,,305,15,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
@@ -320,12 +320,13 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,8604000,7415000,7707000,6249000,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001564590-22-008045,OperatingLeaseLiabilityNoncurrent|0000950170-23-004652,OperatingLeaseLiabilityNoncurrent|0000950170-24-021155,OperatingLeaseLiabilityNoncurrent|0000950170-25-029104,OperatingLeaseLiabilityNoncurrent|0001193125-26-067032,OperatingLeaseLiabilityNoncurrent|0001193125-26-449827
 inexp,assets_avg,,,,,,,,,,,,,,73728000,128662500,143459500,206020000,491597000,755061500,936224500,1231984500
-instat,assets_avg,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
+instat,assets_avg,,,,,,,,,,,,,,G,A,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2018,long_term_debt,,33670000,"blank, but the filing reports it: the README selection gives 3.367e+07 (debt - short-term debt)"
 finding,IN-2,A,2018,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2019,long_term_debt,,34146000,"blank, but the filing reports it: the README selection gives 3.4146e+07 (debt - short-term debt)"
 finding,IN-2,A,2019,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-2,A,2020,assets_avg,,128662500,"blank, but the filing reports it: the README selection gives 1.28662e+08 ((Assets 2019-12-28 + Assets 2020-12-31) / 2)"
 finding,IN-2,A,2020,long_term_debt,,34657000,"blank, but the filing reports it: the README selection gives 3.4657e+07 (debt - short-term debt)"
 finding,IN-2,A,2020,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2021,long_term_debt,,35197000,"blank, but the filing reports it: the README selection gives 3.5197e+07 (debt - short-term debt)"
