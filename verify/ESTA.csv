@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ESTA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,13988633581.74765
 meta,fingerprint_rows,,54892658313.829811
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,449713661243.69977
 meta,sha256,,89421950739370478af70be684655c981c4847dac3d61c874b3e4d29867ff926
 meta,rows,,10
 meta,status,,A
-meta,counts,,625;26;0
+meta,counts,,680;26;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,20.541528,23.316102,23.972722,24.457793,25.600029,28.161761,29.620022,29.820536
 grid,8,value,,,,,,,,,,,34681000,61208000,89565000,84676000,126682000,161700000,165151000,166025000,211076000,264029000
-grid,9,unconfirmed,,,,,,,,,,,,,61818000,78483000,100307666.66666667,124352666.66666667,151177666.66666666,164292000,180750666.66666666,213710000
+grid,9,value,,,,,,,,,,,,,61818000,78483000,100307666.66666667,124352666.66666667,151177666.66666666,164292000,180750666.66666666,213710000
 grid,10,value,,,,,,,,,,,,,,0.6979538573333333,0.7483919770666666,0.7997218902,0.8224004030666666,0.7168354357000001,0.6092369055666667,0.6319774803666667
 grid,11,value,,,,,,,,,,,,,0.5477881134666666,0.6636751153666666,0.8059513770333333,0.8196502942,0.7321134090666667,0.5438699332,0.47151572303333333,0.5337291954
 grid,12,value,,,,,,,,,,,,,,,,,-0.2798067962,-0.2592878564,-0.2118662513,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,G,G,G,G,G,G,A,A
 gstat,12,,,,,,,,,,,,,,,,,,A,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,10,0,0,G
 family,CT-2,,10,0,0,G
 family,CT-3,,15,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,8,0,0,G
 family,CT-6,,27,0,0,G
 family,CT-7,,8,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,33,0,0,G
+family,SU-3,,22,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -346,5 +347,5 @@ finding,IN-3b,A,2023,da,2800000,,"accepted by exception EX4 (raw A): Amortizatio
 finding,IN-3b,A,2024,da,4700000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,100,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001688757-25-000019)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2025,da,6200000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 3,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001688757-26-000022)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2021,debt,51919000,,"FinanceLeaseLiability at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-01), whose comparative balance sheet re-reports 72 other balances at that date"
-finding,CT-4,A,2025,cash,-17484000,-14775000,CFO + CFI + CFF vs change in cash: 15.49% apart
 finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:219577000>0:0001688757-25-000019; LongTermDebtNoncurrent:219577000>0:0001688757-25-000060
+finding,CT-4,A,2025,cash,-17484000,-14775000,CFO + CFI + CFF vs change in cash: 15.49% apart

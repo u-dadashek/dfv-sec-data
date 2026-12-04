@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FHI
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,256759357987.41635
 meta,fingerprint_rows,,2096637341490.5598
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,7751320684371.3262
 meta,sha256,,7a06e13a7962c2c871452fcc896a1ab84bc2ee6f6152349fce844a9d06320f48
 meta,rows,,19
 meta,status,,R
-meta,counts,,1114;71;2
+meta,counts,,1202;72;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,99.923,99.925,100.609,100.313,100.668,100.721,100.475,99.116,97.411,96.949,97.259,96.503,93.597,85.762,83.858,79.426,75.101,72.34482192
 grid,8,value,,1223680000,1175950000,951943000,895114000,945706000,878365000,859250000,926609000,1143371000,1102924000,1135677000,1326894000,1448268000,1300447000,1445814000,1609574000,1632093000,1800663000,1971895000
-grid,9,unconfirmed,,,,1117191000,1007669000,930921000,906395000,894440333.3333334,888074666.6666666,976410000,1057634666.6666666,1127324000,1188498333.3333333,1303613000,1358536333.3333333,1398176333.3333333,1451945000,1562493666.6666667,1680776666.6666667,1801550333.3333333
+grid,9,value,,,,1117191000,1007669000,930921000,906395000,894440333.3333334,888074666.6666666,976410000,1057634666.6666666,1127324000,1188498333.3333333,1303613000,1358536333.3333333,1398176333.3333333,1451945000,1562493666.6666667,1680776666.6666667,1801550333.3333333
 grid,10,value,,,,,,0.8474942179666667,0.8033864504333333,0.7960733221666668,0.780112017,0.8424584109666666,0.8989077589333333,0.9063502926,0.8392904928666667,0.776185334,0.7159012411000001,0.6961975445666667,0.7115061530000001,0.7588601023333333,0.7984633476999999,0.8209099148
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,0.3617521153,0.36641455736666667,0.36699079560000003,0.4000214302333333,0.36435551336666666,0.36583666826666666,0.37655517890000006,0.31471253773333335,0.2643828127,0.23367923366666668,0.21515457959999998,0.20760926673333335,0.19952396156666666,0.2483895343,0.2586594560666667,
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G
 gstat,8,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,
@@ -168,8 +168,9 @@ family,IN-2,,607,20,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,9,0,A
 family,IN-3c,,,,,N
-family,IN-3d,,0,2,0,A
+family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,3,15,0,A
 family,CT-2,,,,,N
 family,CT-3,,42,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,16,1,2,R
 family,CT-6,,49,2,0,A
 family,CT-7,,1,15,0,A
 family,SU-1,,0,2,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,54,0,0,G
+family,SU-3,,34,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -291,7 +292,7 @@ instat,long_term_debt,,,,G,G,,,,,,,G,A,A,A,A,A,A,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,21000000,42500000,,,,,,,170000000,135000000,100000000,75000000,223350000,347581000,347843000,348106000,348369000,348565000
 instat,debt,,,,G,G,,,,,,,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,ShortTermBankLoansAndNotesPayable|0001193125-11-042224,ShortTermBankLoansAndNotesPayable|0001193125-11-042224,,,,,,,LinesOfCreditCurrent+LineOfCredit|0001056288-18-000004,LineOfCredit|0001056288-19-000004,LineOfCredit|0001056288-20-000015,LineOfCredit|0001056288-21-000008,LongTermDebt|0001056288-22-000022,LongTermDebt|0001056288-23-000006,LongTermDebt|0001056288-24-000006,LongTermDebt|0001056288-25-000004,LongTermDebt|0001056288-26-000007,LongTermDebt|0001056288-26-000030
+insrc,debt,,,,ShortTermBankLoansAndNotesPayable|0001193125-11-042224,ShortTermBankLoansAndNotesPayable|0001193125-11-042224,,,,,,,LinesOfCreditCurrent+LongTermLineOfCredit|0001056288-18-000004,LineOfCredit|0001056288-19-000004,LineOfCredit|0001056288-20-000015,LineOfCredit|0001056288-21-000008,LongTermDebt|0001056288-22-000022,LongTermDebt|0001056288-23-000006,LongTermDebt|0001056288-24-000006,LongTermDebt|0001056288-25-000004,LongTermDebt|0001056288-26-000007,LongTermDebt|0001056288-26-000030
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -353,6 +354,7 @@ finding,IN-3b,A,2017,da,10637000,11700000,"Depreciation 11,100,000 + Amortizatio
 finding,IN-3b,A,2018,da,17087000,19100000,"Depreciation 12,900,000 + AmortizationOfIntangibleAssets 6,200,000 exceed the combined D&A (DepreciationAndAmortization 2018-01-01..2018-12-31 (10-K 0001056288-19-000004))"
 finding,IN-3d,A,2010,debt,42500000,,"ShortTermBankLoansAndNotesPayable at 2010-12-31 is not reported again by the next 10-K (filed 2012-02-24), whose comparative balance sheet re-reports 66 other balances at that date"
 finding,IN-3d,A,2017,debt,170000000,,"LinesOfCreditCurrent at 2017-12-31 is not reported again by the next 10-K (filed 2019-02-22), whose comparative balance sheet re-reports 49 other balances at that date"
+finding,IN-3d,A,2017,debt,170000000,,"LongTermLineOfCredit at 2017-12-31 is not reported again by the next 10-K (filed 2019-02-22), whose comparative balance sheet re-reports 49 other balances at that date"
 finding,CT-1,A,2009,total_assets,912433000,912433000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmount 13,913,000), which the liabilities and equity leave out"
 finding,CT-1,A,2012,total_assets,1090061000,1082793000,assets vs liabilities + equity (+ minority interest): 0.67% apart
 finding,CT-1,A,2013,total_assets,1135797000,1120280000,assets vs liabilities + equity (+ minority interest): 1.37% apart

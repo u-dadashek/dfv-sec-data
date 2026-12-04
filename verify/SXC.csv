@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SXC
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,272758721831.80933
 meta,fingerprint_rows,,2493311230914.8213
 meta,fingerprint_cols,,9147296157012.9883
 meta,sha256,,61d0948ad3cb6c31aa76ff2c915af3f4f20eaeb315b1ddef850ad388d5d67c33
 meta,rows,,18
-meta,status,,A
-meta,counts,,1179;34;0
+meta,status,,R
+meta,counts,,1299;34;2
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,70,70,70,70,69.9,68.8,65,64.2,64.3,64.7,76.8,83,83,83.8,84.7,85.1,85.5,84.87485
 grid,8,value,,,1145000000,1326500000,1538900000,1914100000,1647700000,1472700000,1362700000,1223300000,1331500000,1450900000,1600300000,1333000000,1456000000,1972500000,2063200000,1935400000,1837300000,1896500000
-grid,9,unconfirmed,,,,,1336800000,1593166666.6666667,1700233333.3333333,,,1352900000,1305833333.3333333,1335233333.3333333,1460900000,1461400000,1463100000,1587166666.6666667,1830566666.6666667,1990366666.6666667,1945300000,1889733333.3333333
+grid,9,value,,,,,1336800000,1593166666.6666667,1700233333.3333333,,,1352900000,1305833333.3333333,1335233333.3333333,1460900000,1461400000,1463100000,1587166666.6666667,1830566666.6666667,1990366666.6666667,1945300000,1889733333.3333333
 grid,10,value,,,,,,,0.8612854468666667,,,0.6333170225333333,0.6141792468666667,0.6342660282,0.7287389366666667,0.7803478690333333,0.8453671675000001,0.9666869440000001,1.1176904281666666,1.2046931793333333,1.156754718,1.08684529
 grid,11,value,,,,,,,0.10385407794000001,,,0.09058625249333334,0.08764550648666665,0.09759163877999999,0.09978213591333333,,,,,,,
 grid,12,value,,,,,,,0.06898510233,,,0.059245105056666664,0.0403881592492,0.047233966912533336,0.028009702879200002,0.047448407850000006,0.062484123716666666,0.07823455827999999,0.09570711865666666,0.08468942472666667,0.051211541033333335,0.022340954809999997
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,,,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,A,,,A,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,A,,,A,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,G,,,A,A,A,G,,,,,,,
 gstat,12,,,,,,,,A,,,A,A,A,A,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,14,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,16,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,50,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,18,0,0,G
 family,CT-6,,40,5,0,A
 family,CT-7,,13,1,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,70,0,0,G
+family,SU-3,,50,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
 family,CP-3,,0,1,0,A
 family,CP-4,,0,2,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,2,R
 family,DV-1,,360,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -355,4 +356,6 @@ finding,CP-2,A,2014,revenue,1472700000,,"restated: Revenues first filed 1,472,70
 finding,CP-3,A,2010,cash,40100000,2700000,cash moved 14.9x from the prior year
 finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
+finding,CP-5,R,2013,basis,0,1,"quarter 2013-03-31: basis 0, the README gives 1 (1 break(s))"
+finding,CP-5,R,2013,basis,0,1,"quarter 2013-06-30: basis 0, the README gives 1 (1 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-10-28 0001445305-14-004497 first period 2014-09-30 (discontinued_operations, 2013-07-01..2013-09-30 389,900,000 > 373,400,000)"

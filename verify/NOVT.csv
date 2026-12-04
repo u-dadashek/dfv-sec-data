@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NOVT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,140587581986.45468
 meta,fingerprint_rows,,851159864756.31921
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,4311672149606.7358
 meta,sha256,,2d24d62ebec34451f6cc429756c0e053523a094694f6989d9babb83702117c27
 meta,rows,,18
 meta,status,,R
-meta,counts,,1174;28;1
+meta,counts,,1296;28;1
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,10-02
 grid,7,value,,,15.916,23.703,33.481,33.775,34.073,34.352,34.579,34.694,34.817,34.913,35.03,35.144,35.396,35.652,35.844,35.95,36.589,37.82
 grid,8,value,,,254388000,383516000,366280000,271498000,316910000,364706000,373598000,384758000,521290000,614337000,626099000,590623000,706793000,860903000,881662000,949245000,980600000,1086871000
-grid,9,unconfirmed,,,,,334728000,,,,,374354000,426548666.6666667,506795000,587242000,610353000,641171666.6666666,719439666.6666666,816452666.6666666,897270000,937169000,1005572000
+grid,9,value,,,,,334728000,,,,,374354000,426548666.6666667,506795000,587242000,610353000,641171666.6666666,719439666.6666666,816452666.6666666,897270000,937169000,1005572000
 grid,10,value,,,,,,,,,,0.9239819179666666,0.9129394078666667,0.8895171974666667,0.8473928822333333,0.7727650328666668,0.7147070320333334,0.6845257385333333,0.6957990938666666,0.7127166796333334,0.6848408946333334,0.601474695
 grid,11,value,,,,,,,,,,0.4431914933,0.41656707606666665,0.4055052906,0.36452081529999997,0.3573374139666667,0.3107466187666667,0.31082995473333336,0.3196160275666667,0.3397164101666667,0.33089208973333334,0.26526902813333336
 grid,12,value,,,,,,,,,,0.08705836221666667,0.09453002845666668,0.10554305066333332,0.08269421308333334,0.10479472792,0.08617605877333334,0.08934729593333333,0.0714824645,0.09121186704666667,0.08104206063333333,0.06192796992
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,,,,,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,A,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,G
 gstat,12,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,17,0,1,R
 family,CT-3,,50,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,16,2,0,A
 family,CT-6,,46,1,0,A
 family,CT-7,,14,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,71,0,0,G
+family,SU-3,,51,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -331,6 +332,7 @@ finding,IN-3b,A,TTM,da,73334000,,"accepted by exception EX4 (raw A): Amortizatio
 finding,IN-3c,A,2011,debt,78000000,68000000,"LongTermDebtCurrent and ShortTermBorrowings carry the same 10,000,000 and both are counted"
 finding,IN-3d,A,2011,debt,78000000,,"ShortTermBorrowings at 2011-12-31 is not reported again by the next 10-K (filed 2013-03-18), whose comparative balance sheet re-reports 84 other balances at that date"
 finding,IN-3d,A,2012,debt,50000000,,"LongTermDebt at 2012-12-31 is not reported again by the next 10-K (filed 2014-03-13), whose comparative balance sheet re-reports 87 other balances at that date"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:64000000>42500000:0001193125-14-098040
 finding,CT-2,R,2013,gross_profit,139449000,132227000,gross profit vs revenue - cost: 5.18% apart
 finding,CT-4,A,2010,cash,-7554000,-6547000,CFO + CFI + CFF vs change in cash: 13.33% apart
 finding,CT-4,A,2012,cash,10293000,10953000,CFO + CFI + CFF vs change in cash: 6.03% apart
@@ -350,4 +352,3 @@ finding,CP-2,A,2010,revenue,383516000,,"restated: SalesRevenueNet first filed 38
 finding,CP-2,A,2011,revenue,366280000,,"restated: SalesRevenueNet first filed 366,280,000 (2012-03-14), latest 304,296,000 (2014-03-13)"
 finding,CP-2,A,2012,revenue,271498000,,"restated: SalesRevenueNet first filed 271,498,000 (2013-03-18), latest 243,796,000 (2015-03-09)"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-08-07 0001193125-12-341006 first period 2012-06-29 (discontinued_operations, 2011-04-02..2011-07-01 101,370,000 > 82,609,000); 2014-05-06 0001193125-14-184884 first period 2014-03-28 (discontinued_operations, 2013-01-01..2013-03-29 83,114,000 > 75,071,000)"
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:64000000>42500000:0001193125-14-098040

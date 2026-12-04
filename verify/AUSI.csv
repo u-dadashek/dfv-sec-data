@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AUSI
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-4619512811.6846857
 meta,fingerprint_rows,,-54303959450.712776
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,-197614328235.43201
 meta,sha256,,5d611542ef410b442bb16624eb1ea7b5e580e52fa328288adc329374122e11de
 meta,rows,,17
 meta,status,,R
-meta,counts,,994;59;2
+meta,counts,,1073;59;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-20
 grid,5,value,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,02-28,02-29,02-28,02-28,02-28,02-29,02-28,02-28,02-28,02-29,02-28,02-28,02-28,02-29,02-28,02-28,08-31
 grid,7,value,,,,,,,,,,2.3250082859999996,18.783272,45.648202,54.762456,61.675566,76.805616,88.947803,99.379779,114.842561,127.114678,147.967526
 grid,8,value,,,,3439959,3335985,2717446,2337226,1155811,183032,0,,39274,821987,114923,100406,71000,56000,50000,278000,129000
-grid,9,unconfirmed,,,,,,3164463.3333333335,2796885.6666666665,2070161,1225356.3333333333,446281,,,,325394.6666666667,345772,95443,75802,59000,128000,152333.33333333334
+grid,9,value,,,,,,3164463.3333333335,2796885.6666666665,2070161,1225356.3333333333,446281,,,,325394.6666666667,345772,95443,75802,59000,128000,152333.33333333334
 grid,10,value,,,,,,,0.8476031173999999,1.7754795013333335,1.8407714127666666,1.5010042797666667,,,,0.7557340383033333,0.7565864371500001,0.06548313108333333,,,,0.10931673466666665
 grid,11,value,,,,,,0.3599393317,0.2983584318333333,1.1775404815333335,1.0823362045,1.0422589546666667,,,,2.2150743559433335,2.3520855600233332,1.637416699999961e-05,-0.04125339910966667,-0.032533270493,0.03311142919666666,0.09348336631333333
 grid,12,value,,,,,,,,,3.694464824666666,175.22027816733336,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,R,A,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,G,A,A,G,G,,A,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,,,,A,A,A,A,A,A,A
+gstat,9,,,,,,,G,A,A,A,A,,,,A,G,G,G,G,G,G
 gstat,10,,,,,,,,A,A,A,A,,,,A,G,G,,,,G
 gstat,11,,,,,,,G,G,G,G,G,,,,G,G,G,G,G,G,G
 gstat,12,,,,,,,,,,G,G,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,7,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,8,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,5,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,16,0,0,G
 family,CT-3,,43,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,10,0,1,R
 family,CT-6,,39,6,0,A
 family,CT-7,,12,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,1,R
+family,SU-2,,50,0,0,G
+family,SU-3,,29,1,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -353,6 +354,11 @@ finding,IN-3d,A,2022,debt,32470876,,"ConvertibleNotesPayable at 2022-02-28 is no
 finding,IN-3d,A,2022,debt,32470876,,"LongTermDebtAndCapitalLeaseObligationsCurrent at 2022-02-28 is not reported again by the next 10-K (filed 2023-05-26), whose comparative balance sheet re-reports 63 other balances at that date"
 finding,IN-3d,A,2022,debt,32470876,,"NotesAndLoansPayable at 2022-02-28 is not reported again by the next 10-K (filed 2023-05-26), whose comparative balance sheet re-reports 63 other balances at that date"
 finding,IN-3d,A,2025,debt,2165000,,"NotesPayable at 2025-02-28 is not reported again by the next 10-K (filed 2026-09-10), whose comparative balance sheet re-reports 50 other balances at that date"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:3508498>1451446:0000826253-13-000014; NotesPayable:4606436>1451446:0000826253-13-000014
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:2567556>1187598:0000826253-14-000018; LongTermDebtCurrent:4127545>1187598:0000826253-14-000018; NotesPayable:5315143>1187598:0000826253-14-000018
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:5940951>1322091:0001213900-17-009778; ConvertibleNotesPayableCurrent:2720700>1322091:0001213900-17-009778; LongTermDebtCurrent:4663690>1322091:0001213900-17-009778
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:8014999>1366922:0001213900-17-009780; ConvertibleNotesPayableCurrent:2720700>1366922:0001213900-17-009780; LongTermDebtCurrent:6648077>1366922:0001213900-17-009780; NotesPayableCurrent:3927468>1366922:0001213900-17-009780
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:11779000>4008000:0001213900-23-043575
 finding,CT-5,R,2017,eps,-3.43,-3.3252926652150436,EPS vs net income to common / weighted shares: 3.05% apart
 finding,CT-6,A,2014,net_income,-13860449,-12724158,"four quarters vs the year: 8.20% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2014,revenue,2337226,2888733,"four quarters vs the year: 19.09% apart (an older year: quarters may be as first filed, the year restated)"
@@ -378,8 +384,3 @@ finding,CP-4,A,2015,cfo,,,cfo changes definition from total operating cash flow 
 finding,CP-4,A,2017,revenue,,,revenue changes definition from a revenue total tag to goods and services revenue lines
 finding,CP-4,A,2019,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2019,revenue,,,revenue changes definition from goods and services revenue lines to a revenue total tag
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:3508498>1451446:0000826253-13-000014; NotesPayable:4606436>1451446:0000826253-13-000014
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:2567556>1187598:0000826253-14-000018; LongTermDebtCurrent:4127545>1187598:0000826253-14-000018; NotesPayable:5315143>1187598:0000826253-14-000018
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:5940951>1322091:0001213900-17-009778; ConvertibleNotesPayableCurrent:2720700>1322091:0001213900-17-009778; LongTermDebtCurrent:4663690>1322091:0001213900-17-009778
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:8014999>1366922:0001213900-17-009780; ConvertibleNotesPayableCurrent:2720700>1366922:0001213900-17-009780; LongTermDebtCurrent:6648077>1366922:0001213900-17-009780; NotesPayableCurrent:3927468>1366922:0001213900-17-009780
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:11779000>4008000:0001213900-23-043575

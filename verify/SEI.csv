@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SEI
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,73378347681.943619
 meta,fingerprint_rows,,223487646267.24231
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2621167038596.9121
 meta,sha256,,d77e0542aaca6b036aab843d00381289401fccf6a6bb32242b00f6e87adf27ac
 meta,rows,,12
 meta,status,,R
-meta,counts,,691;45;10
+meta,counts,,698;45;10
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,12.117,25.678,,,,,,,,
 grid,8,value,,,,,,,,,14205000,18157000,67395000,197196000,241687000,102976000,159189000,320005000,292947000,313091000,622205000,936430000
-grid,9,unconfirmed,,,,,,,,,,,33252333.333333332,94249333.33333333,168759333.33333334,180619666.66666666,167950666.66666666,194056666.66666666,257380333.33333334,308681000,409414333.3333333,623908666.6666666
+grid,9,value,,,,,,,,,,,33252333.333333332,94249333.33333333,168759333.33333334,180619666.66666666,167950666.66666666,194056666.66666666,257380333.33333334,308681000,409414333.3333333,623908666.6666666
 grid,10,value,,,,,,,,,,,,,0.47511541034229593,0.42664866333901075,0.3717839857333334,0.4501400768333334,0.5850739586333333,0.5865323088,0.4676918393,0.35366332089999997
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,0.1650027316396565,0.24167206271298983,0.18058463293094726,0.07898307122,0.03240313875333334,0.0715474559,0.09100341262333334,0.08843483585,0.07933773851666666
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,R,G,,,,,,,,
 gstat,8,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,G,G,A,A,A,A,A,A,A
@@ -164,12 +164,13 @@ panel,C15,value,5,,G
 panel,C16,value,5,,G
 panel,C17,value,1291.2971499999999,,G
 panel,C18,value,1640.5369599999997,,G
-family,IN-2,,373,8,3,R
+family,IN-2,,374,7,3,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,5,2,R
-family,IN-3c,,,,,N
+family,IN-3c,,0,1,0,A
 family,IN-3d,,0,7,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,11,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,30,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,2,0,0,G
 family,CT-6,,23,7,2,R
 family,CT-7,,1,8,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,3,R
-family,SU-3,,,,,N
+family,SU-2,,3,0,3,R
+family,SU-3,,3,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -286,12 +287,12 @@ insrc,total_liabilities,,,,,,,,,,,Liabilities|0001558370-18-001571,Liabilities|0
 inexp,short_term_debt,,,,,,,,,,,31000,0,35000,,,,1092000,0,8095000,4014000,47246000
 instat,short_term_debt,,,,,,,,,,,A,G,A,,,,G,G,G,G,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,2802000,0,13154000,,,,84883000,34863000,311105000,184086000,1675189000
+inexp,long_term_debt,,,,,,,,,,,2771000,0,13154000,,,,84883000,34863000,311105000,184086000,1675189000
 instat,long_term_debt,,,,,,,,,,,A,G,A,,,,G,G,G,G,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,2833000,0,13189000,,,,85975000,34863000,319200000,188100000,1722435000
-instat,debt,,,,,,,,,,,A,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,LinesOfCreditCurrent+NotesPayable+LineOfCredit|0001558370-18-001571,NotesPayable|0001558370-18-001571,LongTermLineOfCredit+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001697500-19-000009;0001697500-19-000024,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,NotesPayableCurrent+LongTermNotesPayable+LongTermLineOfCredit+FinanceLeaseLiability|0001697500-23-000013;0001558370-23-003344,LongTermDebt+FinanceLeaseLiability|0001697500-24-000052;0001697500-24-000023,LongTermDebt+FinanceLeaseLiability|0001697500-25-000013,LongTermDebt+FinanceLeaseLiability|0001628280-26-012501,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001628280-26-071604
+inexp,debt,,,,,,,,,,,2802000,0,13189000,,,,85975000,34863000,319200000,188100000,1722435000
+instat,debt,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
+insrc,debt,,,,,,,,,,,LinesOfCreditCurrent+NotesPayable+LongTermLineOfCredit|0001558370-18-001571,NotesPayable|0001558370-18-001571,LongTermLineOfCredit+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001697500-19-000009;0001697500-19-000024,FinanceLeaseLiability|,FinanceLeaseLiability|,FinanceLeaseLiability|,NotesPayableCurrent+LongTermNotesPayable+LongTermLineOfCredit+FinanceLeaseLiability|0001697500-23-000013;0001558370-23-003344,LongTermDebt+FinanceLeaseLiability|0001697500-24-000052;0001697500-24-000023,LongTermDebt+FinanceLeaseLiability|0001697500-25-000013,LongTermDebt+FinanceLeaseLiability|0001628280-26-012501,LongTermDebt+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001628280-26-071604
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,PreferredStockValue|0001628280-26-012501,PreferredStockValue|0001628280-26-012501,PreferredStockValue|0001628280-26-071604
@@ -322,8 +323,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,182148000,356108500,481839500,458484000,409059500,434399500,465436500,795589000,1636782000,3259220500
 instat,assets_avg,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2016,debt,2802000,2833000,"leaves out LinesOfCreditCurrent 31,000 that the README total includes; the README selection gives 2.833e+06 (LinesOfCreditCurrent + NotesPayable + LineOfCredit)"
-finding,IN-2,A,2016,long_term_debt,2320000,2802000,"equals LongTermLineOfCredit, which the README does not list for long_term_debt (undocumented tag); the README selection gives 2.802e+06 (debt - short-term debt)"
+finding,IN-2,A,2016,long_term_debt,2320000,2771000,"equals LongTermLineOfCredit, which the README does not list for long_term_debt (undocumented tag); the README selection gives 2.771e+06 (debt - short-term debt)"
 finding,IN-2,A,2016,short_term_debt,482000,31000,"NotesPayable 451,000 counted on the other side; the README does not say which side it is on; the README selection gives 31,000 (short-term debt)"
 finding,IN-2,R,2017,eps,288.434431,0.28,rescaled by 0.000970874 with no split or unit slip in the SEC filings; the README selection gives 0.28 (EarningsPerShareBasic 2017-01-01..2017-12-31 (10-K 0001558370-18-001571))
 finding,IN-2,R,2017,shares_basic,11762.67337,12117000,rescaled by 0.000970874 with no split or unit slip in the SEC filings; the README selection gives 1.2117e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2017-01-01..2017-12-31 (10-K 0001558370-18-001571))
@@ -333,13 +333,14 @@ finding,IN-2,A,2018,long_term_debt,,13154000,"blank, but the filing reports it: 
 finding,IN-2,A,2018,short_term_debt,,35000,"blank, but the filing reports it: the README selection gives 35,000 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,1678152000,1675189000,another split of the debt total than the README export rule; the README selection gives 1.67519e+09 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,44283000,47246000,another split of the debt total than the README export rule; the README selection gives 4.7246e+07 (short-term debt)
-finding,IN-3b,A,2016,debt,2802000,2971000,"NotesPayableCurrent 169,000 is reported at this date but not in debt (NotesPayable + LineOfCredit)"
+finding,IN-3b,A,2016,debt,2802000,2971000,"NotesPayableCurrent 169,000 is reported at this date but not in debt (LinesOfCreditCurrent + NotesPayable + LongTermLineOfCredit)"
 finding,IN-3b,R,2017,debt,0,33000,"CapitalLeaseObligationsCurrent 33,000 is reported at this date, more than the whole debt total (NotesPayable)"
 finding,IN-3b,A,2020,da,27021000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 779,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001697500-22-000011)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,R,2023,debt,34863000,71530000,"LongTermNotesPayable 71,530,000 is reported at this date, more than the whole debt total (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2024,debt,319200000,327325000,"LongTermDebtCurrent 8,125,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,2025,debt,188100000,192133000,"LongTermDebtCurrent 4,033,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,TTM,debt,1722435000,1766743000,"LongTermDebtCurrent 44,308,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
+finding,IN-3c,A,2016,debt,2802000,2771000,"LinesOfCreditCurrent 31,000 is counted beside NotesPayable 451,000, which may already hold it"
 finding,IN-3d,A,2017,debt,0,,"NotesPayable at 2017-12-31 is not reported again by the next 10-K (filed 2019-02-27), whose comparative balance sheet re-reports 57 other balances at that date"
 finding,IN-3d,A,2019,debt,163000,,"FinanceLeaseLiability at 2019-12-31 is not reported again by the next 10-K (filed 2021-02-23), whose comparative balance sheet re-reports 65 other balances at that date"
 finding,IN-3d,A,2020,debt,130000,,"FinanceLeaseLiability at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-24), whose comparative balance sheet re-reports 64 other balances at that date"

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MAR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,2773915779368.7324
 meta,fingerprint_rows,,22584388077600.516
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,89338719588128.703
 meta,sha256,,7ba5adc445186edf5653b25a80f02ceff6051b55142b4c42b0cd5da031b57f17
 meta,rows,,20
 meta,status,,A
-meta,counts,,1233;34;0
+meta,counts,,1364;34;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-02
 grid,5,value,2007,2009,2010,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,12-28,01-02,01-01,12-31,12-30,12-28,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,355.6,356.4,362.8,350.1,322.6,305,289.9,267.3,290.9,375.2,350.1,332.7,325.8,327.2,324.4,301.5,284.2,272.9,257.504397
 grid,8,value,12990000000,12879000000,10908000000,11691000000,12317000000,11814000000,12784000000,13796000000,14486000000,17072000000,22894000000,20758000000,20972000000,10571000000,13857000000,20773000000,23713000000,25100000000,26186000000,27420000000
-grid,9,unconfirmed,,,12259000000,11826000000,11638666666.666666,11940666666.666666,12305000000,12798000000,13688666666.666666,15118000000,18150666666.666668,,,17433666666.666668,15133333333.333334,15067000000,19447666666.666668,23195333333.333332,24999666666.666668,26235333333.333332
+grid,9,value,,,12259000000,11826000000,11638666666.666666,11940666666.666666,12305000000,12798000000,13688666666.666666,15118000000,18150666666.666668,,,17433666666.666668,15133333333.333334,15067000000,19447666666.666668,23195333333.333332,24999666666.666668,26235333333.333332
 grid,10,value,,,,,1.4440340196666668,1.6549362673333334,1.8429913193333334,1.9649894413333335,2.069916619666667,1.7977053503333333,1.4417423455999998,,,0.7195464504666668,0.6122896413333333,0.6004251135333333,0.7718869733,0.9107492808333334,0.9607564540999999,0.9749213298666666
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,0.11701435547666666,0.15170850014333334,0.1874316457,0.20862806693333336,0.21001068096666667,0.24291809776666665,0.20102294618000002,0.18165791408,,,0.09056093003,0.07076169218,0.08714808751000001,0.11372165291666668,0.14207497073333333,0.15146053056666667,
@@ -67,7 +67,7 @@ gstat,5,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,G,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G,G,G,G
-gstat,9,,,,A,A,A,A,A,A,A,A,A,,,A,A,A,A,A,A,A
+gstat,9,,,,G,G,G,G,G,G,G,G,A,,,G,G,G,G,G,G,G
 gstat,10,,,,,,G,G,G,G,G,G,A,,,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,G,G,G,A,A,A,A,A,,,G,G,G,G,G,G,
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,7,0,A
 family,CT-1,,19,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,50,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,19,1,0,A
 family,CT-6,,48,5,0,A
 family,CT-7,,8,9,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,76,0,0,G
+family,SU-3,,55,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -325,6 +326,13 @@ insrc,assets_avg,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Asse
 finding,IN-3b,A,2013,da,127000000,175000000,"Depreciation 107,000,000 + AmortizationOfIntangibleAssets 68,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2012-12-29..2013-12-31 (10-K 0001445305-14-000495))"
 finding,IN-3d,A,2010,debt,2829000000,,"LongTermDebt at 2010-12-31 is not reported again by the next 10-K (filed 2012-02-16), whose comparative balance sheet re-reports 76 other balances at that date"
 finding,IN-3d,A,2011,debt,2171000000,,"LongTermDebt at 2011-12-30 is not reported again by the next 10-K (filed 2013-02-20), whose comparative balance sheet re-reports 80 other balances at that date"
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:900000000>296000000:0001628280-21-002433; LongTermDebtAndCapitalLeaseObligations:9203000000>296000000:0001628280-21-002433; LongTermDebtAndCapitalLeaseObligationsCurrent:1173000000>296000000:0001628280-21-002433
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:1050000000>281000000:0001628280-22-002666; LongTermDebtAndCapitalLeaseObligations:9333000000>281000000:0001628280-22-002666; LongTermDebtAndCapitalLeaseObligationsCurrent:805000000>281000000:0001628280-22-002666
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:9380000000>231000000:0001628280-23-003485; LongTermDebtAndCapitalLeaseObligationsCurrent:684000000>231000000:0001628280-23-003485
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:11320000000>187000000:0001628280-24-004372; LongTermDebtAndCapitalLeaseObligationsCurrent:553000000>187000000:0001628280-24-004372
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:13138000000>179000000:0001628280-25-004818; LongTermDebtAndCapitalLeaseObligationsCurrent:1309000000>179000000:0001628280-25-004818
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:14995000000>143000000:0001048286-26-000007; LongTermDebtAndCapitalLeaseObligationsCurrent:1209000000>143000000:0001048286-26-000007
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:16434000000>131000000:0001048286-26-000043; LongTermDebtAndCapitalLeaseObligationsCurrent:409000000>131000000:0001048286-26-000043
 finding,CT-5,A,2007,eps,1.83,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2015,cfo,1430000000,1515000000,"four quarters vs the year: 5.61% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2016,cfo,1582000000,1682000000,"four quarters vs the year: 5.95% apart (an older year: quarters may be as first filed, the year restated)"
@@ -349,10 +357,3 @@ finding,CP-4,A,2014,da,,,da changes definition from a combined D&A tag to deprec
 finding,CP-4,A,2018,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-4,A,2022,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-05-10 0001628280-18-006463 first period 2018-03-31 (recast, 2017-01-01..2017-03-31 5,561,000,000 > 4,912,000,000)"
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:900000000>296000000:0001628280-21-002433; LongTermDebtAndCapitalLeaseObligations:9203000000>296000000:0001628280-21-002433; LongTermDebtAndCapitalLeaseObligationsCurrent:1173000000>296000000:0001628280-21-002433
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:1050000000>281000000:0001628280-22-002666; LongTermDebtAndCapitalLeaseObligations:9333000000>281000000:0001628280-22-002666; LongTermDebtAndCapitalLeaseObligationsCurrent:805000000>281000000:0001628280-22-002666
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:9380000000>231000000:0001628280-23-003485; LongTermDebtAndCapitalLeaseObligationsCurrent:684000000>231000000:0001628280-23-003485
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:11320000000>187000000:0001628280-24-004372; LongTermDebtAndCapitalLeaseObligationsCurrent:553000000>187000000:0001628280-24-004372
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:13138000000>179000000:0001628280-25-004818; LongTermDebtAndCapitalLeaseObligationsCurrent:1309000000>179000000:0001628280-25-004818
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:14995000000>143000000:0001048286-26-000007; LongTermDebtAndCapitalLeaseObligationsCurrent:1209000000>143000000:0001048286-26-000007
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:16434000000>131000000:0001048286-26-000043; LongTermDebtAndCapitalLeaseObligationsCurrent:409000000>131000000:0001048286-26-000043

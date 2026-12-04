@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ARCT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,13282862665.828314
 meta,fingerprint_rows,,68457450202.583954
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,458054579730.50372
 meta,sha256,,08f00907408cca42189be456b74982dcad9e5771fcfc06dc62d0b28322c18b55
 meta,rows,,9
 meta,status,,R
-meta,counts,,525;11;1
+meta,counts,,568;11;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,26.317,26.445,26.628,27,27.386,28.461
 grid,8,value,,,,,,,,,,,,15753000,20789000,9539000,12359000,205999000,166799000,152310000,82031000,30513000
-grid,9,unconfirmed,,,,,,,,,,,,,,15360333.333333334,14229000,75965666.66666667,128385666.66666667,175036000,133713333.33333333,88284666.66666667
+grid,9,value,,,,,,,,,,,,,,15360333.333333334,14229000,75965666.66666667,128385666.66666667,175036000,133713333.33333333,88284666.66666667
 grid,10,value,,,,,,,,,,,,,,,0.13056071342666667,0.18373350152666668,0.29874225216666667,0.4205421552333333,0.34656266716666667,0.26104486126666665
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,9,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,21,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,0,G
 family,CT-6,,24,0,0,G
 family,CT-7,,6,1,0,A
 family,SU-1,,0,0,1,R
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,27,0,0,G
+family,SU-3,,16,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -326,6 +327,7 @@ finding,IN-2,A,2018,long_term_debt,,9911000,"blank, but the filing reports it: t
 finding,IN-2,A,2018,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2019,debt,15450000,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-01), whose comparative balance sheet re-reports 44 other balances at that date"
 finding,IN-3d,A,2020,debt,15300000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-01), whose comparative balance sheet re-reports 44 other balances at that date"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:40633000>15300000:0001564590-22-007832
 finding,CT-4,A,2023,cash,-45087000,-99878000,CFO + CFI + CFF vs change in cash: 54.86% apart
 finding,CT-4,A,2025,cash,-61119000,-6119000,CFO + CFI + CFF vs change in cash: 89.99% apart
 finding,CT-7,A,2019,retained_earnings,-26794000,-25991000,retained earnings change vs net income - dividends: 3.00% apart
@@ -333,4 +335,3 @@ finding,SU-1,R,TTM,capex,36000,,"capex is positive (36,000); outlays are negativ
 finding,CP-3,A,2020,cash,462895000,71353000,cash moved 6.49x from the prior year
 finding,CP-3,A,2020,equity,396553000,25792000,equity moved 15.4x from the prior year
 finding,CP-3,A,2020,total_assets,476456000,82143000,total_assets moved 5.8x from the prior year
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:40633000>15300000:0001564590-22-007832

@@ -1,29 +1,29 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EP
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,2858424548.9973526
-meta,fingerprint_rows,,15174369471.826572
-meta,fingerprint_cols,,121089999546.44424
-meta,sha256,,3e1c10004c3c8bc591228bfae25896f3bb99f241b5c6e95d61d2ad3019abd3e4
+meta,fingerprint,,2856836664.0019031
+meta,fingerprint_rows,,15166430046.849325
+meta,fingerprint_cols,,121032306391.69452
+meta,sha256,,3560c1596a9546d52991e536092f4a1c1ec86755518881f6ecb4ac2e7cae40bc
 meta,rows,,17
 meta,status,,R
-meta,counts,,887;37;3
+meta,counts,,943;38;3
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,20.1218295,21.04079825,,,,,,,,,,14.630168,21.003563,22.71889,30.064856,34.056054,41.637341
 grid,8,value,,,,,,,,,,,0,465455,5859089,7727834,27903895,52886874,40076291,43650292,34203000,31236000
-grid,9,unconfirmed,,,,,,,,,,,,,2108181.3333333335,4684126,13830272.666666666,29506201,40289020,45537819,39309861,36363097.333333336
+grid,9,value,,,,,,,,,,,,,2108181.3333333335,4684126,13830272.666666666,29506201,40289020,45537819,39309861,36363097.333333336
 grid,10,value,,,,,,,,,,,,,0.43084351586666664,0.6622416227,0.8348644437999999,0.8245392355333333,0.7558934122739851,0.587041336439808,0.4173484912731414,0.35346667996582304
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
-grid,13,value,,,,,,,,,,,,,,,,,-0.014043335122409037,-0.06858205512974437,,
+grid,13,value,,,,,,,,,,,,,,,,,-0.012526500989075706,-0.06706522099641103,,
 grid,14,value,,,,,,,,,,,,,,,,,,,,
 grid,15,value,,,,,,,,,,,,,,,,,,,,
 grid,16,value,,,,,,,,,,,,,,,,,,,-0.6963676432417234,-1.2830595717433981
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,,,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,G,G,A,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,G,G,A,A,A,G,G,G
 gstat,10,,,,,,,,,,,,,,G,G,A,A,A,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -168,8 +168,9 @@ family,IN-2,,429,12,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,5,0,A
 family,IN-3c,,0,1,0,A
-family,IN-3d,,0,4,0,A
+family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,16,0,1,R
 family,CT-2,,,,,N
 family,CT-3,,33,0,1,R
@@ -178,8 +179,8 @@ family,CT-5,,7,3,0,A
 family,CT-6,,36,2,0,A
 family,CT-7,,15,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,38,0,0,G
+family,SU-3,,18,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -328,8 +329,8 @@ finding,IN-2,A,2016,long_term_debt,,58844,"blank, but the filing reports it: the
 finding,IN-2,A,2016,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2021,long_term_debt,826416,646311,"equals CapitalLeaseObligations, which the README does not list for long_term_debt (undocumented tag); the README selection gives 646,311 (debt - short-term debt)"
 finding,IN-2,A,2021,short_term_debt,13031192,13211297,another split of the debt total than the README export rule; the README selection gives 1.32113e+07 (short-term debt)
-finding,IN-2,A,2022,debt,8533373,9081065,"leaves out LongTermDebtAndCapitalLeaseObligations 547,692 that the README total includes; the README selection gives 9.08106e+06 (DebtCurrent + NotesPayableCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent)"
-finding,IN-2,A,2022,long_term_debt,1333962,1624679,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2022,debt,8004078,9081065,"leaves out NotesPayableCurrent 1,076,987 that the README total includes; the README selection gives 9.08106e+06 (DebtCurrent + NotesPayableCurrent + LongTermDebtAndCapitalLeaseObligations + FinanceLeaseLiabilityCurrent)"
+finding,IN-2,A,2022,long_term_debt,804667,1624679,"equals CapitalLeaseObligations, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.62468e+06 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,7199411,7456386,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 7.45639e+06 (short-term debt)"
 finding,IN-2,R,2023,long_term_debt,-671407,4552550,no reported fact or documented sum of facts equals this value; the README selection gives 4.55255e+06 (debt - short-term debt)
 finding,IN-2,A,2023,short_term_debt,5701004,477047,"equals DebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 477,047 (short-term debt)"
@@ -343,8 +344,11 @@ finding,IN-3b,A,2024,debt,11666819,11736371,"LongTermDebtCurrent 69,552 is repor
 finding,IN-3c,A,2019,debt,7908526,7811822,"ConvertibleNotesPayableCurrent and NotesPayableCurrent carry the same 96,704 and both are counted"
 finding,IN-3d,A,2019,debt,7908526,,"ConvertibleNotesPayableCurrent at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-31), whose comparative balance sheet re-reports 37 other balances at that date"
 finding,IN-3d,A,2019,debt,7908526,,"LongTermDebtNoncurrent at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-31), whose comparative balance sheet re-reports 37 other balances at that date"
+finding,IN-3d,A,2022,debt,8004078,,"CapitalLeaseObligations at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-28), whose comparative balance sheet re-reports 61 other balances at that date"
 finding,IN-3d,A,2024,debt,11666819,,"FinanceLeaseLiabilityCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-13), whose comparative balance sheet re-reports 57 other balances at that date"
 finding,IN-3d,A,2024,debt,11666819,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-13), whose comparative balance sheet re-reports 57 other balances at that date"
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:137256>47366:0001072613-18-000257; ConvertibleNotesPayableCurrent:137256>47366:0001072613-18-000536
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:7719703>1925396:0001072613-21-000331; NotesPayableCurrent:7719703>1925396:0001072613-21-000426
 finding,CT-1,R,2010,total_assets,377155,149293090,assets vs liabilities + equity (+ minority interest): 99.75% apart
 finding,CT-3,R,2023,short_term_debt,5701004,5029597,short-term debt above total debt
 finding,CT-5,A,2011,eps,-1013392,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
@@ -360,5 +364,3 @@ finding,CP-3,A,2021,cash,3611871,157695,cash moved 22.9x from the prior year
 finding,CP-3,A,2025,debt,1664000,11666819,debt moved 0.143x from the prior year
 finding,CP-4,A,2020,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:137256>47366:0001072613-18-000257; ConvertibleNotesPayableCurrent:137256>47366:0001072613-18-000536
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:7719703>1925396:0001072613-21-000331; NotesPayableCurrent:7719703>1925396:0001072613-21-000426

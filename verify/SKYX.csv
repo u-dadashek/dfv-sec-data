@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SKYX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,2839821725.0342979
 meta,fingerprint_rows,,6377721229.4764462
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,70934337834.150909
 meta,sha256,,6dabb9eb2ea9ac0bb087b882af638632a6674e714d21f6a447e8ccfe13ce72d9
 meta,rows,,12
 meta,status,,R
-meta,counts,,668;50;1
+meta,counts,,711;50;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,2012,2013,2014,2015,2016,2017,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,64.943703,79.492181,88.370852,99.766866,108.757074,136.168693
 grid,8,value,,,,,,,,,,,0,2885007,7014978,7700948,43109,32022,58785762,86276876,92009949,97972330
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,19620297.666666668,48364886.666666664,79024195.66666667,92086385
+grid,9,value,,,,,,,,,,,,,,,,,19620297.666666668,48364886.666666664,79024195.66666667,92086385
 grid,10,value,,,,,,,,,,,,,,,,,,0.7326967314789999,1.2285783916,1.4372083586666669
 grid,11,value,,,,,,,,,,,,,,,,,0.09124390428673333,0.25509973861673335,0.44178405956666666,0.5648515978333334
 grid,12,value,,,,,,,,,,,,,,,,,,-0.3504456933333333,-0.2760363603,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,G,A,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,3,8,0,A
 family,CT-2,,9,1,0,A
 family,CT-3,,21,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,0,G
 family,CT-6,,23,3,0,A
 family,CT-7,,7,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,28,0,0,G
+family,SU-3,,15,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,0,1,0,A
@@ -345,6 +346,8 @@ finding,IN-3b,A,2023,debt,18266053,23990182,"NotesPayableCurrent 5,724,129 is re
 finding,IN-3b,A,2024,debt,20107705,24118873,"NotesPayableCurrent 4,011,168 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2025,debt,19335843,19692317,"NotesPayableCurrent 356,474 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3d,A,2016,debt,3422294,,"LongTermDebt at 2016-12-31 is not reported again by the next 10-K (filed 2018-04-02), whose comparative balance sheet re-reports 47 other balances at that date"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:2194133>1319565:0000721748-15-000190
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:4487234>1400117:0000721748-15-000190
 finding,CT-1,A,2013,total_assets,1438928,1403488,"assets vs liabilities + equity (+ minority interest): 2.46% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000721748-15-000190) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 35,440 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2016,total_assets,12462867,-31966144,"assets vs liabilities + equity (+ minority interest): 138.99% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0000721748-17-000213) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 44,429,011 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2017,total_assets,10422656,-35366355,"assets vs liabilities + equity (+ minority interest): 129.47% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001721868-18-000236) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 45,789,011 between them is redeemable or temporary equity the identity leaves out"
@@ -371,5 +374,3 @@ finding,CP-3,A,2016,cash,4125888,450868,cash moved 9.15x from the prior year
 finding,CP-3,A,2016,debt,3422294,243800,debt moved 14x from the prior year
 finding,CP-4,A,2016,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2016-08-15 0000721748-16-001565 first period 2016-06-30 (recast, 2015-01-01..2015-06-30 2,219,138 > 3,602,429); 2017-08-14 0000721748-17-000536 first period 2017-06-30 (recast, 2016-01-01..2016-06-30 2,219,138 > 3,602,429); 2018-11-14 0001721868-18-000676 first period 2018-09-30 (recast, 2017-04-01..2017-06-30 2,504,751 > 1,415,247)"
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:2194133>1319565:0000721748-15-000190
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:4487234>1400117:0000721748-15-000190

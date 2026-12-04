@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RMR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,62440597830.873375
 meta,fingerprint_rows,,395034460781.79602
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1790868818173.0996
 meta,sha256,,ca5dbbf7f3bde58beff8e780a1029e994a9257ab9f02882dc75f450b748d9fa8
 meta,rows,,14
 meta,status,,R
-meta,counts,,814;33;2
+meta,counts,,889;31;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30
 grid,7,value,,,,,,,,16,16.005,16.032,16.077,16.132,16.194,16.266,16.338,16.426,16.532,16.644,16.778,16.778
 grid,8,value,,,,,,,285046000,192936000,266940000,271728000,404979000,713368000,589505000,607238000,832503000,962316000,897613000,700284000,643208000,643208000
-grid,9,unconfirmed,,,,,,,,,248307333.33333334,243868000,314549000,463358333.3333333,569284000,636703666.6666666,676415333.3333334,800685666.6666666,897477333.3333334,853404333.3333334,747035000,747035000
+grid,9,value,,,,,,,,,248307333.33333334,243868000,314549000,463358333.3333333,569284000,636703666.6666666,676415333.3333334,800685666.6666666,897477333.3333334,853404333.3333334,747035000,747035000
 grid,10,value,,,,,,,,,,0.7462051294,0.8325975344333333,0.9608319197666667,1.0005477673666667,1.0372748317333333,1.1650884987333334,1.444556726,1.5702851213333335,1.3658555011333335,1.1010364497,1.1010364497
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,0.34796906273333333,,,,,,,,0.28578890796666667,0.21740842116666667,0.11694157913333332,0.11694157913333332
@@ -66,20 +66,20 @@ grid,52,value,,,,,,,,,,,,,,,,0.3952770490227051,0,,0,0
 gstat,5,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,8,,,,,,,,G,G,G,G,G,G,G,G,A,A,G,G,G,G
-gstat,9,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A
-gstat,10,,,,,,,,,,,G,G,G,G,G,A,A,A,A,G,G
+gstat,8,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,9,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,10,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,G,,,,,,,,G,G,G,G
 gstat,13,,,,,,,,,,,,,,,,,,,,,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,,,,,,,
-gstat,16,,,,,,,,,,G,G,G,G,G,G,A,A,A,A,G,G
+gstat,16,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,17,,,,,,,,,,G,G,G,G,A,A,A,A,A,A,R,R
-gstat,18,,,,,,,,,,G,G,G,G,G,G,A,A,A,A,G,G
-gstat,19,,,,,,,,,,G,G,G,G,G,G,A,A,A,,,
-gstat,20,,,,,,,,,,G,G,G,G,G,G,A,A,A,A,G,G
-gstat,21,,,,,,,,,G,G,G,G,G,G,G,A,A,G,G,G,G
+gstat,18,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,19,,,,,,,,,,G,G,G,G,G,G,G,G,G,,,
+gstat,20,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,21,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,22,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,A,A,,A,A
 gstat,24,,,,,,,,,,,,,,,,,A,A,,A,A
@@ -170,16 +170,17 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,13,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,30,0,0,G
 family,CT-4,,12,0,0,G
 family,CT-5,,13,0,0,G
-family,CT-6,,26,8,2,R
+family,CT-6,,26,6,2,R
 family,CT-7,,0,11,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,45,0,0,G
+family,SU-3,,30,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -331,12 +332,11 @@ finding,IN-2,A,2026,short_term_debt,140465000,0,"equals NotesPayable, which the 
 finding,IN-2,A,TTM,long_term_debt,45000000,185465000,"equals LongTermLineOfCredit, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.85465e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,140465000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3d,A,2024,debt,86258000,,"SecuredDebt at 2024-09-30 is not reported again by the next 10-K (filed 2025-11-12), whose comparative balance sheet re-reports 53 other balances at that date"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:136168000>44586000:0001644378-25-000043
 finding,CT-6,A,2020,net_income,28792000,49420000,"four quarters vs the year: 41.74% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,35696000,53091000,"four quarters vs the year: 32.76% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,34004000,52451000,"four quarters vs the year: 35.17% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2022,revenue,832503000,199980000,"four quarters vs the year: 75.98% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,net_income,57147000,87879000,"four quarters vs the year: 34.97% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2023,revenue,962316000,236164000,"four quarters vs the year: 75.46% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,net_income,23130000,38510000,"four quarters vs the year: 39.94% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2025,net_income,17596000,29402000,"four quarters vs the year: 40.15% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,R,2026,net_income,10704000,26404000,four quarters vs the year: 59.46% apart
@@ -356,4 +356,3 @@ finding,CP-2,A,2022,revenue,832503000,,"restated: RevenueFromContractWithCustome
 finding,CP-2,A,2023,revenue,962316000,,"restated: RevenueFromContractWithCustomerExcludingAssessedTax first filed 962,316,000 (2023-11-15), latest 236,164,000 (2025-11-12)"
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:136168000>44586000:0001644378-25-000043

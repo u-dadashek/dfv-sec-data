@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PALI
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1402648582.3363359
 meta,fingerprint_rows,,-13902814847.412573
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,50561624099.001015
 meta,sha256,,d400c58396a5e8b2fccc36d70260e15c96cd8bc19bdca4cae30607b6116a2d55
 meta,rows,,18
 meta,status,,R
-meta,counts,,990;21;19
+meta,counts,,1025;22;19
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,0.0006165266667,0.012413032,0.0586874,0.45601420000000004,1.416471,55.669821,174.442971
 grid,8,value,,,,733438,390625,407708,110000,18833,10417,16246,260000,260000,15394,13520,,0,250000,0,0,500000
-grid,9,unconfirmed,,,,,,510590.3333333333,302777.6666666667,178847,46416.666666666664,15165.333333333334,95554.33333333333,178748.66666666666,178464.66666666666,96304.66666666667,,,,83333.33333333333,83333.33333333333,166666.66666666666
+grid,9,value,,,,,,510590.3333333333,302777.6666666667,178847,46416.666666666664,15165.333333333334,95554.33333333333,178748.66666666666,178464.66666666666,96304.66666666667,,,,83333.33333333333,83333.33333333333,166666.66666666666
 grid,10,value,,,,,,,0.04152117819,0.024033537645666667,0.003013419670033333,0.0006979906972,0.005193417624866667,0.013074981447166666,0.013505839499333335,0.009214611550666668,,,,0.005590027389999999,0.005590027389999999,0.002655661605
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,-5.034424291333333,-4.943074401,-4.794744491666667,-5.618150454333333,,,,,,-4.566082173666667,-5.650492447333334,-7.4401099403333335,-9.891355586333335,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,R,G,R,G,R,R,R
 gstat,8,,,,,G,G,G,G,G,G,G,G,G,G,G,,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,A,A,A,A,,,,A,A,A
+gstat,9,,,,,,,G,G,G,G,G,G,G,G,G,,,,G,G,G
 gstat,10,,,,,,,,G,G,G,G,G,G,G,G,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,A,A,A,G,,,,,,A,A,G,G,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,43,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,7,0,0,G
 family,CT-6,,44,2,0,A
 family,CT-7,,10,4,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,17,R
-family,SU-3,,0,2,2,R
+family,SU-2,,21,0,17,R
+family,SU-3,,14,3,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -351,6 +352,7 @@ finding,SU-2,R,TTM,shares,174442971,,"shares 174,442,971 is more than 100x away 
 finding,SU-2,R,TTM,shares_basic,209248243.3,,"shares_basic 209,248,243 is more than 100x away from the company median 18,986"
 finding,SU-2,R,TTM,shares_diluted,209248243.3,,"shares_diluted 209,248,243 is more than 100x away from the company median 18,986"
 finding,SU-2,R,TTM,shares_outstanding,174442971,,"shares_outstanding 174,442,971 is more than 100x away from the company median 18,986"
+finding,SU-3,A,2020,shares_basic,616.5266667,12413.032,"shares_basic 617 against FY2021's 12,413 (20.13x): a product of the filer's splits (0.0769231, 0.05, 0.166667, 0.02, 0.0666667); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)"
 finding,SU-3,R,2020,shares_outstanding,3843.489556,616.5266667,"shares outstanding 3,843 is 6.23x the weighted count 617"
 finding,SU-3,R,2022,shares_outstanding,196287.0667,58687.4,"shares outstanding 196,287 is 3.34x the weighted count 58,687"
 finding,SU-3,A,2024,shares_outstanding,2768646,1416471,"shares outstanding 2,768,646 is 1.95x the weighted count 1,416,471"

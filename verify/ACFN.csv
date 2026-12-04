@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ACFN
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,1225999023.4091866
-meta,fingerprint_rows,,20838375885.842262
-meta,fingerprint_cols,,36770214109.400551
-meta,sha256,,ff1257722967d12cf29392b96bac1537ea8f21325940a24b9d86431d6bde25c3
+meta,fingerprint,,1225999009.4091866
+meta,fingerprint_rows,,20838375780.842262
+meta,fingerprint_cols,,36770213143.400551
+meta,sha256,,8a78c1c1af09f508abec43962fc7b0045c98d567307bd2d172a42f649e0adb38
 meta,rows,,18
 meta,status,,R
-meta,counts,,1085;98;8
+meta,counts,,1199;99;8
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,0.7152958429,0.9318532999,1.091349586,1.118161461,1.18222247,1.4277167530000001,1.6751484909999999,1.780458538,1.8388946780000002,1.846207007,2.21838584,2.479567258,2.4804422379999997,2.481067223,2.484,2.487,2.496,2.534714
 grid,8,value,,,9219000,14244000,17539000,17857000,19980000,19560000,19055000,8659000,4350000,5087000,5490000,5922000,6776000,7000000,8059000,10986000,11478000,9684000
-grid,9,unconfirmed,,,,,13667333.333333334,,,,,,,6032000,4975666.666666667,5499666.666666667,6062666.666666667,6566000,7278333.333333333,8681666.666666666,10174333.333333334,10716000
+grid,9,value,,,,,13667333.333333334,,,,,,,6032000,4975666.666666667,5499666.666666667,6062666.666666667,6566000,7278333.333333333,8681666.666666666,10174333.333333334,10716000
 grid,10,value,,,,,,,,,,,,0.5871111954666667,0.8262494880000001,1.0567989476666666,1.200516993,1.177467728,1.259765099,1.314440544,1.2461584101333332,0.9913246269
 grid,11,value,,,,,,,,,,,,0.5768573354333334,0.7667835811,1.1122830839666666,1.1370450023,1.1896366126666666,1.2511554143333334,1.1955564734333333,1.1536370451666667,0.8521149592666667
 grid,12,value,,,,,,,,,,,,,,,,,,,-0.10379947783333333,-0.09494916413466668
@@ -66,8 +66,8 @@ grid,52,value,,,,0.006817094588943715,0.3408380630499388,0.30681106688844006,0.1
 gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,G,G,G,G
-gstat,8,,,,G,G,A,A,G,G,A,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,,,,,,,A,A,A,A,A,A,A,A,A
+gstat,8,,,,G,G,A,A,A,G,A,G,G,G,G,G,G,G,G,G,G,G
+gstat,9,,,,,,A,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,A,A,A,A,G,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,,G,G
@@ -170,16 +170,17 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,15,0,3,R
 family,CT-3,,45,0,1,R
 family,CT-4,,13,2,0,A
 family,CT-5,,15,0,3,R
-family,CT-6,,37,10,0,A
+family,CT-6,,35,11,0,A
 family,CT-7,,11,4,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,68,0,0,G
+family,SU-3,,48,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -401,6 +402,7 @@ finding,CT-5,R,2022,eps,-0.3200074519,-0.2551321439951165,EPS vs net income to c
 finding,CT-6,A,2011,cfo,-7839000,-8355000,"four quarters vs the year: 6.18% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2011,revenue,17539000,18928000,"four quarters vs the year: 7.34% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2012,revenue,17857000,19419000,"four quarters vs the year: 8.04% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2013,revenue,19980000,21756000,"four quarters vs the year: 8.16% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2015,revenue,19055000,16548000,"four quarters vs the year: 13.16% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,net_income,-2001000,-2061000,"four quarters vs the year: 2.91% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2019,net_income,-618000,-647000,"four quarters vs the year: 4.48% apart (an older year: quarters may be as first filed, the year restated)"
@@ -427,4 +429,4 @@ finding,CP-4,A,2019,interest_expense,,,interest_expense changes definition from 
 finding,CP-4,A,2020,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2023,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-08-09 0000880984-12-000016 first period 2012-06-30 (discontinued_operations, 2011-04-01..2011-06-30 10,719,000 > 4,107,000); 2013-03-18 0000880984-13-000004 first period 2012-12-31 (discontinued_operations, 2012-07-01..2012-09-30 5,052,000 > 4,713,000); 2014-03-17 0000880984-14-000004 first period 2013-12-31 (discontinued_operations, 2012-01-01..2012-12-31 19,419,000 > 17,857,000); 2015-11-16 0001493152-15-005575 first period 2015-09-30 (discontinued_operations, 2014-07-01..2014-09-30 5,639,000 > 5,168,000); 2016-11-14 0001493152-16-014938 first period 2016-09-30 (discontinued_operations, 2015-01-01..2015-09-30 14,201,000 > 12,217,000)"
+finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-08-09 0000880984-12-000016 first period 2012-06-30 (discontinued_operations, 2011-04-01..2011-06-30 10,719,000 > 4,107,000); 2013-03-18 0000880984-13-000004 first period 2012-12-31 (discontinued_operations, 2012-07-01..2012-09-30 5,052,000 > 4,713,000); 2015-03-31 0001493152-15-001145 first period 2014-12-31 (discontinued_operations, 2013-01-01..2013-12-31 21,756,000 > 20,288,000); 2016-05-16 0001493152-16-009891 first period 2016-03-31 (discontinued_operations, 2015-01-01..2015-03-31 4,618,000 > 3,710,000)"

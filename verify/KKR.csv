@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KKR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,10301446843925.293
 meta,fingerprint_rows,,52482219535676.273
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,348690943693507.5
 meta,sha256,,8323626cf758106a84f428528d13f47557aa8fd923c5e0645c0b8e27e3e697bc
 meta,rows,,18
 meta,status,,A
-meta,counts,,869;66;0
+meta,counts,,888;63;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,,,896.288263
 grid,8,value,,,,,,,,,,2040018000,3557280000,2395836000,4220900000,4230891000,16236148000,5721195000,14499312000,21878698000,19464307000,20346859000
-grid,9,unconfirmed,,,,,,,,,,,,2664378000,3391338666.6666665,3615875666.6666665,,,12152218333.333334,14033068333.333334,18614105666.666668,20563288000
+grid,9,value,,,,,,,,,,,,2664378000,3391338666.6666665,3615875666.6666665,,,12152218333.333334,14033068333.333334,18614105666.666668,20563288000
 grid,10,value,,,,,,,,,,,,0.056850461346666666,0.06969661219333333,0.06178901060333333,,,,,0.05468952055,0.05503904414666667
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,0.004347769483666666,0.05567825287533334,0.066112075062,0.07610190695,0.03228080007333333,0.007344630123333334,-0.021975370733333333,-0.07399884109,-0.09052084145666667,-0.09038491038666667,,,,,,
@@ -66,19 +66,19 @@ grid,52,value,,,,,,,,,,,,,,,,,,,,
 gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,,,G
-gstat,8,,,,,,,,,,,G,A,A,A,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,A,A,A,,,A,A,A,A
-gstat,10,,,,,,,,,,,,,A,A,A,,,,,G,G
+gstat,8,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
+gstat,9,,,,,,,,,,,,,G,G,G,,,G,G,G,G
+gstat,10,,,,,,,,,,,,,G,G,G,,,,,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,A,A,A,A,A,A,A,A,A,A,,,,,,
 gstat,13,,,,,,,,,,,,,,A,A,,,,,,
 gstat,14,,,,,,,,,,,,,,A,,,,,,,
 gstat,15,,,,,,,,,,,,,,,,,,,,,
-gstat,16,,,,,,,,,,,,,A,A,A,,,,,,
-gstat,17,,,,,,,,,,,G,A,A,A,A,,,A,A,G,G
-gstat,18,,,,,,,,,,,A,A,A,A,A,,,G,G,G,G
+gstat,16,,,,,,,,,,,,,G,G,G,,,,,,
+gstat,17,,,,,,,,,,,G,G,G,G,G,,,A,A,G,G
+gstat,18,,,,,,,,,,,A,A,A,A,G,,,G,G,G,G
 gstat,19,,,,,,,,,,,A,A,A,A,,,,,,,
-gstat,20,,,,,,,,,,,A,A,A,A,A,,,G,G,G,G
+gstat,20,,,,,,,,,,,A,A,A,A,G,,,G,G,G,G
 gstat,21,,,,,,,,,,,,,,,,,,,,,G
 gstat,22,,,,,,,,,,,,,,,,,,,,,G
 gstat,23,,,,,,,,,,,,,,,,,,,,,
@@ -170,15 +170,16 @@ family,IN-3b,,0,10,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,11,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,9,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,22,0,0,G
 family,CT-4,,13,3,0,A
 family,CT-5,,,,,N
-family,CT-6,,36,7,0,A
+family,CT-6,,39,4,0,A
 family,CT-7,,3,5,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
+family,SU-2,,16,0,0,G
 family,SU-3,,,,,N
 family,SU-4,,,,,N
 family,CP-1,,,,,N
@@ -370,9 +371,6 @@ finding,CT-4,A,2020,cash,3696625000,3016296000,CFO + CFI + CFF vs change in cash
 finding,CT-4,A,2021,cash,3581738000,5163295000,CFO + CFI + CFF vs change in cash: 30.63% apart
 finding,CT-6,A,2016,cfo,-1562182000,-1441220000,"four quarters vs the year: 7.74% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,cfo,-3630029000,-3532166000,"four quarters vs the year: 2.70% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,revenue,3557280000,2958429000,"four quarters vs the year: 16.83% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2018,revenue,2395836000,3115475000,"four quarters vs the year: 23.10% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2019,revenue,4220900000,3640098000,"four quarters vs the year: 13.76% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,net_income,4666476000,4732406000,four quarters vs the year: 1.39% apart
 finding,CT-6,A,2022,net_income,-841130000,-521664000,"four quarters vs the year: 37.98% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2018,retained_earnings,91953000,808722000,retained earnings change vs net income - dividends: 88.63% apart

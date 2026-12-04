@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BICX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-632242464.63822722
 meta,fingerprint_rows,,-3594030354.8588085
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,-17566543451.31514
 meta,sha256,,d36b67baadcb50c96367dd1044cc87e5a898d2bfde0c646a03e79f47721b2065
 meta,rows,,17
 meta,status,,R
-meta,counts,,991;68;25
+meta,counts,,1071;68;25
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,0.37,0.50556418,1.0615361300000001,1.1738172,0.1798,0.26793725,2.5018631499999997,1.81565,2.1896,1.135297,1.141131,1.055351,1.447913,2.697299,3.378376,18.485888,30.524083
 grid,8,value,,,,144400,771762,868161,714962,1170922,924732,701772,657271,376656,240259,122621,48272,213841,89160,7665,797244,396887
-grid,9,unconfirmed,,,,,,594774.3333333334,784961.6666666666,918015,936872,932475.3333333334,761258.3333333334,578566.3333333334,424728.6666666667,246512,137050.66666666666,128244.66666666667,117091,103555.33333333333,,
+grid,9,value,,,,,,594774.3333333334,784961.6666666666,918015,936872,932475.3333333334,761258.3333333334,578566.3333333334,424728.6666666667,246512,137050.66666666666,128244.66666666667,117091,103555.33333333333,,
 grid,10,value,,,,,,,0.5150896748872329,0.49488494646499537,0.2541883905234239,0.45349493414151903,0.9032003686333333,1.0505175947,0.8361997162333333,0.3089469640233333,0.061463745679999994,0.11620411734666665,0.15345424875666666,0.14789148322095483,,
 grid,11,value,,,,,,0.37254109394197293,0.41634630327534694,0.26266590035315424,0.33874057287927206,0.7601431078128168,1.0211178107333334,1.0005626826,0.5773887929333333,0.24504128218333335,0.06750919105666667,0.12127415482333333,0.1688370384733333,0.15630073985391016,,
 grid,12,value,,,,,,,,,,,,,,,-2.8956297159999997,-3.144433064333333,-4.279167480666667,-3.3784002840976277,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,R,R,R,R,R,R,G,G,G,A,A,A,A,A,R,G,G
 gstat,8,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,A
-gstat,9,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,,
+gstat,9,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,,
 gstat,10,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,,
 gstat,11,,,,,,,R,R,R,G,G,G,A,A,A,A,A,A,A,,
 gstat,12,,,,,,,,,,,,,,,,A,A,A,A,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,7,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,4,0,A
 family,CT-1,,10,4,3,R
 family,CT-2,,15,0,0,G
 family,CT-3,,41,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,16,0,1,R
 family,CT-6,,40,6,0,A
 family,CT-7,,12,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,6,3,R
+family,SU-2,,54,0,0,G
+family,SU-3,,26,6,3,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -371,6 +372,10 @@ finding,IN-3d,A,2015,debt,2376161,,"LongTermDebt at 2015-12-31 is not reported a
 finding,IN-3d,A,2016,debt,172748,,"NotesAndLoansPayable at 2016-12-31 is not reported again by the next 10-K (filed 2018-04-05), whose comparative balance sheet re-reports 66 other balances at that date"
 finding,IN-3d,A,2020,debt,21480,,"NotesPayable at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-31), whose comparative balance sheet re-reports 64 other balances at that date"
 finding,IN-3d,A,2023,debt,606750,,"NotesPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 54 other balances at that date"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:221480>131440:0001477932-23-002039; NotesPayableCurrent:221480>131440:0001477932-23-002039
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:297602>0:0001477932-23-002039; NotesPayableCurrent:297602>0:0001477932-23-002039
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1222730>11964:0001477932-26-001807; NotesPayableCurrent:1222730>11964:0001477932-26-006955
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1254384>150165:0001477932-26-006955
 finding,CT-1,R,2010,total_assets,4061511,11922,assets vs liabilities + equity (+ minority interest): 99.71% apart
 finding,CT-1,R,2011,total_assets,534621,4513984,assets vs liabilities + equity (+ minority interest): 88.16% apart
 finding,CT-1,R,2012,total_assets,1104871,5083066,assets vs liabilities + equity (+ minority interest): 78.26% apart
@@ -411,7 +416,3 @@ finding,CP-3,A,2019,total_assets,3933242,628221,total_assets moved 6.26x from th
 finding,CP-3,A,2025,total_assets,2147212,385941,total_assets moved 5.56x from the prior year
 finding,CP-4,A,2013,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2026-11-16 0001477932-26-006955 first period 2026-09-30 (recast, 2025-07-01..2025-09-30 635,224 > 213,910)"
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:221480>131440:0001477932-23-002039; NotesPayableCurrent:221480>131440:0001477932-23-002039
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:297602>0:0001477932-23-002039; NotesPayableCurrent:297602>0:0001477932-23-002039
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1222730>11964:0001477932-26-001807; NotesPayableCurrent:1222730>11964:0001477932-26-006955
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1254384>150165:0001477932-26-006955

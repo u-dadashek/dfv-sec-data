@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RMSL
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,34067801089.554237
 meta,fingerprint_rows,,104095587552.06543
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,779371510348.96692
 meta,sha256,,d5faf254e96677a24bffc22bae29bdb5fe63174e34bfd11fe9593d2251bc98e1
 meta,rows,,17
 meta,status,,R
-meta,counts,,911;39;12
+meta,counts,,948;39;16
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-20
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,700.895412,1461.965506,1461.616601,1476.557436,1567.793755,1827.016724
 grid,8,value,,,,,,,0,0,,,,,,,,320719,203718,117185,16721,4443
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,213874,112541.33333333333,46116.333333333336
+grid,9,value,,,,,,,,,,,,,,,,,,213874,112541.33333333333,46116.333333333336
 grid,10,value,,,,,,,,,,,,,,,,,,0.10435632128666666,0.085153836,0.06016760654
 grid,11,value,,,,,,,,,,,,,,,,,,-0.45502262393666665,-0.46020439097,0.038751149293333335
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,A,G,G,G,G,G
 gstat,8,,,,,,,,G,G,,,,,,,,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -164,12 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,452,13,0,A
+family,IN-2,,448,13,4,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,0,3,0,A
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,14,0,2,R
 family,CT-2,,7,0,0,G
 family,CT-3,,42,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,0,G
 family,CT-6,,29,4,1,R
 family,CT-7,,9,3,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,0,0,9,R
-family,SU-3,,0,1,0,A
+family,SU-2,,26,0,9,R
+family,SU-3,,15,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -310,8 +311,8 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,-152740402,-153191897,-178421,-375514,-1089320,-1502022,-5390490,-6565942,-10391615,-12414921,-14192759,-15270756,-18291056,-18696159
 instat,retained_earnings,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,RetainedEarningsAccumulatedDeficit|0001078782-17-000012,RetainedEarningsAccumulatedDeficit|0001078782-17-000012,RetainedEarningsAccumulatedDeficit|0001078782-17-000211,RetainedEarningsAccumulatedDeficit|0001078782-17-000510,RetainedEarningsAccumulatedDeficit|0001078782-18-000659,RetainedEarningsAccumulatedDeficit|0001213900-19-005145,RetainedEarningsAccumulatedDeficit|0001213900-20-008922,RetainedEarningsAccumulatedDeficit|0001213900-21-021436,RetainedEarningsAccumulatedDeficit|0001213900-22-015886,RetainedEarningsAccumulatedDeficit|0001213900-23-030177,RetainedEarningsAccumulatedDeficit|0001213900-24-033498,RetainedEarningsAccumulatedDeficit|0001213900-25-031599,RetainedEarningsAccumulatedDeficit|0001213900-26-044165,RetainedEarningsAccumulatedDeficit|0001683168-26-008994
-inexp,shares_outstanding,,,,,1724671.9875000003,1724671.9875000003,1973402.2481250002,1991689.7500500001,3031182,3050611.35,3273111.35,3610751,4315894,116269466,368063606,1234008735,1461616601,1461616601,1523620126,1659190126,1827016724
-instat,shares_outstanding,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+inexp,shares_outstanding,,,,,1724671987.5,1724671987.5,1973402248.1250002,1991689750.0500002,3031182,3050611.35,3273111.35,3610751,4315894,116269466,368063606,1234008735,1461616601,1461616601,1523620126,1659190126,1827016724
+instat,shares_outstanding,,,,,R,R,R,R,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,shares_outstanding,,,,,CommonStockSharesOutstanding|0001393905-12-000169,CommonStockSharesOutstanding|0001393905-12-000169,CommonStockSharesOutstanding|0001393905-13-000317,CommonStockSharesOutstanding|0001393905-15-000052,CommonStockSharesOutstanding|0001078782-17-000012,CommonStockSharesOutstanding|0001078782-17-000211,CommonStockSharesOutstanding|0001078782-17-000510,CommonStockSharesOutstanding|0001078782-18-000655,CommonStockSharesOutstanding|0001213900-19-005145,CommonStockSharesOutstanding|0001213900-20-008922,CommonStockSharesOutstanding|0001213900-21-021436,CommonStockSharesOutstanding|0001213900-22-015886,CommonStockSharesOutstanding|0001213900-23-030177,CommonStockSharesOutstanding|0001213900-24-033498,CommonStockSharesOutstanding|0001213900-25-031599,CommonStockSharesOutstanding|0001213900-26-044165,CommonStockSharesOutstanding|0001683168-26-008994
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,93241,134438,9136,18154,17928
 instat,operating_lease_current,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -322,12 +323,16 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,11554.5,6418.5,239,0,18447,15857.5,98313.5,120429,155186.5,241979.5,1864645.5,3429764.5,2283607,899005.5,465726.5,311785.5
 instat,assets_avg,,,,,,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-2,R,2010,shares_outstanding,1728260.057,1724671987.5,rescaled by 0.001002 with no split or unit slip in the SEC filings; the README selection gives 1.72467e+09 (CommonStockSharesOutstanding 2010-12-31 (10-K 0001393905-12-000169) x split factor 5.775)
+finding,IN-2,R,2011,shares_outstanding,1728260.057,1724671987.5,rescaled by 0.001002 with no split or unit slip in the SEC filings; the README selection gives 1.72467e+09 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001393905-12-000169) x split factor 5.775)
 finding,IN-2,A,2012,long_term_debt,0,30000,"NotesPayable 30,000 counted on the other side; the README does not say which side it is on; the README selection gives 30,000 (debt - short-term debt)"
+finding,IN-2,R,2012,shares_outstanding,1977507.785,1973402248.1250002,rescaled by 0.001002 with no split or unit slip in the SEC filings; the README selection gives 1.9734e+09 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001393905-13-000317) x split factor 5.775)
 finding,IN-2,A,2012,short_term_debt,60000,30000,"NotesPayable 30,000 counted on the other side; the README does not say which side it is on; the README selection gives 30,000 (short-term debt)"
 finding,IN-2,A,2013,assets_avg,,239,"blank, but the filing reports it: the README selection gives 239 ((Assets 2012-12-31 + Assets 2013-12-31) / 2)"
 finding,IN-2,A,2013,cash,,0,"blank, while the filing reports zero (CashAndCashEquivalentsAtCarryingValue 2013-12-31 (10-Q 0001078782-16-004037))"
 finding,IN-2,A,2013,current_assets,,0,"blank, while the filing reports zero (AssetsCurrent 2013-12-31 (10-K 0001078782-17-000012))"
 finding,IN-2,A,2013,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2013-01-01..2013-12-31 (10-K 0001078782-17-000012))"
+finding,IN-2,R,2013,shares_outstanding,1995833.333,1991689750.0500002,rescaled by 0.001002 with no split or unit slip in the SEC filings; the README selection gives 1.99169e+09 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001393905-15-000052) x split factor 5.775)
 finding,IN-2,A,2013,short_term_investments,,0,"blank, while the filing reports zero (zero by rule)"
 finding,IN-2,A,2013,total_assets,,0,"blank, while the filing reports zero (Assets 2013-12-31 (10-K 0001078782-17-000012))"
 finding,IN-2,A,2016,total_liabilities,371526,311685,"equals Liabilities 2016-12-31 (10-K 0001078782-18-000655), not the README selection; the README selection gives 311,685 (Liabilities 2016-12-31 (10-Q 0001078782-17-000740))"

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ZD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,382442825010.82129
 meta,fingerprint_rows,,2700917106535.6602
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,12310293510344.879
 meta,sha256,,bd98832df530c3985634ca90ac5b1b9566b0b108c62551ccf7ef2c6654ab3c16
 meta,rows,,19
 meta,status,,R
-meta,counts,,1235;48;2
+meta,counts,,1364;48;6
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,44.609174,43.936194,44.578036,45.799615,45.459712,45.548767,46.778015,47.627853,47.668357,47.586242,47.950746,47.647397,46.308825,45.893928,46.954558,46.400941,44.457071,40.977183,33.10228
 grid,8,value,,241513000,245571000,255394000,330159000,371396000,520801000,599030000,720815000,874255000,1117838000,1207295000,1372054000,1489593000,1416722000,1390997000,1364028000,1401688000,1451268000,1124940000
-grid,9,unconfirmed,,,,247492666.66666666,277041333.3333333,318983000,,,613548666.6666666,731366666.6666666,904302666.6666666,1066462666.6666666,1232395666.6666667,1356314000,,,1390582333.3333333,1385571000,1405661333.3333333,
+grid,9,value,,,,247492666.66666666,277041333.3333333,318983000,,,613548666.6666666,731366666.6666666,904302666.6666666,1066462666.6666666,1232395666.6666667,1356314000,,,1390582333.3333333,1385571000,1405661333.3333333,
 grid,10,value,,,,,,0.5161882203333333,,,0.4386240702,0.4285989027666666,0.45395564596666665,0.4771074657666667,0.4763406554666667,0.44978023846666665,,,0.38381911753333336,0.38702944943333334,0.39137862543333335,
 grid,11,value,,,,,0.7065036502,0.4961467906666666,,,0.4456697025333333,0.40159329450000003,0.4116931121333333,0.4176231912333333,0.42165727543333337,0.3942487406,,,0.4288024021666667,0.41011116163333333,0.4046581205,
 grid,12,value,,,,,0.4007184845,0.2823536130666667,,,0.1782880412,0.1415049477,0.12663570443333333,0.12598220019999998,0.10724208694333333,0.11619927797666667,,,0.07962105714333333,0.06830162692666666,0.07123328445,
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,G,G,G,G,A,G,G,G,G,G,G,G,A,G,G,G,G,A,A
-gstat,9,,,,,A,A,A,,,A,A,A,A,A,A,,,A,A,A,
+gstat,9,,,,,G,G,A,,,G,G,G,G,G,A,,,G,G,A,
 gstat,10,,,,,,,A,,,G,G,G,G,G,A,,,G,G,A,
 gstat,11,,,,,,G,G,,,G,G,A,A,A,G,,,A,A,A,
 gstat,12,,,,,,A,A,,,A,A,A,A,A,A,,,A,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,7,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,18,0,0,G
 family,CT-2,,11,0,0,G
 family,CT-3,,53,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,8,9,2,R
 family,CT-6,,47,4,0,A
 family,CT-7,,2,14,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,75,0,0,G
+family,SU-3,,54,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
 family,CP-3,,,,,N
 family,CP-4,,0,1,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,4,R
 family,DV-1,,380,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -371,4 +372,8 @@ finding,CT-7,A,2025,retained_earnings,-63492000,47354000,retained earnings chang
 finding,CP-2,A,2019,revenue,1372054000,,"restated: Revenues first filed 1,372,054,000 (2020-03-02), latest 1,050,464,000 (2022-03-15)"
 finding,CP-2,A,2020,revenue,1489593000,,"restated: Revenues first filed 1,489,593,000 (2021-03-01), latest 1,158,829,000 (2023-03-01)"
 finding,CP-4,A,2011,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
+finding,CP-5,R,2012,basis,0,1,"quarter 2012-03-31: basis 0, the README gives 1 (3 break(s))"
+finding,CP-5,R,2012,basis,0,1,"quarter 2012-06-30: basis 0, the README gives 1 (3 break(s))"
+finding,CP-5,R,2012,basis,0,1,"quarter 2012-09-30: basis 0, the README gives 1 (3 break(s))"
+finding,CP-5,R,2012,basis,0,1,"quarter 2012-12-31: basis 0, the README gives 1 (3 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-03-03 0001084048-14-000002 first period 2013-12-31 (recast, 2012-10-01..2012-12-31 371,396,000 > 102,033,000); 2022-03-15 0001084048-22-000015 first period 2021-12-31 (discontinued_operations, 2020-01-01..2020-03-31 332,393,000 > 251,406,000); 2026-05-08 0001084048-26-000026 first period 2026-03-31 (discontinued_operations, 2025-01-01..2025-03-31 328,636,000 > 272,816,000)"

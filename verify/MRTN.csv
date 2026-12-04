@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MRTN
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,109653023593.91463
 meta,fingerprint_rows,,867585113203.8667
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,3246135560490.0264
 meta,sha256,,922419dfb98de41bfd8462ce6b73ebb2f70ff10036350819254a957cd93e8b1e
 meta,rows,,18
 meta,status,,R
-meta,counts,,1053;18;30
+meta,counts,,1168;18;32
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,49.33575,49.45275,49.644,49.8315,50.0715,50.2155,48.759,81.738,81.885,81.945,82.527,82.872,81.692,81.272,81.406,81.512,81.661669
 grid,8,value,,,505874000,516920000,603679000,638456000,659214000,672929000,664994000,671144000,698120000,787594000,843271000,874374000,973644000,1263878000,1131455000,963708000,883652000,860408000
-grid,9,unconfirmed,,,,,542157666.6666666,586351666.6666666,633783000,656866333.3333334,665712333.3333334,669689000,678086000,718952666.6666666,776328333.3333334,835079666.6666666,897096333.3333334,1037298666.6666666,1122992333.3333333,1119680333.3333333,992938333.3333334,902589333.3333334
+grid,9,value,,,,,542157666.6666666,586351666.6666666,633783000,656866333.3333334,665712333.3333334,669689000,678086000,718952666.6666666,776328333.3333334,835079666.6666666,897096333.3333334,1037298666.6666666,1122992333.3333333,1119680333.3333333,992938333.3333334,902589333.3333334
 grid,10,value,,,,,,,1.3075244903323011,1.2810127038275831,1.2051927494680241,1.1209377591530585,1.0613678665372628,1.0579095587667986,1.0723728775189172,1.0841297883333334,1.101889742,1.198139418,1.2257638286666668,1.1724074518,1.0206348577,0.9319587944333333
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,0.08394937236044014,0.09434715298098462,0.08036051715608589,0.09238452201622781,0.1000555308212413,0.08102669059200114,0.07710692001377444,0.07141839470254176,0.11804290281333334,0.11959968814666666,0.14066442813333332,0.11783752955,0.09035795911666666,0.034916357493333335,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,R,R,R,R,R,R,R,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,G,G,G,G,G,G,A,A,A,A,G,G,G,A,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,15,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,45,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,16,1,1,R
 family,CT-6,,46,2,0,A
 family,CT-7,,15,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,68,0,0,G
+family,SU-3,,47,0,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -366,6 +367,8 @@ finding,CT-5,A,2009,eps,0.1973297966,,missing compatible shares_basic for the se
 finding,CT-5,R,2011,eps,0.2933280761,0.19642342600891993,EPS vs net income to common / weighted shares: 33.04% apart
 finding,CT-6,A,2018,cfo,150623000,154204000,"four quarters vs the year: 2.32% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2019,cfo,153180000,156460000,"four quarters vs the year: 2.10% apart (an older year: quarters may be as first filed, the year restated)"
+finding,SU-3,R,2010,shares_basic,82227723.72,123635965.9,"shares_basic 82,227,724 against FY2011's 123,635,966 (1.504x): a product of the filer's splits (1.5, 1.5), so the split adjustment breaks between the two years"
+finding,SU-3,R,2011,shares_basic,123635965.9,82741482.93,"shares_basic 123,635,966 against FY2012's 82,741,483 (0.6692x): a product of the filer's splits (1.5, 1.5), so the split adjustment breaks between the two years"
 finding,CP-3,A,2012,cash,3473000,20821000,cash moved 0.167x from the prior year
 finding,CP-3,A,2014,cash,123000,13650000,cash moved 0.00901x from the prior year
 finding,CP-3,A,2017,cash,15791000,488000,cash moved 32.4x from the prior year

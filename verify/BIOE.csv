@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BIOE
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,913764770.89730608
 meta,fingerprint_rows,,3134153224.0253439
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,20969987936.240841
 meta,sha256,,b245f93f21c9c1fb0434bef0470c4d4d5633acbf4fe31fd79d115f1eeb19c7d9
 meta,rows,,7
 meta,status,,R
-meta,counts,,435;19;3
+meta,counts,,474;19;3
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,33.009,33.009,35.954205,38.009,38.009,55.809
 grid,8,value,,,,,,,,,,,,,,958700,887984,985757,551506,323940,1897566,3027722
-grid,9,unconfirmed,,,,,,,,,,,,,,,,944147,,,924337.3333333334,1749742.6666666667
+grid,9,value,,,,,,,,,,,,,,,,944147,,,924337.3333333334,1749742.6666666667
 grid,10,value,,,,,,,,,,,,,,,,,,,1.9566115136899882,2.3515943856594825
 grid,11,value,,,,,,,,,,,,,,,,0.18294692556666667,,,,
 grid,12,value,,,,,,,,,,,,,,,,-0.5421175162333333,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,A,,,A,A
+gstat,9,,,,,,,,,,,,,,,,,G,,,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,,G,G
 gstat,11,,,,,,,,,,,,,,,,,G,,,,
 gstat,12,,,,,,,,,,,,,,,,,G,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,0,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,7,0,0,G
 family,CT-2,,7,0,0,G
 family,CT-3,,15,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,0,G
 family,CT-6,,19,0,0,G
 family,CT-7,,5,0,0,G
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,24,0,0,G
+family,SU-3,,15,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -336,6 +337,7 @@ finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (sho
 finding,IN-3b,R,2021,debt,11814,1122902,"FinanceLeaseLiabilityNoncurrent 1,122,902 is reported at this date, more than the whole debt total (LoansPayableCurrent)"
 finding,IN-3d,A,2023,debt,4041,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-28), whose comparative balance sheet re-reports 41 other balances at that date"
 finding,IN-3d,A,2024,debt,56481,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-27), whose comparative balance sheet re-reports 39 other balances at that date"
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: FinanceLeaseLiabilityNoncurrent:39687>20965:0001213900-23-024571
 finding,SU-1,A,2020,issuance,-100000,,issuance is negative
 finding,CP-2,A,2022,revenue,985757,,"restated: Revenues first filed 985,757 (2023-03-30), latest 621,590 (2024-04-15)"
 finding,CP-3,A,2021,debt,11814,1284635,debt moved 0.0092x from the prior year
@@ -343,4 +345,3 @@ finding,CP-3,A,2024,total_assets,281024,2661777,total_assets moved 0.106x from t
 finding,CP-4,A,2023,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2025,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2024-04-15 0001213900-24-032898 first period 2023-12-31 (discontinued_operations, 2022-01-01..2022-12-31 985,757 > 621,590)"
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: FinanceLeaseLiabilityNoncurrent:39687>20965:0001213900-23-024571

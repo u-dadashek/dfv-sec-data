@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,URG
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,18463102816.537815
 meta,fingerprint_rows,,115907023001.03041
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,562974550472.54553
 meta,sha256,,d0d66ad80880f19b266a3d6f8255f82d18864b6cc36fc0e3ac2fc8dfec028ce8
 meta,rows,,16
 meta,status,,A
-meta,counts,,982;39;0
+meta,counts,,1067;39;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,130.056932,141.999537,145.818394,150.034566,159.903052,164.257092,195.691842,220.496862,260.044403,317.661375,368.390765,378.169709
 grid,8,value,,,,,0,0,7616000,29349000,41877000,27305000,38368000,23496000,32255000,8316000,16000,19000,17679000,33706000,27207000,41186000
-grid,9,unconfirmed,,,,,,,2538666.6666666665,12321666.666666666,26280666.666666668,32843666.666666668,35850000,29723000,31373000,21355666.666666668,13529000,2783666.6666666665,5904666.666666667,17134666.666666668,26197333.333333332,34033000
+grid,9,value,,,,,,,2538666.6666666665,12321666.666666666,26280666.666666668,32843666.666666668,35850000,29723000,31373000,21355666.666666668,13529000,2783666.6666666665,5904666.666666667,17134666.666666668,26197333.333333332,34033000
 grid,10,value,,,,,,,,,0.2623882747133333,0.331371975,0.3815613201333334,0.3244806380333333,0.33918224233333333,0.22791825334666668,0.14497269115300002,0.0322993913659,0.049991404852566666,0.11961439547956666,0.15843279736666668,0.17452612003333334
 grid,11,value,,,,,,,,0.05232207433666667,0.09680115487,0.1254805481,0.14279273236666667,0.13836358569999999,0.10314300353,0.028043966333333333,-0.04319150001666667,-0.08163088138333334,-0.06982162704,-0.06396788082333334,-0.0333491417992,-0.019579683515866666
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,G,G,G,G,G,G,A,A,A,G,A,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,8,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,15,0,0,G
 family,CT-2,,16,0,0,G
 family,CT-3,,44,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,12,0,0,G
 family,CT-6,,37,3,0,A
 family,CT-7,,13,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,51,0,0,G
+family,SU-3,,34,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -349,6 +350,7 @@ finding,IN-3d,A,2019,debt,12441000,,"LongTermDebt at 2019-12-31 is not reported 
 finding,IN-3d,A,2020,debt,13800000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-09), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2023,debt,6576000,,"DebtCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-11), whose comparative balance sheet re-reports 55 other balances at that date"
 finding,IN-3d,A,2024,debt,1240000,,"NotesPayableCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-10), whose comparative balance sheet re-reports 57 other balances at that date"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:11060000>3829000:0001654954-22-002811
 finding,CT-4,A,2020,cash,-3141000,-3484000,CFO + CFI + CFF vs change in cash: 9.85% apart
 finding,CT-4,A,2024,cash,18926000,16355000,CFO + CFI + CFF vs change in cash: 13.58% apart
 finding,CT-6,A,2015,cfo,5370000,5512000,"four quarters vs the year: 2.58% apart (an older year: quarters may be as first filed, the year restated)"
@@ -360,4 +362,3 @@ finding,CP-3,A,2021,cash,46189000,4268000,cash moved 10.8x from the prior year
 finding,CP-3,A,2024,debt,1240000,6576000,debt moved 0.189x from the prior year
 finding,CP-4,A,2020,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2023,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:11060000>3829000:0001654954-22-002811

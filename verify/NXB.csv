@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NXB
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1952789838.0201113
 meta,fingerprint_rows,,3489796576.5893235
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,36516222650.83741
 meta,sha256,,219567c17e40bae2e1565fd82cabb5a4c099f5265bfa448b90c55f56bde3140f
 meta,rows,,3
 meta,status,,A
-meta,counts,,180;6;0
+meta,counts,,199;6;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,,,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,20,20.509356,25.142895
 grid,8,value,,,,,,,,,,,,,,,,,,98995562,119866298,176751645
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,131871168.33333333
+grid,9,value,,,,,,,,,,,,,,,,,,,,131871168.33333333
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,0.29310911733333334
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,,A
+gstat,9,,,,,,,,,,,,,,,,,,,,,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,3,0,A
 family,CT-1,,2,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,5,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,0,0,G
 family,CT-6,,6,1,0,A
 family,CT-7,,0,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,12,0,0,G
+family,SU-3,,7,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -322,9 +323,9 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncur
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,40026648.5,59452329
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,CT-6,A,TTM,net_income,-12623658,-12824265,four quarters vs the year: 1.56% apart
-finding,CT-7,A,2025,retained_earnings,-4675880,-1871797,retained earnings change vs net income - dividends: 59.97% apart
-finding,CP-3,A,2025,equity,11835153,967390,equity moved 12.2x from the prior year
 finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:2833400>366763:0001493152-26-014063; NotesPayableCurrent:20595517>366763:0001493152-26-014063
 finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:25312694>94456:0001493152-26-014063
 finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:40962207>5902341:0001493152-26-052445
+finding,CT-6,A,TTM,net_income,-12623658,-12824265,four quarters vs the year: 1.56% apart
+finding,CT-7,A,2025,retained_earnings,-4675880,-1871797,retained earnings change vs net income - dividends: 59.97% apart
+finding,CP-3,A,2025,equity,11835153,967390,equity moved 12.2x from the prior year

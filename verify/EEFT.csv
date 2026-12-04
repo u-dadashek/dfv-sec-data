@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EEFT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,52753394751298632
 meta,fingerprint_rows,,3.69273671918944e+17
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,8.9681447122460954e+17
 meta,sha256,,7dccc331acb61f37392624113f17006db13210837588a6f5ab96b0e059cb3dd2
 meta,rows,,19
 meta,status,,R
-meta,counts,,1189;79;5
+meta,counts,,1311;79;5
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,49.180908,50.486705,50.857182,50.944349,,49.964819,51.757867,52.274573,52.276951,52.523272,51.487557,53.449834,52.659551,52.585674,50.175614,48.482006,44.896711,41.813424,36.737747
 grid,8,value,,1045665000,1032694000,1038269000,1161304000,1161304000,1413169000,1664150000,1772262000,1958615000,2252422000,2536629000,2750109000,2482700000,2995443000,3358741000,3688000000,3989800000,4244200000,4390000000
-grid,9,unconfirmed,,,,1038876000,1077422333.3333333,1120292333.3333333,1245259000,1412874333.3333333,1616527000,1798342333.3333333,1994433000,2249222000,2513053333.3333335,2589812666.6666665,2742750666.6666665,2945628000,3347394666.6666665,3678847000,3974000000,4208000000
+grid,9,value,,,,1038876000,1077422333.3333333,1120292333.3333333,1245259000,1412874333.3333333,1616527000,1798342333.3333333,1994433000,2249222000,2513053333.3333335,2589812666.6666665,2742750666.6666665,2945628000,3347394666.6666665,3678847000,3974000000,4208000000
 grid,10,value,,,,,,,,,0.8823314375220316,0.8493897031,0.8019735025333333,0.7844638811000001,0.7480731636666667,0.6642048812666667,0.6089648221,0.5998331662999999,0.6447620455666666,0.6650509246666667,0.6740033704,0.6937548075
 grid,11,value,,,,,0.2999737455,,,,0.39029575680115797,0.3974851602,0.3934416466333333,0.4149539512666667,0.3856208298666666,0.34303652616666663,,,,,,
 grid,12,value,,,,,0.07169219042666666,,,,0.12039171311664332,0.1494044228,0.15109934989999999,0.16786888553333332,0.14915969036666665,0.11658396476999999,0.09479398657,0.10823691763666667,0.14299746663333332,0.1675050457,0.1488442644,0.13249675758666665
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,,G,G,G,G,G,G,G,R,G,G,G,G,G,G
 gstat,8,,,G,G,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,G,G,A,A,A,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,A,,,,A,A,A,A,A,A,,,,,,
 gstat,12,,,,,,A,,,,A,A,A,A,A,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,8,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,3,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,13,0,0,G
 family,CT-3,,51,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,17,0,1,R
 family,CT-6,,44,5,0,A
 family,CT-7,,13,1,0,A
 family,SU-1,,0,2,0,A
-family,SU-2,,0,0,1,R
-family,SU-3,,0,0,1,R
+family,SU-2,,72,0,1,R
+family,SU-3,,50,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -376,6 +377,9 @@ finding,IN-3b,A,2018,debt,627799000,666312000,"ShortTermBorrowings 38,513,000 is
 finding,IN-3b,A,TTM,da,157100000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 36,900,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2022,debt,1759447000,,"LinesOfCreditCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-22), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,IN-3d,A,2022,debt,1759447000,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-22), whose comparative balance sheet re-reports 91 other balances at that date"
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1090939000>679655000:0001029199-20-000009; LongTermDebtNoncurrent:1090939000>679655000:0001029199-20-000038
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1437589000>732800000:0001213900-21-010724
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1420085000>682100000:0001213900-22-008758
 finding,CT-4,A,2009,cash,-1205000,1635000,CFO + CFI + CFF vs change in cash: 173.70% apart
 finding,CT-4,A,2010,cash,7940000,3707000,CFO + CFI + CFF vs change in cash: 53.31% apart
 finding,CT-4,A,2011,cash,-10841000,-16572000,CFO + CFI + CFF vs change in cash: 34.58% apart
@@ -403,6 +407,3 @@ finding,SU-1,A,TTM,acquisitions,23600000,,"acquisitions is positive (23,600,000)
 finding,SU-2,R,2020,shares_outstanding,5.2752851e+16,,"shares_outstanding 52,752,851,000,000,000 is more than 100x away from the company median 51,482,723"
 finding,SU-3,R,2020,shares_outstanding,5.2752851e+16,52659551,"shares outstanding 52,752,851,000,000,000 is 1001771758.37x the weighted count 52,659,551"
 finding,CP-2,A,2012,revenue,1161304000,,"restated: SalesRevenueNet first filed 1,161,304,000 (2012-02-29), latest 1,267,601,000 (2015-02-27)"
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1090939000>679655000:0001029199-20-000009; LongTermDebtNoncurrent:1090939000>679655000:0001029199-20-000038
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1437589000>732800000:0001213900-21-010724
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1420085000>682100000:0001213900-22-008758

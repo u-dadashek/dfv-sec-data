@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FTCI
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3996236523.7652898
 meta,fingerprint_rows,,19366226683.01144
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,105319097552.59169
 meta,sha256,,ae7a1a2191b7d48606585bd8789791a2def02f01fe4b9bba43720afabe31f1f7
 meta,rows,,8
 meta,status,,A
-meta,counts,,535;10;0
+meta,counts,,587;10;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,6.2043383,6.8810533,8.6043051,10.1408263,11.554615,12.675923,14.012298,18.15214
 grid,8,value,,,,,,,,,,,,,53124000,187352000,270525000,123066000,127002000,47355000,99687000,109096000
-grid,9,unconfirmed,,,,,,,,,,,,,,,170333666.66666666,193647666.66666666,173531000,99141000,91348000,85379333.33333333
+grid,9,value,,,,,,,,,,,,,,,170333666.66666666,193647666.66666666,173531000,99141000,91348000,85379333.33333333
 grid,10,value,,,,,,,,,,,,,,,,,1.1198395500666667,0.6944483065666667,0.8064899988666667,0.7930812842
 grid,11,value,,,,,,,,,,,,,,,,-0.14678308170333332,-0.14955579973,-0.1258818108633333,-0.028285786257666663,-0.046843115277666665
 grid,12,value,,,,,,,,,,,,,,,,-0.5052564845066666,-0.6970045884,-0.5344806012333333,-0.43002590376666666,-0.21777997186333334
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,,,A,A,A,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,7,0,0,G
 family,CT-2,,8,0,0,G
 family,CT-3,,21,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,3,0,A
 family,CT-6,,21,0,0,G
 family,CT-7,,5,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,31,0,0,G
+family,SU-3,,21,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -327,8 +328,8 @@ finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-3b,A,2022,da,900000,931000,"Depreciation 631,000 + AmortizationOfIntangibleAssets 300,000 exceed the combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0000950170-23-004885))"
 finding,IN-3d,A,2021,debt,0,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-28), whose comparative balance sheet re-reports 78 other balances at that date"
 finding,IN-3d,A,2022,debt,0,,"ShortTermBorrowings at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-15), whose comparative balance sheet re-reports 77 other balances at that date"
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:15146000>9466000:0000950170-25-047224
 finding,CT-5,A,2019,eps,-2.2,-2.175090935966532,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,A,2020,eps,-2.3,-2.314180592090458,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,A,2023,eps,-4.4,-4.352373488861377,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CP-3,A,2021,equity,142866000,7451000,equity moved 19.2x from the prior year
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:15146000>9466000:0000950170-25-047224

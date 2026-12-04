@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AHRO
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,28682912806.733459
 meta,fingerprint_rows,,89634099309.994293
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,714595619813.80884
 meta,sha256,,44951b4e4b52015fa6ada1fa8b7302a2d781a41587e25af1ded12685b772401a
 meta,rows,,16
 meta,status,,R
-meta,counts,,839;53;19
+meta,counts,,892;53;19
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2025-11-25
 grid,5,value,,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,TTM
 grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,0.0014220738599999999,1.121283,390.43019,545.913052,584.69278,600.621697,29.797322,561.901598,1300.075808,,1847.673383,2197.138699,2335.501281
 grid,8,value,,,,,0,0,,50223,193248,3500,18750,,0,3758,3994,5854,0,0,398600,582857
-grid,9,unconfirmed,,,,,,,,,,82323.66666666667,71832.66666666667,,,,2584,4535.333333333333,3282.6666666666665,1951.3333333333333,132866.66666666666,327152.3333333333
+grid,9,value,,,,,,,,,,82323.66666666667,71832.66666666667,,,,2584,4535.333333333333,3282.6666666666665,1951.3333333333333,132866.66666666666,327152.3333333333
 grid,10,value,,,,,,,,,,,,,,,0.007736568036985779,0.015020380403652445,0.010405223457,0.007283812366666666,0.026815352616666666,0.05112484627
 grid,11,value,,,,,,,,,,,,,,,,,-0.13267740627666666,-0.1111098331,0.020159333436666666,0.03349138240333333
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,R,A,R,R,R,R,G,A,G,,G,G,G
 gstat,8,,,,,,G,G,,G,G,G,G,,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,A,A,,,,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,G,G,,,,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,16,0,0,G
 family,CT-2,,6,0,0,G
 family,CT-3,,34,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,12,0,0,G
 family,CT-6,,29,4,0,A
 family,CT-7,,11,3,0,A
 family,SU-1,,0,4,0,A
-family,SU-2,,0,0,5,R
-family,SU-3,,0,1,2,R
+family,SU-2,,35,0,5,R
+family,SU-3,,18,1,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -369,6 +370,7 @@ finding,IN-3b,A,2023,da,46485,300635,"Depreciation 46,484 + AmortizationOfIntang
 finding,IN-3b,A,2023,debt,1102815,1320858,"ConvertibleNotesPayableCurrent 1,320,858 is reported at this date, more than the whole debt total (NotesPayableCurrent + ConvertibleNotesPayable)"
 finding,IN-3b,A,2024,debt,1044313,1513737,"ConvertibleNotesPayableCurrent 1,513,737 is reported at this date, more than the whole debt total (ConvertibleNotesPayable)"
 finding,IN-3d,A,2018,debt,259583,,"NotesPayable at 2018-12-31 is not reported again by the next 10-K (filed 2021-04-21), whose comparative balance sheet re-reports 50 other balances at that date"
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1782584>1072013:0001477932-25-008590
 finding,CT-4,A,2015,cash,53947,32234,CFO + CFI + CFF vs change in cash: 40.25% apart
 finding,CT-6,A,2011,net_income,153802,-153802,"four quarters vs the year: 200.00% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2012,net_income,-276647,-271647,four quarters vs the year: 1.81% apart
@@ -393,4 +395,3 @@ finding,CP-2,A,2011,net_income,153802,,"restated: NetIncomeLoss first filed 153,
 finding,CP-2,A,2012,net_income,-276647,,"restated: NetIncomeLoss first filed -276,647 (2013-04-15), latest -271,647 (2015-05-07)"
 finding,CP-2,A,2013,net_income,101185,,"restated: NetIncomeLoss first filed 101,185 (2015-05-07), latest -101,185 (2017-02-27)"
 finding,CP-3,A,2023,total_assets,5418043,711679,total_assets moved 7.61x from the prior year
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1782584>1072013:0001477932-25-008590

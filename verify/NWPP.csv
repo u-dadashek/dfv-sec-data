@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NWPP
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,54174341287.822441
 meta,fingerprint_rows,,454429607510.46466
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1841607587484.2356
 meta,sha256,,2dbdc9748036e9b32e187c7c3789151cdfa2631eacfba001fe64c86942e0dfc7
 meta,rows,,17
 meta,status,,R
-meta,counts,,908;37;20
+meta,counts,,1001;38;20
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,0.01874741903,0.018748748830000002,0.02094346532,0.04096324246,0.04139246693,22.955391,23.354155,23.472012,23.922086,23.922086,23.922086,23.922086,23.898185,23.804427,23.682407,23.59912,23.539302
 grid,8,value,,,,40064000,37687000,32869000,30864000,28829000,29004000,29017000,3774000,3703000,3605000,3217000,3724000,3969000,3886000,3838000,3621000,3474000
-grid,9,unconfirmed,,,,,,36873333.333333336,33806666.666666664,30854000,29565666.666666668,28950000,20598333.333333332,,,3508333.3333333335,3515333.3333333335,3636666.6666666665,3859666.6666666665,3897666.6666666665,3781666.6666666665,3644333.3333333335
+grid,9,value,,,,,,36873333.333333336,33806666.666666664,30854000,29565666.666666668,28950000,20598333.333333332,,,3508333.3333333335,3515333.3333333335,3636666.6666666665,3859666.6666666665,3897666.6666666665,3781666.6666666665,3644333.3333333335
 grid,10,value,,,,,,,0.04465791645,0.04366036746666666,0.04418801944333334,0.04487995966333334,0.032425868367333334,,,0.005027341135333333,0.004797869609,0.004752348611,0.004903562728666666,0.0048247167463333325,0.004507367828333333,0.004118929487666667
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,0.024180798186666668,0.021945830566666668,0.015828342547666668,0.011870970251,0.008911502894,0.009634109509666667,,,0.010916259014999999,0.01587110991,0.017765158143333334,0.01784544974666667,0.022039728606666666,0.026476466616666666,0.034997683509999995
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,R,R,R,R,R,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,G,G,G,G,G,A,G,A,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,A,,,A,A,A,A,A,A,A
+gstat,9,,,,,,,G,G,G,G,G,A,,,A,A,G,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,A,,,A,A,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,G,G,G,A,A,A,,,G,G,G,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,15,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,36,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,17,0,0,G
 family,CT-6,,45,3,0,A
 family,CT-7,,10,5,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,20,R
-family,SU-3,,0,1,0,A
+family,SU-2,,47,0,20,R
+family,SU-3,,46,2,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -375,6 +376,7 @@ finding,SU-2,R,2014,shares_basic,41392.46693,,"shares_basic 41,392 is more than 
 finding,SU-2,R,2014,shares_diluted,41392.46693,,"shares_diluted 41,392 is more than 100x away from the company median 23,555,951"
 finding,SU-2,R,2014,shares_outstanding,42851,,"shares_outstanding 42,851 is more than 100x away from the company median 23,555,951"
 finding,SU-3,A,2012,shares_outstanding,40953.45995,20943.46532,"shares outstanding 40,953 is 1.96x the weighted count 20,943"
+finding,SU-3,A,2014,shares_basic,41392.46693,22955391,"shares_basic 41,392 against FY2015's 22,955,391 (554.6x): a product of the filer's splits (0.00187266, 0.00191571, 0.00191205, 0.00197239, 0.0020284, 507); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)"
 finding,CP-3,A,2025,debt,18986000,24986,debt moved 760x from the prior year
 finding,CP-4,A,2015,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-4,A,2017,revenue,,,revenue changes definition from bank interest + noninterest income to a revenue total tag

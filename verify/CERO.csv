@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CERO
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,298636252.02869946
 meta,fingerprint_rows,,1146136531.9909074
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,12317950617.740219
 meta,sha256,,d3be5e28879190711830726f8509ff0dec80df1ce68618be670fae7e36476337
 meta,rows,,4
 meta,status,,R
-meta,counts,,190;16;3
+meta,counts,,198;13;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,,,2022,2023,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,0.005838,,83.309742
 grid,8,value,,,,,,,,,,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -35,8 +35,8 @@ grid,21,value,,,,,,,,,,,,,,,,,,,,
 grid,22,value,,,,,,,,,,,,,,,,,,1466.3600548132922,,0.021948249461629588
 grid,23,value,,,,,,,,,,,,,,,,,,0,,0
 grid,24,value,,,,,,,,,,,,,,,,,,1547.212744090442,,0.18961625160236362
-grid,25,value,,,,,,,,,,,,,,,,,,-2432.189448,,-0.226202273
-grid,26,value,,,,,,,,,,,,,,,,,,-2432.189448,,-0.226202273
+grid,25,value,,,,,,,,,,,,,,,,,,-2432.189448441247,,-0.226202273
+grid,26,value,,,,,,,,,,,,,,,,,,-2432.189448441247,,-0.226202273
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
@@ -65,7 +65,7 @@ grid,51,value,,,,,,,,,,,,,,,,,-0.25965238726186907,-1.6587216331546466,-24.94775
 grid,52,value,,,,,,,,,,,,,,,,,0,0,0.9234430811939357,0
 gstat,5,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,7,,,,,,,,,,,,,,,,,,,A,,R
+gstat,7,,,,,,,,,,,,,,,,,,,R,,R
 gstat,8,,,,,,,,,,,,,,,,,,,,,
 gstat,9,,,,,,,,,,,,,,,,,,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
@@ -80,11 +80,11 @@ gstat,18,,,,,,,,,,,,,,,,,,,,,
 gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
-gstat,22,,,,,,,,,,,,,,,,,,,A,,R
-gstat,23,,,,,,,,,,,,,,,,,,,A,,R
-gstat,24,,,,,,,,,,,,,,,,,,,A,,R
-gstat,25,,,,,,,,,,,,,,,,,,,A,,R
-gstat,26,,,,,,,,,,,,,,,,,,,A,,R
+gstat,22,,,,,,,,,,,,,,,,,,,R,,R
+gstat,23,,,,,,,,,,,,,,,,,,,R,,R
+gstat,24,,,,,,,,,,,,,,,,,,,R,,R
+gstat,25,,,,,,,,,,,,,,,,,,,R,,R
+gstat,26,,,,,,,,,,,,,,,,,,,R,,R
 gstat,27,,,,,,,,,,,,,,,,,,,,,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
 gstat,29,,,,,,,,,,,,,,,,,,,,,
@@ -94,18 +94,18 @@ gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,,,,A,,
+gstat,36,,,,,,,,,,,,,,,,,,,G,,
 gstat,37,,,,,,,,,,,,,,,,,,,,A,A
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
-gstat,40,,,,,,,,,,,,,,,,,,,A,,R
+gstat,40,,,,,,,,,,,,,,,,,,,R,,R
 gstat,41,,,,,,,,,,,,,,,,,,,,G,G
 gstat,42,,,,,,,,,,,,,,,,,,,,,
 gstat,43,,,,,,,,,,,,,,,,,,,,,
 gstat,44,,,,,,,,,,,,,,,,,,,,,
 gstat,45,,,,,,,,,,,,,,,,,,,,,
 gstat,46,,,,,,,,,,,,,,,,,,,,,
-gstat,47,,,,,,,,,,,,,,,,,,,A,,
+gstat,47,,,,,,,,,,,,,,,,,,,R,,
 gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,G,G,G,G
@@ -119,7 +119,7 @@ panel,C28,over_price,-0.18968850005561175,,R
 panel,C30,over_price,0.005472649285122021,,R
 panel,C31,over_price,-0.2364471732489581,,R
 panel,C34,over_ev,,,A
-panel,C35,over_price,,,A
+panel,C35,over_price,,,G
 panel,C36,over_price,-0.07488460353172141,,R
 panel,C37,over_price,,,R
 panel,C38,over_price,,,R
@@ -164,12 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,91,5,0,A
+family,IN-2,,93,2,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,2,2,0,A
 family,CT-2,,,,,N
 family,CT-3,,7,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,1,0,0,G
 family,CT-6,,6,1,0,A
 family,CT-7,,0,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,3,R
-family,SU-3,,,,,N
+family,SU-2,,4,0,3,R
+family,SU-3,,2,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,0,1,0,A
@@ -223,14 +224,14 @@ insrc,net_income_common,,,,,,,,,,,,,,,,,,NetIncomeLoss|0001193125-23-078172,NetI
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,,,,,,,,,,,,,,,,-1937889.2800000003,,
-instat,eps,,,,,,,,,,,,,,,,,,,A,,
+inexp,eps,,,,,,,,,,,,,,,,,,,-1248.64,,
+instat,eps,,,,,,,,,,,,,,,,,,,G,,
 insrc,eps,,,,,,,,,,,,,,,,,,,EarningsPerShareBasic|0001213900-25-032134,,
-inexp,shares_basic,,,,,,,,,,,,,,,,,,,3.76159793814433,,
-instat,shares_basic,,,,,,,,,,,,,,,,,,,A,,
+inexp,shares_basic,,,,,,,,,,,,,,,,,,,5838,,
+instat,shares_basic,,,,,,,,,,,,,,,,,,,G,,
 insrc,shares_basic,,,,,,,,,,,,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001213900-25-032134,,
-inexp,shares_diluted,,,,,,,,,,,,,,,,,,,3.76159793814433,,
-instat,shares_diluted,,,,,,,,,,,,,,,,,,,A,,
+inexp,shares_diluted,,,,,,,,,,,,,,,,,,,5838,,
+instat,shares_diluted,,,,,,,,,,,,,,,,,,,G,,
 insrc,shares_diluted,,,,,,,,,,,,,,,,,,,WeightedAverageNumberOfDilutedSharesOutstanding|0001213900-25-032134,,
 inexp,cfo,,,,,,,,,,,,,,,,,,-1092247,-1523604,-16100000,-11949173
 instat,cfo,,,,,,,,,,,,,,,,,,G,G,G,G
@@ -310,8 +311,8 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,,,-11000701,-14199669,-90838115,-93733747
 instat,retained_earnings,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001213900-23-066987,RetainedEarningsAccumulatedDeficit|0001213900-24-029051,RetainedEarningsAccumulatedDeficit|0001213900-26-044040,RetainedEarningsAccumulatedDeficit|0001213900-26-119677
-inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,5843.3627577319585,36786686,83309742
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,,G,G,G
+inexp,shares_outstanding,,,,,,,,,,,,,,,,,,,9068899,36786686,83309742
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,,R,G,G
 insrc,shares_outstanding,,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001213900-24-044805,EntityCommonStockSharesOutstanding|0001213900-26-044040,EntityCommonStockSharesOutstanding|0001213900-26-119677
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,769092,699107,308616
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,G,G,G
@@ -322,9 +323,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncur
 inexp,assets_avg,,,,,,,,,,,,,,,,,,111222619.5,25463821,4924031.5,2869948.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2023,eps,-1248.64,-1937889.2800000003,share basis differs from the SEC split chain by 1552; the README selection gives -1.93789e+06 (EarningsPerShareBasic 2023-01-01..2023-12-31 (10-K 0001213900-25-032134) / split factor 0.00064433)
-finding,IN-2,A,2023,shares_basic,5838,3.76159793814433,share basis differs from the SEC split chain by 1552; the README selection gives 3.7616 (WeightedAverageNumberOfSharesOutstandingBasic 2023-01-01..2023-12-31 (10-K 0001213900-25-032134) x split factor 0.00064433)
-finding,IN-2,A,2023,shares_diluted,5838,3.76159793814433,share basis differs from the SEC split chain by 1552; the README selection gives 3.7616 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001213900-25-032134) x split factor 0.00064433)
+finding,IN-2,R,2023,shares_outstanding,5845,9068899,rescaled by 0.00064433 with no split or unit slip in the SEC filings; the README selection gives 9.0689e+06 (CommonStockSharesOutstanding 2023-12-31 (10-Q 0001213900-24-044805))
 finding,IN-2,A,TTM,long_term_debt,6019,8126403,"equals FinanceLeaseLiabilityCurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 8.1264e+06 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,16252806,8132422,another split of the debt total than the README export rule; the README selection gives 8.13242e+06 (short-term debt)
 finding,IN-3c,A,TTM,debt,16258825,8132422,"ConvertibleNotesPayableCurrent and NotesPayable carry the same 8,126,403 and both are counted"

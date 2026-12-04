@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RJET
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,157116834195.6377
 meta,fingerprint_rows,,906976547177.55359
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,5462418956658.5156
 meta,sha256,,7cadd482386087590a08626a14050c26202c9b74c6aad8d2809ebf0bbae93c16
 meta,rows,,13
 meta,status,,R
-meta,counts,,772;42;18
+meta,counts,,856;42;18
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2023,2024,2024,2025,TTM
 grid,6,value,,,,,,,,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,12-31,09-30,12-31,12-31,09-30
 grid,7,value,,,,,,,,9.558,23.201,24.826,34.764,35.237,35.713,36.133,39.465,39.084367,41.137,39.096437,40.020266,45.950545
 grid,8,value,,,,,,,,587836000,643576000,681595000,723357000,545070000,503591000,531001000,498065000,1429100000,476409000,1474000000,1676500000,2116100000
-grid,9,unconfirmed,,,,,,,,,,637669000,682842666.6666666,650007333.3333334,590672666.6666666,526554000,510885666.6666667,,,,,1755533333.3333333
+grid,9,value,,,,,,,,,,637669000,682842666.6666666,650007333.3333334,590672666.6666666,526554000,510885666.6666667,,,,,1755533333.3333333
 grid,10,value,,,,,,,,,,,,0.4484882048555445,0.40140397787550075,0.3741227943,0.41596550400000004,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,0.07870460577691059,0.09273858955533604,0.0922739809300912,0.03056813034,-0.020800746256666666,,,,,0.08958722730333334
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,A,A,A,A,A,A,A,A,G,A,G,G,G
 gstat,6,,,,,,,,,A,A,A,A,A,A,A,A,G,A,G,G,G
 gstat,7,,,,,,,,,R,R,R,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,G,G,G,G,G,G,G,G,A,G,A,G,G
-gstat,9,,,,,,,,,,,A,A,A,A,A,A,,,,,A
+gstat,9,,,,,,,,,,,G,G,G,G,G,G,,,,,A
 gstat,10,,,,,,,,,,,,,G,G,G,G,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,A,A,A,A,G,,,,,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,11,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,37,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,13,0,0,G
 family,CT-6,,29,6,0,A
 family,CT-7,,6,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,2,R
+family,SU-2,,51,0,0,G
+family,SU-3,,33,1,2,R
 family,SU-4,,0,9,0,A
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -352,6 +353,7 @@ finding,IN-3b,A,2025,debt,1084900000,1286900000,"LongTermDebtAndCapitalLeaseObli
 finding,IN-3d,A,2022,debt,714973000,,"FinanceLeaseLiability at 2022-09-30 is not reported again by the next 10-K (filed 2024-01-26), whose comparative balance sheet re-reports 84 other balances at that date"
 finding,IN-3d,A,2022,debt,714973000,,"ShortTermBorrowings at 2022-09-30 is not reported again by the next 10-K (filed 2024-01-26), whose comparative balance sheet re-reports 84 other balances at that date"
 finding,IN-3d,A,2023,debt,595914000,,"FinanceLeaseLiability at 2023-09-30 is not reported again by the next 10-K (filed 2025-05-14), whose comparative balance sheet re-reports 81 other balances at that date"
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:752200000>293761000:0001628280-26-019614
 finding,CT-4,A,2023,cash,15400000,77460000,CFO + CFI + CFF vs change in cash: 80.12% apart
 finding,CT-4,A,2024,cash,18400000,94879000,CFO + CFI + CFF vs change in cash: 80.61% apart
 finding,CT-4,A,2024,cash,-17442000,-94779000,CFO + CFI + CFF vs change in cash: 81.60% apart
@@ -381,4 +383,3 @@ finding,CP-3,A,2024,cash,110500000,15621000,cash moved 7.07x from the prior year
 finding,CP-3,A,2024,equity,110242000,1045900000,equity moved 0.105x from the prior year
 finding,CP-3,A,2024,equity,1110500000,110242000,equity moved 10.1x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2026-05-01 0001628280-26-029330 first period 2026-03-31 (recast, 2025-01-01..2025-03-31 94,747,000 > 394,800,000)"
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:752200000>293761000:0001628280-26-019614

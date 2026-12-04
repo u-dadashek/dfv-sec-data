@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TULP
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,5363271627.9230471
 meta,fingerprint_rows,,45756241733.669334
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,152941389992.17239
 meta,sha256,,d66d8dfb55decf4558e43625c3c3ef06a11645f8e39040d8efd2532c10edbd43
 meta,rows,,18
 meta,status,,R
-meta,counts,,1148;52;8
+meta,counts,,1269;55;5
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2026,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,06-30,09-30
 grid,7,value,,,2.162714286,2.227,2.175571429,1.943571429,1.903428571,1.805,1.720571429,1.661285714,1.673857143,1.6822857139999998,1.705857143,1.734,1.76,1.791,1.781,1.77,2.521,4.831
 grid,8,value,,,28770000,30007000,17233000,20174000,27755000,26305000,28211000,24912000,26430000,33236000,21954000,17669000,19503000,18800000,,37773000,48130000,47938000
-grid,9,unconfirmed,,,,,25336666.666666668,22471333.333333332,21720666.666666668,24744666.666666668,27423666.666666668,26476000,26517666.666666668,28192666.666666668,27206666.666666668,24286333.333333332,19708666.666666668,18657333.333333332,,,,44613666.666666664
+grid,9,value,,,,,25336666.666666668,22471333.333333332,21720666.666666668,24744666.666666668,27423666.666666668,26476000,26517666.666666668,28192666.666666668,27206666.666666668,24286333.333333332,19708666.666666668,18657333.333333332,,,,44613666.666666664
 grid,10,value,,,,,,,0.6893507854333333,0.7776676137333333,0.8772340934666666,0.8618885540333334,0.9324830467000002,1.1155307962333334,1.195935548,1.2223091326666666,1.258191296,1.297117388,,,,0.5589405191
 grid,11,value,,,,,,0.8175636255000001,0.7869710261666666,0.9349393797,1.030358446,0.7447241900333333,0.6205730591666666,0.6158585006666667,0.6357581862666667,0.6172910565666667,0.47208790093333336,0.47321298516666666,,,,0.08391920143666666
 grid,12,value,,,,,,,,,,,,,,,,,,,,-0.03814254474066666
@@ -67,7 +67,7 @@ gstat,5,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,G,G
 gstat,6,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,A,G,G,G,A,G
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,A,A,G,G,,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,,,,A
+gstat,9,,,,,,G,G,G,G,G,G,G,G,A,A,A,A,,,,G
 gstat,10,,,,,,,,G,G,G,G,G,G,A,A,A,A,,,,G
 gstat,11,,,,,,,G,G,G,G,G,G,G,G,R,R,R,,,,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,A
@@ -94,7 +94,7 @@ gstat,32,,,,,,,G,G,G,G,G,G,G,G,G,A,A,A,,,A
 gstat,33,,,,G,G,G,G,G,G,G,G,G,G,G,G,A,G,G,G,A,G
 gstat,34,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,,,G
 gstat,35,,,,,,,,,,G,G,G,G,G,G,G,G,G,,,
-gstat,36,,,,A,A,G,G,R,R,R,G,R,G,G,G,G,G,G,G,G,G
+gstat,36,,,,A,A,G,G,A,A,A,G,R,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,G,G,G,G,G,G,G,G,A,A,A,A,A,,,R
 gstat,38,,,,,,,,,,G,G,G,G,A,A,A,A,A,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -170,16 +170,17 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,15,0,2,R
 family,CT-3,,44,0,0,G
 family,CT-4,,14,2,0,A
-family,CT-5,,12,2,4,R
+family,CT-5,,12,5,1,R
 family,CT-6,,37,7,2,R
 family,CT-7,,11,4,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,71,0,0,G
+family,SU-3,,50,1,0,A
 family,SU-4,,0,16,0,A
 family,CP-1,,0,1,0,A
 family,CP-2,,0,4,0,A
@@ -223,13 +224,13 @@ insrc,net_income_common,,,,NetIncomeLoss|0000897101-12-000402,NetIncomeLoss|0000
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,1.7343904856293357,2.913776015857284,23.2408325074331,-0.8325074331020812,0.6937561942517344,0.13875123885034688,0.9018830525272546,-0.7631318136769077,-0.42,0.84,-2.94,-2.48,-2.01,5.61,1.36,-3.24,-4.43,-3.257060170064829
+inexp,eps,,,,1.75,2.94,23.450000000000003,-0.84,0.7000000000000001,0.14,0.91,-0.77,-0.42,0.84,-2.94,-2.48,-2.01,5.61,1.36,-3.24,-4.43,-3.257060170064829
 instat,eps,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,eps,,,,EarningsPerShareBasic|0000897101-12-000402,EarningsPerShareBasic|0000897101-12-000402,EarningsPerShareBasic|0000897101-12-000402,EarningsPerShareBasic|0000897101-13-000383,EarningsPerShareBasic|0001104659-14-016345,EarningsPerShareBasic|0001104659-15-016689,EarningsPerShareBasic|0001104659-16-106382,EarningsPerShareBasic|0001654954-17-001738,EarningsPerShareBasic|0001654954-18-002587,EarningsPerShareBasic|0001654954-19-002427,EarningsPerShareBasic|0001654954-20-002434,EarningsPerShareBasic|0001654954-21-002616,EarningsPerShareBasic|0001654954-22-002804,EarningsPerShareBasic|0001654954-23-002601,EarningsPerShareBasic|0001558370-25-003816,EarningsPerShareBasic|0001558370-25-003816,EarningsPerShareBasic|0001104659-26-109274,
-inexp,shares_basic,,,,2182178.7142857146,2247043,2195151.571428572,1961063.5714285716,1920559.4285714286,1821245.0000000002,1736056.5714285716,1676237.285714286,1673857.1428571427,1682285.714285714,1705857.1428571427,1734000,1760000,1791000,1781000,1770000,2521000,3292539.7260273974
+inexp,shares_basic,,,,2162714.2857142854,2227000,2175571.4285714286,1943571.4285714284,1903428.5714285714,1805000,1720571.4285714284,1661285.714285714,1673857.1428571427,1682285.714285714,1705857.1428571427,1734000,1760000,1791000,1781000,1770000,2521000,3292539.7260273974
 instat,shares_basic,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,shares_basic,,,,WeightedAverageNumberOfSharesOutstandingBasic|0000897101-12-000402,WeightedAverageNumberOfSharesOutstandingBasic|0000897101-12-000402,WeightedAverageNumberOfSharesOutstandingBasic|0000897101-12-000402,WeightedAverageNumberOfSharesOutstandingBasic|0000897101-13-000383,WeightedAverageNumberOfSharesOutstandingBasic|0001104659-14-016345,WeightedAverageNumberOfSharesOutstandingBasic|0001104659-15-016689,WeightedAverageNumberOfSharesOutstandingBasic|0001104659-16-106382,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-17-001738,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-18-002587,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-19-002427,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-20-002434,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-21-002616,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-22-002804,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-23-002601,WeightedAverageNumberOfSharesOutstandingBasic|0001654954-24-004013,WeightedAverageNumberOfSharesOutstandingBasic|0001558370-25-003816,WeightedAverageNumberOfSharesOutstandingBasic|0001104659-26-109274,WeightedAverageNumberOfSharesOutstandingBasic|
-inexp,shares_diluted,,,,2284087.7142857146,2439617.8571428573,2235944,1961063.5714285716,1934685.4285714286,1855551.0000000002,1760849.142857143,1676237.285714286,1673857.1428571427,1715285.714285714,1705857.1428571427,1734000,1760000,1796000,1781000,1770000,2521000,3292539.7260273974
+inexp,shares_diluted,,,,2263714.2857142854,2417857.1428571427,2216000,1943571.4285714284,1917428.5714285714,1839000,1745142.857142857,1661285.714285714,1673857.1428571427,1715285.714285714,1705857.1428571427,1734000,1760000,1796000,1781000,1770000,2521000,3292539.7260273974
 instat,shares_diluted,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,shares_diluted,,,,WeightedAverageNumberOfDilutedSharesOutstanding|0000897101-12-000402,WeightedAverageNumberOfDilutedSharesOutstanding|0000897101-12-000402,WeightedAverageNumberOfDilutedSharesOutstanding|0000897101-12-000402,WeightedAverageNumberOfDilutedSharesOutstanding|0000897101-13-000383,WeightedAverageNumberOfDilutedSharesOutstanding|0001104659-14-016345,WeightedAverageNumberOfDilutedSharesOutstanding|0001104659-15-016689,WeightedAverageNumberOfDilutedSharesOutstanding|0001104659-16-106382,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-17-001738,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-18-002587,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-19-002427,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-20-002434,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-21-002616,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-22-002804,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-23-002601,WeightedAverageNumberOfDilutedSharesOutstanding|0001654954-24-004013,WeightedAverageNumberOfDilutedSharesOutstanding|0001558370-25-003816,WeightedAverageNumberOfDilutedSharesOutstanding|0001104659-26-109274,WeightedAverageNumberOfDilutedSharesOutstanding|
 inexp,cfo,,,,2464000,839000,58910000,-2711000,3979000,-1648000,3218000,-3988000,1780000,7111000,-2311000,-1580000,-3000000,10663000,518000,-4052000,-3981000,1247000
@@ -310,7 +311,7 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,-14449000,5305000,3681000,5060000,5271000,6805000,0,-639000,760000,-4261000,-8561000,-13121000,-3075000,-661000,-6404000,-16088000,-18486000
 instat,retained_earnings,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,,RetainedEarningsAccumulatedDeficit|0000897101-12-000402,RetainedEarningsAccumulatedDeficit|0000897101-12-000402,RetainedEarningsAccumulatedDeficit|0000897101-13-000383,RetainedEarningsAccumulatedDeficit|0001104659-14-016345,RetainedEarningsAccumulatedDeficit|0001104659-15-016689,RetainedEarningsAccumulatedDeficit|0001104659-16-106382,RetainedEarningsAccumulatedDeficit|0001654954-17-001738,RetainedEarningsAccumulatedDeficit|0001654954-18-002587,RetainedEarningsAccumulatedDeficit|0001654954-19-002427,RetainedEarningsAccumulatedDeficit|0001654954-20-002434,RetainedEarningsAccumulatedDeficit|0001654954-21-002616,RetainedEarningsAccumulatedDeficit|0001654954-22-002804,RetainedEarningsAccumulatedDeficit|0001654954-23-002601,RetainedEarningsAccumulatedDeficit|0001654954-24-004013,RetainedEarningsAccumulatedDeficit|0001558370-25-003816,RetainedEarningsAccumulatedDeficit|0001104659-26-109274,RetainedEarningsAccumulatedDeficit|0001104659-26-126066
-inexp,shares_outstanding,,,,,2284231.8571428573,1964667.142857143,1960631.142857143,1842434.0000000002,1757245.5714285716,1676813.8571428573,1680849.8571428573,1702000,1691428.5714285714,1724857.1428571427,1748000,1748000,1797000,1743000,1770000,4831000,4831000
+inexp,shares_outstanding,,,,,2263857.1428571427,1947142.857142857,1943142.857142857,1826000,1741571.4285714284,1661857.1428571427,1665857.1428571427,1702000,1691428.5714285714,1724857.1428571427,1748000,1748000,1797000,1743000,1770000,4831000,4831000
 instat,shares_outstanding,,,,,G,G,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G
 insrc,shares_outstanding,,,,,CommonStockSharesOutstanding|0000897101-12-000402,CommonStockSharesOutstanding|0000897101-12-000402,CommonStockSharesOutstanding|0000897101-13-000383,CommonStockSharesOutstanding|0001104659-14-016345,CommonStockSharesOutstanding|0001104659-15-016689,CommonStockSharesOutstanding|0001104659-16-106382,CommonStockSharesOutstanding|0001654954-17-001738,CommonStockSharesOutstanding|0001654954-18-002587,CommonStockSharesOutstanding|0001654954-19-002427,CommonStockSharesOutstanding|0001654954-20-002434,CommonStockSharesOutstanding|0001654954-21-002616,CommonStockSharesOutstanding|0001654954-22-006446,CommonStockSharesOutstanding|0001654954-23-002601,CommonStockSharesOutstanding|0001654954-24-004013,CommonStockSharesOutstanding|0001558370-25-003816,CommonStockSharesOutstanding|0001104659-26-109274,CommonStockSharesOutstanding|0001104659-26-126066
 inexp,operating_lease_current,,,,,,,,,,,,,0,212000,56000,76000,4000,4000,1068000,1407000,1450000
@@ -336,11 +337,11 @@ finding,CT-2,R,2020,gross_profit,3043000,3202000,gross profit vs revenue - cost:
 finding,CT-2,R,2021,gross_profit,3230000,19503000,gross profit vs revenue - cost: 83.44% apart
 finding,CT-4,A,2023,cash,1553000,1638000,CFO + CFI + CFF vs change in cash: 5.19% apart
 finding,CT-4,A,2026,cash,919000,-307000,CFO + CFI + CFF vs change in cash: 133.41% apart
-finding,CT-5,A,2009,eps,1.75,1.7182112422593023,EPS vs net income to common / weighted shares: 1.82% apart
-finding,CT-5,A,2010,eps,2.94,2.9618320610687023,EPS vs net income to common / weighted shares: 0.74% apart
-finding,CT-5,R,2013,eps,0.7,0.7244821376593701,EPS vs net income to common / weighted shares: 3.38% apart
-finding,CT-5,R,2014,eps,0.14,0.11689750692520776,EPS vs net income to common / weighted shares: 16.50% apart
-finding,CT-5,R,2015,eps,0.91,0.8915642641419219,EPS vs net income to common / weighted shares: 2.03% apart
+finding,CT-5,A,2009,eps,1.75,1.7182112422593023,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2010,eps,2.94,2.9618320610687023,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2013,eps,0.7,0.7244821376593701,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2014,eps,0.14,0.11689750692520776,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
+finding,CT-5,A,2015,eps,0.91,0.8915642641419219,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,R,2017,eps,-0.42,-0.38175300841668064,EPS vs net income to common / weighted shares: 9.11% apart
 finding,CT-6,A,2019,net_income,-5021000,-5577000,"four quarters vs the year: 9.97% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2019,revenue,21954000,21528000,four quarters vs the year: 1.94% apart

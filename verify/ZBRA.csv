@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ZBRA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,819277523857.54175
 meta,fingerprint_rows,,5564130720538.3291
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,24993946592519.508
 meta,sha256,,2d987065ed20ebf8912d2d3340e29dfd1d76c0d16c89ae5d9cf1168026f80fcd
 meta,rows,,19
 meta,status,,A
-meta,counts,,1261;30;0
+meta,counts,,1390;30;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,10-03
 grid,7,value,,64.524,59.306,57.143,53.854,51.566,50.693,50.789,50.996297,51.579112,53.021761,53.591655,53.991249,53.441375,53.446399,52.207903,51.378051,51.494957,50.820589,47.087454
 grid,8,value,,976700000,803585000,956848000,983488000,996168000,1038159000,1670572000,3652000000,3574000000,3722000000,4218000000,4485000000,4448000000,5627000000,5781000000,4584000000,4981000000,5396000000,6141000000
-grid,9,unconfirmed,,,,912377666.6666666,,,1005938333.3333334,1234966333.3333333,2120243666.6666667,2965524000,3649333333.3333335,3838000000,4141666666.6666665,4383666666.666667,4853333333.333333,5285333333.333333,5330666666.666667,5115333333.333333,4987000000,5506000000
+grid,9,value,,,,912377666.6666666,,,1005938333.3333334,1234966333.3333333,2120243666.6666667,2965524000,3649333333.3333335,3838000000,4141666666.6666665,4383666666.666667,4853333333.333333,5285333333.333333,5330666666.666667,5115333333.333333,4987000000,5506000000
 grid,10,value,,,,,,,1.0560847655333332,0.8538037123333333,0.7285361464333334,0.6433447343666666,0.7554193069666667,0.8513745531,0.9354144503,0.9508369531666666,0.9480614619000001,0.8980879928,0.8100824274666666,0.7038190831333333,0.6418231363333333,0.6782588195666667
 grid,11,value,,,,,,,0.7592019960999999,0.5710317474000001,0.4013357745333333,0.2860449554,0.37098790916666663,0.4113219774666667,0.4385808746666667,0.4315101863333333,0.4266691426,0.39494453813333336,0.36543175980000003,0.33034352526666666,0.3157067735666667,0.33287803266666666
 grid,12,value,,,,,,,,0.21911528829666668,0.102017916592,0.031950803642,0.05907867057866667,0.12361532891666667,0.14948682713333333,0.16958570896666667,0.16486789343333333,0.13372346127999998,0.07261745687433334,0.064274430441,0.08795428122766667,0.1319399334
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,A,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,A,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,G,G,A,A,A,G,G,A,A,A,A,A,A,G
 gstat,12,,,,,,,,,A,A,A,A,A,G,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,18,0,0,G
 family,CT-2,,19,0,0,G
 family,CT-3,,51,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,19,0,0,G
 family,CT-6,,44,7,0,A
 family,CT-7,,13,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,75,0,0,G
+family,SU-3,,54,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -327,6 +328,7 @@ finding,IN-2,A,2013,interest_expense,0,98000,"equals InterestExpense 2013-01-01.
 finding,IN-3b,A,2008,da,38581000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 18,575,000 is reported beside a combined D&A (DepreciationAndAmortization 2008-01-01..2008-12-31 (10-K 0001193125-11-045274)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,da,229000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 151,000,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-10-03 + FY 2025-12-31 - YTD 2025-09-27); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2017,debt,2227000000,,"LongTermDebt at 2017-12-31 is not reported again by the next 10-K (filed 2019-02-14), whose comparative balance sheet re-reports 82 other balances at that date"
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1080000000>266000000:0000877212-20-000006
 finding,CT-4,A,2015,cash,-187000000,-201950000,CFO + CFI + CFF vs change in cash: 7.40% apart
 finding,CT-4,A,2020,cash,164000000,138000000,CFO + CFI + CFF vs change in cash: 15.85% apart
 finding,CT-4,A,2023,cash,21000000,32000000,CFO + CFI + CFF vs change in cash: 34.38% apart
@@ -351,4 +353,3 @@ finding,CP-3,A,2025,cash,125000000,901000000,cash moved 0.139x from the prior ye
 finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2015,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2011-08-05 0001193125-11-212401 first period 2011-07-02 (discontinued_operations, 2010-04-04..2010-07-03 235,735,000 > 218,558,000)"
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:1080000000>266000000:0000877212-20-000006

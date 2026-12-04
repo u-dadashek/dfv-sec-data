@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MIR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,125917865102.16122
 meta,fingerprint_rows,,494920344043.31769
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,4358173412787.0693
 meta,sha256,,5f04fe51c891a0fa93e99c5d8bdc5be862229d81159679ab00c4313a72b3ca48
 meta,rows,,12
 meta,status,,R
-meta,counts,,643;53;18
+meta,counts,,679;53;18
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-28
 grid,5,value,,,,,,,,,2018,2019,2019,2020,2020,2021,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,12-31,06-30,12-31,06-30,12-31,06-30,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,6.3,,6.453,,6.549,,181.149,196.369,204.991,229.959,244.005411
 grid,8,value,,,,,,,,,,440100000,,478200000,,611600000,,717800000,800900000,860800000,925400000,1079600000
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,793166666.6666666,862366666.6666666,955266666.6666666
+grid,9,value,,,,,,,,,,,,,,,,,,793166666.6666666,862366666.6666666,955266666.6666666
 grid,10,value,,,,,,,,,,,,,,,,,,0.28672180368711336,0.3041348998,0.3091593395
 grid,11,value,,,,,,,,,,,,,,,,,,0.13880015494044223,0.14605196839999998,0.15614309083333333
 grid,12,value,,,,,,,,,,,,,,,,,,-0.014856435184897094,0.004956067584666666,0.016714746532666667
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,G,A,G,A,G,A,G,G,G,G,G,G
 gstat,6,,,,,,,,,,G,A,G,A,G,A,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,G,,G,,G,,G,A,G,G,G
 gstat,8,,,,,,,,,,,G,,G,,G,,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,0,4,0,A
+family,IN-3f,,0,2,0,A
 family,CT-1,,8,1,0,A
 family,CT-2,,8,0,0,G
 family,CT-3,,23,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,8,0,0,G
 family,CT-6,,11,10,0,A
 family,CT-7,,3,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,25,0,0,G
+family,SU-3,,11,1,0,A
 family,SU-4,,0,3,0,A
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -358,6 +359,8 @@ finding,IN-3e,A,2019,interest_expense,39200000,95800000,"accepted by exception E
 finding,IN-3e,A,2020,interest_expense,39200000,107700000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 107,700,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2021,interest_expense,37400000,122200000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 122,200,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2022,interest_expense,37100000,0,accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 0 is reported for the period (not an expense tag the README lists)
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:754500000>444700000:0001628280-26-009869
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:757600000>444000000:0001628280-26-067882
 finding,CT-1,A,2020,total_assets,751315411,32590429,"assets vs liabilities + equity (+ minority interest): 95.66% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-21-102511) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 718,724,982 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2019,cash,4100000,35795000,CFO + CFI + CFF vs change in cash: 88.55% apart
 finding,CT-4,A,2020,cash,82800000,118395000,CFO + CFI + CFF vs change in cash: 30.06% apart
@@ -391,5 +394,3 @@ finding,CP-3,A,2020,total_assets,1243800000,5000,total_assets moved 2.49e+05x fr
 finding,CP-3,A,2021,cash,101100000,383246,cash moved 264x from the prior year
 finding,CP-4,A,2023,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,DV-1,A,TTM,bm_eps,-0.7971294285,-0.7971294297678213,0.000% off
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:754500000>444700000:0001628280-26-009869
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:757600000>444000000:0001628280-26-067882

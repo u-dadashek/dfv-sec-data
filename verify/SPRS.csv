@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SPRS
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3480015964.5671525
 meta,fingerprint_rows,,27285838550.479862
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,77435386194.696945
 meta,sha256,,0554049a4fee1e13c626ee1c3b9c326b14e7ee8644302962de11574c0a0e707e
 meta,rows,,17
 meta,status,,R
-meta,counts,,1066;22;9
+meta,counts,,1183;22;9
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-14
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,11-30,08-31
 grid,7,value,,,,8.901865,9.002957,9.048195,9.060012,9.062642,9.641542,10.066202,6.498404,5.226604,5.295393,5.37573,5.490515,5.534361,5.559609,5.580949,5.662042,5.750133
 grid,8,value,,,,21613911,23208269,22324164,25290945,27218025,29734493,29556343,29775277,32372030,32491597,31716662,39828257,51910790,36276542,31211139,36320105,37543197
-grid,9,unconfirmed,,,,,,22382114.666666668,23607792.666666668,24944378,27414487.666666668,28836287,29688704.333333332,30567883.333333332,31546301.333333332,32193429.666666668,34678838.666666664,41151903,42671863,39799490.333333336,34602595.333333336,35024813.666666664
+grid,9,value,,,,,,22382114.666666668,23607792.666666668,24944378,27414487.666666668,28836287,29688704.333333332,30567883.333333332,31546301.333333332,32193429.666666668,34678838.666666664,41151903,42671863,39799490.333333336,34602595.333333336,35024813.666666664
 grid,10,value,,,,,,,2.112032848666667,1.8952440406666666,1.8606593046666664,1.8243363,1.9242193843333333,2.207179658,2.4589296293333334,2.4351243193333336,2.197011198,2.0957525653333335,1.9071868506666665,1.6519576363333333,1.3663423743333334,1.3230582096666668
 grid,11,value,,,,,,0.8165327537000001,0.7443581400666667,0.7321984448,0.7354902382333334,0.7707803448666667,0.7700246988333334,0.7614525043666666,0.7960005172666667,0.7716664154333334,0.7472558079999999,0.7542908494999999,0.7768138482333334,0.7722678896,0.7337696851333334,0.7445499069333333
 grid,12,value,,,,,,,,,,,,,0.08914773438666668,0.09695150597,0.12918629870333334,0.17047546555,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,G,A,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,A,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,G,G,G,G,G,R,R,R,R,R,R,R,R,R,R
 gstat,12,,,,,,,,,,,,,,G,G,G,G,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,0,2,R
 family,IN-3c,,,,,N
 family,IN-3d,,0,6,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,10,0,7,R
 family,CT-3,,39,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,17,0,0,G
 family,CT-6,,45,2,0,A
 family,CT-7,,14,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,68,0,0,G
+family,SU-3,,49,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -339,6 +340,7 @@ finding,IN-3d,A,2020,debt,17102,,"LineOfCredit at 2020-11-30 is not reported aga
 finding,IN-3d,A,2021,debt,8561,,"LineOfCredit at 2021-11-30 is not reported again by the next 10-K (filed 2023-02-28), whose comparative balance sheet re-reports 46 other balances at that date"
 finding,IN-3d,A,2022,debt,0,,"LineOfCredit at 2022-11-30 is not reported again by the next 10-K (filed 2024-02-28), whose comparative balance sheet re-reports 44 other balances at that date"
 finding,IN-3d,A,2023,debt,0,,"LineOfCredit at 2023-11-30 is not reported again by the next 10-K (filed 2025-02-28), whose comparative balance sheet re-reports 48 other balances at that date"
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:500000>38947:0001213900-18-002400
 finding,CT-2,R,2017,gross_profit,7510496,29766307,gross profit vs revenue - cost: 74.77% apart
 finding,CT-2,R,2018,gross_profit,8283198,32364790,gross profit vs revenue - cost: 74.41% apart
 finding,CT-2,R,2019,gross_profit,9248149,32486226,gross profit vs revenue - cost: 71.53% apart
@@ -352,4 +354,3 @@ finding,CT-7,A,2014,retained_earnings,426714,438564,retained earnings change vs 
 finding,CP-3,A,2017,cash,1086999,7120601,cash moved 0.153x from the prior year
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2017,revenue,,,revenue changes definition from goods and services revenue lines to a revenue total tag
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:500000>38947:0001213900-18-002400

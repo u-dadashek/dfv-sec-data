@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,APPS
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,58113059938.137962
 meta,fingerprint_rows,,255132568146.57599
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1835024152389.135
 meta,sha256,,3018ea532befb0dccd1474cb5cad7a09fe1f60582046d6b418098e2a5f518f40
 meta,rows,,17
 meta,status,,A
-meta,counts,,1104;37;0
+meta,counts,,1184;37;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,09-30
 grid,7,value,,,,7.5328,9.8836,,,,,,70.263,77.44,84.594,88.514,95.198,98.783,100.975,103.747,112.923,121.721855
 grid,8,value,,,,9186000,7230000,6025000,24404000,28252000,86541000,91553000,74751000,103569000,138715000,313579000,747596000,665920000,544482000,490506000,565251000,638614000
-grid,9,unconfirmed,,,,,,7480333.333333333,,,46399000,68782000,,,105678333.33333333,185287666.66666666,,,652666000,566969333.3333334,533413000,564790333.3333334
+grid,9,value,,,,,,7480333.333333333,,,46399000,68782000,,,105678333.33333333,185287666.66666666,,,652666000,566969333.3333334,533413000,564790333.3333334
 grid,10,value,,,,,,,,,0.6307194619333334,0.6140936404333334,,,1.0105775495333333,1.2243853433333334,,,0.6231167281666666,0.5279931793333333,0.5928428265,0.6785331741
 grid,11,value,,,,,,0.4916889082,,,0.15952077416666668,0.09114142436666667,,,0.38787528990000003,0.4707414094333333,,,0.3072246402,0.3228649949333333,0.3564317043,0.39269299756666665
 grid,12,value,,,,,,0.39307109587000005,,,-0.21531183693333333,-0.13493024153333333,,,0.063388756688,0.10236978256466667,,,0.024452419276666665,-0.0004027865166666665,-0.0027657602533333312,0.02674457923
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,G,G,G,G,A,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,,,A,A,,,A,A,,,A,A,A,A
+gstat,9,,,,,,,G,,,G,A,,,G,G,,,G,G,G,G
 gstat,10,,,,,,,,,,G,A,,,G,G,,,G,G,G,G
 gstat,11,,,,,,,G,,,G,G,,,A,A,,,A,A,A,A
 gstat,12,,,,,,,A,,,A,A,,,A,A,,,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,10,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,17,0,0,G
 family,CT-3,,49,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,12,0,0,G
 family,CT-6,,49,2,0,A
 family,CT-7,,15,0,0,G
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,50,0,0,G
+family,SU-3,,30,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -291,7 +292,7 @@ instat,long_term_debt,,,,,G,G,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,4734000,3152000,,,10690000,10560000,9685000,5318000,0,20000000,29114000,533285000,410522000,383490000,408687000,360963000,353605000
 instat,debt,,,,,G,G,,,G,G,G,G,G,A,G,A,G,G,G,G,G
-insrc,debt,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001144204-12-037402,LongTermDebtCurrent+LongTermDebtNoncurrent|0001144204-12-037402,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001564590-15-005080,LongTermDebtCurrent+LongTermDebtNoncurrent|0001628280-16-017110,LongTermDebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-17-006453;0001628280-18-007821,LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-18-007821,LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-19-007512,LongTermDebt|0001628280-20-008824,LongTermDebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-21-016277;0001628280-21-012023,LongTermDebt|0001628280-22-016294,LongTermDebt|0001628280-23-019814,LongTermDebt|0001628280-24-025455,LongTermDebt|0001628280-25-031628,LongTermDebt|0001628280-26-038115,LongTermDebt|0001628280-26-072266
+insrc,debt,,,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001144204-12-037402,LongTermDebtCurrent+LongTermDebtNoncurrent|0001144204-12-037402,,,LongTermDebtCurrent+LongTermDebtNoncurrent|0001564590-15-005080,LongTermDebtCurrent+LongTermDebtNoncurrent|0001628280-16-017110,LongTermDebtCurrent+LongTermDebtNoncurrent|0001628280-17-006453,LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-18-007821,LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-19-007512,LongTermDebt|0001628280-20-008824,LongTermDebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent|0001628280-21-016277;0001628280-21-012023,LongTermDebt|0001628280-22-016294,LongTermDebt|0001628280-23-019814,LongTermDebt|0001628280-24-025455,LongTermDebt|0001628280-25-031628,LongTermDebt|0001628280-26-038115,LongTermDebt|0001628280-26-072266
 inexp,preferred_stock,,,,,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000,100000
 instat,preferred_stock,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,PreferredStockValue|0001144204-12-037402,PreferredStockValue|0001144204-12-037402,PreferredStockValue|0001193125-13-279804,PreferredStockValue|0001193125-14-256053,PreferredStockValue|0001564590-15-005080,PreferredStockValue|0001628280-16-017110,PreferredStockValue|0001628280-17-006453,PreferredStockValue|0001628280-18-007821,PreferredStockValue|0001628280-19-007512,PreferredStockValue|0001628280-20-008824,PreferredStockValue|0001628280-21-012023,PreferredStockValue|0001628280-22-016294,PreferredStockValue|0001628280-23-019814,PreferredStockValue|0001628280-24-025455,PreferredStockValue|0001628280-25-031628,PreferredStockValue|0001628280-26-038115,PreferredStockValue|0001628280-26-072266
@@ -340,6 +341,7 @@ finding,IN-3c,A,2021,debt,29114000,14557000,"LinesOfCreditCurrent and LongTermDe
 finding,IN-3d,A,2012,debt,3152000,,"LongTermDebtNoncurrent at 2012-03-31 is not reported again by the next 10-K (filed 2013-07-01), whose comparative balance sheet re-reports 53 other balances at that date"
 finding,IN-3d,A,2017,debt,9685000,,"LongTermDebtCurrent at 2017-03-31 is not reported again by the next 10-K (filed 2018-06-12), whose comparative balance sheet re-reports 70 other balances at that date"
 finding,IN-3d,A,2020,debt,21188000,,"LongTermDebt at 2020-03-31 is not reported again by the next 10-K (filed 2021-06-10), whose comparative balance sheet re-reports 62 other balances at that date"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:3777000>1252000:0001193125-13-279804
 finding,CT-4,A,2019,cash,-1961000,-1826000,CFO + CFI + CFF vs change in cash: 6.88% apart
 finding,CT-4,A,2024,cash,-44471000,-41453000,CFO + CFI + CFF vs change in cash: 6.79% apart
 finding,CT-4,A,2025,cash,7684000,5788000,CFO + CFI + CFF vs change in cash: 24.67% apart
@@ -358,4 +360,3 @@ finding,CP-3,A,2014,equity,32951000,737000,equity moved 44.7x from the prior yea
 finding,CP-3,A,2022,debt,545785000,29114000,debt moved 18.7x from the prior year
 finding,CP-3,A,2022,total_assets,1458509000,260369000,total_assets moved 5.6x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-06-30 0001193125-14-256053 first period 2014-03-31 (discontinued_operations, 2012-04-01..2013-03-31 6,025,000 > 3,855,000); 2018-06-12 0001628280-18-007821 first period 2018-03-31 (discontinued_operations, 2015-04-01..2016-03-31 86,541,000 > 22,251,000); 2022-05-27 0001628280-22-015652 first period 2021-12-31 (recast, 2021-10-01..2021-12-31 375,487,000 > 216,818,000)"
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:3777000>1252000:0001193125-13-279804

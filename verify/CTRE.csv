@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CTRE
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,188767086830.19254
 meta,fingerprint_rows,,848034773078.42725
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,6734340648817.9141
 meta,sha256,,9b8aefbea49a1e0155b515e0830d8cff85ff6667180207511b3490f5cb25f591
 meta,rows,,15
 meta,status,,A
-meta,counts,,814;39;0
+meta,counts,,917;35;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,22.228,22.228,22.788,37.38,56.03,72.647,79.386,93.088,95.2,96.017,96.703,105.956,154.795,203.642,257.475662
 grid,8,value,,,,,,42063000,48796000,58897000,74951000,104679000,132982000,156941000,163401000,178332000,192351000,196132000,217770000,296286000,476393000,615350000
-grid,9,unconfirmed,,,,,,,,49918666.666666664,60881333.333333336,79509000,104204000,131534000,151108000,166224666.66666666,178028000,188938333.33333334,202084333.33333334,236729333.33333334,330149666.6666667,462676333.3333333
+grid,9,value,,,,,,,,49918666.666666664,60881333.333333336,79509000,104204000,131534000,151108000,166224666.66666666,178028000,188938333.33333334,202084333.33333334,236729333.33333334,330149666.6666667,462676333.3333333
 grid,10,value,,,,,,,,,,0.1301748929333333,0.1291800569,0.12790993866666667,0.12301137063333334,0.12033715693333334,0.11887493850000001,0.12020574476666666,0.12004871743333334,0.11503841990000001,0.1119419256,0.10482499541666668
 grid,11,value,,,,,,,,,,,,0.11484146316666666,0.11345371113333334,0.11621985530000001,0.11487705799999999,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,0.07296754848333332,0.06664882332333333
@@ -66,20 +66,20 @@ grid,52,value,,,,,,,,,,,,,,,,,,,,
 gstat,5,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,8,,,,,,,G,G,G,G,G,A,A,A,A,G,G,G,G,G,G
-gstat,9,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A
-gstat,10,,,,,,,,,,,G,A,A,A,A,A,A,G,G,G,G
+gstat,8,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,9,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,10,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,G,G,G,G,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,G,G
 gstat,13,,,,,,,,,,A,,,,,,,,,,G,G
 gstat,14,,,,,,,,,,G,G,G,G,G,,,,,,,
-gstat,15,,,,,,,,,,,,,A,A,A,A,,,,,
+gstat,15,,,,,,,,,,,,,G,G,G,G,,,,,
 gstat,16,,,,,,,,,G,G,,,,,,,,,,G,G
-gstat,17,,,,,,,,,G,G,G,A,A,A,A,A,A,G,G,G,G
-gstat,18,,,,,,,,,G,G,G,A,A,A,A,A,A,G,G,G,G
-gstat,19,,,,,,,,,G,G,G,A,A,A,,,,,,,
-gstat,20,,,,,,,,,G,G,G,A,A,A,A,A,A,G,G,G,G
-gstat,21,,,,,,,G,G,G,G,G,A,A,A,A,G,G,G,G,G,G
+gstat,17,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,18,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,19,,,,,,,,,G,G,G,G,G,G,,,,,,,
+gstat,20,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,21,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,22,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,,,,,
 gstat,24,,,,,,,,,,,,,,,,,,,,,
@@ -170,16 +170,17 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,14,0,0,G
 family,CT-2,,6,0,0,G
 family,CT-3,,23,0,0,G
 family,CT-4,,13,0,0,G
 family,CT-5,,15,0,0,G
-family,CT-6,,37,4,0,A
+family,CT-6,,41,0,0,G
 family,CT-7,,,,,N
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,58,0,0,G
+family,SU-3,,41,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -353,10 +354,6 @@ finding,IN-2,A,2025,long_term_debt,,894220000,"blank, but the filing reports it:
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,2070497000,"blank, but the filing reports it: the README selection gives 2.0705e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,CT-6,A,2017,revenue,132982000,97206000,"four quarters vs the year: 26.90% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2018,revenue,156941000,117444000,"four quarters vs the year: 25.17% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2019,revenue,163401000,119886000,"four quarters vs the year: 26.63% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2020,revenue,178332000,134398000,"four quarters vs the year: 24.64% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CP-3,A,2014,cash,25320000,895000,cash moved 28.3x from the prior year
 finding,CP-3,A,2018,cash,36792000,6909000,cash moved 5.33x from the prior year
 finding,CP-3,A,2023,cash,294448000,13178000,cash moved 22.3x from the prior year

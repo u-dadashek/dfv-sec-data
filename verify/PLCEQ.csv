@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PLCEQ
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,164176424575.22
 meta,fingerprint_rows,,1637841831601.7832
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,3727877061362.3291
 meta,sha256,,34d2f66a167cd11f0dd9092ac3047a014649a2e53f460a741ba83bf6ab5ea4a6
 meta,rows,,19
 meta,status,,R
-meta,counts,,1172;49;4
+meta,counts,,1301;49;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-14
 grid,5,value,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,01-31,01-30,01-29,01-28,02-02,02-01,01-31,01-30,01-28,02-03,02-02,02-01,01-30,01-29,01-28,02-03,02-01,01-31,08-01
 grid,7,value,,29.307,28.463,27.084,25.459,24.092,22.537,21.681,20.438,18.584,17.569,16.542,15.547,14.631,14.597,13.041,12.501,12.766,22.028,22.238
 grid,8,value,,1630323000,1643587000,1673999000,1715862000,1809486000,1765789000,1761324000,1725777000,1785316000,1870275000,1938084000,1870667000,1522598000,1915364000,1708482000,1602508000,1386269000,1208830000,1125724000
-grid,9,unconfirmed,,,,1649303000,1677816000,1733115666.6666667,,,1750963333.3333333,1757472333.3333333,1793789333.3333333,1864558333.3333333,1893008666.6666667,1777116333.3333333,1769543000,1715481333.3333333,1742118000,1565753000,1399202333.3333333,1240274333.3333333
+grid,9,value,,,,1649303000,1677816000,1733115666.6666667,,,1750963333.3333333,1757472333.3333333,1793789333.3333333,1864558333.3333333,1893008666.6666667,1777116333.3333333,1769543000,1715481333.3333333,1742118000,1565753000,1399202333.3333333,1240274333.3333333
 grid,10,value,,,,,,1.9982188056666665,,,1.8371268778270584,1.880236185646889,1.951550050386292,2.106799076713863,2.102130000666667,1.8656627156666667,1.677098795,1.5864413526666665,1.747177154,1.7578589386666668,1.7634318176666668,1.6504497306666668
 grid,11,value,,,,,0.9785230093333332,0.980589893,,,0.8834773086717834,0.9291136383373509,0.9945877943727268,1.0300698095226395,0.8909612395000001,0.6458030899,0.5690402412000001,0.5495288304,0.6350216087666667,0.5717867346666666,0.5763082882333334,0.5355122829
 grid,12,value,,,,,0.19110148266666668,0.2049549653,,,0.19017250902913896,0.21974737294260405,0.27136460514480515,0.23404088043403448,0.17896634171666667,0.013576702150000003,0.030957953516666675,-0.02262083262666666,0.08413025597333335,-0.02599495632666667,-0.004527053099000003,-0.035850387799
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,G,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,A,A,A,,,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,G,A,A,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,A,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,A,G,,,A,A,A,A,G,G,G,A,A,A,A,A
 gstat,12,,,,,,A,G,,,A,A,A,A,G,G,G,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,9,0,0,G
 family,CT-2,,11,0,0,G
 family,CT-3,,39,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,19,0,0,G
 family,CT-6,,47,4,0,A
 family,CT-7,,2,14,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,75,0,0,G
+family,SU-3,,54,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -343,6 +344,7 @@ finding,IN-3b,A,2019,debt,48861000,55900000,"LineOfCredit 55,900,000 is reported
 finding,IN-3b,A,2020,debt,170808000,177000000,"LineOfCredit 177,000,000 is reported at this date, more than the whole debt total (ShortTermBorrowings + LongTermDebt)"
 finding,IN-3b,A,2021,debt,245124000,247394000,"LongTermDebtCurrent 2,270,000 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt)"
 finding,IN-3d,A,2024,debt,276533000,,"LongTermDebt at 2024-02-03 is not reported again by the next 10-K (filed 2025-04-17), whose comparative balance sheet re-reports 78 other balances at that date"
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:160080000>17833000:0001628280-26-061861
 finding,CT-4,A,2010,cash,-63164000,-57826000,CFO + CFI + CFF vs change in cash: 8.45% apart
 finding,CT-4,A,2014,cash,-10370000,-20131000,CFO + CFI + CFF vs change in cash: 48.49% apart
 finding,CT-4,A,2015,cash,12100000,-706000,CFO + CFI + CFF vs change in cash: 105.83% apart
@@ -374,4 +376,3 @@ finding,CP-2,A,2012,net_income,77225000,,"restated: ProfitLoss first filed 77,22
 finding,CP-4,A,2010,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-4,A,2025,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-03-20 0001445305-14-001116 first period 2014-02-01 (recast, 2011-10-30..2012-01-28 457,463,000 > 509,224,000)"
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:160080000>17833000:0001628280-26-061861

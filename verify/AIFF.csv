@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AIFF
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,244739928.15927717
 meta,fingerprint_rows,,4782176236.9815044
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,3557707471.1532116
 meta,sha256,,0beb81af7f8a42d9a49dfd32e72af0e5cfa47b5b1eb75b4dbb89fffb8d9912a6
 meta,rows,,17
 meta,status,,R
-meta,counts,,970;21;59
+meta,counts,,1077;20;59
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,0.3732253333333333,0.3732253333333333,0.3733341666666667,0.373392,0.373392,0.373392,0.373392,0.373392,0.373392,0.3736102666666667,0.3740942,0.41913386666666663,0.6019151666666667,0.6495896666666666,6.546769,12.443435,15.749008
 grid,8,value,,,,6859942,7820775,7057553,7478384,5783467,6214585,6728793,10640603,8933775,10164981,13903071,15033504,12022952,498000,108000,1142000,2058000
-grid,9,unconfirmed,,,,,,7246090,7452237.333333333,6773134.666666667,6492145.333333333,6242281.666666667,7861327,8767723.666666666,9913119.666666666,11000609,13033852,13653175.666666666,,,,1102666.6666666667
+grid,9,value,,,,,,7246090,7452237.333333333,6773134.666666667,6492145.333333333,6242281.666666667,7861327,8767723.666666666,9913119.666666666,11000609,13033852,13653175.666666666,,,,1102666.6666666667
 grid,10,value,,,,,,,1.7899578779844416,1.613640230349092,1.5629566164877247,1.510580080606782,2.012570040531721,2.3986216432824787,3.084077543462385,3.6443168928573066,3.132442196562613,2.1327156965781384,,,,0.10969006787100248
 grid,11,value,,,,,,1.6041762269556916,1.4049507595559934,1.629214531362886,1.2158282688377862,1.1750365801095228,1.5351461914606945,1.8034924762809792,1.8259948416020089,1.408096045153928,0.7995093642011079,0.5684723094984583,,,,0.09373139515804611
 grid,12,value,,,,,,,,,,,,,,,,-0.3537630783902,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,R,R,R,R,R,R,R,R,R,R,R,R,R,R,G,G,G
 gstat,8,,,,,G,G,G,G,G,G,G,G,G,G,G,G,A,A,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,A,A,A,A,A,A,,,,A
+gstat,9,,,,,,,G,G,G,G,G,G,G,G,G,G,A,,,,G
 gstat,10,,,,,,,,G,G,G,G,G,G,G,G,G,A,,,,G
 gstat,11,,,,,,,G,G,G,G,G,G,G,G,G,G,G,,,,A
 gstat,12,,,,,,,,,,,,,,,,,A,,,,
@@ -110,7 +110,7 @@ gstat,48,,,,,,,G,G,G,G,G,G,G,G,G,G,G,,,,G
 gstat,49,,,,,,,,,,,G,G,G,G,G,G,G,,,,
 gstat,50,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,51,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,A,A,G
-gstat,52,,,,,,,,,,,,,,,A,A,A,A,,,
+gstat,52,,,,,,,,,,,,,,,A,G,A,A,,,
 panel,C11,mcap_plus,,,G
 panel,C22,over_ev,-7834000,,G
 panel,C26,over_price,-0.4212328801915651,,G
@@ -167,9 +167,10 @@ panel,C18,value,0,,G
 family,IN-2,,482,1,51,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
-family,IN-3c,,0,1,0,A
+family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,15,0,0,G
 family,CT-3,,38,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,9,0,8,R
 family,CT-6,,44,4,0,A
 family,CT-7,,13,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,63,0,0,G
+family,SU-3,,44,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -291,7 +292,7 @@ instat,long_term_debt,,,,,,,,,,,,,,,G,G,G,G,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,450000,0,425000,500000,,,
 instat,debt,,,,,,,,,,,,,,,G,G,G,G,,,
-insrc,debt,,,,,,,,,,,,,,,LongTermDebt|0001437749-21-007829,LinesOfCreditCurrent+NotesPayable|0001437749-23-010426;0001437749-22-008763,LinesOfCreditCurrent+NotesPayable|0001437749-23-010426,LinesOfCreditCurrent|0001437749-24-008626,,,
+insrc,debt,,,,,,,,,,,,,,,LongTermDebt|0001437749-21-007829,NotesPayable|0001437749-22-008763,LinesOfCreditCurrent+NotesPayable|0001437749-23-010426,LinesOfCreditCurrent|0001437749-24-008626,,,
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,PreferredStockValue|0001437749-24-035393,PreferredStockValue|0001437749-25-010818,PreferredStockValue|0001437749-26-010500,PreferredStockValue|0001437749-26-035980
@@ -376,7 +377,6 @@ finding,IN-2,R,2023,shares_basic,3560856.061,649589.6666666666,"no reported fact
 finding,IN-2,A,2023,shares_outstanding,3678550,671060,"equals CommonStockSharesOutstanding 2023-12-31 (10-Q 0001437749-24-035393), not the README selection; the README selection gives 671,060 (CommonStockSharesOutstanding 2023-12-31 (10-K 0001437749-24-008626) x split factor 0.333333)"
 finding,IN-3b,A,2022,da,1443314,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,399,572 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001437749-23-010426)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2023,da,217236,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 176,244 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2023-01-01..2023-12-31 (10-K 0001437749-24-008626)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3c,A,2021,debt,0,0,"LinesOfCreditCurrent 0 is counted beside NotesPayable 0, which may already hold it"
 finding,IN-3d,A,2020,debt,450000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-04-12), whose comparative balance sheet re-reports 64 other balances at that date"
 finding,IN-3d,A,2022,debt,425000,,"NotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-20), whose comparative balance sheet re-reports 61 other balances at that date"
 finding,IN-3d,A,2023,debt,500000,,"LinesOfCreditCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-03), whose comparative balance sheet re-reports 52 other balances at that date"

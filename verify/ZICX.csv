@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ZICX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,85400164.408519045
 meta,fingerprint_rows,,97626261.67026332
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2173099411.974474
 meta,sha256,,d35b0e453d0a8050689440510516df2d9b9f3511cea3b7d7efbd427d285bcfab
 meta,rows,,3
 meta,status,,R
-meta,counts,,190;9;1
+meta,counts,,207;9;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-27
 grid,5,value,,,,,,,,,,,,,,,,,,2025,2026,TTM
 grid,6,value,,,,,,,,,,,,,,,,,,03-31,03-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,0.864896,6.98261,27.092241
 grid,8,value,,,,,,,,,,,,,,,,,,70068,730563,469531
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,423387.3333333333
+grid,9,value,,,,,,,,,,,,,,,,,,,,423387.3333333333
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,0.07656090774
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,G,A,A
 gstat,8,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,,A
+gstat,9,,,,,,,,,,,,,,,,,,,,,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,3,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,7,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,0,0,G
 family,CT-6,,7,0,0,G
 family,CT-7,,1,0,0,G
 family,SU-1,,0,0,1,R
-family,SU-2,,,,,N
-family,SU-3,,0,2,0,A
+family,SU-2,,12,0,0,G
+family,SU-3,,5,2,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -327,8 +328,8 @@ finding,IN-2,A,2026,short_term_debt,92135,0,"equals NotesPayable, which the READ
 finding,IN-2,A,TTM,long_term_debt,0,92049,"NotesPayable 92,049 counted on the other side; the README does not say which side it is on; the README selection gives 92,049 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,290237,198188,"NotesPayable 92,049 counted on the other side; the README does not say which side it is on; the README selection gives 198,188 (short-term debt)"
 finding,IN-3b,A,2026,debt,110562,184270,"NotesPayableCurrent 73,708 is reported at this date but not in debt (OtherShortTermBorrowings + NotesPayable + OtherLongTermDebtNoncurrent + ConvertibleDebtNoncurrent)"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:899305>315214:0001683168-26-001205
 finding,CT-4,A,2026,cash,-68119,-89980,CFO + CFI + CFF vs change in cash: 24.30% apart
 finding,SU-1,R,TTM,capex,4971,,"capex is positive (4,971); outlays are negative"
 finding,SU-3,A,2026,shares_outstanding,12715111,6982610,"shares outstanding 12,715,111 is 1.82x the weighted count 6,982,610"
 finding,SU-3,A,TTM,shares_outstanding,27092241,12292682.9,"shares outstanding 27,092,241 is 2.20x the weighted count 12,292,683"
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:899305>315214:0001683168-26-001205

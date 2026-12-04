@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,UCFIW
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,5182125952.1341143
 meta,fingerprint_rows,,14185157885.432791
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,130615599471.8244
 meta,sha256,,2f616add18fa8aa9e069940e6e1fe87b20be4c0905d05dc7afd7fdcb0d5c6ec1
 meta,rows,,5
 meta,status,,R
-meta,counts,,261;17;7
+meta,counts,,280;17;8
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,1144.544376,48.860005,52.234983
 grid,8,value,,,,,,,,,,,,,,,,,,11346907,27759850,24895643
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,21334133.333333332
+grid,9,value,,,,,,,,,,,,,,,,,,,,21334133.333333332
 grid,10,value,,,,,,,,,,,,,,,,,,,,0.4346062222535915
 grid,11,value,,,,,,,,,,,,,,,,,,,,1.123770619268287
 grid,12,value,,,,,,,,,,,,,,,,,,,,-0.538857086903889
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,3,2,0,A
 family,CT-2,,3,0,0,G
 family,CT-3,,11,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,0,0,G
 family,CT-6,,6,3,0,A
 family,CT-7,,0,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-2,,14,0,0,G
+family,SU-3,,5,0,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -342,6 +343,7 @@ finding,CT-6,A,2025,revenue,27759850,28064258,four quarters vs the year: 1.08% a
 finding,CT-7,A,2023,retained_earnings,-2489832,-308792,retained earnings change vs net income - dividends: 87.60% apart
 finding,CT-7,A,2024,retained_earnings,-1453752,1375819,retained earnings change vs net income - dividends: 194.64% apart
 finding,CT-7,A,2025,retained_earnings,16552480,8412519,retained earnings change vs net income - dividends: 49.18% apart
+finding,SU-3,R,2024,shares_basic,1192233725,48860005,"shares_basic 1,192,233,725 against FY2025's 48,860,005 (0.04098x): a product of the filer's splits (24), so the split adjustment breaks between the two years"
 finding,SU-3,R,2024,shares_outstanding,49175000,1192233725,"shares outstanding 49,175,000 is 0.04x the weighted count 1,192,233,725"
 finding,CP-2,A,2024,net_income,1375819,,"restated: NetIncomeLoss first filed 1,375,819 (2025-02-21), latest 3,996,003 (2026-10-26)"
 finding,CP-3,A,2023,total_assets,69690134,671667,total_assets moved 104x from the prior year

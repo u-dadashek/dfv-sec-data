@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OPTU
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3257053341761.3208
 meta,fingerprint_rows,,20182253633378.41
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,123911938873780.31
 meta,sha256,,4846d17f6ea586145dc119555112a001d868008852ce967b40e3e72d4dbe44ef
 meta,rows,,11
 meta,status,,R
-meta,counts,,753;19;3
+meta,counts,,827;15;3
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,649.525,696.055,730.088,660.384,581.057,458.311,453.244,454.723,459.888,467.782,164.501315
 grid,8,value,,,,,,,,,,6017212000,9306950000,9566608000,9760859000,9894642000,10090849000,9647659000,9237064000,8954417000,8590467000,8272003000
-grid,9,unconfirmed,,,,,,,,,,,,8296923333.333333,9544805666.666666,9740703000,9915450000,9877716666.666666,9658524000,9279713333.333334,8927316000,8605629000
+grid,9,value,,,,,,,,,,,,8296923333.333333,9544805666.666666,9740703000,9915450000,9877716666.666666,9658524000,9279713333.333334,8927316000,8605629000
 grid,10,value,,,,,,,,,,,,,0.2763773537,0.28704103416666665,0.29485661869999996,0.29493784456666666,0.29107989156666664,0.2838827463333333,0.2794847309333333,0.2851605319
 grid,11,value,,,,,,,,,,,,,0.1890216933,0.1944403428,0.19819508316666667,0.19810244879999997,0.19752729316666665,0.1940187606,0.19648364553333333,0.2131069848
 grid,12,value,,,,,,,,,,,,0.001705257246666668,0.01410411506,0.059212430313333335,0.06930385091666667,0.07278665064333334,0.06834090771,0.059817591223333334,0.05139206952666667,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G,R
 gstat,8,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,A,A,G,G,G,G,A,A
 gstat,12,,,,,,,,,,,,,A,A,A,G,G,G,G,A,
@@ -81,8 +81,8 @@ gstat,19,,,,,,,,,,,,,A,A,G,G,G,G,G,G,G
 gstat,20,,,,,,,,,,,,,A,A,G,G,G,G,G,G,G
 gstat,21,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G,R
 gstat,22,,,,,,,,,,,R,A,G,G,G,G,G,G,G,G,R
-gstat,23,,,,,,,,,,,R,A,A,G,G,G,G,G,G,A,R
-gstat,24,,,,,,,,,,,R,A,A,G,G,G,G,G,G,A,R
+gstat,23,,,,,,,,,,,R,G,A,G,G,G,G,G,G,A,R
+gstat,24,,,,,,,,,,,R,G,A,G,G,G,G,G,G,A,R
 gstat,25,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G,R
 gstat,26,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G,R
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -110,7 +110,7 @@ gstat,48,,,,,,,,,,,,,A,A,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,A,A,G,G,G
 gstat,50,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,G,A,A,G,A,A,G,G,G,G,A
-gstat,52,,,,,,,,,,,A,A,A,G,G,G,G,G,G,A,A
+gstat,52,,,,,,,,,,,G,A,A,G,G,G,G,G,G,A,A
 panel,C11,mcap_plus,25890704000,,G
 panel,C22,over_ev,-3193645000,,G
 panel,C26,over_price,5.830713268158373,,R
@@ -164,12 +164,13 @@ panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,1298.5937900000001,,G
 panel,C18,value,3753.41534,,G
-family,IN-2,,426,6,0,A
+family,IN-2,,430,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,9,2,0,A
 family,CT-2,,10,0,0,G
 family,CT-3,,33,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,11,0,0,G
 family,CT-6,,29,2,1,R
 family,CT-7,,5,4,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,1,R
-family,SU-3,,0,1,1,R
+family,SU-2,,42,0,1,R
+family,SU-3,,28,1,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -286,12 +287,12 @@ insrc,total_liabilities,,,,,,,,,,,Liabilities|0001702780-18-000002,Liabilities|0
 inexp,short_term_debt,,,,,,,,,,,33150000,76074000,158625000,170682000,1245713000,917313000,2075077000,359407000,185473000,60842000,6371609000
 instat,short_term_debt,,,,,,,,,,,G,G,A,G,G,G,G,G,G,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,long_term_debt,,,,,,,,,,,37533395000,35889121000,22679165000,24319023000,25636266000,25848182000,24757251000,24943910000,25017377000,26250991000,20575025000
-instat,long_term_debt,,,,,,,,,,,A,A,G,G,G,G,G,G,G,G,G
+inexp,long_term_debt,,,,,,,,,,,37500245000,35846471000,22679165000,24319023000,25636266000,25848182000,24757251000,24943910000,25017377000,26250991000,20575025000
+instat,long_term_debt,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,37566545000,35965195000,22837790000,24489705000,26881979000,26765495000,26832328000,25303317000,25202850000,26311833000,26946634000
-instat,debt,,,,,,,,,,,A,A,A,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,,,,LinesOfCreditCurrent+SeniorNotes+LineOfCredit+SeniorLongTermNotes|0001702780-18-000002,LinesOfCreditCurrent+NotesPayableCurrent+LongTermNotesPayable+SeniorNotes+LineOfCredit+SeniorLongTermNotes|0001702780-18-000002;0001628280-19-002370,LongTermDebt+FinanceLeaseLiability|0001628280-19-005707,LongTermDebt+FinanceLeaseLiability|0001628280-20-001613,LongTermDebt+FinanceLeaseLiability|0001628280-21-001975,LongTermDebt+FinanceLeaseLiability|0001628280-22-002873,LongTermDebt+FinanceLeaseLiability|0001628280-23-004614,LongTermDebt+FinanceLeaseLiability|0001628280-24-004863,LongTermDebt+FinanceLeaseLiability|0001628280-25-005486,LongTermDebt+FinanceLeaseLiability|0001702780-26-000013,LongTermDebt+FinanceLeaseLiability|0001702780-26-000074
+inexp,debt,,,,,,,,,,,37533395000,35922545000,22837790000,24489705000,26881979000,26765495000,26832328000,25303317000,25202850000,26311833000,26946634000
+instat,debt,,,,,,,,,,,G,G,A,G,G,G,G,G,G,G,G
+insrc,debt,,,,,,,,,,,LinesOfCreditCurrent+SeniorNotes+LongTermLineOfCredit+SeniorLongTermNotes|0001702780-18-000002,LinesOfCreditCurrent+NotesPayableCurrent+LongTermNotesPayable+SeniorNotes+LongTermLineOfCredit+SeniorLongTermNotes|0001702780-18-000002;0001628280-19-002370,LongTermDebt+FinanceLeaseLiability|0001628280-19-005707,LongTermDebt+FinanceLeaseLiability|0001628280-20-001613,LongTermDebt+FinanceLeaseLiability|0001628280-21-001975,LongTermDebt+FinanceLeaseLiability|0001628280-22-002873,LongTermDebt+FinanceLeaseLiability|0001628280-23-004614,LongTermDebt+FinanceLeaseLiability|0001628280-24-004863,LongTermDebt+FinanceLeaseLiability|0001628280-25-005486,LongTermDebt+FinanceLeaseLiability|0001702780-26-000013,LongTermDebt+FinanceLeaseLiability|0001702780-26-000074
 inexp,preferred_stock,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,PreferredStockValue|0001702780-18-000002,PreferredStockValue|0001702780-18-000002,PreferredStockValue|0001628280-19-002370,PreferredStockValue|0001628280-20-001613,PreferredStockValue|0001628280-21-001975,PreferredStockValue|0001628280-22-002873,PreferredStockValue|0001628280-23-004614,PreferredStockValue|0001628280-24-004863,PreferredStockValue|0001628280-25-005486,PreferredStockValue|0001702780-26-000013,PreferredStockValue|0001702780-26-000074
@@ -322,10 +323,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0
 inexp,assets_avg,,,,,,,,,,,,35624737000,34212945000,33860965000,33742391000,33295847000,33440000000,32794291000,31812493000,31202604000,27693882500
 instat,assets_avg,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2016,debt,37533395000,37566545000,"leaves out LinesOfCreditCurrent 33,150,000 that the README total includes; the README selection gives 3.75665e+10 (LinesOfCreditCurrent + SeniorNotes + LineOfCredit + SeniorLongTermNotes)"
-finding,IN-2,A,2016,long_term_debt,37500245000,37533395000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
-finding,IN-2,A,2017,debt,35922545000,35965195000,"leaves out LinesOfCreditCurrent 42,650,000 that the README total includes; the README selection gives 3.59652e+10 (LinesOfCreditCurrent + NotesPayableCurrent + LongTermNotesPayable + SeniorNotes + LineOfCredit + SeniorLongTermNotes)"
-finding,IN-2,A,2017,long_term_debt,35846471000,35889121000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,A,2018,debt,22990487000,22837790000,"a sum of reported debt balances (LongTermDebt + LongTermDebtCurrent + FinanceLeaseLiabilityNoncurrent), not the README composition; the README selection gives 2.28378e+10 (LongTermDebt + FinanceLeaseLiability)"
 finding,IN-2,A,2018,short_term_debt,311322000,158625000,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,CT-1,A,2017,total_assets,34775225000,34775225000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 231,290,000), which the liabilities and equity leave out"

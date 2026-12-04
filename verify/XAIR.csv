@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,XAIR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-716442454.79829109
 meta,fingerprint_rows,,-351744453.81462198
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2921650063.5406094
 meta,sha256,,dd8f773e8363478f0207172d71c0a0ddc3febc6b01e4d4cca6c715f91f1bebd8
 meta,rows,,12
 meta,status,,R
-meta,counts,,667;73;12
+meta,counts,,715;73;12
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,12-31,12-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,09-30
 grid,7,value,,,,,,,,,,0.015005129999999998,,0.0212463125,,0.9002613,1.2834115,0.0749340975,0.08290045,0.1692663175,0.41504579999999996,1.620615
 grid,8,value,,,,,,,,,,,,7724001,1390104,873190,,,1159000,3705000,7679000,8193000
-grid,9,unconfirmed,,,,,,,,,,,,,,3329098.3333333335,,,,,4181000,6525666.666666667
+grid,9,value,,,,,,,,,,,,,,3329098.3333333335,,,,,4181000,6525666.666666667
 grid,10,value,,,,,,,,,,,,,,0.30785240990612733,,,,,0.11275077682333334,0.18785993386666666
 grid,11,value,,,,,,,,,,,,,,,,,,-0.051409707208244775,-0.039781710283333334,-0.009621639923333331
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,A,A,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,A,A,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,A,,A,,R,R,A,A,A,A,G
 gstat,8,,,,,,,,,,,,,G,G,G,,,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,A,,,,,A,A
+gstat,9,,,,,,,,,,,,,,,G,,,,,G,G
 gstat,10,,,,,,,,,,,,,,,G,,,,,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,A,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,10,2,0,A
 family,CT-2,,4,0,0,G
 family,CT-3,,32,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,8,0,0,G
 family,CT-6,,21,9,0,A
 family,CT-7,,7,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,6,R
-family,SU-3,,,,,N
+family,SU-2,,29,0,6,R
+family,SU-3,,19,0,0,G
 family,SU-4,,0,2,0,A
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -369,6 +370,8 @@ finding,IN-3b,A,2026,da,3100000,3251000,"Depreciation 3,047,000 + AmortizationOf
 finding,IN-3b,A,TTM,da,3100000,3270000,"Depreciation 3,066,000 + AmortizationOfIntangibleAssets 204,000 exceed the combined D&A (DepreciationAndAmortization YTD 2026-09-30 + FY 2026-03-31 - YTD 2025-09-30)"
 finding,IN-3d,A,2021,debt,5556514,,"LongTermDebt at 2021-03-31 is not reported again by the next 10-K (filed 2022-06-29), whose comparative balance sheet re-reports 50 other balances at that date"
 finding,IN-3d,A,2024,debt,18300000,,"LongTermDebt at 2024-03-31 is not reported again by the next 10-K (filed 2025-06-20), whose comparative balance sheet re-reports 59 other balances at that date"
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: LoansPayableCurrent:927000>200000:0001493152-22-018006; OtherLongTermDebt:8000000>200000:0001493152-22-018006
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LoansPayableCurrent:775000>200000:0001493152-23-022150; OtherLongTermDebt:4500000>200000:0001493152-23-022150
 finding,CT-1,A,2018,total_assets,9355059,7222134,"assets vs liabilities + equity (+ minority interest): 22.80% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001493152-19-009826) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 2,132,925 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2019,total_assets,9428085,4024877,"assets vs liabilities + equity (+ minority interest): 57.31% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001493152-19-009826) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 5,403,208 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2018,cash,-6402670,-468458,CFO + CFI + CFF vs change in cash: 92.68% apart
@@ -405,5 +408,3 @@ finding,CP-3,A,2021,debt,5556514,335358,debt moved 16.6x from the prior year
 finding,CP-3,A,2025,debt,609000,18300000,debt moved 0.0333x from the prior year
 finding,CP-4,A,2023,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2024,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: LoansPayableCurrent:927000>200000:0001493152-22-018006; OtherLongTermDebt:8000000>200000:0001493152-22-018006
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LoansPayableCurrent:775000>200000:0001493152-23-022150; OtherLongTermDebt:4500000>200000:0001493152-23-022150

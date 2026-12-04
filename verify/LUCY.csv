@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LUCY
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,57619067.406042054
 meta,fingerprint_rows,,78210989.144643486
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,827262260.50022733
 meta,sha256,,2cabe5349216cdeda243ea3f56b74b56304963fc69c705f14c05f026a1890c44
 meta,rows,,6
 meta,status,,R
-meta,counts,,320;8;10
+meta,counts,,350;8;10
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,0.3840564117647059,0.03605882352941176,1.496357,3.991818,8.712263
 grid,8,value,,,,,,,,,,,,,,,690670,659788,1152479,1636440,2661669,3753586
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,834312.3333333334,1149569,1816862.6666666667,2683898.3333333335
+grid,9,value,,,,,,,,,,,,,,,,,834312.3333333334,1149569,1816862.6666666667,2683898.3333333335
 grid,10,value,,,,,,,,,,,,,,,,,,0.21814313865711385,0.22719372358372047,0.28585888423719774
 grid,11,value,,,,,,,,,,,,,,,,,0.028697655375627063,-0.006675333120171457,0.06252432425071582,0.13989723119143427
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,R,R,G,G,G
 gstat,8,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,6,0,0,G
 family,CT-2,,6,0,0,G
 family,CT-3,,6,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,1,1,R
 family,CT-6,,16,0,0,G
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,0,2,R
+family,SU-2,,20,0,0,G
+family,SU-3,,10,0,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -204,7 +205,7 @@ instat,operating_income,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_income,,,,,,,,,,,,,,,,,,,,,
 inexp,da,,,,,,,,,,,,,,,,498,22101,85257,149386,135342,113574
 instat,da,,,,,,,,,,,,,,,,G,G,G,G,G,G
-insrc,da,,,,,,,,,,,,,,,,DepreciationDepletionAndAmortization|0001829126-23-002253,DepreciationDepletionAndAmortization|0001829126-23-002253,Depreciation+AmortizationOfIntangibleAssets|0001829126-24-001847,Depreciation+AmortizationOfIntangibleAssets|0001829126-25-002025,Depreciation+AmortizationOfIntangibleAssets|0001829126-26-002695,Depreciation+AmortizationOfIntangibleAssets|
+insrc,da,,,,,,,,,,,,,,,,DepreciationDepletionAndAmortization|0001829126-23-002253,DepreciationDepletionAndAmortization|0001829126-23-002253,Depreciation+AmortizationOfIntangibleAssets|0001829126-24-001847,Depreciation+AmortizationOfIntangibleAssets|0001829126-25-002025,DepreciationDepletionAndAmortization|0001829126-26-002695,DepreciationDepletionAndAmortization|
 inexp,interest_expense,,,,,,,,,,,,,,,,39433,105171,3036,,,
 instat,interest_expense,,,,,,,,,,,,,,,,G,G,G,,,
 insrc,interest_expense,,,,,,,,,,,,,,,,InterestExpense|0001829126-23-002253,InterestExpense|0001829126-23-002253,InterestExpense|0001829126-24-001847,,,

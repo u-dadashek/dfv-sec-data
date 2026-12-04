@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ECPG
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,432502007854.82935
 meta,fingerprint_rows,,3346252076963.5938
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,14389537433350.348
 meta,sha256,,bdb8e0d06120b87d0efb659e136f3340f129bd3f0a72097452f7d67c0e9bc8d8
 meta,rows,,18
 meta,status,,A
-meta,counts,,998;85;0
+meta,counts,,1121;84;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,23.215,23.897,24.572,24.855,24.659,25.853,25.722,25.713,25.972,28.313,31.21,31.427,30.129,24.142,23.67,23.873,23.234,20.942
 grid,8,value,,,316419000,381308000,467371000,555872000,773364000,1072789000,1161572000,1029258000,1187038000,1320557000,1405789000,1501400000,1614499000,1398347000,1222680000,1316361000,1768802000,1985376000
-grid,9,unconfirmed,,,,,388366000,,,800675000,1002575000,,,,,1409248666.6666667,1507229333.3333333,1504748666.6666667,1411842000,1312462666.6666667,1435947666.6666667,1690179666.6666667
+grid,9,value,,,,,388366000,,,800675000,1002575000,,,,,1409248666.6666667,1507229333.3333333,1504748666.6666667,1411842000,1312462666.6666667,1435947666.6666667,1690179666.6666667
 grid,10,value,,,,,,,,0.4316217812,0.34198235243333336,,,,,0.29712679820000004,0.31424754913333336,0.31828587326666663,0.3050759610666667,0.2846092360333334,0.29876373323333333,0.3305494051
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,0.09319957032333333,0.07445614281,,,,,0.07132545101,0.09444715976666666,0.11035553149999999,0.09645035512333333,0.08858114657999999,0.08775286113333332,0.09535262495
@@ -66,8 +66,8 @@ grid,52,value,,,,,,,,,,,,,,,,,,,,
 gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,8,,,,G,G,A,G,G,G,A,G,A,A,A,G,G,G,G,G,G,G
-gstat,9,,,,,,A,,,A,A,,,,,A,A,A,A,A,A,A
+gstat,8,,,,G,G,A,G,G,G,A,G,G,A,A,G,G,G,G,G,G,G
+gstat,9,,,,,,A,,,G,A,,,,,A,A,G,G,G,G,G
 gstat,10,,,,,,,,,G,A,,,,,A,A,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,A,A,,,,,A,A,A,A,A,A,G
@@ -79,7 +79,7 @@ gstat,17,,,,,,A,,,G,A,,,,,A,A,G,G,G,G,G
 gstat,18,,,,,,A,,,G,A,,,,,A,A,G,G,G,G,G
 gstat,19,,,,,,A,,,G,A,,,,,A,A,G,G,G,G,G
 gstat,20,,,,,,A,,,G,A,,,,,A,A,G,G,G,G,G
-gstat,21,,,,G,G,A,G,G,G,A,G,A,A,A,G,G,G,G,G,G,G
+gstat,21,,,,G,G,A,G,G,G,A,G,G,A,A,G,G,G,G,G,G,G
 gstat,22,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,23,,,,,,,,,,,,,,,,,,,,,
 gstat,24,,,,,,,,,,,,,,,,,,,,,
@@ -170,16 +170,17 @@ family,IN-3b,,0,9,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,13,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,14,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,38,0,0,G
 family,CT-4,,7,9,0,A
 family,CT-5,,18,0,0,G
-family,CT-6,,42,6,0,A
+family,CT-6,,43,5,0,A
 family,CT-7,,7,8,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,71,0,0,G
+family,SU-3,,51,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,6,0,A
@@ -375,6 +376,7 @@ finding,IN-3d,A,2021,debt,3055681000,,"LongTermDebtAndCapitalLeaseObligations at
 finding,IN-3d,A,2022,debt,2941225000,,"LongTermDebtAndCapitalLeaseObligations at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-21), whose comparative balance sheet re-reports 67 other balances at that date"
 finding,IN-3d,A,2023,debt,3358547000,,"LongTermDebtAndCapitalLeaseObligations at 2023-12-31 is not reported again by the next 10-K (filed 2025-02-26), whose comparative balance sheet re-reports 59 other balances at that date"
 finding,IN-3d,A,2024,debt,3710018000,,"LongTermDebtAndCapitalLeaseObligations at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-25), whose comparative balance sheet re-reports 60 other balances at that date"
+finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:258000000>100558000:0001193125-13-055397
 finding,CT-4,A,2013,cash,103515000,108703000,CFO + CFI + CFF vs change in cash: 4.77% apart
 finding,CT-4,A,2014,cash,-17330000,-2050000,CFO + CFI + CFF vs change in cash: 88.17% apart
 finding,CT-4,A,2015,cash,43561000,29430000,CFO + CFI + CFF vs change in cash: 32.44% apart
@@ -387,9 +389,8 @@ finding,CT-4,A,2022,cash,-26999000,-45733000,CFO + CFI + CFF vs change in cash: 
 finding,CT-6,A,2011,revenue,467371000,448714000,"four quarters vs the year: 3.99% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2015,net_income,45135000,-23387000,"four quarters vs the year: 151.82% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2015,revenue,1161572000,1129967000,"four quarters vs the year: 2.72% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,revenue,1187038000,897881000,"four quarters vs the year: 24.36% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2018,revenue,1320557000,1048544000,"four quarters vs the year: 20.60% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2019,revenue,1405789000,1067070000,"four quarters vs the year: 24.09% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2018,revenue,1320557000,1362030000,"four quarters vs the year: 3.04% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2019,revenue,1405789000,1385736000,four quarters vs the year: 1.43% apart
 finding,CT-7,A,2016,retained_earnings,17078000,76570000,retained earnings change vs net income - dividends: 77.70% apart
 finding,CT-7,A,2017,retained_earnings,55747000,83228000,retained earnings change vs net income - dividends: 33.02% apart
 finding,CT-7,A,2018,retained_earnings,103875000,115886000,retained earnings change vs net income - dividends: 10.36% apart
@@ -406,4 +407,3 @@ finding,CP-2,A,2016,revenue,1029258000,,"restated: Revenues first filed 1,029,25
 finding,CP-2,A,2017,revenue,1187038000,,"restated: Revenues first filed 1,187,038,000 (2018-02-21), latest 1,145,802,000 (2020-02-26)"
 finding,CP-3,A,2013,cash,126213000,17510000,cash moved 7.21x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-08-02 0001193125-12-331971 first period 2012-06-30 (discontinued_operations, 2011-01-01..2011-06-30 226,133,000 > 216,419,000); 2016-05-10 0001084961-16-000172 first period 2016-03-31 (discontinued_operations, 2015-01-01..2015-03-31 285,663,000 > 277,782,000); 2018-11-07 0001084961-18-000125 first period 2018-09-30 (discontinued_operations, 2017-01-01..2017-09-30 869,557,000 > 839,032,000)"
-finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:258000000>100558000:0001193125-13-055397

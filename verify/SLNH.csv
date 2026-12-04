@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SLNH
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1723704772.4166546
 meta,fingerprint_rows,,-3543232821.7765393
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,79301143238.083359
 meta,sha256,,45d917678eb8fdf96e5021c8f815390bb6a5ee597e2064f7c3a7ea28347f535a
 meta,rows,,17
 meta,status,,R
-meta,counts,,968;116;11
+meta,counts,,1062;116;11
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,0.20007735999999998,0.21024907999999998,0.21027532000000002,0.2102944,0.21035532,0.2395418,0.36516712,0.3819384,0.38327544,0.47360968,0.5993004000000001,1.313718,6.280915,29.048848,256.182519
 grid,8,value,,,,8306000,8413000,10293000,5900000,8352,8781000,6330000,7056000,7061000,6571000,9599000,14345000,28547000,21066000,38021000,29717000,48808000
-grid,9,unconfirmed,,,,,,9004000,8202000,5400450.666666667,4896450.666666667,5039784,7389000,6815666.666666667,6896000,7743666.666666667,,,21319333.333333332,29211333.333333332,29601333.333333332,38848666.666666664
+grid,9,value,,,,,,9004000,8202000,5400450.666666667,4896450.666666667,5039784,7389000,6815666.666666667,6896000,7743666.666666667,,,21319333.333333332,29211333.333333332,29601333.333333332,38848666.666666664
 grid,10,value,,,,,,,,1.629383793,1.5280295593333335,1.7015552753333332,1.713605802,1.5425428270000001,,,,,0.2492927733,0.3149538285333333,0.2928281719,0.2854864360666667
 grid,11,value,,,,,,,1.4092846232666665,1.1845979616,1.2412534549333334,1.631655218,1.923308649,2.0857883653333333,1.9298361443333334,1.510709667666667,,,,-0.11985265365666666,-0.08240836717,-0.10359772289333331
 grid,12,value,,,,,,,-0.40117073325,-0.03595358221666665,,,,,,,,,-0.0616644904,-0.13796471113333333,-0.15186684613333334,-0.16632228673333335
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,R,R
 gstat,8,,,,,G,G,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,A,A,A,A,,,A,A,A,A
+gstat,9,,,,,,,G,G,A,A,A,G,G,G,G,,,G,G,G,G
 gstat,10,,,,,,,,,A,A,A,G,G,,,,,G,G,G,G
 gstat,11,,,,,,,,A,A,A,A,A,G,A,A,,,,R,R,R
 gstat,12,,,,,,,,A,A,,,,,,,,,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,0,2,0,A
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,15,1,0,A
 family,CT-2,,12,1,3,R
 family,CT-3,,37,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,7,4,3,R
 family,CT-6,,33,6,2,R
 family,CT-7,,11,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,3,R
-family,SU-3,,0,3,0,A
+family,SU-2,,56,0,3,R
+family,SU-3,,38,3,0,A
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,0,3,0,A
@@ -393,6 +394,7 @@ finding,IN-3c,A,2021,debt,15242000,14242000,"LinesOfCreditCurrent 1,000,000 is c
 finding,IN-3d,A,2021,debt,15242000,,"NotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-31), whose comparative balance sheet re-reports 75 other balances at that date"
 finding,IN-3d,A,2022,debt,13350000,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-01), whose comparative balance sheet re-reports 70 other balances at that date"
 finding,IN-3d,A,2023,debt,8474000,,"ConvertibleNotesPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 68 other balances at that date"
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:14444000>7061000:0001628280-26-021847
 finding,CT-1,A,2025,total_assets,187944000,187944000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 1,313,000), which the liabilities and equity leave out"
 finding,CT-2,R,2023,gross_profit,2770000,5237000,gross profit vs revenue - cost: 47.11% apart
 finding,CT-2,R,2024,gross_profit,-23736000,9394000,gross profit vs revenue - cost: 139.58% apart
@@ -448,4 +450,3 @@ finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow 
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2019,revenue,,,revenue changes definition from goods and services revenue lines to a revenue total tag
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2022-03-31 0001753926-22-000384 first period 2021-12-31 (discontinued_operations, 2020-01-01..2020-12-31 9,599,000 > 595,000)"
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:14444000>7061000:0001628280-26-021847

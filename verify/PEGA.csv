@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PEGA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,158006098096.71628
 meta,fingerprint_rows,,1079207564736.3336
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,4067575331661.2134
 meta,sha256,,282e61d529480739c0555e1b21410e20b11818757be7b8d69798fdf1bb8721b8
 meta,rows,,18
 meta,status,,R
-meta,counts,,1142;28;1
+meta,counts,,1264;28;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-20
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,144.832,148.124,149.984,151.412,151.892,152.654,153.014,152.686,154.862,157.128,158.11,160.672,162.774,163.894,166.324,170.53,170.782,163.58
 grid,8,value,,,264013000,336599000,416675000,461710000,508954000,590004000,682695000,750266000,888467000,891581000,911383000,1017517000,1211653000,1317845000,1432616000,1497180000,1745812000,1748365000
-grid,9,unconfirmed,,,,,339095666.6666667,404994666.6666667,462446333.3333333,520222666.6666667,593884333.3333334,674321666.6666666,,,897143666.6666666,940160333.3333334,1046851000,1182338333.3333333,1320704666.6666667,1415880333.3333333,1558536000,1663785666.6666667
+grid,9,value,,,,,339095666.6666667,404994666.6666667,462446333.3333333,520222666.6666667,593884333.3333334,674321666.6666666,,,897143666.6666666,940160333.3333334,1046851000,1182338333.3333333,1320704666.6666667,1415880333.3333333,1558536000,1663785666.6666667
 grid,10,value,,,,,,,1.109733818,1.073342556,1.072938795,1.1143038983333333,,,1.0371034198333333,0.8687293601333334,0.8234384637333333,0.8123014154333333,0.8832628593333333,0.9350577813333333,0.9796654009333334,1.0910555347333333
 grid,11,value,,,,,,0.9080524650999999,0.9420013298000001,0.9897682043999999,1.0519947056333334,1.0681482969666667,,,0.8479186017666667,0.6791441075,0.66256338,0.7422014786666667,0.8585639996,0.9801904500666666,1.047876915,1.1579154376666667
 grid,12,value,,,,,,,,,,,,,,-0.03405611636333334,-0.07219792690666667,0.028334043726666664,0.11926041751333333,0.25566277023333334,0.2993536023666667,0.33737683276666663
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,,,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,G,G,,,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,,,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,A,A,A,A,A,,,R,A,G,A,A,A,G,G
 gstat,12,,,,,,,,,,,,,,,A,G,A,A,A,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,17,0,1,R
 family,CT-3,,39,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,18,0,0,G
 family,CT-6,,47,3,0,A
 family,CT-7,,8,7,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,71,0,0,G
+family,SU-3,,51,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
 family,CP-3,,,,,N
 family,CP-4,,0,2,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,3,R
 family,DV-1,,360,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -350,4 +351,7 @@ finding,CP-2,A,2016,net_income,26986000,,"restated: NetIncomeLoss first filed 26
 finding,CP-2,A,2017,net_income,32934000,,"restated: NetIncomeLoss first filed 32,934,000 (2018-02-26), latest 98,548,000 (2020-02-12)"
 finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
+finding,CP-5,R,2016,basis,0,1,"quarter 2016-03-31: basis 0, the README gives 1 (1 break(s))"
+finding,CP-5,R,2016,basis,0,1,"quarter 2016-06-30: basis 0, the README gives 1 (1 break(s))"
+finding,CP-5,R,2016,basis,0,1,"quarter 2016-09-30: basis 0, the README gives 1 (1 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-05-10 0001193125-18-159252 first period 2018-03-31 (recast, 2017-01-01..2017-03-31 223,247,000 > 256,309,000)"

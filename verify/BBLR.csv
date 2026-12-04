@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BBLR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3610824907.8238254
 meta,fingerprint_rows,,11116373402.184633
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,82942644230.906509
 meta,sha256,,942a2b116f0e493532320131ec6461b208ed43064b8cf5ff0ba2eb23827a3050
 meta,rows,,7
 meta,status,,R
-meta,counts,,393;13;1
+meta,counts,,428;13;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-21
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,06-30
 grid,7,value,,,,,,,,,,,,,,,,150.41828,156.71152,159.72378,171.717274,250.331008
 grid,8,value,,,,,,,,,,,,,,,,,2620,5349,3369,2485
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,3779.3333333333335,3734.3333333333335
+grid,9,value,,,,,,,,,,,,,,,,,,,3779.3333333333335,3734.3333333333335
 grid,10,value,,,,,,,,,,,,,,,,,,,0.0027468293636666668,0.0028304466413333336
 grid,11,value,,,,,,,,,,,,,,,,,,,0.0025033572400000002,0.0026289641203333333
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,7,0,0,G
 family,CT-2,,2,0,0,G
 family,CT-3,,17,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,1,0,A
 family,CT-6,,13,2,0,A
 family,CT-7,,3,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,22,0,0,G
+family,SU-3,,13,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -325,6 +326,7 @@ insrc,assets_avg,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,R,2021,eps,-0.01,-0.03,rescaled by 3 with no split or unit slip in the SEC filings; the README selection gives -0.03 (EarningsPerShareBasic 2021-01-01..2021-12-31 (10-K 0001663577-23-000131))
 finding,IN-2,A,2023,preferred_dividends,,64292,"blank; only a filing after the year's own 10-K reports 64,292 (DividendsPreferredStock 2023-01-01..2023-12-31 (10-K 0001641172-25-001484)) (D11)"
 finding,IN-3d,A,2022,debt,2299767,,"LoansPayableCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-20), whose comparative balance sheet re-reports 43 other balances at that date"
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LoansPayableCurrent:197365>54696:0001493152-26-039643
 finding,CT-4,A,2022,cash,-210518,-30434,CFO + CFI + CFF vs change in cash: 85.54% apart
 finding,CT-4,A,2023,cash,15328,-24865,CFO + CFI + CFF vs change in cash: 161.64% apart
 finding,CT-4,A,2025,cash,5829,-33862,CFO + CFI + CFF vs change in cash: 117.21% apart
@@ -335,4 +337,3 @@ finding,CT-7,A,2024,retained_earnings,-1399717,-1313026,retained earnings change
 finding,CT-7,A,2025,retained_earnings,-1118710,-1270416,retained earnings change vs net income - dividends: 11.94% apart
 finding,CP-2,A,2021,net_income,-3693487,,"restated: NetIncomeLoss first filed -3,693,487 (2022-03-31), latest -1,030,331 (2023-05-15)"
 finding,CP-3,A,2021,debt,2301180,38496,debt moved 59.8x from the prior year
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LoansPayableCurrent:197365>54696:0001493152-26-039643

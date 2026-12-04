@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AURX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1343857406.8908565
 meta,fingerprint_rows,,10940291372.535433
 meta,fingerprint_cols,,37404968674.185081
 meta,sha256,,bd52dd4bdbaf31c086200a1db408cdd2722c0f0308339806caee81b108c2b639
 meta,rows,,16
-meta,status,,A
-meta,counts,,1006;29;0
+meta,status,,R
+meta,counts,,1070;29;1
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,2010,2011,2012,2013,2014,2015,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,14.646112,23.278564,23.7224,25.692248,30.296376,40.001089,42.077811,45.424437,47.312727,48.573894
 grid,8,value,,,,,3911033,7247399,10564220,11571438,7761934,11510977,721045,1370594,146177,0,0,112250,608525,1365173,3313509,6034056
-grid,9,unconfirmed,,,,,,,7240884,9794352.333333334,9965864,,,4534205.333333333,745938.6666666666,505590.3333333333,48725.666666666664,37416.666666666664,240258.33333333334,695316,1762402.3333333333,3570912.6666666665
+grid,9,value,,,,,,,7240884,9794352.333333334,9965864,,,4534205.333333333,745938.6666666666,505590.3333333333,48725.666666666664,37416.666666666664,240258.33333333334,695316,1762402.3333333333,3570912.6666666665
 grid,10,value,,,,,,,,0.4691798653333333,0.2650973694,,,0.5330804886466667,,,,0.016580705493333334,0.09894894202666667,0.39565589052666666,1.1068782407000002,1.8881511495000003
 grid,11,value,,,,,,,0.3382302654666667,0.26969945350333335,0.08552967608666667,,,1.2121307257,1.0611461552,,,,0.20054937774666667,0.5914885244133333,1.1305036749333333,1.451903416333333
 grid,12,value,,,,,,,-0.38150561976666664,-0.3376361212666667,-0.2964177691,,,,,,,,-3.137131531,-3.1881910849999997,-2.1905744501,
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,A,A,A,,,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,G,G,G,,,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,G,G,,,G,,,,G,G,G,G,G
 gstat,11,,,,,,,,G,A,A,,,A,A,,,,G,G,G,G
 gstat,12,,,,,,,,G,A,A,,,,,,,,G,G,G,
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,13,3,0,A
 family,CT-2,,16,0,0,G
 family,CT-3,,39,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,10,0,0,G
 family,CT-6,,45,0,0,G
 family,CT-7,,13,1,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,41,0,0,G
+family,SU-3,,23,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,,,,N
 family,CP-3,,0,6,0,A
 family,CP-4,,0,2,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,320,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -350,4 +351,5 @@ finding,CP-3,A,2021,cash,1414569,161432,cash moved 8.76x from the prior year
 finding,CP-3,A,2021,total_assets,1465918,161432,total_assets moved 9.08x from the prior year
 finding,CP-4,A,2013,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2017,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
+finding,CP-5,R,2012,basis,0,1,"quarter 2012-06-30: basis 0, the README gives 1 (1 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2015-05-14 0001144204-15-030826 first period 2015-03-31 (recast, 2012-04-01..2012-06-30 3,685,353 > 10,000,000)"

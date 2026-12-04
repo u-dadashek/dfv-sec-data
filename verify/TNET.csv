@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TNET
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,349926098160.28217
 meta,fingerprint_rows,,2331518483362.2061
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,9915071245480.3203
 meta,sha256,,81e1a9e03de6b84f7808e6931c454d3cf0b990daf39e4afdf2be7e13760edf20
 meta,rows,,15
 meta,status,,A
-meta,counts,,941;52;0
+meta,counts,,1042;51;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,,,,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,9.805384,12.353047,56.160539,70.228159,70.159696,69.175377,70.385639,70,67,66,63,57,50,48,45.816897
 grid,8,value,,,,,,1019061000,1644275000,2193531000,2659288000,3060313000,3275000000,3503000000,3856000000,4034000000,4540000000,4907000000,4994000000,5053000000,5010000000,4827000000
-grid,9,unconfirmed,,,,,,,,1618955666.6666667,2165698000,2637710666.6666665,2998200333.3333335,3279437666.6666665,3544666666.6666665,3797666666.6666665,4143333333.3333335,4493666666.666667,4813666666.666667,4984666666.666667,5019000000,4963333333.333333
+grid,9,value,,,,,,,,1618955666.6666667,2165698000,2637710666.6666665,2998200333.3333335,3279437666.6666665,3544666666.6666665,3797666666.6666665,4143333333.3333335,4493666666.666667,4813666666.666667,4984666666.666667,5019000000,4963333333.333333
 grid,10,value,,,,,,,,,,1.273213083,1.3523309446666667,1.417397065,1.426174208,1.4248448876666666,1.436869573,1.4253875443333335,1.4275433236666668,1.3822699106666665,1.319701758,1.3251331186666666
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,0.06618332163666667,0.07557022339333333,0.09299603147666667,0.05558507186666667,0.09426696485666668,0.13097653822333333,0.18145889986666666,0.18681944776666667,0.1739676289333333,0.16373789976,0.12361177962666665,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,G,G,G,G,G,G,G,G,G,G,G,A,G,G,G
-gstat,9,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,G,G,G,G,G,G,G,G,G,A,A,A,G
 gstat,10,,,,,,,,,,,G,G,G,G,G,G,G,A,A,A,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,
@@ -167,9 +167,10 @@ panel,C18,value,188.5,,G
 family,IN-2,,530,10,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
-family,IN-3c,,0,1,0,A
+family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,13,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,42,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,13,2,0,A
 family,CT-6,,34,7,0,A
 family,CT-7,,0,12,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,59,0,0,G
+family,SU-3,,42,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -291,7 +292,7 @@ instat,long_term_debt,,,,,,,,G,G,G,G,A,G,G,G,G,G,G,G,G,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,1637302000,1090025000,999279000,496054000,465000000,413000000,391000000,370000000,495000000,496000000,1093000000,983000000,895000000,896000000
 instat,debt,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-insrc,debt,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+LongTermDebtAndCapitalLeaseObligations|0001564590-15-002136,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+LongTermDebtAndCapitalLeaseObligations|0001564590-15-002136,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+LongTermDebtAndCapitalLeaseObligations|0000937098-16-000114,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayableCurrent+LongTermDebtAndCapitalLeaseObligations|0000937098-17-000062;0000937098-18-000055,LongTermDebtCurrent+NotesPayable|0000937098-19-000030;0000937098-18-000055,LongTermDebtCurrent+LongTermDebtNoncurrent|0000937098-19-000030;0000937098-19-000125,LongTermDebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-20-000067;0000937098-20-000145,LongTermDebtCurrent+LongTermDebtNoncurrent|0000937098-21-000027,LongTermDebtCurrent+LongTermDebtNoncurrent|0000937098-22-000048,LinesOfCreditCurrent+NotesPayableCurrent+LongTermDebtNoncurrent|0000937098-23-000108;0000937098-23-000028,LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-24-000025,LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-25-000016,LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-26-000010,LongTermDebtNoncurrent|0000937098-26-000065
+insrc,debt,,,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+LongTermDebtAndCapitalLeaseObligations|0001564590-15-002136,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+LongTermDebtAndCapitalLeaseObligations|0001564590-15-002136,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayable+LongTermDebtAndCapitalLeaseObligations|0000937098-16-000114,LongTermDebtAndCapitalLeaseObligationsCurrent+NotesPayableCurrent+LongTermDebtAndCapitalLeaseObligations|0000937098-17-000062;0000937098-18-000055,LongTermDebtCurrent+NotesPayable|0000937098-19-000030;0000937098-18-000055,LongTermDebtCurrent+LongTermDebtNoncurrent|0000937098-19-000030;0000937098-19-000125,LongTermDebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-20-000067;0000937098-20-000145,LongTermDebtCurrent+LongTermDebtNoncurrent|0000937098-21-000027,LongTermDebtCurrent+LongTermDebtNoncurrent|0000937098-22-000048,NotesPayableCurrent+LongTermDebtNoncurrent|0000937098-23-000028,LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-24-000025,LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-25-000016,LinesOfCreditCurrent+LongTermDebtNoncurrent|0000937098-26-000010,LongTermDebtNoncurrent|0000937098-26-000065
 inexp,preferred_stock,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,PreferredStockValue|0000937098-15-000018,PreferredStockValue|0000937098-16-000114,PreferredStockValue|0000937098-17-000062,PreferredStockValue|0000937098-18-000055,PreferredStockValue|0000937098-19-000030,PreferredStockValue|0000937098-20-000067,PreferredStockValue|0000937098-21-000027,PreferredStockValue|0000937098-22-000048,PreferredStockValue|0000937098-23-000028,PreferredStockValue|0000937098-24-000025,PreferredStockValue|0000937098-25-000016,PreferredStockValue|0000937098-26-000010,PreferredStockValue|0000937098-26-000065
@@ -333,7 +334,6 @@ finding,IN-2,A,2017,short_term_debt,465000000,40000000,"NotesPayable 425,000,000
 finding,IN-2,A,TTM,long_term_debt,,896000000,"blank, but the filing reports it: the README selection gives 8.96e+08 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2015,da,52817000,53958000,"Depreciation 14,612,000 + AmortizationOfIntangibleAssets 39,346,000 exceed the combined D&A (DepreciationAndAmortization 2015-01-01..2015-12-31 (10-K 0000937098-16-000114))"
-finding,IN-3c,A,2022,debt,496000000,496000000,"LinesOfCreditCurrent 0 is counted beside NotesPayableCurrent 0, which may already hold it"
 finding,IN-3d,A,2016,debt,496054000,,"LongTermDebtAndCapitalLeaseObligations at 2016-12-31 is not reported again by the next 10-K (filed 2018-02-27), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2016,debt,496054000,,"LongTermDebtAndCapitalLeaseObligationsCurrent at 2016-12-31 is not reported again by the next 10-K (filed 2018-02-27), whose comparative balance sheet re-reports 73 other balances at that date"
 finding,IN-3d,A,2021,debt,495000000,,"LongTermDebtCurrent at 2021-12-31 is not reported again by the next 10-K (filed 2023-02-15), whose comparative balance sheet re-reports 75 other balances at that date"

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HST
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1238994467809.7468
 meta,fingerprint_rows,,11611044752769.158
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,38028716705734.594
 meta,sha256,,5cabfe3a5f28761c45d017d280d1ddd71e4a428c52e02cd29ad7f6951d988807
 meta,rows,,20
 meta,status,,A
-meta,counts,,1080;62;0
+meta,counts,,1193;62;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,693,718.2,744.4,755.4,752.4,743,738.6,739.8,730.3,705.9,710.3,714.7,709.7,702.1,691.4,685.1
 grid,8,value,5249000000,5139000000,4158000000,4437000000,4998000000,5286000000,5166000000,5354000000,5387000000,5430000000,5387000000,5524000000,5469000000,1620000000,2890000000,4907000000,5311000000,5684000000,6114000000,6235000000
-grid,9,unconfirmed,,,4848666666.666667,4578000000,4531000000,4907000000,,,,5390333333.333333,5401333333.333333,5447000000,5460000000,4204333333.3333335,3326333333.3333335,3139000000,4369333333.333333,5300666666.666667,5703000000,6011000000
+grid,9,value,,,4848666666.666667,4578000000,4531000000,4907000000,,,,5390333333.333333,5401333333.333333,5447000000,5460000000,4204333333.3333335,3326333333.3333335,3139000000,4369333333.333333,5300666666.666667,5703000000,6011000000
 grid,10,value,,,,,,,,,,0.44952179636666667,0.46233053746666664,0.4672613035,0.45976359816666673,0.3471670006,0.26865031726666666,0.25206106759999997,0.3536416772666667,0.42714318386666666,0.45046211249999996,0.46717069019999996
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,0.06308487610333334,0.06594983533,0.06734907992666667,0.06965660950000001,0.015690181619999997,-0.016544922656666666,-0.015365829740000001,0.04531340489333333,0.08174193144333333,0.08183253800333333,0.08937560322333334
@@ -67,7 +67,7 @@ gstat,5,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,G,G,A,A,A,A,G,A,A,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,A,A,A,A,,,,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,A,A,A,A,,,,A,A,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,A,A,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,15,0,A
 family,CT-1,,14,3,0,A
 family,CT-2,,,,,N
 family,CT-3,,40,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,16,3,0,A
 family,CT-6,,41,7,0,A
 family,CT-7,,3,11,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,67,0,0,G
+family,SU-3,,46,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -336,6 +337,21 @@ finding,IN-2,A,2011,revenue,4998000000,4924000000,"equals Revenues 2010-12-31..2
 finding,IN-2,A,TTM,long_term_debt,4085000000,5084000000,"LineOfCredit 999,000,000 counted on the other side; the README does not say which side it is on; the README selection gives 5.084e+09 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,999000000,0,"equals LineOfCredit, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3d,A,2009,debt,4534000000,,"LineOfCredit at 2009-12-31 is not reported again by the next 10-K (filed 2011-02-24), whose comparative balance sheet re-reports 37 other balances at that date"
+finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:1006000000>328000000:0001193125-13-073292; SeniorNotes:4543000000>328000000:0001193125-13-073292
+finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:993000000>461000000:0001193125-13-073292; SeniorNotes:3569000000>461000000:0001193125-13-073292
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:946000000>500000000:0000950123-14-002876; SeniorNotes:3018000000>500000000:0000950123-14-002876
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:2498000000>1577000000:0001564590-15-000907; SeniorNotes:2884000000>1577000000:0001564590-15-000907
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:2376000000>1120000000:0001564590-16-012990; SeniorNotes:2376000000>1120000000:0001564590-16-012990
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2380000000>1215000000:0001564590-17-002348
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2778000000>1496000000:0001564590-18-003330
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:1049000000>455000000:0001564590-19-004191; SeniorNotes:2782000000>455000000:0001564590-19-004191
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:989000000>446000000:0001564590-20-006404; SeniorNotes:2776000000>446000000:0001564590-20-006404
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:2471000000>442000000:0001564590-21-008676; SeniorNotes:3065000000>442000000:0001564590-21-008676
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:1673000000>436000000:0000950170-22-001965; SeniorNotes:3109000000>436000000:0000950170-22-001965
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3115000000>758000000:0000950170-23-003778
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3120000000>746000000:0001070750-24-000081
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3993000000>896000000:0001070750-25-000071
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3986000000>1274000000:0001070750-26-000054
 finding,CT-1,A,2008,total_assets,11950000000,11950000000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmount 158,000,000), which the liabilities and equity leave out"
 finding,CT-1,A,2009,total_assets,12555000000,12555000000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmount 139,000,000), which the liabilities and equity leave out"
 finding,CT-1,A,2012,total_assets,12994000000,12994000000,"balances only with redeemable or temporary equity (RedeemableNoncontrollingInterestEquityCarryingAmount 158,000,000), which the liabilities and equity leave out"
@@ -369,18 +385,3 @@ finding,CP-2,A,2012,revenue,5286000000,,"restated: Revenues first filed 5,286,00
 finding,CP-2,A,2014,revenue,5354000000,,"restated: Revenues first filed 5,354,000,000 (2015-02-25), latest 5,321,000,000 (2017-02-24)"
 finding,CP-2,A,2015,revenue,5387000000,,"restated: Revenues first filed 5,387,000,000 (2016-02-22), latest 5,350,000,000 (2018-02-27)"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2013-05-07 0001193125-13-204733 first period 2013-03-31 (discontinued_operations, 2012-01-01..2012-03-23 985,000,000 > 952,000,000); 2014-05-02 0001564590-14-001743 first period 2014-03-31 (discontinued_operations, 2013-01-01..2013-03-31 1,255,000,000 > 1,224,000,000)"
-finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:1006000000>328000000:0001193125-13-073292; SeniorNotes:4543000000>328000000:0001193125-13-073292
-finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:993000000>461000000:0001193125-13-073292; SeniorNotes:3569000000>461000000:0001193125-13-073292
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:946000000>500000000:0000950123-14-002876; SeniorNotes:3018000000>500000000:0000950123-14-002876
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:2498000000>1577000000:0001564590-15-000907; SeniorNotes:2884000000>1577000000:0001564590-15-000907
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:2376000000>1120000000:0001564590-16-012990; SeniorNotes:2376000000>1120000000:0001564590-16-012990
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2380000000>1215000000:0001564590-17-002348
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2778000000>1496000000:0001564590-18-003330
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:1049000000>455000000:0001564590-19-004191; SeniorNotes:2782000000>455000000:0001564590-19-004191
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:989000000>446000000:0001564590-20-006404; SeniorNotes:2776000000>446000000:0001564590-20-006404
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:2471000000>442000000:0001564590-21-008676; SeniorNotes:3065000000>442000000:0001564590-21-008676
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:1673000000>436000000:0000950170-22-001965; SeniorNotes:3109000000>436000000:0000950170-22-001965
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3115000000>758000000:0000950170-23-003778
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3120000000>746000000:0001070750-24-000081
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3993000000>896000000:0001070750-25-000071
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:3986000000>1274000000:0001070750-26-000054

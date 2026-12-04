@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VSEC
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,150536900593.20715
 meta,fingerprint_rows,,975080149962.06152
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,4782214422888.2695
 meta,sha256,,1926b71ff6b12c87b88c3894aa17f0fcfc629adef3a9d39017055c5d8f458343
 meta,rows,,18
 meta,status,,R
-meta,counts,,1175;24;1
+meta,counts,,1297;24;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,10.256688,10.378526,10.46411,10.564094,10.658416,10.707824,10.747226,10.793723,10.834562,10.876201,10.95775,11.034256,12.551459,12.780117,14.130334,17.878608,21.138691,28.071222
 grid,8,value,,,1014639000,810955000,580762000,546755000,471638000,424071000,533982000,691790000,760113000,697218000,752627000,661659000,750853000,949762000,860488000,1080132000,1112275000,1615905000
-grid,9,unconfirmed,,,,,802118666.6666666,,,480821333.3333333,476563666.6666667,549947666.6666666,661961666.6666666,716373666.6666666,736652666.6666666,703834666.6666666,721713000,787424666.6666666,,,,
+grid,9,value,,,,,802118666.6666666,,,480821333.3333333,476563666.6666667,549947666.6666666,661961666.6666666,716373666.6666666,736652666.6666666,703834666.6666666,721713000,787424666.6666666,,,,
 grid,10,value,,,,,,,,1.2033562913333333,1.1460256786666667,1.1089259926666666,1.117294088333333,1.119715528,1.0971307096666667,0.9758588080333332,0.9039299390333332,0.8960427955666667,,,,
 grid,11,value,,,,,,,,0.9104613760333334,0.7047488962999999,0.6121751612333334,0.5967420585666666,,,,,,,,,
 grid,12,value,,,,,,,,0.13942022963333334,0.11068363335666666,0.08594634840666666,0.0644171509,0.05088915433,0.033405515803333334,0.025444038793333335,0.008008400736666666,0.0055547716649999995,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,A,G,G,G,G,G,G,G,G,G,G,A,G,A,G,G
-gstat,9,,,,,,A,,,A,A,A,A,A,A,A,A,A,,,,
+gstat,9,,,,,,A,,,G,G,G,G,G,G,G,G,A,,,,
 gstat,10,,,,,,,,,G,G,G,G,G,G,G,G,A,,,,
 gstat,11,,,,,,,,,G,G,G,G,,,,,,,,,
 gstat,12,,,,,,,,,A,G,G,G,G,G,G,G,G,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,9,0,0,G
 family,CT-3,,53,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,18,0,0,G
 family,CT-6,,44,4,0,A
 family,CT-7,,11,4,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,71,0,0,G
+family,SU-3,,51,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
 family,CP-3,,0,4,0,A
 family,CP-4,,,,,N
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,360,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -346,4 +347,5 @@ finding,CP-3,A,2011,cash,451000,5764000,cash moved 0.0782x from the prior year
 finding,CP-3,A,2011,debt,163346000,17778000,debt moved 9.19x from the prior year
 finding,CP-3,A,2013,cash,220000,1501000,cash moved 0.147x from the prior year
 finding,CP-3,A,2023,cash,7768000,478000,cash moved 16.3x from the prior year
+finding,CP-5,R,2011,basis,0,1,"quarter 2011-06-30: basis 0, the README gives 1 (3 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2013-03-06 0000102752-13-000009 first period 2012-12-31 (discontinued_operations, 2012-07-01..2012-09-30 148,246,000 > 134,237,000); 2023-07-27 0000102752-23-000082 first period 2023-06-30 (discontinued_operations, 2022-01-01..2022-06-30 472,952,000 > 330,081,000); 2025-05-07 0000102752-25-000049 first period 2025-03-31 (discontinued_operations, 2024-01-01..2024-03-31 241,539,000 > 162,383,000)"

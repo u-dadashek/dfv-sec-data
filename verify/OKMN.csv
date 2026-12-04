@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,OKMN
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3062517465.0703707
 meta,fingerprint_rows,,10330496349.40373
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,68359316830.428246
 meta,sha256,,1eb889ea646dcdc0faf09998257adb79c19f8692121c4e5c519f94892185ae22
 meta,rows,,6
 meta,status,,A
-meta,counts,,368;13;0
+meta,counts,,408;13;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,,,,,,,06-30,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,,,,,,,,,,,,,94.058931,109.13876,113.99138,116.294784,124.713874,128.511487
 grid,8,value,,,,,,,,,,,,,,,91838,114098,42543,22180,8859,8267
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,82826.33333333333,59607,24527.333333333332,13102
+grid,9,value,,,,,,,,,,,,,,,,,82826.33333333333,59607,24527.333333333332,13102
 grid,10,value,,,,,,,,,,,,,,,,,0.11108834039666667,0.09358956570666667,0.07839192068666667,0.09298170352333335
 grid,11,value,,,,,,,,,,,,,,,,,-0.12484791324099999,-0.18191857546666665,-0.24290136056666667,-0.8702012155333333
 grid,12,value,,,,,,,,,,,,,,,,,-0.40873907690000005,-0.38797883013333334,-0.5511442380333333,-2.6841012760666665
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,,,,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,6,0,0,G
 family,CT-2,,6,0,0,G
 family,CT-3,,17,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,1,0,A
 family,CT-6,,14,2,0,A
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,24,0,0,G
+family,SU-3,,16,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -331,7 +332,7 @@ finding,IN-2,A,2024,cfi,,0,"blank, while the filing reports zero (NetCashProvide
 finding,IN-3c,A,2022,debt,438520,219260,"ConvertibleNotesPayable and NotesPayable carry the same 219,260 and both are counted"
 finding,IN-3d,A,2022,debt,438520,,"ConvertibleNotesPayable at 2022-06-30 is not reported again by the next 10-K (filed 2023-09-28), whose comparative balance sheet re-reports 27 other balances at that date"
 finding,IN-3d,A,2023,debt,171135,,"NotesPayable at 2023-06-30 is not reported again by the next 10-K (filed 2024-10-15), whose comparative balance sheet re-reports 27 other balances at that date"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:131135>78258:0001400253-26-000019
 finding,CT-5,A,2022,eps,-0.02,-0.0024917251079538635,"EPS vs net income to common / weighted shares: 87.54% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001553350-22-000785); two-class or participating-security allocations are not income to common / shares"
 finding,CT-6,A,2023,cfo,-393254,-308154,"four quarters vs the year: 21.64% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2025,cfo,-36793,-104395,"four quarters vs the year: 64.76% apart (an older year: quarters may be as first filed, the year restated)"
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:131135>78258:0001400253-26-000019

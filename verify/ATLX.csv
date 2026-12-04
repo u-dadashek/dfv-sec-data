@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ATLX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3519281652.1304483
 meta,fingerprint_rows,,24596491341.494274
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,74626949752.355759
 meta,sha256,,34771c6202ea3adb23ce027ca4a8256054e862098011c8c1c552936a54ae8759
 meta,rows,,14
 meta,status,,R
-meta,counts,,796;75;22
+meta,counts,,851;75;22
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,0.14214446520000001,0.1633840614,4.772392733,19.351894,,,,,4.919552,4.610681,10.065572,14.532206,18.233406,30.122793
 grid,8,value,,,,,,,,,,,43253,19716,15393,23446,10232,6765,,748654,121388,99181.33333
-grid,9,unconfirmed,,,,,,,,,,,,,26120.666666666668,19518.333333333332,16357,13481,,,,
+grid,9,value,,,,,,,,,,,,,26120.666666666668,19518.333333333332,16357,13481,,,,
 grid,10,value,,,,,,,,,,,,,0.022561897976666665,0.018764857326666665,0.01570787796578754,0.011234238068936109,,,,
 grid,11,value,,,,,,,,,,,,-0.14024892603333333,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,R,A,R,R,,,,,R,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,G,G,G,G,,G,G,G
-gstat,9,,,,,,,,,,,,,,A,A,A,A,,,,
+gstat,9,,,,,,,,,,,,,,G,G,G,G,,,,
 gstat,10,,,,,,,,,,,,,,G,G,G,G,,,,
 gstat,11,,,,,,,,,,,,,R,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,0,3,0,A
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,3,0,A
 family,CT-1,,9,0,5,R
 family,CT-2,,6,0,3,R
 family,CT-3,,33,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,8,0,2,R
 family,CT-6,,26,9,0,A
 family,CT-7,,4,8,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,6,R
-family,SU-3,,0,0,4,R
+family,SU-2,,35,0,6,R
+family,SU-3,,20,0,4,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -223,13 +224,13 @@ insrc,net_income_common,,,,,,,,NetIncomeLoss|0001144204-14-022720,NetIncomeLoss|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
-inexp,eps,,,,,,,,-8112836.515391833,-15240000,0,-60,,,,,-0.5625,-1,-4.11,-2.91,-1.54,-1.46262659931217
+inexp,eps,,,,,,,,-7985.0753104250325,-15000,0,-60,,,,,-0.5625,-1,-4.11,-2.91,-1.54,-1.46262659931217
 instat,eps,,,,,,,,A,A,G,A,,,,,R,G,G,G,G,G
 insrc,eps,,,,,,,,,EarningsPerShareBasic|0001079974-16-001127,EarningsPerShareBasic|0001079974-16-001127,EarningsPerShareBasic|0001079974-17-000301,,,,,EarningsPerShareBasic|0001493152-23-009846,EarningsPerShareBasic|0001493152-23-009846,EarningsPerShareBasic|0001493152-24-011539,EarningsPerShareBasic|0001493152-25-010384,EarningsPerShareBasic|0001493152-26-008854,
-inexp,shares_basic,,,,,,,,0.1865412913385827,0.21441477690288716,6.262982535433071,25802.52533333333,,,,,4919552,4610681,10065572,14532206,18233406,26216668.70958904
+inexp,shares_basic,,,,,,,,189.52595200000002,217.84541333333334,6363.190256000001,25802.52533333333,,,,,4919552,4610681,10065572,14532206,18233406,26216668.70958904
 instat,shares_basic,,,,,,,,A,A,A,A,,,,,R,G,G,G,G,G
 insrc,shares_basic,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001144204-14-022720,WeightedAverageNumberOfSharesOutstandingBasic|0001079974-15-000284,WeightedAverageNumberOfSharesOutstandingBasic|0001079974-16-001127,WeightedAverageNumberOfSharesOutstandingBasic|0001079974-17-000301,,,,,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-23-009846,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-23-009846,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-24-011539,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-25-010384,WeightedAverageNumberOfSharesOutstandingBasic|0001493152-26-008854,WeightedAverageNumberOfSharesOutstandingBasic|
-inexp,shares_diluted,,,,,,,,,,0.006162406824146982,25802.52533333333,,,,,,4610681,10065572,14532206,18233406,26216668.70958904
+inexp,shares_diluted,,,,,,,,,,6.261005333333333,25802.52533333333,,,,,,4610681,10065572,14532206,18233406,26216668.70958904
 instat,shares_diluted,,,,,,,,,,A,A,,,,,,G,G,G,G,G
 insrc,shares_diluted,,,,,,,,,,WeightedAverageNumberOfDilutedSharesOutstanding|0001079974-17-000301,WeightedAverageNumberOfDilutedSharesOutstanding|0001079974-17-000301,,,,,,WeightedAverageNumberOfDilutedSharesOutstanding|0001493152-24-011539,WeightedAverageNumberOfDilutedSharesOutstanding|0001493152-24-011539,WeightedAverageNumberOfDilutedSharesOutstanding|0001493152-25-010384,WeightedAverageNumberOfDilutedSharesOutstanding|0001493152-26-008854,WeightedAverageNumberOfDilutedSharesOutstanding|
 inexp,cfo,,,,,,,,-851294,-246409,-965918,-647406,-736305,-511313,-791072,-996781,-1914503,-1480530,-5029318,-18784844,-22166692,-31730525
@@ -310,7 +311,7 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,-38275896,-42418033,-44235280,-45823698,-47515131,-49181331,-51043408,-52185071,-54957429,-59585949,-101664519,-144410340,-171570902,-201268433
 instat,retained_earnings,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,RetainedEarningsAccumulatedDeficit|0001144204-14-022720,RetainedEarningsAccumulatedDeficit|0001079974-15-000284,RetainedEarningsAccumulatedDeficit|0001079974-16-001127,RetainedEarningsAccumulatedDeficit|0001079974-17-000301,RetainedEarningsAccumulatedDeficit|0001079974-18-000213,RetainedEarningsAccumulatedDeficit|0001079974-19-000195,RetainedEarningsAccumulatedDeficit|0001079974-20-000156,RetainedEarningsAccumulatedDeficit|0001520138-21-000181,RetainedEarningsAccumulatedDeficit|0001493152-22-007760,RetainedEarningsAccumulatedDeficit|0001493152-23-009846,RetainedEarningsAccumulatedDeficit|0001493152-24-011539,RetainedEarningsAccumulatedDeficit|0001493152-25-010384,RetainedEarningsAccumulatedDeficit|0001493152-26-008854,RetainedEarningsAccumulatedDeficit|0001493152-26-050462
-inexp,shares_outstanding,,,,,,,,0.19590507611548558,0.31133431233595804,16.323862062992127,86336.38133333332,161699.232,443014.192,1509913.8399999999,2663907.0626666667,4145571.8026666665,5110014,12763581,16014742,26968501,30122793
+inexp,shares_outstanding,,,,,,,,199.03955733333333,316.31566133333337,16585.043856,86336.38133333332,161699.232,443014.192,1509913.8399999999,2663907.0626666667,4145571.8026666665,5110014,12763581,16014742,26968501,30122793
 instat,shares_outstanding,,,,,,,,A,A,A,A,A,A,A,A,G,G,G,G,G,G
 insrc,shares_outstanding,,,,,,,,CommonStockSharesOutstanding|0001144204-14-022720,CommonStockSharesOutstanding|0001079974-15-000284,CommonStockSharesOutstanding|0001079974-16-001127,CommonStockSharesOutstanding|0001079974-17-000301,CommonStockSharesOutstanding|0001079974-18-000213,CommonStockSharesOutstanding|0001079974-19-000195,CommonStockSharesOutstanding|0001079974-20-000156,CommonStockSharesOutstanding|0001520138-21-000181,CommonStockSharesOutstanding|0001493152-22-007760,CommonStockSharesOutstanding|0001493152-23-009846,CommonStockSharesOutstanding|0001493152-24-011539,CommonStockSharesOutstanding|0001493152-25-010384,CommonStockSharesOutstanding|0001493152-26-008854,CommonStockSharesOutstanding|0001493152-26-050462
 inexp,operating_lease_current,,,,,,,,,,,,,0,,,,,114994,134300,286876,305373
@@ -322,15 +323,15 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurr
 inexp,assets_avg,,,,,,,,1286624,1130222,1241621,1153222.5,1232491.5,1139376,1006899,989164.5,1258042.5,3624214,24683445,50714138.5,72776030,78038428
 instat,assets_avg,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2013,eps,-10.64676699,-8112836.515391833,share basis differs from the SEC split chain by 762000; the README selection gives -8.11284e+06 (net income to common / weighted shares)
-finding,IN-2,A,2013,shares_basic,142144.4652,0.1865412913385827,share basis differs from the SEC split chain by 762000; the README selection gives 0.186541 (WeightedAverageNumberOfSharesOutstandingBasic 2013-01-01..2013-12-31 (10-K 0001144204-14-022720) x split factor 2.62467e-09)
-finding,IN-2,A,2013,shares_outstanding,149279.6693,0.19590507611548558,share basis differs from the SEC split chain by 762000; the README selection gives 0.195905 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001144204-14-022720) x split factor 2.62467e-09)
-finding,IN-2,A,2014,eps,-19.99999983,-15240000,share basis differs from the SEC split chain by 762000; the README selection gives -1.524e+07 (EarningsPerShareBasic 2014-01-01..2014-12-31 (10-K 0001079974-16-001127) / split factor 2.62467e-09)
-finding,IN-2,A,2014,shares_basic,163384.0614,0.21441477690288716,share basis differs from the SEC split chain by 762000; the README selection gives 0.214415 (WeightedAverageNumberOfSharesOutstandingBasic 2014-01-01..2014-12-31 (10-K 0001079974-15-000284) x split factor 2.62467e-09)
-finding,IN-2,A,2014,shares_outstanding,237236.7481,0.31133431233595804,share basis differs from the SEC split chain by 762000; the README selection gives 0.311334 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001079974-15-000284) x split factor 2.62467e-09)
-finding,IN-2,A,2015,shares_basic,4772392.733,6.262982535433071,share basis differs from the SEC split chain by 762000; the README selection gives 6.26298 (WeightedAverageNumberOfSharesOutstandingBasic 2015-01-01..2015-12-31 (10-K 0001079974-16-001127) x split factor 2.62467e-09)
-finding,IN-2,A,2015,shares_diluted,4695.754041,0.006162406824146982,share basis differs from the SEC split chain by 762000; the README selection gives 0.00616241 (WeightedAverageNumberOfDilutedSharesOutstanding 2015-01-01..2015-12-31 (10-K 0001079974-17-000301) x split factor 2.62467e-09)
-finding,IN-2,A,2015,shares_outstanding,12438783,16.323862062992127,share basis differs from the SEC split chain by 762000; the README selection gives 16.3239 (CommonStockSharesOutstanding 2015-12-31 (10-K 0001079974-16-001127) x split factor 2.62467e-09)
+finding,IN-2,A,2013,eps,-10.64676699,-7985.0753104250325,"share basis differs from the SEC split chain by 750; the README selection gives -7,985.08 (net income to common / weighted shares)"
+finding,IN-2,A,2013,shares_basic,142144.4652,189.52595200000002,share basis differs from the SEC split chain by 750; the README selection gives 189.526 (WeightedAverageNumberOfSharesOutstandingBasic 2013-01-01..2013-12-31 (10-K 0001144204-14-022720) x split factor 2.66667e-06)
+finding,IN-2,A,2013,shares_outstanding,149279.6693,199.03955733333333,share basis differs from the SEC split chain by 750; the README selection gives 199.04 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001144204-14-022720) x split factor 2.66667e-06)
+finding,IN-2,A,2014,eps,-19.99999983,-15000,"share basis differs from the SEC split chain by 750; the README selection gives -15,000 (EarningsPerShareBasic 2014-01-01..2014-12-31 (10-K 0001079974-16-001127) / split factor 2.66667e-06)"
+finding,IN-2,A,2014,shares_basic,163384.0614,217.84541333333334,share basis differs from the SEC split chain by 750; the README selection gives 217.845 (WeightedAverageNumberOfSharesOutstandingBasic 2014-01-01..2014-12-31 (10-K 0001079974-15-000284) x split factor 2.66667e-06)
+finding,IN-2,A,2014,shares_outstanding,237236.7481,316.31566133333337,share basis differs from the SEC split chain by 750; the README selection gives 316.316 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001079974-15-000284) x split factor 2.66667e-06)
+finding,IN-2,A,2015,shares_basic,4772392.733,6363.190256000001,"share basis differs from the SEC split chain by 750; the README selection gives 6,363.19 (WeightedAverageNumberOfSharesOutstandingBasic 2015-01-01..2015-12-31 (10-K 0001079974-16-001127) x split factor 2.66667e-06)"
+finding,IN-2,A,2015,shares_diluted,4695.754041,6.261005333333333,share basis differs from the SEC split chain by 750; the README selection gives 6.26101 (WeightedAverageNumberOfDilutedSharesOutstanding 2015-01-01..2015-12-31 (10-K 0001079974-17-000301) x split factor 2.66667e-06)
+finding,IN-2,A,2015,shares_outstanding,12438783,16585.043856,"share basis differs from the SEC split chain by 750; the README selection gives 16,585 (CommonStockSharesOutstanding 2015-12-31 (10-K 0001079974-16-001127) x split factor 2.66667e-06)"
 finding,IN-2,A,2016,eps,-0.08,-60,share basis differs from the SEC split chain by 750; the README selection gives -60 (EarningsPerShareBasic 2016-01-01..2016-12-31 (10-K 0001079974-17-000301) / split factor 0.00133333)
 finding,IN-2,A,2016,shares_basic,19351894,25802.52533333333,"share basis differs from the SEC split chain by 750; the README selection gives 25,802.5 (WeightedAverageNumberOfSharesOutstandingBasic 2016-01-01..2016-12-31 (10-K 0001079974-17-000301) x split factor 0.00133333)"
 finding,IN-2,A,2016,shares_diluted,19351894,25802.52533333333,"share basis differs from the SEC split chain by 750; the README selection gives 25,802.5 (WeightedAverageNumberOfDilutedSharesOutstanding 2016-01-01..2016-12-31 (10-K 0001079974-17-000301) x split factor 0.00133333)"
@@ -368,6 +369,9 @@ finding,IN-3c,A,2020,debt,752616,517308,"LoansPayableCurrent and NotesPayable ca
 finding,IN-3d,A,2014,debt,717272,,"ConvertibleNotesPayableCurrent at 2014-12-31 is not reported again by the next 10-K (filed 2016-04-14), whose comparative balance sheet re-reports 40 other balances at that date"
 finding,IN-3d,A,2019,debt,700256,,"ConvertibleNotesPayable at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-31), whose comparative balance sheet re-reports 46 other balances at that date"
 finding,IN-3d,A,2020,debt,752616,,"ConvertibleNotesPayable at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-25), whose comparative balance sheet re-reports 37 other balances at that date"
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:491698>116148:0001079974-16-001226
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:349030>0:0001079974-17-000301
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:665394>293474:0001079974-19-000195; ConvertibleNotesPayableCurrent:665394>293474:0001079974-18-000455; ConvertibleNotesPayableCurrent:665394>293474:0001079974-19-000195
 finding,CT-1,R,2015,total_assets,1132857,1263911,assets vs liabilities + equity (+ minority interest): 10.37% apart
 finding,CT-1,R,2016,total_assets,1173588,2502182,assets vs liabilities + equity (+ minority interest): 53.10% apart
 finding,CT-1,R,2017,total_assets,1291395,2682948,assets vs liabilities + equity (+ minority interest): 51.87% apart
@@ -416,6 +420,3 @@ finding,CP-3,A,2023,total_assets,43682659,5684231,total_assets moved 7.68x from 
 finding,CP-4,A,2017,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2023,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2025-05-09 0001641172-25-009443 first period 2025-03-31 (recast, 2024-01-01..2024-03-31 186,707 > 212,757); 2026-11-06 0001493152-26-050462 first period 2026-09-30 (recast, 2025-01-01..2025-09-30 79,415 > 56,980)"
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:491698>116148:0001079974-16-001226
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:349030>0:0001079974-17-000301
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:665394>293474:0001079974-19-000195; ConvertibleNotesPayableCurrent:665394>293474:0001079974-18-000455; ConvertibleNotesPayableCurrent:665394>293474:0001079974-19-000195

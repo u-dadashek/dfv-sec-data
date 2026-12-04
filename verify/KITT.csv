@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KITT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-709065513.35401833
 meta,fingerprint_rows,,-211817831.2442314
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1121306482.3936479
 meta,sha256,,6200f4d10e22e253a8cfe573f9dcec33ec19395af02774ef049aa402a089d1c7
 meta,rows,,6
 meta,status,,R
-meta,counts,,352;19;23
-meta,insider_as_of,,2026-12-04
+meta,counts,,384;19;23
+meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,0.027272402777777777,0.04394013657407407,0.09477649074074072,0.008502770833333333,0.13920522916666667,0.600234
 grid,8,value,,,,,,,,,,,,,,,8591540,11434959,6606352,1807472,5274915,4352018
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,8877617,6616261,4562913,3811468.3333333335
+grid,9,value,,,,,,,,,,,,,,,,,8877617,6616261,4562913,3811468.3333333335
 grid,10,value,,,,,,,,,,,,,,,,,0.1867068808668858,0.1786240591184589,0.13445837550763529,0.1136491006934896
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,-0.9238286780273192,-0.6576369295267137,-0.6351684338753825
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,R,R,R,R,R,G
 gstat,8,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,5,1,0,A
 family,CT-2,,2,0,0,G
 family,CT-3,,15,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,1,0,A
 family,CT-6,,14,2,0,A
 family,CT-7,,2,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,3,R
+family,SU-2,,22,0,0,G
+family,SU-3,,10,1,3,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -347,6 +348,8 @@ finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-3b,A,2025,debt,21513417,23810044,"NotesPayableCurrent 2,296,627 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2025,debt,21513417,21845024,"NotesPayableCurrent 21,845,024 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,TTM,debt,23979996,41150555,"NotesPayableCurrent 17,170,559 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt)"
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:36530320>15922118:0001213900-23-023683
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:48825320>31597649:0001849820-24-000029
 finding,CT-1,A,2021,total_assets,174823198,174823198,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 174,225,000), which the liabilities and equity leave out"
 finding,CT-4,A,2022,cash,-3165708,17268254,CFO + CFI + CFF vs change in cash: 118.33% apart
 finding,CT-5,A,2021,eps,-72.25248952,-73.03232504741656,EPS vs net income to common / weighted shares: 1.07% apart
@@ -362,5 +365,3 @@ finding,CP-2,A,2021,net_income,-595442,,"restated: NetIncomeLoss first filed -59
 finding,CP-3,A,2022,cash,17787159,518905,cash moved 34.3x from the prior year
 finding,CP-3,A,2023,cash,753398,17787159,cash moved 0.0424x from the prior year
 finding,CP-3,A,2025,cash,7016610,1186047,cash moved 5.92x from the prior year
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:36530320>15922118:0001213900-23-023683
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:48825320>31597649:0001849820-24-000029

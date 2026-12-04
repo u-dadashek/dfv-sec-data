@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,INVU
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,54666248388.980125
 meta,fingerprint_rows,,222550085500.3952
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1186278379614.5903
 meta,sha256,,667129267a04045625bf5c4a19466e5131336a4a939cb02c5a12b8f8b8dd231c
 meta,rows,,16
 meta,status,,R
-meta,counts,,962;78;20
+meta,counts,,1013;78;20
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,3.633547,5.010733,6.012439,11.731141,14.616664,,,,,,2677.718626,2559.093504,1908.21912,1854.643401,1843.064482
 grid,8,value,,,,,2012017,2177192,1660271,1048451,709229,353926,131465,17917432,29659081,24183590,38272161,61848904,67920871,52381971,36255669,17819852
-grid,9,unconfirmed,,,,,,,1949826.6666666667,1628638,1139317,703868.6666666666,398206.6666666667,,,23920034.333333332,30704944,41434885,56013978.666666664,60717248.666666664,,
+grid,9,value,,,,,,,1949826.6666666667,1628638,1139317,703868.6666666666,398206.6666666667,,,23920034.333333332,30704944,41434885,56013978.666666664,60717248.666666664,,
 grid,10,value,,,,,,,,2.2242165843333335,1.9021864283333334,1.2742740153333332,1.084303365,,,4.316955643333333,2.8372148663333334,2.069163184666667,1.979071116,1.6623391863333332,,
 grid,11,value,,,,,,,2.1312066450333336,4.335165363,4.0872089009999995,60.953463666999994,58.725496174,,,2.737974996333333,,,,,,
 grid,12,value,,,,,,,,,,,,,,-0.0700801903,0.13948057606666667,0.3983145664,0.3944330741,0.5138434287,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,A,A,A,A,A,A,A,A,A,A,A,G,G,G,G,G
 gstat,6,,,,,,A,A,A,A,A,A,A,A,A,A,A,G,G,G,G,G
 gstat,7,,,,,,,R,R,R,R,R,,,,,,G,G,G,G,G
 gstat,8,,,,,,A,G,G,G,A,G,A,G,G,G,G,G,G,G,A,A
-gstat,9,,,,,,,,A,A,A,A,A,,,A,A,A,A,A,,
+gstat,9,,,,,,,,A,G,A,A,A,,,G,G,G,G,G,,
 gstat,10,,,,,,,,,G,A,A,A,,,G,G,G,G,G,,
 gstat,11,,,,,,,,G,G,G,G,A,,,G,,,,,,
 gstat,12,,,,,,,,,,,,,,,G,A,A,A,A,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,0,1,0,A
+family,IN-3f,,0,2,0,A
 family,CT-1,,16,0,0,G
 family,CT-2,,10,0,0,G
 family,CT-3,,43,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,10,0,0,G
 family,CT-6,,37,11,0,A
 family,CT-7,,8,6,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,20,R
-family,SU-3,,,,,N
+family,SU-2,,25,0,20,R
+family,SU-3,,26,0,0,G
 family,SU-4,,0,11,0,A
 family,CP-1,,0,1,0,A
 family,CP-2,,0,3,0,A
@@ -348,6 +349,8 @@ finding,IN-3d,A,2017,debt,73011,,"NotesPayable at 2017-03-31 is not reported aga
 finding,IN-3d,A,2023,debt,1693900,,"ConvertibleNotesPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-28), whose comparative balance sheet re-reports 57 other balances at that date"
 finding,IN-3d,A,2023,debt,1693900,,"NotesPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-28), whose comparative balance sheet re-reports 57 other balances at that date"
 finding,IN-3e,A,2022,interest_expense,1060582,2650324,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 2,650,324 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:195245>1880:0001493152-19-009896
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1977030>440489:0001493152-19-009896
 finding,CT-4,A,2017,cash,180830,-4147,CFO + CFI + CFF vs change in cash: 102.29% apart
 finding,CT-4,A,2021,cash,6523649,5252477,CFO + CFI + CFF vs change in cash: 19.49% apart
 finding,CT-4,A,2022,cash,-11127790,15077602,CFO + CFI + CFF vs change in cash: 173.80% apart
@@ -418,5 +421,3 @@ finding,CP-4,A,2019,da,,,da changes definition from a combined D&A tag to deprec
 finding,CP-4,A,2022,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2017-08-14 0001144204-17-043039 first period 2017-06-30 (recast, 2016-04-01..2016-06-30 47,814 > 2,718,609); 2026-08-14 0001493152-26-038191 first period 2026-06-30 (discontinued_operations, 2025-01-01..2025-06-30 20,053,970 > 18,361,795)"
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:195245>1880:0001493152-19-009896
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1977030>440489:0001493152-19-009896

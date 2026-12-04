@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AREC
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,23438901720.437031
 meta,fingerprint_rows,,91661066863.985794
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,632575951300.42712
 meta,sha256,,dc1655e3367b3bfb8fd9390aaf5fb4b7372c5de800089a4a378169e902843cdd
 meta,rows,,14
 meta,status,,R
-meta,counts,,746;87;7
+meta,counts,,779;87;7
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-27
 grid,5,value,,,,,,,2014,2015,2016,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,09-30,09-30,09-30,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,03-31
 grid,7,value,,,,,,,19.018733,,,,,,,,,66.77762,6446.7211,77.22299,87.274415,106.91983
 grid,8,value,,,,,,,,62429,147282,7601194,20820998,31524825,24477707,1059691,7755306,39474269,16744075,383234,0,0
-grid,9,unconfirmed,,,,,,,,,,2603635,,,25607843.333333332,19020741,11097568,16096422,21324550,,,
+grid,9,value,,,,,,,,,,2603635,,,25607843.333333332,19020741,11097568,16096422,21324550,,,
 grid,10,value,,,,,,,,,,,,,0.9377518057685065,0.5871559805800001,0.28624957314666666,0.3395838480466667,0.4055872131775538,,,
 grid,11,value,,,,,,,,,,0.46049394230843926,,,0.39560794549992057,0.008037679386666665,-0.04095401425333333,0.10635909599,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,A,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,A,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,A,,,,,,,,,A,R,G,G,G
 gstat,8,,,,,,,,,G,A,G,G,G,G,G,G,G,G,A,G,G
-gstat,9,,,,,,,,,,,A,,,A,A,A,A,A,,,
+gstat,9,,,,,,,,,,,A,,,G,G,G,G,G,,,
 gstat,10,,,,,,,,,,,,,,G,G,G,G,G,,,
 gstat,11,,,,,,,,,,,R,,,R,A,G,G,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,10,1,1,R
 family,CT-2,,8,0,1,R
 family,CT-3,,33,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,0,1,R
 family,CT-6,,22,11,0,A
 family,CT-7,,5,7,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-2,,24,0,0,G
+family,SU-3,,9,0,1,R
 family,SU-4,,0,3,0,A
 family,CP-1,,,,,N
 family,CP-2,,0,6,0,A
@@ -360,6 +361,8 @@ finding,IN-3b,A,2020,debt,30629354,41627046,"LongTermDebtCurrent 10,997,692 is r
 finding,IN-3d,A,2020,debt,30629354,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-30), whose comparative balance sheet re-reports 43 other balances at that date"
 finding,IN-3d,A,2022,debt,13705992,,"ConvertibleNotesPayable at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-15), whose comparative balance sheet re-reports 52 other balances at that date"
 finding,IN-3d,A,2024,debt,67907389,,"ConvertibleNotesPayableCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2025-10-24), whose comparative balance sheet re-reports 58 other balances at that date"
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:7419612>0:0001477932-21-001410; ConvertibleNotesPayableCurrent:7419612>0:0001477932-21-001410; LongTermNotesPayable:5415271>0:0001477932-21-001410
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: OtherLongTermDebt:15730770>2922219:0001477932-26-007325; OtherLongTermDebtNoncurrent:11189456>2922219:0001477932-26-007325
 finding,CT-1,R,2017,total_assets,18263385,18661241,assets vs liabilities + equity (+ minority interest): 2.13% apart
 finding,CT-1,A,2023,total_assets,91746164,90272312,assets vs liabilities + equity (+ minority interest): 1.61% apart
 finding,CT-2,R,2016,gross_profit,20300,7502948,gross profit vs revenue - cost: 99.73% apart
@@ -414,5 +417,3 @@ finding,CP-4,A,2025,cfo,,,cfo changes definition from total operating cash flow 
 finding,CP-4,A,2025,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-5,R,2016,basis,0,1,"FY 2016-12-31: basis 0, the README gives 1 (4 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-02-20 0001477932-18-000940 first period 2017-03-31 (recast, 2016-01-01..2016-03-31 59,997 > 746,779); 2025-06-02 0001477932-25-004283 first period 2024-12-31 (recast, 2023-01-01..2023-12-31 16,744,075 > 13,234,399); 2025-10-24 0001477932-25-007744 first period 2024-12-31 (recast, 2023-01-01..2023-12-31 13,234,399 > 11,821,899); 2025-11-17 0001477932-25-008406 first period 2025-09-30 (recast, 2025-07-01..2025-09-30 50,165 > 165)"
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:7419612>0:0001477932-21-001410; ConvertibleNotesPayableCurrent:7419612>0:0001477932-21-001410; LongTermNotesPayable:5415271>0:0001477932-21-001410
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: OtherLongTermDebt:15730770>2922219:0001477932-26-007325; OtherLongTermDebtNoncurrent:11189456>2922219:0001477932-26-007325

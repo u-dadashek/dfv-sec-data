@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ATOS
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,541527603.05727303
-meta,fingerprint_rows,,3296638239.2137179
-meta,fingerprint_cols,,26993301683.527218
-meta,sha256,,45cf716dd3f07fb6bbb50c1a1164301f308a8ff4bfa64fb3ffe78a7eb95079b0
+meta,fingerprint,,442111125.44061643
+meta,fingerprint_rows,,1958950551.7582006
+meta,fingerprint_cols,,25303221859.710724
+meta,sha256,,726bfba072b1185a027e0644bf4b18cf8cb159909dc968bbc2b6f0c271dffb76
 meta,rows,,17
 meta,status,,R
-meta,counts,,900;29;1
+meta,counts,,945;29;3
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,7.796666667,8.4416,8.405440132999999,8.390618400000001,8.611321,9.979298
 grid,8,value,,,,,1500,481842,632558,525954,1758,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,371966.6666666667,546784.6666666666,,,,,,,,,,,,
+grid,9,value,,,,,,,371966.6666666667,546784.6666666666,,,,,,,,,,,,
 grid,10,value,,,,,,,,0.06959228590333334,,,,,,,,,,,,
 grid,11,value,,,,,,,0.007790739226666666,0.054189808896666664,,,,,,,,,,,,
 grid,12,value,,,,,,,-1.8117342668666667,-1.9440386712000002,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,G,G,,,,,,,,,,,
-gstat,9,,,,,,,,A,A,,,,,,,,,,,,
+gstat,9,,,,,,,,G,G,,,,,,,,,,,,
 gstat,10,,,,,,,,,G,,,,,,,,,,,,
 gstat,11,,,,,,,,A,A,,,,,,,,,,,,
 gstat,12,,,,,,,,G,G,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,16,0,0,G
 family,CT-2,,2,3,0,A
 family,CT-3,,35,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,2,4,0,A
 family,CT-6,,34,0,0,G
 family,CT-7,,13,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,1,R
-family,SU-3,,,,,N
+family,SU-2,,30,0,3,R
+family,SU-3,,15,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -322,15 +323,15 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,4949013.5,9417590,11886524.5,9003661.5,5193846.5,6154233,9942270,13105150.5,28664654,92050500,132397000,109892000,86348000,62026000,42230000
 instat,assets_avg,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2011,shares_outstanding,11256867,4169.209999999999,"share basis differs from the SEC split chain by 2700; the README selection gives 4,169.21 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001144204-13-018024) x split factor 0.00037037)"
-finding,IN-2,A,2012,shares_outstanding,12919367,4784.95074074074,"share basis differs from the SEC split chain by 2700; the README selection gives 4,784.95 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001144204-13-018024) x split factor 0.00037037)"
+finding,IN-2,A,2011,shares_outstanding,62538.15,4169.209999999999,"share basis differs from the SEC split chain by 15; the README selection gives 4,169.21 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001144204-13-018024) x split factor 0.00037037)"
+finding,IN-2,A,2012,shares_outstanding,71774.26111,4784.95074074074,"share basis differs from the SEC split chain by 15; the README selection gives 4,784.95 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001144204-13-018024) x split factor 0.00037037)"
 finding,IN-2,A,2013,long_term_debt,,5820,"blank, but the filing reports it: the README selection gives 5,820 (debt - short-term debt)"
-finding,IN-2,A,2013,shares_outstanding,18574334,6879.382962962962,"share basis differs from the SEC split chain by 2700; the README selection gives 6,879.38 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001144204-14-018247) x split factor 0.00037037)"
+finding,IN-2,A,2013,shares_outstanding,103190.7444,6879.382962962962,"share basis differs from the SEC split chain by 15; the README selection gives 6,879.38 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001144204-14-018247) x split factor 0.00037037)"
 finding,IN-2,A,2013,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2014,long_term_debt,,49216,"blank, but the filing reports it: the README selection gives 49,216 (debt - short-term debt)"
-finding,IN-2,A,2014,shares_outstanding,24564058,9097.799259259258,"share basis differs from the SEC split chain by 2700; the README selection gives 9,097.8 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001144204-15-019344) x split factor 0.00037037)"
+finding,IN-2,A,2014,shares_outstanding,136466.9889,9097.799259259258,"share basis differs from the SEC split chain by 15; the README selection gives 9,097.8 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001144204-15-019344) x split factor 0.00037037)"
 finding,IN-2,A,2014,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,2015,shares_outstanding,32657257,12095.280370370368,"share basis differs from the SEC split chain by 2700; the README selection gives 12,095.3 (CommonStockSharesOutstanding 2015-12-31 (10-K 0001144204-16-091380) x split factor 0.00037037)"
+finding,IN-2,A,2015,shares_outstanding,181429.2056,12095.280370370368,"share basis differs from the SEC split chain by 15; the README selection gives 12,095.3 (CommonStockSharesOutstanding 2015-12-31 (10-K 0001144204-16-091380) x split factor 0.00037037)"
 finding,IN-3b,A,2014,debt,49216,76025,"CapitalLeaseObligationsCurrent 76,025 is reported at this date, more than the whole debt total (LongTermDebtAndCapitalLeaseObligations); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2019,da,52789,53000,"Depreciation 22,000 + AmortizationOfIntangibleAssets 31,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001437749-20-006155))"
 finding,IN-3b,A,2020,da,46520,46600,"Depreciation 19,000 + AmortizationOfIntangibleAssets 27,600 exceed the combined D&A (DepreciationDepletionAndAmortization 2020-01-01..2020-12-31 (10-K 0001437749-21-007756))"
@@ -344,7 +345,9 @@ finding,CT-5,A,2022,eps,-3.15,-3.193707354056103,EPS vs net income to common / w
 finding,CT-5,A,2023,eps,-3.6,-3.5803003202473707,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,A,2024,eps,-3,-3.039585258697976,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-7,A,2021,retained_earnings,-17335008,-20606000,retained earnings change vs net income - dividends: 15.87% apart
-finding,SU-2,R,2016,shares_outstanding,21038.40556,,"shares_outstanding 21,038 is more than 100x away from the company median 8,441,600"
+finding,SU-2,R,2011,shares_outstanding,62538.15,,"shares_outstanding 62,538 is more than 100x away from the company median 8,390,618"
+finding,SU-2,R,2012,shares_outstanding,71774.26111,,"shares_outstanding 71,774 is more than 100x away from the company median 8,390,618"
+finding,SU-2,R,2016,shares_outstanding,21038.40556,,"shares_outstanding 21,038 is more than 100x away from the company median 8,390,618"
 finding,CP-2,A,2014,revenue,525954,,"restated: SalesRevenueNet first filed 525,954 (2015-03-30), latest 40,138 (2016-03-30)"
 finding,CP-3,A,2011,cash,1910821,10253,cash moved 186x from the prior year
 finding,CP-3,A,2021,equity,138136000,27167932,equity moved 5.08x from the prior year

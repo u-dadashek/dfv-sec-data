@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SLQT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,93731935045.520706
 meta,fingerprint_rows,,419982460057.51453
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2728664036825.4902
 meta,sha256,,ae4cf4438143d33f1942657177670609bf21f0f1c7802e063eb728a82571ef10
 meta,rows,,10
 meta,status,,A
-meta,counts,,647;24;0
+meta,counts,,713;24;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,,,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,,,,,,,,,81.314,85.378,97.496,162.889,164.042,166.14,168.519,176.148,188.174,179.420695
 grid,8,value,,,,,,,,,,,233688000,337469000,531515000,937815000,764045000,1002848000,1321776000,1526594000,1618499000,1569695000
-grid,9,unconfirmed,,,,,,,,,,,,,367557333.3333333,602266333.3333334,744458333.3333334,901569333.3333334,1029556333.3333334,1283739333.3333333,1488956333.3333333,1571596000
+grid,9,value,,,,,,,,,,,,,367557333.3333333,602266333.3333334,744458333.3333334,901569333.3333334,1029556333.3333334,1283739333.3333333,1488956333.3333333,1571596000
 grid,10,value,,,,,,,,,,,,,,,0.6763081854666666,0.7034402104,0.8192784939333334,1.0481375179333332,1.2071448966666667,1.2675585423333333
 grid,11,value,,,,,,,,,,,,,,0.5462026809333334,0.4412667834333333,0.5079640958,0.5796165280666666,0.7388806816,0.7438000919,0.7135344664666666
 grid,12,value,,,,,,,,,,,,,,-0.012336944073333333,-0.14745274152333335,-0.13236811921333333,-0.08704440808666668,0.04559972173333334,0.05807900911333334,0.05313562969333333
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,G,A,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,G,A,A,A,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,A,A,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,A,A,A,G,A,A,A
 gstat,12,,,,,,,,,,,,,,,A,A,A,G,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,6,3,0,A
 family,CT-2,,10,0,0,G
 family,CT-3,,26,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,10,0,0,G
 family,CT-6,,24,2,0,A
 family,CT-7,,5,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,39,0,0,G
+family,SU-3,,27,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -329,6 +330,8 @@ finding,IN-3d,A,2022,debt,705857000,,"FinanceLeaseLiability at 2022-06-30 is not
 finding,IN-3d,A,2023,debt,698733000,,"FinanceLeaseLiability at 2023-06-30 is not reported again by the next 10-K (filed 2024-09-13), whose comparative balance sheet re-reports 70 other balances at that date"
 finding,IN-3d,A,2024,debt,683530000,,"FinanceLeaseLiability at 2024-06-30 is not reported again by the next 10-K (filed 2025-08-21), whose comparative balance sheet re-reports 70 other balances at that date"
 finding,IN-3d,A,2025,debt,386712000,,"FinanceLeaseLiability at 2025-06-30 is not reported again by the next 10-K (filed 2026-08-25), whose comparative balance sheet re-reports 65 other balances at that date"
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:311814000>0:0001794783-21-000122; LongTermDebtNoncurrent:311814000>0:0001794783-21-000122
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:461403000>2360000:0001794783-21-000122; LongTermDebtNoncurrent:459043000>2360000:0001794783-21-000122
 finding,CT-1,A,2025,total_assets,1249356000,1249356000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 224,374,000), which the liabilities and equity leave out"
 finding,CT-1,A,2026,total_assets,1286828000,1286828000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 298,213,000), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,1251984000,1251984000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 318,374,000), which the liabilities and equity leave out"
@@ -344,5 +347,3 @@ finding,CP-2,A,2020,net_income,81147000,,"restated: NetIncomeLoss first filed 81
 finding,CP-2,A,2021,net_income,131046000,,"restated: NetIncomeLoss first filed 131,046,000 (2021-08-26), latest 124,859,000 (2023-09-13)"
 finding,CP-2,A,2021,revenue,937815000,,"restated: RevenueFromContractWithCustomerExcludingAssessedTax first filed 937,815,000 (2021-08-26), latest 929,981,000 (2023-09-13)"
 finding,CP-3,A,2020,cash,321065000,570000,cash moved 563x from the prior year
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:311814000>0:0001794783-21-000122; LongTermDebtNoncurrent:311814000>0:0001794783-21-000122
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:461403000>2360000:0001794783-21-000122; LongTermDebtNoncurrent:459043000>2360000:0001794783-21-000122

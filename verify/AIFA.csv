@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AIFA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,3670994586.3884563
-meta,fingerprint_rows,,18665791859.688892
-meta,fingerprint_cols,,130706848290.1156
-meta,sha256,,857090031e23aa4debafce323e0f2802cbc60ecbb02add7202662e27e0c85d2d
+meta,fingerprint,,3613458286.5537405
+meta,fingerprint_rows,,18147965162.038303
+meta,fingerprint_cols,,129124420894.73015
+meta,sha256,,cb140cd736e70d974a5279e8160a6e99c3f7e41574975c9176abcb545a0ca145
 meta,rows,,9
 meta,status,,R
-meta,counts,,509;34;27
+meta,counts,,561;34;27
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,11.602754,18.098797,28.687361,6.5007195,6.511916833,37.218708,40.37434,39.565171,6.420316
 grid,8,value,,,,,,,,,,,,20603255,26071995,3210805,4956040,6352470,7655039,9079172,7975219,5709370
-grid,9,unconfirmed,,,,,,,,,,,,,,,,4839771.666666667,6321183,7695560.333333333,8236476.666666667,7587920.333333333
+grid,9,value,,,,,,,,,,,,,,,,4839771.666666667,6321183,7695560.333333333,8236476.666666667,7587920.333333333
 grid,10,value,,,,,,,,,,,,,,,,0.056179221491504984,0.06483991911584296,0.07207509465689182,0.07752782778560925,0.07577826672859685
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,R,R,R,A,A,R,R,R,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,A,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,G,A,A,A,G
 gstat,10,,,,,,,,,,,,,,,,,G,A,A,A,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,8,0,1,R
 family,CT-2,,,,,N
 family,CT-3,,23,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,2,1,R
 family,CT-6,,21,4,1,R
 family,CT-7,,6,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-2,,32,0,0,G
+family,SU-3,,20,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -322,10 +323,10 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurre
 inexp,assets_avg,,,,,,,,,,,,,140456182,68494005.5,68298722,83852083.5,101766673.5,104873181,112351973,101233918,84277847
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2018,eps,0.03934234924,0.09835587309702506,no reported fact or documented sum of facts equals this value; the README selection gives 0.0983559 (net income to common / weighted shares)
+finding,IN-2,R,2018,eps,0.2360540954,0.09835587309702506,no reported fact or documented sum of facts equals this value; the README selection gives 0.0983559 (net income to common / weighted shares)
 finding,IN-2,R,2018,goodwill_intangibles,17264666,21318613,no reported fact or documented sum of facts equals this value; the README selection gives 2.13186e+07 (Goodwill + IntangibleAssetsNetExcludingGoodwill)
-finding,IN-2,R,2018,shares_basic,29006885,11602754,no reported fact or documented sum of facts equals this value; the README selection gives 1.16028e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2018-01-01..2018-12-31 (10-K 0001213900-20-006542))
-finding,IN-2,R,2018,shares_outstanding,11029785,4411914,no reported fact or documented sum of facts equals this value; the README selection gives 4.41191e+06 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001683168-19-000700))
+finding,IN-2,R,2018,shares_basic,4834480.833,11602754,no reported fact or documented sum of facts equals this value; the README selection gives 1.16028e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2018-01-01..2018-12-31 (10-K 0001213900-20-006542))
+finding,IN-2,R,2018,shares_outstanding,1838297.5,4411914,no reported fact or documented sum of facts equals this value; the README selection gives 4.41191e+06 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001683168-19-000700))
 finding,IN-2,A,2018,tangible_equity,-12264661,-16318608,"equals equity - goodwill and intangibles, not the README selection; the README selection gives -1.63186e+07 (equity - goodwill and intangibles)"
 finding,IN-2,R,2019,eps,-5.549118762,-0.92485312697855,rescaled by 0.166667 with no split or unit slip in the SEC filings; the README selection gives -0.924853 (net income to common / weighted shares)
 finding,IN-2,R,2019,shares_basic,3016466.167,18098797,rescaled by 0.166667 with no split or unit slip in the SEC filings; the README selection gives 1.80988e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2019-01-01..2019-12-31 (10-K 0001213900-20-006542))
@@ -372,7 +373,7 @@ finding,CT-6,A,2023,revenue,7655039,6280007,"four quarters vs the year: 17.96% a
 finding,CT-6,A,2024,net_income,-16757285,-16967319,four quarters vs the year: 1.24% apart
 finding,CT-6,R,TTM,net_income,-25234811,-26657428,four quarters vs the year: 5.34% apart
 finding,CT-7,A,2019,retained_earnings,-118452933,-16738729,retained earnings change vs net income - dividends: 85.87% apart
-finding,SU-3,R,2018,shares_outstanding,11029785,29006885,"shares outstanding 11,029,785 is 0.38x the weighted count 29,006,885"
+finding,SU-3,R,2018,shares_outstanding,1838297.5,4834480.833,"shares outstanding 1,838,298 is 0.38x the weighted count 4,834,481"
 finding,CP-2,A,2018,net_income,1141199,,"restated: NetIncomeLoss first filed 1,141,199 (2019-03-18), latest -30,616,098 (2020-03-17)"
 finding,CP-2,A,2019,revenue,26071995,,"restated: RevenueFromContractWithCustomerIncludingAssessedTax first filed 26,071,995 (2020-03-16), latest 7,548,363 (2021-04-13)"
 finding,CP-3,A,2019,cash,16881146,133729,cash moved 126x from the prior year

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SIEB
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,43044885555.071678
 meta,fingerprint_rows,,206313804777.47488
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1320339334026.8318
 meta,sha256,,9529156a0f020e603e1249756c1588f485ef7391a25acb64a9554bde54971efc
 meta,rows,,17
 meta,status,,R
-meta,counts,,913;43;5
+meta,counts,,965;43;5
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,1.2282,,,,,,,,,31.316119,32.408449,37.070366,39.95151,40.36278,42.224436
 grid,8,value,,,,20770000,20199000,20983000,16401000,15815000,10096000,9812000,13110000,30036000,28593000,54872000,67507000,50102000,71514000,83901000,94202000,102880000
-grid,9,unconfirmed,,,,,,20650666.666666668,19194333.333333332,17733000,,,,,23913000,,,57493666.666666664,63041000,68505666.66666667,83205666.66666667,93661000
+grid,9,value,,,,,,20650666.666666668,19194333.333333332,17733000,,,,,23913000,,,57493666.666666664,63041000,68505666.66666667,83205666.66666667,93661000
 grid,10,value,,,,,,,,0.5993823382666666,,,,,2.1241081283333334,,,0.05101147702666667,0.06303338997666667,0.08915563716333334,0.1226040882,0.1393938241
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,0.011983573621333335,-0.02322470754533333,-0.01575004611,0.0007527084166666671,0.00454062216
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,R,,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,,,,,A,,,A,A,A,A,A
+gstat,9,,,,,,,G,G,G,,,,,A,,,G,G,G,G,G
 gstat,10,,,,,,,,,G,,,,,A,,,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,10,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,0,2,0,A
+family,IN-3f,,0,1,0,A
 family,CT-1,,16,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,37,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,7,0,0,G
 family,CT-6,,43,5,0,A
 family,CT-7,,12,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-2,,36,0,0,G
+family,SU-3,,16,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -346,6 +347,7 @@ finding,IN-3d,A,2019,debt,3000000,,"NotesPayable at 2019-12-31 is not reported a
 finding,IN-3d,A,2023,debt,4313000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 84 other balances at that date"
 finding,IN-3e,A,2025,interest_expense,197000,452000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 452,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,TTM,interest_expense,519000,777000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 777,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:6710000>3657000:0000891092-22-001113
 finding,CT-4,A,2019,cash,-6889000,-4147000,CFO + CFI + CFF vs change in cash: 39.80% apart
 finding,CT-4,A,2020,cash,98962000,550000,CFO + CFI + CFF vs change in cash: 99.44% apart
 finding,CT-4,A,2021,cash,2028000,126000,CFO + CFI + CFF vs change in cash: 93.79% apart
@@ -369,4 +371,3 @@ finding,CP-3,A,2022,cash,23672000,3758000,cash moved 6.3x from the prior year
 finding,CP-3,A,2024,cash,32629000,5735000,cash moved 5.69x from the prior year
 finding,CP-4,A,2025,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2016-03-30 0001354488-16-006819 first period 2015-12-31 (discontinued_operations, 2015-04-01..2015-06-30 2,046,000 > 2,104,000); 2018-04-13 0001019056-18-000547 first period 2017-12-31 (recast, 2016-01-01..2016-03-31 2,498,000 > 2,078,000); 2020-05-28 0001157523-20-000824 first period 2020-03-31 (recast, 2019-01-01..2019-03-31 6,429,000 > 10,278,000)"
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:6710000>3657000:0000891092-22-001113

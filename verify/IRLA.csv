@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IRLA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,671200647.9989382
 meta,fingerprint_rows,,10093603829.210136
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,81642736264.740936
 meta,sha256,,a079c7016aa5e21a6ed8db74ef993948fe6211be844c62c91a326d46a3593d45
 meta,rows,,9
 meta,status,,R
-meta,counts,,501;15;1
+meta,counts,,540;15;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,0.14859282070000002,0.1674829976,0.1861861092,0.2163117681,0.250484975,1.017063
 grid,8,value,,,,,,,,,,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,-13.6620304156
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,7,1,1,R
 family,CT-2,,,,,N
 family,CT-3,,20,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,0,0,G
 family,CT-6,,18,0,0,G
 family,CT-7,,7,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,25,0,0,G
+family,SU-3,,14,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -331,10 +332,10 @@ finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-2,A,2023,long_term_debt,,13429000,"blank, but the filing reports it: the README selection gives 1.3429e+07 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3d,A,2019,debt,0,,"FinanceLeaseLiability at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-01), whose comparative balance sheet re-reports 56 other balances at that date"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:18026000>0:0001193125-26-151364
 finding,CT-1,R,2018,total_assets,72877000,-31169000,assets vs liabilities + equity (+ minority interest): 142.77% apart
 finding,CT-1,A,TTM,total_assets,106472000,-37339000,"assets vs liabilities + equity (+ minority interest): 135.07% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-26-460562) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 143,811,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2021,cash,2828000,-37387000,CFO + CFI + CFF vs change in cash: 107.56% apart
 finding,CT-4,A,2022,cash,-25329000,11139000,CFO + CFI + CFF vs change in cash: 143.98% apart
 finding,CT-4,A,2023,cash,-23907000,-19841000,CFO + CFI + CFF vs change in cash: 17.01% apart
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:18026000>0:0001193125-26-151364

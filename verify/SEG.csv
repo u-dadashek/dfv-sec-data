@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SEG
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,6923711851.4298191
 meta,fingerprint_rows,,11163022155.564548
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,382869760019.81445
 meta,sha256,,ad4085d9f2f09417a5040abb82f7ab19c6aadb52eed08265c3e17f0ae28d0c23
 meta,rows,,5
 meta,status,,R
-meta,counts,,252;21;2
+meta,counts,,281;21;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,5.522,5.522,9.108,12.719,12.837
 grid,8,value,,,,,,,,,,,,,,,,119046000,115678000,111136000,130408000,109219000
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,115286666.66666667,119074000,116921000
+grid,9,value,,,,,,,,,,,,,,,,,,115286666.66666667,119074000,116921000
 grid,10,value,,,,,,,,,,,,,,,,,,,,0.17634124953333333
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,-0.14774936907105793,-0.16247687393333332
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,4,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,9,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,0,0,G
 family,CT-6,,6,3,0,A
 family,CT-7,,1,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,18,0,0,G
+family,SU-3,,11,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -334,6 +335,7 @@ finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (sho
 finding,IN-3b,A,2023,debt,155628000,157990000,"SecuredDebt 157,990,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,2024,debt,101593000,102387000,"SecuredDebt 102,387,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3b,A,TTM,debt,37352000,38054000,"SecuredDebt 38,054,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:100390000>38348000:0001104659-26-023561
 finding,CT-4,A,2023,cash,-22868000,-14614000,CFO + CFI + CFF vs change in cash: 36.09% apart
 finding,CT-4,A,2024,cash,124000000,163833000,CFO + CFI + CFF vs change in cash: 24.31% apart
 finding,CT-4,A,2025,cash,-80451000,-87859000,CFO + CFI + CFF vs change in cash: 8.43% apart
@@ -344,4 +346,3 @@ finding,CP-2,A,2023,revenue,115678000,,"restated: RevenueFromContractWithCustome
 finding,CP-2,A,2024,revenue,111136000,,"restated: RevenueFromContractWithCustomerExcludingAssessedTax first filed 111,136,000 (2025-03-10), latest 110,223,000 (2026-03-04)"
 finding,CP-3,A,2023,cash,1834000,16448000,cash moved 0.112x from the prior year
 finding,CP-3,A,2024,cash,165667000,1834000,cash moved 90.3x from the prior year
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:100390000>38348000:0001104659-26-023561

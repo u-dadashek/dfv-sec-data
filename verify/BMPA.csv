@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BMPA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,281593843.17694235
 meta,fingerprint_rows,,400262742.16058868
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,6962241948.7827282
 meta,sha256,,5d9ee013cdddb9ff4fcb3800c8318719303ce622c26fac3c24b13a2c0b994c30
 meta,rows,,4
 meta,status,,R
-meta,counts,,219;13;7
+meta,counts,,231;13;7
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,0.200183,0.200183,45.944824,51.783583
 grid,8,value,,,,,,,,,,,,,,,,,0,0,0,0
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,0,0
+grid,9,value,,,,,,,,,,,,,,,,,,,0,0
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,R,R,G,G
 gstat,8,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,4,0,0,G
 family,CT-2,,4,0,0,G
 family,CT-3,,6,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,0,0,G
 family,CT-6,,10,0,0,G
 family,CT-7,,2,0,0,G
 family,SU-1,,0,2,0,A
-family,SU-2,,0,0,6,R
-family,SU-3,,,,,N
+family,SU-2,,6,0,6,R
+family,SU-3,,6,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -333,6 +334,7 @@ finding,IN-3b,A,2024,debt,127650,270689,"NotesPayableCurrent 143,039 is reported
 finding,IN-3b,A,2024,debt,127650,143039,"NotesPayableCurrent 143,039 is reported at this date, more than the whole debt total (DebtCurrent)"
 finding,IN-3b,A,2025,debt,173650,405188,"NotesPayableCurrent 231,538 is reported at this date but not in debt (DebtCurrent + LongTermNotesPayable)"
 finding,IN-3b,A,2025,debt,173650,231538,"NotesPayableCurrent 231,538 is reported at this date, more than the whole debt total (DebtCurrent + LongTermNotesPayable)"
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:79771>46000:0001477932-25-002956
 finding,SU-1,A,2023,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001477932-25-002956)
 finding,SU-1,A,2024,total_assets,0,,total_assets is not positive; ruling Z1: the filing reports 0 (0001477932-25-002956)
 finding,SU-2,R,2023,shares,200183,,"shares 200,183 is more than 100x away from the company median 45,944,824"
@@ -341,4 +343,3 @@ finding,SU-2,R,2023,shares_outstanding,200183,,"shares_outstanding 200,183 is mo
 finding,SU-2,R,2024,shares,200183,,"shares 200,183 is more than 100x away from the company median 45,944,824"
 finding,SU-2,R,2024,shares_diluted,200183,,"shares_diluted 200,183 is more than 100x away from the company median 45,944,824"
 finding,SU-2,R,2024,shares_outstanding,200183,,"shares_outstanding 200,183 is more than 100x away from the company median 45,944,824"
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:79771>46000:0001477932-25-002956

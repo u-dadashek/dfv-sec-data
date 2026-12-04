@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CNBX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,14044295391.727896
 meta,fingerprint_rows,,33379558234.564243
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,322211134709.02026
 meta,sha256,,322f3c50b750ad03d0882383659366311b3ecc21dfa96d53b4098c8f8c21ce39
 meta,rows,,23
 meta,status,,R
-meta,counts,,1031;27;2
+meta,counts,,1084;27;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-25
 grid,5,value,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31
 grid,7,value,,,,,,,,,,,,,,138.519509,1.222641,8.824636,30.247691,90.649474,1197.596575,1925.768095
 grid,8,value,,,,,,,,0,112500,5684,9601,9843,7157,0,29958,410165,130074,0,0,0
-grid,9,unconfirmed,,,,,,,,,,39394.666666666664,42595,8376,8867,5666.666666666667,12371.666666666666,146707.66666666666,190065.66666666666,180079.66666666666,43358,43358
+grid,9,value,,,,,,,,,,39394.666666666664,42595,8376,8867,5666.666666666667,12371.666666666666,146707.66666666666,190065.66666666666,180079.66666666666,43358,43358
 grid,10,value,,,,,,,,,,1.4317865424126668,1.4327246905436668,0.0023303192383333335,0.0015695740211,0.0006314258901,0.005408198145433332,0.21383673198333333,0.37732165531666667,0.3721876327,0.16348492333333334,0.16348492333333334
 grid,11,value,,,,,,,,,,8.178730642943334,,,,,,,,,,
 grid,12,value,,,,,,,,-17.149017703393334,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,G,G,A,G,A,G,G
 gstat,8,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,G,,,,,,,,,,
 gstat,12,,,,,,,,,A,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,3,0,A
 family,CT-1,,16,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,41,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,1,0,A
 family,CT-6,,39,1,0,A
 family,CT-7,,16,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,0,0,2,R
-family,SU-3,,0,2,0,A
+family,SU-2,,36,0,2,R
+family,SU-3,,17,2,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -327,6 +328,9 @@ finding,IN-2,A,2011,shares_outstanding,680202,1360404,share basis differs from t
 finding,IN-2,A,2011,short_term_investments,,0,"blank, while the filing reports zero (zero by rule)"
 finding,IN-2,A,2012,shares_outstanding,680202,1360404,share basis differs from the SEC split chain by 0.5; the README selection gives 1.3604e+06 (cover page 2012-11-15 (10-K 0001303681-12-000140) x split factor 2)
 finding,IN-2,A,2013,cash,0,72755,"equals CashAndCashEquivalentsAtCarryingValue 2013-08-31 (10-K 0001019687-16-004727), not the README selection; the README selection gives 72,755 (CashAndCashEquivalentsAtCarryingValue 2013-08-31 (10-Q 0001019687-14-002718))"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1197257>0:0001683168-26-002899
+finding,IN-3f,A,2026,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1021204>170000:0001683168-26-009123
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1021204>170000:0001683168-26-009123
 finding,CT-4,A,2013,cash,72755,0,CFO + CFI + CFF vs change in cash: 100.00% apart
 finding,CT-4,A,2014,cash,26013,98768,CFO + CFI + CFF vs change in cash: 73.66% apart
 finding,CT-5,A,2022,eps,-3.59,-3.045252040459955,"EPS vs net income to common / weighted shares: 15.17% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001683168-22-008095); two-class or participating-security allocations are not income to common / shares"
@@ -348,6 +352,3 @@ finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow 
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2023,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1197257>0:0001683168-26-002899
-finding,IN-3f,A,2026,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1021204>170000:0001683168-26-009123
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1021204>170000:0001683168-26-009123

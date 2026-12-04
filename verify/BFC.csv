@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BFC
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,148024808537.06082
 meta,fingerprint_rows,,646870973156.60608
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,5011316917063.0059
 meta,sha256,,56902ea85e8da02541b8a4debbdbccf53a8fe7a1668e4ee5127849c436c311a8
 meta,rows,,11
 meta,status,,A
-meta,counts,,599;32;0
+meta,counts,,668;32;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,6.220694,6.285901,6.673758,6.768999,7.441256,7.621632,8.044906,10.17321,10.029901,9.844073,11.083124
 grid,8,value,,,,,,,,,,48038000,55588000,74630000,82299000,110355000,113600000,123932000,191595000,157480000,173878000,239036000
-grid,9,unconfirmed,,,,,,,,,,,,59418666.666666664,70839000,89094666.66666667,102084666.66666667,115962333.33333333,143042333.33333334,157669000,174317666.66666666,190131333.33333334
+grid,9,value,,,,,,,,,,,,59418666.666666664,70839000,89094666.66666667,102084666.66666667,115962333.33333333,143042333.33333334,157669000,174317666.66666666,190131333.33333334
 grid,10,value,,,,,,,,,,,,,,0.04266208192666667,0.04202443333,0.040841561889999996,0.042117856536666665,0.04077095763,0.04112694797666667,0.04029246077
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,0.02279751458,0.024294144753333333,0.027847795783333334,0.033264928256666666,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,A,A,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,8,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,0,3,0,A
+family,IN-3f,,0,2,0,A
 family,CT-1,,10,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,17,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,9,2,0,A
 family,CT-6,,29,0,0,G
 family,CT-7,,0,8,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,41,0,0,G
+family,SU-3,,28,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -340,6 +341,8 @@ finding,IN-3d,A,2021,debt,7958000,,"LongTermDebt at 2021-12-31 is not reported a
 finding,IN-3e,A,2024,interest_expense,65970000,137800000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 137,800,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2025,interest_expense,71035000,151658000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 151,658,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,TTM,interest_expense,76468000,203633000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 203,633,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:8500000>3500000:0001144204-18-063517
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:1400000000>39800000:0001104659-20-031995; LongTermDebtNoncurrent:38400000000>39800000:0001104659-20-031995
 finding,CT-5,A,2016,eps,2.4,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,A,2017,eps,2.44,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-7,A,2018,retained_earnings,22484000,25456000,retained earnings change vs net income - dividends: 11.68% apart
@@ -352,5 +355,3 @@ finding,CT-7,A,2024,retained_earnings,50001000,65563000,retained earnings change
 finding,CT-7,A,2025,retained_earnings,18995000,71496000,retained earnings change vs net income - dividends: 73.43% apart
 finding,SU-1,A,2020,acquisitions,35296000,,"acquisitions is positive (35,296,000); outlays are negative"
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:8500000>3500000:0001144204-18-063517
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:1400000000>39800000:0001104659-20-031995; LongTermDebtNoncurrent:38400000000>39800000:0001104659-20-031995

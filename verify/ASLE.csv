@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ASLE
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,27086618900.083828
 meta,fingerprint_rows,,114017227080.3477
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,701935109707.60999
 meta,sha256,,14485188e4c5a73189fc7d3a9c1b68c8cd1579fef5ecdff57e52de13123c6104
 meta,rows,,9
 meta,status,,R
-meta,counts,,515;33;16
+meta,counts,,566;33;16
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,0.03701,0.03701,1.048196,43.193995,51.568436,51.291424,53.113508,48.378882,47.730257
 grid,8,value,,,,,,,,,,,,290732049,304201203,208938247,340437000,408544000,334503000,345066000,335286000,324039000
-grid,9,unconfirmed,,,,,,,,,,,,,,267957166.33333334,284525483.3333333,319306415.6666667,361161333.3333333,362704333.3333333,338285000,334797000
+grid,9,value,,,,,,,,,,,,,,267957166.33333334,284525483.3333333,319306415.6666667,361161333.3333333,362704333.3333333,338285000,334797000
 grid,10,value,,,,,,,,,,,,,,,1.5909842892104635,0.7161711876311831,0.7316043942333333,0.6712443612,0.5834861152666666,0.5415884647
 grid,11,value,,,,,,,,,,,,,,64.11947942293051,0.32060628036569305,0.29157346015520896,0.29887967060000004,0.24523502719999998,0.16937930410000002,0.15624960173333333
 grid,12,value,,,,,,,,,,,,,,25.214767422916626,-0.01072401535615585,0.04430919364045138,-0.03809230624833334,-0.110437655038,-0.12913877369633334,-0.03912375148633333
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,R,R,A,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,R,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,R,R,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,R,R,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,R,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,R,R,A,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,R,R,A,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,4,0,A
 family,CT-1,,1,0,1,R
 family,CT-2,,9,0,0,G
 family,CT-3,,13,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,9,0,0,G
 family,CT-6,,20,3,0,A
 family,CT-7,,5,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,6,R
-family,SU-3,,0,1,1,R
+family,SU-2,,29,0,6,R
+family,SU-3,,22,1,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -347,6 +348,10 @@ finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (deb
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2019,debt,3352000,6703714,"LongTermDebtCurrent 3,351,714 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3d,A,2022,debt,0,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-08), whose comparative balance sheet re-reports 83 other balances at that date"
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:36281000>7281000:0001558370-24-002777
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:40444000>1209000:0001558370-25-002624
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:111337000>1284000:0001104659-26-025574
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:2260000>590000:0001104659-26-123877; LongTermDebtNoncurrent:159265000>590000:0001104659-26-123877
 finding,CT-1,R,2019,total_assets,177153860,54998894,assets vs liabilities + equity (+ minority interest): 68.95% apart
 finding,CT-4,A,2020,cash,11811944,28997547,CFO + CFI + CFF vs change in cash: 59.27% apart
 finding,CT-6,A,2019,cfo,-1905769,45456000,"four quarters vs the year: 104.19% apart (an older year: quarters may be as first filed, the year restated)"
@@ -367,7 +372,3 @@ finding,CP-3,A,2019,equity,5000003,24549,equity moved 204x from the prior year
 finding,CP-3,A,2020,cash,29316946,319399,cash moved 91.8x from the prior year
 finding,CP-3,A,2020,equity,351455000,5000003,equity moved 70.3x from the prior year
 finding,CP-3,A,2023,cash,5873000,147188000,cash moved 0.0399x from the prior year
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:36281000>7281000:0001558370-24-002777
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:40444000>1209000:0001558370-25-002624
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:111337000>1284000:0001104659-26-025574
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtCurrent:2260000>590000:0001104659-26-123877; LongTermDebtNoncurrent:159265000>590000:0001104659-26-123877

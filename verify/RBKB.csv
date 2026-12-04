@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RBKB
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,48959906821.050415
 meta,fingerprint_rows,,238099524903.91385
@@ -9,18 +9,18 @@ meta,fingerprint_cols,,1673404655894.3989
 meta,sha256,,706e12ea79b19822981a850fb1c8c08add2eca3d5da419a228dcef7d3d557b94
 meta,rows,,10
 meta,status,,R
-meta,counts,,496;8;27
+meta,counts,,550;8;29
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,10.707776,10.729596,10.769191,10.839335,10.789009,10.75775,10.806021,15.635966
 grid,8,value,,,,,,,,,,,2406000,2806000,2824000,2276000,2584000,2829000,2880000,3002000,2984000,3041000
-grid,9,unconfirmed,,,,,,,,,,,,,2678666.6666666665,2635333.3333333335,2561333.3333333335,2563000,2764333.3333333335,2903666.6666666665,2955333.3333333335,3009000
-grid,10,value,,,,,,,,,,,,,,0.0028872677182987193,0.002450553272704521,0.002157020236149979,0.0021601869166971055,0.0022244280429023766,0.002281628411765144,0.0022739531977813473
+grid,9,value,,,,,,,,,,,,,2678666.6666666665,2635333.3333333335,2561333.3333333335,2563000,2764333.3333333335,2903666.6666666665,2955333.3333333335,3009000
+grid,10,value,,,,,,,,,,,,,,0.002887267718322054,0.002450553272704521,0.002157020236149979,0.0021601869166971055,0.0022244280429023766,0.002281628411765144,0.0022739531977813473
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,0.01675603538827154,0.01693096159457018,0.021578921905892345,0.025837792706424393,
 grid,13,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,R,R,R,R,R,R,R,G
 gstat,8,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,G,G,A,A,
@@ -164,12 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,4,,G
 panel,C17,value,0,,G
 panel,C18,value,716.1084000000001,,G
-family,IN-2,,218,1,27,R
+family,IN-2,,216,1,29,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,0,3,0,A
+family,IN-3f,,,,,N
 family,CT-1,,10,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,16,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,8,0,0,G
 family,CT-6,,26,1,0,A
 family,CT-7,,7,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,34,0,0,G
+family,SU-3,,22,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -310,8 +311,8 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,61832000,66189000,72152000,78069000,89627000,96624000,100386000,91766000,101797000,109128000
 instat,retained_earnings,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001144204-19-017011,RetainedEarningsAccumulatedDeficit|0001144204-19-017011,RetainedEarningsAccumulatedDeficit|0001751783-20-000007,RetainedEarningsAccumulatedDeficit|0001751783-21-000007,RetainedEarningsAccumulatedDeficit|0001751783-22-000008,RetainedEarningsAccumulatedDeficit|0001751783-23-000006,RetainedEarningsAccumulatedDeficit|0001751783-24-000009,RetainedEarningsAccumulatedDeficit|0001751783-25-000012,RetainedEarningsAccumulatedDeficit|0001751783-26-000005,RetainedEarningsAccumulatedDeficit|0001751783-26-000046
-inexp,shares_outstanding,,,,,,,,,,,,11133300,11133300,11133290,11133290,11296103,11284565,11072607,11094828,11141033,15635966
-instat,shares_outstanding,,,,,,,,,,,,G,G,R,R,R,R,R,R,A,G
+inexp,shares_outstanding,,,,,,,,,,,,11100,11100,11133290,11133290,11296103,11284565,11072607,11094828,11141033,15635966
+instat,shares_outstanding,,,,,,,,,,,,R,R,R,R,R,R,R,R,A,G
 insrc,shares_outstanding,,,,,,,,,,,,CommonStockSharesOutstanding|0001144204-19-017011,CommonStockSharesOutstanding|0001144204-19-017011,CommonStockSharesOutstanding|0001751783-20-000007,CommonStockSharesOutstanding|0001751783-21-000007,CommonStockSharesOutstanding|0001751783-22-000008,CommonStockSharesOutstanding|0001751783-23-000006,CommonStockSharesOutstanding|0001751783-24-000009,CommonStockSharesOutstanding|0001751783-25-000012,CommonStockSharesOutstanding|0001751783-26-000005,CommonStockSharesOutstanding|0001751783-26-000046
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -322,6 +323,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,812263000,928184500,1051387500,1204997500,1308571500,1324589500,1284483500,1278765500,1413608000
 instat,assets_avg,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-2,R,2017,shares_outstanding,11133290,11100,"rescaled by 1003 with no split or unit slip in the SEC filings; the README selection gives 11,100 (CommonStockSharesOutstanding 2017-12-31 (10-K 0001144204-19-017011) x split factor 111)"
+finding,IN-2,R,2018,shares_outstanding,11133290,11100,"rescaled by 1003 with no split or unit slip in the SEC filings; the README selection gives 11,100 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001144204-19-017011) x split factor 111)"
 finding,IN-2,R,2019,eps,0.4006292502,0.56,no reported fact or documented sum of facts equals this value; the README selection gives 0.56 (EarningsPerShareBasic 2019-01-01..2019-12-31 (10-K 0001751783-20-000007))
 finding,IN-2,R,2019,shares_basic,14967340.9,10707776,no reported fact or documented sum of facts equals this value; the README selection gives 1.07078e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2019-01-01..2019-12-31 (10-K 0001751783-20-000007))
 finding,IN-2,R,2019,shares_diluted,14967340.9,10707776,no reported fact or documented sum of facts equals this value; the README selection gives 1.07078e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2019-01-01..2019-12-31 (10-K 0001751783-20-000007))

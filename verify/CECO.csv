@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CECO
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,88635104621.291794
 meta,fingerprint_rows,,501331169925.09149
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2734964659596.7754
 meta,sha256,,9dd28456873cd9c7672c47e64df0dcc3cb9b39de0dfbb7d32bcea7ef1cf087e9
 meta,rows,,17
 meta,status,,R
-meta,counts,,1141;31;1
+meta,counts,,1256;31;2
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,14.30813,14.38641,14.813186,20.116991,25.750972,28.791662,33.979549,34.445256,34.714395,34.987878,35.289616,35.345785,34.672007,34.665473,34.927313,35.331105,58.613676
 grid,8,value,,,,140602000,139192000,135052000,197317000,263217000,367422000,417011000,345051000,337339000,341869000,316011000,324140000,422627000,544845000,557933000,774381000,1110002000
-grid,9,unconfirmed,,,,,,138282000,,,,,376494666.6666667,366467000,341419666.6666667,331739666.6666667,327340000,354259333.3333333,430537333.3333333,508468333.3333333,625719666.6666666,814105333.3333334
+grid,9,value,,,,,,138282000,,,,,376494666.6666667,366467000,341419666.6666667,331739666.6666667,327340000,354259333.3333333,430537333.3333333,508468333.3333333,625719666.6666666,814105333.3333334
 grid,10,value,,,,,,,,,,,0.7410737105666666,0.7693593926666665,0.8004962925666667,0.8094959531,0.7975457796666667,0.8190345565,0.8932936626666667,0.9081561102333334,0.9144349140333333,0.7468371786333333
 grid,11,value,,,,,,0.5476717337,,,,,0.25605841983333333,0.29816675996666664,0.30084670616666664,0.29993272213333333,0.2804593668,0.2715825313333333,0.2846629469333333,0.28815144873333337,0.29934808490000003,0.22753565351666669
 grid,12,value,,,,,,0.17737535829999998,,,,,0.05101537955966667,0.07253208944466666,0.026223801768333332,0.026369629879333334,0.009909020699333334,0.031016354979000002,0.06166080125,0.06609943626333334,0.05666028029333334,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,,,,,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,A,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,G,,,,,A,A,A,A,A,A,A,A,A,A
 gstat,12,,,,,,,A,,,,,A,A,A,A,A,A,A,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,17,0,0,G
 family,CT-3,,50,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,17,0,0,G
 family,CT-6,,37,9,1,R
 family,CT-7,,13,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,67,0,0,G
+family,SU-3,,48,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
 family,CP-3,,0,1,0,A
 family,CP-4,,0,2,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,340,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -353,4 +354,5 @@ finding,CT-7,A,2019,retained_earnings,13083000,17707000,retained earnings change
 finding,CP-3,A,2013,debt,89082000,8800000,debt moved 10.1x from the prior year
 finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
+finding,CP-5,R,2013,basis,0,1,"quarter 2013-06-30: basis 0, the README gives 1 (2 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2015-03-18 0001193125-15-095828 first period 2014-12-31 (recast, 2013-01-01..2013-03-31 34,361,000 > 57,170,000); 2016-03-23 0001564590-16-015157 first period 2015-12-31 (recast, 2014-10-01..2014-12-31 68,727,000 > 76,106,000)"

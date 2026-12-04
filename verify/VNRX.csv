@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VNRX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-1326291471.0429587
 meta,fingerprint_rows,,-4416338707.034543
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,-21383726095.220493
 meta,sha256,,b4e64965f67a53f38055ce24dabf3a73c939de795f877e8daaae09982db0cefa
 meta,rows,,16
 meta,status,,R
-meta,counts,,869;53;2
+meta,counts,,897;53;2
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,3.56172825,4.326558599999999,5.341607,32.813814
 grid,8,value,,,,,,54968,,14785,,,,,17096,13433,90035,306392,775302,1233511,1727384,3444643
-grid,9,unconfirmed,,,,,,,,,,,,,,,40188,136620,390576.3333333333,771735,1245399,2135179.3333333335
+grid,9,value,,,,,,,,,,,,,,,40188,136620,390576.3333333333,771735,1245399,2135179.3333333335
 grid,10,value,,,,,,,,,,,,,,,0.0016016443692333333,0.0057690266933,0.016756861462666667,0.037655017453333335,0.10384014165333333,0.2608687134766667
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,8,,,,,,,G,,G,,,,,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,10,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,0,10,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,14,1,1,R
 family,CT-2,,,,,N
 family,CT-3,,43,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,1,2,0,A
 family,CT-6,,38,2,0,A
 family,CT-7,,10,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,23,0,0,G
+family,SU-3,,5,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -362,6 +363,8 @@ finding,IN-3d,A,2021,debt,3628666,,"LongTermDebt at 2021-12-31 is not reported a
 finding,IN-3d,A,2022,debt,4328086,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-25), whose comparative balance sheet re-reports 38 other balances at that date"
 finding,IN-3d,A,2023,debt,5280459,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 40 other balances at that date"
 finding,IN-3d,A,2024,debt,5188144,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-31), whose comparative balance sheet re-reports 43 other balances at that date"
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:432027>162419:0001078782-17-000302
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: DebtCurrent:443908>-157542:0001078782-18-000250; LongTermDebtNoncurrent:1312785>-157542:0001078782-18-000250
 finding,CT-1,A,2021,total_assets,27490336,27268041,assets vs liabilities + equity (+ minority interest): 0.81% apart
 finding,CT-1,R,2022,total_assets,18295054,17743083,assets vs liabilities + equity (+ minority interest): 3.02% apart
 finding,CT-4,A,2018,cash,2932255,3310959,CFO + CFI + CFF vs change in cash: 11.44% apart
@@ -375,5 +378,3 @@ finding,CP-3,A,2015,equity,6044319,368179,equity moved 16.4x from the prior year
 finding,CP-3,A,2024,cash,3264429,20729983,cash moved 0.157x from the prior year
 finding,CP-4,A,2016,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:432027>162419:0001078782-17-000302
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: DebtCurrent:443908>-157542:0001078782-18-000250; LongTermDebtNoncurrent:1312785>-157542:0001078782-18-000250

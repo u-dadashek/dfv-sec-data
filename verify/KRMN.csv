@@ -1,30 +1,30 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KRMN
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,40358501202.080391
-meta,fingerprint_rows,,91150211114.529953
-meta,fingerprint_cols,,1358074270072.9404
-meta,sha256,,7f1811fc2bee4c28a3a311d769f4162d4eee282563d0d016eebcd91f9df06755
+meta,fingerprint,,40343157202.080376
+meta,fingerprint_rows,,91119523114.529938
+meta,fingerprint_cols,,1357418314072.9395
+meta,sha256,,3687d2929054aac9c2735b2d0164f2a7bf885aba557be866b203b51501d3d197
 meta,rows,,5
 meta,status,,A
-meta,counts,,307;11;0
+meta,counts,,336;10;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,159.110094,166.775913,166.737325,132.322,132.533708
 grid,8,value,,,,,,,,,,,,,,,,226310299,280705570,345251064,471500000,669388000
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,284088977.6666667,365818878,495379688
+grid,9,value,,,,,,,,,,,,,,,,,,284088977.6666667,365818878,495379688
 grid,10,value,,,,,,,,,,,,,,,,,,,,0.4932844967
 grid,11,value,,,,,,,,,,,,,,,,,,,0.16682760060000001,0.17660378853333333
 grid,12,value,,,,,,,,,,,,,,,,,,,0.03648838477,0.02560689197
-grid,13,value,,,,,,,,,,,,,,,,,,,0.06993584206333334,0.06586576961333333
-grid,14,value,,,,,,,,,,,,,,,,,,,-0.006734043206666666,-0.010466752729333333
+grid,13,value,,,,,,,,,,,,,,,,,,,0.06998930673999999,0.06591923429
+grid,14,value,,,,,,,,,,,,,,,,,,,-0.006792319993333334,-0.010525029516
 grid,15,value,,,,,,,,,,,,,,,,,,0.37211470853333334,0.3872300705,0.4022562353666667
 grid,16,value,,,,,,,,,,,,,,,,,,0.2645139083333334,0.26467132633333335,0.25946775390000004
 grid,17,value,,,,,,,,,,,,,,,,,,0.002859585683999514,0.02433824248851184,0.04009335841096644
@@ -34,7 +34,7 @@ grid,20,value,,,,,,,,,,,,,,,,,,-0.041155300634593654,-0.19502714952279956,-0.337
 grid,21,value,,,,,,,,,,,,,,,,1.4223503569798657,1.6831301652055715,2.0706285410300302,3.563277459530539,5.05070000757845
 grid,22,value,,,,,,,,,,,,,,,,,4.262198546621058,4.641795086972878,8.344009310621061,12.398385473377083
 grid,23,value,,,,,,,,,,,,,,,,,0,0,0,0
-grid,24,value,,,,,,,,,,,,,,,,,4.456315995104162,4.744850090644071,4.581377246414051,7.484774213062838
+grid,24,value,,,,,,,,,,,,,,,,,4.456315995104162,4.744850090644071,4.552387358111274,7.484774213062838
 grid,25,value,,,,,,,,,,,,,,,,1.116183113,1.094036883,1.175477656,2.892119224,3.333189772
 grid,26,value,,,,,,,,,,,,,,,,-0.2493708162,-1.453275126,-1.428008822,-1.932482883,-3.492673728
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,G
 gstat,11,,,,,,,,,,,,,,,,,,,,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,,G,G
@@ -81,8 +81,8 @@ gstat,19,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,20,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,21,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,22,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,,,,A,A,A,A
-gstat,24,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,23,,,,,,,,,,,,,,,,,,A,A,G,A
+gstat,24,,,,,,,,,,,,,,,,,,A,A,G,A
 gstat,25,,,,,,,,,,,,,,,,,G,A,G,G,G
 gstat,26,,,,,,,,,,,,,,,,,G,A,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -110,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,52,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,52,,,,,,,,,,,,,,,,,,A,A,G,A
 panel,C11,mcap_plus,928722000,,A
 panel,C22,over_ev,170005000,,A
 panel,C26,over_price,0.244903734225862,,G
@@ -167,9 +167,10 @@ panel,C18,value,1036.4852999999998,,G
 family,IN-2,,164,8,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
-family,IN-3c,,0,2,0,A
+family,IN-3c,,0,1,0,A
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,4,0,0,G
 family,CT-2,,5,0,0,G
 family,CT-3,,14,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,0,0,G
 family,CT-6,,9,0,0,G
 family,CT-7,,1,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,18,0,0,G
+family,SU-3,,11,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -283,15 +284,15 @@ insrc,current_liabilities,,,,,,,,,,,,,,,,,,LiabilitiesCurrent|0000950170-25-0526
 inexp,total_liabilities,,,,,,,,,,,,,,,,,,528372721,577964129,721405000,1201444000
 instat,total_liabilities,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,,,,Liabilities|0000950170-25-052639,Liabilities|0000950170-25-052639,Liabilities|0002040127-26-000014,Liabilities|0001193125-26-450476
-inexp,short_term_debt,,,,,,,,,,,,,,,,,,8752493,7139585,7672000,19828000
+inexp,short_term_debt,,,,,,,,,,,,,,,,,,8752493,7139585,3836000,19828000
 instat,short_term_debt,,,,,,,,,,,,,,,,,,A,A,G,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,,,,,399687774,440997435,576708000,977062000
 instat,long_term_debt,,,,,,,,,,,,,,,,,,A,A,G,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,,,,,,,,,,,,,408440267,448137020,584380000,996890000
+inexp,debt,,,,,,,,,,,,,,,,,,408440267,448137020,580544000,996890000
 instat,debt,,,,,,,,,,,,,,,,,,G,G,G,G
-insrc,debt,,,,,,,,,,,,,,,,,,LongTermDebtCurrent+NotesPayable+LongTermLineOfCredit+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0000950170-25-052639,LongTermDebtCurrent+NotesPayable+LongTermLineOfCredit+FinanceLeaseLiability|0000950170-25-052639,LongTermDebtCurrent+LoansPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0002040127-26-000014;0001193125-26-450476,LongTermDebtCurrent+LoansPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001193125-26-450476
+insrc,debt,,,,,,,,,,,,,,,,,,LongTermDebtCurrent+NotesPayable+LongTermLineOfCredit+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0000950170-25-052639,LongTermDebtCurrent+NotesPayable+LongTermLineOfCredit+FinanceLeaseLiability|0000950170-25-052639,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0002040127-26-000014;0001193125-26-450476,LongTermDebtCurrent+LoansPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0001193125-26-450476
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,0,0,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,G,G,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,PreferredStockValue|0000950170-25-071463,PreferredStockValue|0002040127-26-000014,
@@ -330,6 +331,5 @@ finding,IN-2,A,2024,long_term_debt,106937429,440997435,"NotesPayable 334,060,006
 finding,IN-2,A,2024,short_term_debt,341199591,7139585,"NotesPayable 334,060,006 counted on the other side; the README does not say which side it is on; the README selection gives 7.13958e+06 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,982266000,977062000,another split of the debt total than the README export rule; the README selection gives 9.77062e+08 (debt - short-term debt)
 finding,IN-2,A,TTM,short_term_debt,14624000,19828000,another split of the debt total than the README export rule; the README selection gives 1.9828e+07 (short-term debt)
-finding,IN-3c,A,2025,debt,584380000,580544000,"LoansPayableCurrent and LongTermDebtCurrent carry the same 3,836,000 and both are counted"
 finding,IN-3c,A,TTM,debt,996890000,989578000,"LoansPayableCurrent and LongTermDebtCurrent carry the same 7,312,000 and both are counted"
 finding,IN-3d,A,2024,debt,448137020,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-04-03), whose comparative balance sheet re-reports 77 other balances at that date"

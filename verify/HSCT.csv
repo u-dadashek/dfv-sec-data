@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HSCT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,10001476722.602921
-meta,fingerprint_rows,,55587035680.615509
-meta,fingerprint_cols,,291762616480.79663
-meta,sha256,,f28b9af9aad885e9b663470ede695eefc06402d4ac77886b62ae8029919a92b6
+meta,fingerprint,,10112476950.602921
+meta,fingerprint_rows,,56586037732.615509
+meta,fingerprint_cols,,293649631753.79663
+meta,sha256,,94e590f027e8089abade07c5334b1fa8703e77bdecada5d40a3c437e1f529474
 meta,rows,,10
 meta,status,,R
-meta,counts,,482;12;4
+meta,counts,,513;12;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-17
 grid,5,value,,,,,,,,,,,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,,,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,,,,,,,,,,,,,4209.5034,69.297945,101.25,101.25,101.25,101.25
 grid,8,value,,,,,,,,,,,0,0,,,,,,0,20000,20000
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,13333.333333333334
+grid,9,value,,,,,,,,,,,,,,,,,,,,13333.333333333334
 grid,10,value,,,,,,,,,,,,,,,,,,,,0.1876233849
 grid,11,value,,,,,,,,,,,,,,,,,,,,0.04630690185333333
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,R,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,,,,,,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,,A
+gstat,9,,,,,,,,,,,,,,,,,,,,,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,9,0,0,G
 family,CT-2,,3,0,0,G
 family,CT-3,,16,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,0,G
 family,CT-6,,16,4,0,A
 family,CT-7,,7,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,3,R
-family,SU-3,,0,0,1,R
+family,SU-2,,22,0,0,G
+family,SU-3,,9,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -322,9 +323,9 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,4062.5,876.5,225,,,22507.5,63163,76917,73008,69221.5
 instat,assets_avg,,,,,,,,,,,,G,G,G,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,Assets|,Assets|,Assets|,,,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2018,shares_outstanding,500000,4800000000,share basis differs from the SEC split chain by 0.000104167; the README selection gives 4.8e+09 (CommonStockSharesOutstanding 2018-06-30 (10-K 0001078782-19-000835) x split factor 9600)
-finding,IN-2,A,2019,shares_outstanding,500000,4800000000,share basis differs from the SEC split chain by 0.000104167; the README selection gives 4.8e+09 (CommonStockSharesOutstanding 2019-06-30 (10-K 0001078782-20-000587) x split factor 9600)
-finding,IN-2,A,2020,shares_outstanding,500000,4800000000,share basis differs from the SEC split chain by 0.000104167; the README selection gives 4.8e+09 (CommonStockSharesOutstanding 2020-06-30 (10-K 0001078782-21-000658) x split factor 9600)
+finding,IN-2,A,2018,shares_outstanding,37500000,4800000000,share basis differs from the SEC split chain by 0.0078125; the README selection gives 4.8e+09 (CommonStockSharesOutstanding 2018-06-30 (10-K 0001078782-19-000835) x split factor 9600)
+finding,IN-2,A,2019,shares_outstanding,37500000,4800000000,share basis differs from the SEC split chain by 0.0078125; the README selection gives 4.8e+09 (CommonStockSharesOutstanding 2019-06-30 (10-K 0001078782-20-000587) x split factor 9600)
+finding,IN-2,A,2020,shares_outstanding,37500000,4800000000,share basis differs from the SEC split chain by 0.0078125; the README selection gives 4.8e+09 (CommonStockSharesOutstanding 2020-06-30 (10-K 0001078782-21-000658) x split factor 9600)
 finding,IN-2,A,2021,shares_outstanding,63750000,4800000000,share basis differs from the SEC split chain by 0.0133333; the README selection gives 4.8e+09 (CommonStockSharesOutstanding 2021-06-30 (10-K 0001562884-21-000053) x split factor 9600)
 finding,IN-2,A,2022,shares_diluted,4209503400,538816435200,share basis differs from the SEC split chain by 0.0078125; the README selection gives 5.38816e+11 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-07-01..2022-06-30 (10-K/A 0001477932-25-006370) x split factor 9600)
 finding,IN-2,A,2022,shares_outstanding,63750000,8160000000,share basis differs from the SEC split chain by 0.0078125; the README selection gives 8.16e+09 (CommonStockSharesOutstanding 2022-06-30 (10-K 0001477932-22-007514) x split factor 9600)
@@ -333,8 +334,5 @@ finding,CT-6,A,2022,cfo,-13194,-48195,"four quarters vs the year: 72.62% apart (
 finding,CT-6,A,2023,cfo,-372,-75297,"four quarters vs the year: 99.51% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,net_income,-141457,-123699,"four quarters vs the year: 12.55% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2024,retained_earnings,-33120,-50878,retained earnings change vs net income - dividends: 34.90% apart
-finding,SU-2,R,2018,shares_outstanding,500000,,"shares_outstanding 500,000 is more than 100x away from the company median 101,250,000"
-finding,SU-2,R,2019,shares_outstanding,500000,,"shares_outstanding 500,000 is more than 100x away from the company median 101,250,000"
-finding,SU-2,R,2020,shares_outstanding,500000,,"shares_outstanding 500,000 is more than 100x away from the company median 101,250,000"
 finding,SU-3,R,2022,shares_outstanding,63750000,4209503400,"shares outstanding 63,750,000 is 0.02x the weighted count 4,209,503,400"
 finding,CP-2,A,2023,net_income,-141457,,"restated: NetIncomeLoss first filed -141,457 (2023-12-08), latest -123,699 (2025-08-29)"

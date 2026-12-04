@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DOMH
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-12300286.532107156
 meta,fingerprint_rows,,-1277794700.4074192
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,21529071943.616371
 meta,sha256,,bdbbbd15f1e712fee2c66e12c88decd54695d20a8ca6251230f1e2ef692e147a
 meta,rows,,17
 meta,status,,R
-meta,counts,,871;35;36
+meta,counts,,955;36;36
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,0.0903066,0.13128455,0.0008469566563467491,,,0.09960970588235293,0.21765235294117646,0.3257981176470588,0.47400970588235297,0.1477380859,,0.2851111307,5.334075,5.229477,6.183397,14.285097,25.391569
 grid,8,value,,,,1432452,820925,19922,27000,10000,33000,877000,1236000,28000,9000,,,,2039000,18146000,123104000,93379000
-grid,9,unconfirmed,,,,,,,,,23333.333333333332,306666.6666666667,715333.3333333334,713666.6666666666,424333.3333333333,,,,,,,
+grid,9,value,,,,,,,,,23333.333333333332,306666.6666666667,715333.3333333334,713666.6666666666,424333.3333333333,,,,,,,
 grid,10,value,,,,,,,,,0.0005860573917416428,0.02375862634027981,0.06440110760164187,0.06494716488038153,0.041777906715069736,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,A,A,R,,,R,R,R,R,A,,R,G,G,G,R,R
 gstat,8,,,,,G,G,A,A,G,G,G,G,G,G,,,,G,G,G,G
-gstat,9,,,,,,,,,,A,A,A,A,A,,,,,,,
+gstat,9,,,,,,,,,,A,G,G,G,G,,,,,,,
 gstat,10,,,,,,,,,,A,G,G,G,G,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,15,2,0,A
 family,CT-2,,3,0,0,G
 family,CT-3,,30,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,12,1,1,R
 family,CT-6,,39,2,0,A
 family,CT-7,,11,4,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,9,R
-family,SU-3,,0,1,2,R
+family,SU-2,,50,0,9,R
+family,SU-3,,34,2,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -374,6 +375,7 @@ finding,SU-2,R,TTM,shares_diluted,20184397.38,,"shares_diluted 20,184,397 is mor
 finding,SU-2,R,TTM,shares_outstanding,25391569,,"shares_outstanding 25,391,569 is more than 100x away from the company median 147,738"
 finding,SU-3,R,2012,shares_outstanding,598.3139657,201.150721,shares outstanding 598 is 2.97x the weighted count 201
 finding,SU-3,A,2019,shares_outstanding,283853.7282,147738.0859,"shares outstanding 283,854 is 1.92x the weighted count 147,738"
+finding,SU-3,A,2021,shares_basic,285111.1307,5334075,"shares_basic 285,111 against FY2022's 5,334,075 (18.71x): a product of the filer's splits (0.05, 0.0526316, 0.0526316, 0.0588235); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)"
 finding,SU-3,R,2021,shares_outstanding,5275329,285111.1307,"shares outstanding 5,275,329 is 18.50x the weighted count 285,111"
 finding,CP-2,A,2024,revenue,18146000,,"restated: Revenues first filed 18,146,000 (2025-04-15), latest 20,971,000 (2026-03-31)"
 finding,CP-3,A,2012,equity,854484,4714665,equity moved 0.181x from the prior year

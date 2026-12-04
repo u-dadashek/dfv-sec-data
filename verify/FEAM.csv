@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FEAM
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,608954621.07805431
 meta,fingerprint_rows,,3247985692.1352196
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,53931898045.141129
 meta,sha256,,e8814e801d1835d6c0a2ab05162efea120de9e8988ca8dcfe1febfeb552a7115
 meta,rows,,7
 meta,status,,R
-meta,counts,,407;10;15
+meta,counts,,453;10;15
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,,,,,,06-30,06-30,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,,,,,,,,,,,,1.4858695652173914,1.7742173913043477,1.9061739130434783,2.2836086956521737,7.996,29.974,41.647
 grid,8,value,,,,,,,,,,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,-0.49262780323464755,-0.44157245737728285,-0.3853430574128891,-0.5633190307761403,-0.7616996748254596
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,7,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,20,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,1,0,A
 family,CT-6,,13,0,0,G
 family,CT-7,,5,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,28,0,0,G
+family,SU-3,,18,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -340,10 +341,10 @@ finding,IN-2,R,2024,shares_diluted,3272361.079,2283608.695652174,no reported fac
 finding,IN-2,A,2024,shares_outstanding,2753000,1921173.9130434783,"equals CommonStockSharesOutstanding 2024-06-30 (10-Q 0000950170-25-072736), not the README selection; the README selection gives 1.92117e+06 (CommonStockSharesOutstanding 2024-06-30 (10-K 0000950170-24-104782) x split factor 0.0434783)"
 finding,IN-3b,A,2024,debt,64831000,64873000,"LongTermDebtCurrent 42,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2024,debt,64831000,71737000,"LongTermDebtNoncurrent 71,737,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:61818000>37671000:0000950170-23-045509
 finding,CT-5,A,2021,eps,-5.992183073,-6.028190025192947,EPS vs net income to common / weighted shares: 0.60% apart
 finding,SU-3,A,2025,shares_outstanding,20018000,7996000,"shares outstanding 20,018,000 is 2.50x the weighted count 7,996,000; ruling X2: both counts are the filing's own facts as filed (0001193125-25-223170)"
 finding,CP-3,A,2024,equity,10706000,53566000,equity moved 0.2x from the prior year
 finding,CP-3,A,2025,debt,66000,64831000,debt moved 0.00102x from the prior year
 finding,CP-3,A,2025,equity,63190000,10706000,equity moved 5.9x from the prior year
 finding,CP-3,A,2026,cash,19450000,3836000,cash moved 5.07x from the prior year
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:61818000>37671000:0000950170-23-045509

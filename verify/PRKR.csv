@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PRKR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-4142037699.5993872
 meta,fingerprint_rows,,-42393530621.092804
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,-140206894102.87061
 meta,sha256,,c4bf2f48d495653322ab7e73f1db3d8fad36ee1172142e4f1bf661821cfa1010
 meta,rows,,18
 meta,status,,R
-meta,counts,,988;40;2
+meta,counts,,1048;40;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,4.2960229000000005,6.0038857000000005,7.5999278,8.896804300000001,,,,,,,,71.299,78.395,85.732,92.15,121.319,148.251
 grid,8,value,,,,,,0,0,0,,4064000,100000,135000,,,144000,925000,25000000,0,0,0
-grid,9,unconfirmed,,,,,,,,0,,,,1433000,,,,,8689666.666666666,8641666.666666666,8333333.333333333,0
+grid,9,value,,,,,,,,0,,,,1433000,,,,,8689666.666666666,8641666.666666666,8333333.333333333,0
 grid,10,value,,,,,,,,0,,,,0.1526957149733333,,,,,3.0174561189766664,3.0052980642666665,2.8865027133333334,0
 grid,11,value,,,,,,0.000522121298,0,0,-5.705059976666667e-05,0.1493457828669,0.14543800639023333,0.06903099925666666,-0.08080260874266666,,,,5.84931265265,5.750656055033333,5.4985072355,-0.18938643673333333
 grid,12,value,,,,,,-1.2981768043333333,-1.622557337,-1.9172543223333331,-1.9225873743333333,,,,,,,,0.8169919203333332,0.8399066173333333,-0.2534002503333335,-3.800398453
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,,,,,,,,G,G,G,G,G,G
 gstat,8,,,,,,,G,G,G,,G,G,G,,,G,G,G,G,G,G
-gstat,9,,,,,,,,,A,,,,A,,,,,A,A,A,A
+gstat,9,,,,,,,,,G,,,,G,,,,,G,G,G,G
 gstat,10,,,,,,,,,G,,,,G,,,,,G,G,G,G
 gstat,11,,,,,,,G,G,G,G,A,R,R,R,,,,G,G,G,G
 gstat,12,,,,,,,A,G,G,A,,,,,,,,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,12,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,7,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,6,1,1,R
 family,CT-3,,31,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,10,0,0,G
 family,CT-6,,40,1,0,A
 family,CT-7,,14,1,0,A
 family,SU-1,,0,0,1,R
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,40,0,0,G
+family,SU-3,,20,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -343,6 +344,13 @@ finding,IN-3b,A,2024,da,231000,,"accepted by exception EX4 (raw A): Amortization
 finding,IN-3b,A,2024,debt,340000,479000,"NotesPayableCurrent 139,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2025,debt,201000,1908000,"ConvertibleDebtNoncurrent 1,908,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3d,A,2024,debt,340000,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-23), whose comparative balance sheet re-reports 47 other balances at that date"
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:15896000>825000:0000914139-18-000010
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:25557000>3236000:0001562762-19-000094
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:26651000>2327000:0000914139-20-000009
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:3018000>1023000:0000914139-21-000006; SecuredDebt:33057000>1023000:0000914139-21-000006
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:2895000>703000:0000914139-22-000007; SecuredDebt:37372000>703000:0000914139-22-000007
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:3913000>612000:0001437749-23-008226
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:3893000>474000:0001437749-24-008859
 finding,CT-2,R,2017,gross_profit,-100000,95000,gross profit vs revenue - cost: 195.00% apart
 finding,CT-2,A,2018,gross_profit,-1102000,123000,"gross profit vs revenue - cost: 111.16% apart; ruling X3: the filer reports this gross profit itself (0001562762-19-000094), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
 finding,CT-4,A,2016,cash,993000,82557,CFO + CFI + CFF vs change in cash: 91.69% apart
@@ -357,10 +365,3 @@ finding,CP-3,A,2022,cash,109000,1030000,cash moved 0.106x from the prior year
 finding,CP-3,A,2023,cash,2560000,109000,cash moved 23.5x from the prior year
 finding,CP-4,A,2013,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:15896000>825000:0000914139-18-000010
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:25557000>3236000:0001562762-19-000094
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:26651000>2327000:0000914139-20-000009
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:3018000>1023000:0000914139-21-000006; SecuredDebt:33057000>1023000:0000914139-21-000006
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:2895000>703000:0000914139-22-000007; SecuredDebt:37372000>703000:0000914139-22-000007
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:3913000>612000:0001437749-23-008226
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:3893000>474000:0001437749-24-008859

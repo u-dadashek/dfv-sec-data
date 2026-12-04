@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ARKR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,14815002433.592253
 meta,fingerprint_rows,,110401847118.64525
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,463427336709.71198
 meta,sha256,,16b28420fcb3002902a78efd49dd804b05f32eeb7383e01d304454762dc7f695
 meta,rows,,17
 meta,status,,A
-meta,counts,,1068;62;0
+meta,counts,,1185;62;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-11
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,10-02,10-01,09-29,09-28,09-27,10-03,10-01,09-30,09-29,09-28,10-03,10-02,10-01,09-30,09-28,09-27,06-27
 grid,7,value,,,,3.49,3.494,3.292,3.246,3.296,3.393,3.418,3.424,3.439,3.479,3.5,3.516,3.556,3.601,3.604,3.605,3.606
 grid,8,value,,,,117768000,139445000,138028000,130598000,139357000,145863000,150152000,153877000,159990000,162354000,106490000,131870000,183674000,184793000,183545000,165751000,155537000
-grid,9,unconfirmed,,,,,,131747000,136023666.66666666,135994333.33333334,138606000,145124000,149964000,154673000,158740333.33333334,142944666.66666666,133571333.33333333,140678000,166779000,184004000,178029666.66666666,168277666.66666666
+grid,9,value,,,,,,131747000,136023666.66666666,135994333.33333334,138606000,145124000,149964000,154673000,158740333.33333334,142944666.66666666,133571333.33333333,140678000,166779000,184004000,178029666.66666666,168277666.66666666
 grid,10,value,,,,,,,2.498837702,2.3835632576666668,2.2797068486666667,2.242175614666667,2.1711778753333335,2.0812982146666665,1.942187076,1.5368525925,1.1691647751333334,0.8960802632666667,0.9285341388333334,1.0164896948666666,1.0678518990666668,1.1400242683333335
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,0.14314836346333334,0.19604978506666668,0.21861206803333333,0.18691387383333333,0.14242366193,0.12460020932999999,0.08663284581333335,0.08030471150333333,0.015685590873333335,0.01562274312666667,0.024879579406666668,0.06361354530666667,0.045589390687,0.024030770913666667,0.007577520803666666
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,A,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,25,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,5,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,45,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,17,0,0,G
 family,CT-6,,44,1,0,A
 family,CT-7,,9,6,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,68,0,0,G
+family,SU-3,,49,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -368,6 +369,11 @@ finding,IN-3b,A,TTM,debt,7117000,7402000,"NotesPayableCurrent 285,000 is reporte
 finding,IN-3c,A,2018,debt,27824000,21256000,"LinesOfCreditCurrent 6,568,000 is counted beside NotesPayable 21,256,000, which may already hold it"
 finding,IN-3d,A,2018,debt,27824000,,"LinesOfCreditCurrent at 2018-09-29 is not reported again by the next 10-K (filed 2019-12-17), whose comparative balance sheet re-reports 65 other balances at that date"
 finding,IN-3d,A,2020,debt,35576000,,"LongTermDebt at 2020-10-03 is not reported again by the next 10-K (filed 2021-12-21), whose comparative balance sheet re-reports 66 other balances at that date"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:1594000>3657:0000930413-13-005875; NotesPayableCurrent:2063000>3657:0000930413-13-005875
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:5524000>7318:0000930413-14-004937; NotesPayableCurrent:1794000>7318:0000930413-14-004937
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:3907000>5524:0000930413-15-004879; NotesPayableCurrent:1617000>5524:0000930413-15-004879
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:5321000>7991:0000930413-16-009088; NotesPayable:7991000>7991:0000930413-16-009088; NotesPayableCurrent:2617000>7991:0000930413-16-009088
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:6198000>12040:0000930413-17-004111; LongTermNotesPayable:7824000>12040:0000930413-17-004111; NotesPayable:12040000>12040:0000930413-17-004111; NotesPayableCurrent:4174000>12040:0000930413-17-004111
 finding,CT-6,A,2011,revenue,139445000,137709000,four quarters vs the year: 1.24% apart
 finding,CT-7,A,2011,retained_earnings,-2426000,-2078000,retained earnings change vs net income - dividends: 14.34% apart
 finding,CT-7,A,2013,retained_earnings,578000,1392000,retained earnings change vs net income - dividends: 58.48% apart
@@ -379,8 +385,3 @@ finding,CP-2,A,2011,revenue,139445000,,"restated: SalesRevenueNet first filed 13
 finding,CP-3,A,2012,debt,2125000,78000,debt moved 27.2x from the prior year
 finding,CP-3,A,2017,cash,1406000,7239000,cash moved 0.194x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-08-14 0000930413-12-004568 first period 2012-06-30 (discontinued_operations, 2010-10-03..2011-07-02 101,988,000 > 99,915,000)"
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:1594000>3657:0000930413-13-005875; NotesPayableCurrent:2063000>3657:0000930413-13-005875
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:5524000>7318:0000930413-14-004937; NotesPayableCurrent:1794000>7318:0000930413-14-004937
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:3907000>5524:0000930413-15-004879; NotesPayableCurrent:1617000>5524:0000930413-15-004879
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:5321000>7991:0000930413-16-009088; NotesPayable:7991000>7991:0000930413-16-009088; NotesPayableCurrent:2617000>7991:0000930413-16-009088
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:6198000>12040:0000930413-17-004111; LongTermNotesPayable:7824000>12040:0000930413-17-004111; NotesPayable:12040000>12040:0000930413-17-004111; NotesPayableCurrent:4174000>12040:0000930413-17-004111

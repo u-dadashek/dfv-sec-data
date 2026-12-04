@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KAVL
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,713592764.20809829
-meta,fingerprint_rows,,4590296366.5334988
-meta,fingerprint_cols,,15816564129.73876
-meta,sha256,,c34e677338b493bd65d98ea320132b5c2bbe665d8ef3a0714064655f2d9ee981
+meta,fingerprint,,766059516.91576493
+meta,fingerprint_rows,,5141197269.9639978
+meta,fingerprint_cols,,16708498930.352427
+meta,sha256,,c6298247a78648be1ea6816a12d7bc28260114648c8f2f658983e75882ef3d67
 meta,rows,,11
 meta,status,,R
-meta,counts,,528;22;11
+meta,counts,,563;22;11
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-14
 grid,5,value,,,,,,,,,,2018,2019,2019,2020,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,10-31,10-31,12-31,10-31,12-31,10-31,10-31,10-31,10-31,10-31,07-31
 grid,7,value,,,,,,,,,,,,,,,,0.0900462380952381,2.72108,4.3139,11.032569,19.535402
 grid,8,value,,,,,,,,,,,,,64314379,,58776430,12761457,13087018,6886665,484661,278310
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,28208301.666666668,10911713.333333334,6819448,2549878.6666666665
+grid,9,value,,,,,,,,,,,,,,,,,28208301.666666668,10911713.333333334,6819448,2549878.6666666665
 grid,10,value,,,,,,,,,,,,,,,,,1.4757623101406743,0.6034833149114337,0.42328105064164817,0.16483272007
 grid,11,value,,,,,,,,,,,,,,,,,0.2694053710422789,0.14580884509753175,0.3399307962426809,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,G,G,A,G,A,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,A,G,A,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,R,G,A,G,G
 gstat,8,,,,,,,,,,,,,,G,,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,A,A,A,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,9,0,0,G
 family,CT-2,,5,0,0,G
 family,CT-3,,15,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,1,0,A
 family,CT-6,,21,0,0,G
 family,CT-7,,4,1,0,A
 family,SU-1,,0,2,0,A
-family,SU-2,,,,,N
-family,SU-3,,0,1,1,R
+family,SU-2,,25,0,0,G
+family,SU-3,,10,1,1,R
 family,SU-4,,0,2,0,A
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -322,8 +323,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|
 inexp,assets_avg,,,,,,,,,,,,0,,4457569.5,,19552829.5,21313777,15911020,17694641,8336766,5900419.5
 instat,assets_avg,,,,,,,,,,,,G,,G,,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,Assets|,,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2018,shares_outstanding,2384852.392,2271287.992063492,no reported fact or documented sum of facts equals this value; the README selection gives 2.27129e+06 (CommonStockSharesOutstanding 2018-10-31 (10-K 0001599916-20-000015) x split factor 0.00396825)
-finding,IN-2,R,2019,shares_outstanding,2384852.392,2271287.992063492,no reported fact or documented sum of facts equals this value; the README selection gives 2.27129e+06 (CommonStockSharesOutstanding 2019-10-31 (10-K 0001599916-20-000015) x split factor 0.00396825)
+finding,IN-2,R,2018,shares_outstanding,28618228.7,2271287.992063492,no reported fact or documented sum of facts equals this value; the README selection gives 2.27129e+06 (CommonStockSharesOutstanding 2018-10-31 (10-K 0001599916-20-000015) x split factor 0.00396825)
+finding,IN-2,R,2019,shares_outstanding,28618228.7,2271287.992063492,no reported fact or documented sum of facts equals this value; the README selection gives 2.27129e+06 (CommonStockSharesOutstanding 2019-10-31 (10-K 0001599916-20-000015) x split factor 0.00396825)
 finding,IN-2,R,2019,shares_outstanding,2384852.392,2271287.992063492,no reported fact or documented sum of facts equals this value; the README selection gives 2.27129e+06 (cover page 2020-01-27 (10-K 0001599916-20-000015) x split factor 0.00396825)
 finding,IN-2,A,2020,cash,,7421701,blank; only a filing after the year's own 10-K reports 7.4217e+06 (Cash + CashEquivalentsAtCarryingValue) (D11)
 finding,IN-2,A,2020,current_assets,,8845006,blank; only a filing after the year's own 10-K reports 8.84501e+06 (AssetsCurrent 2020-12-31 (10-Q 0001731122-21-001509)) (D11)

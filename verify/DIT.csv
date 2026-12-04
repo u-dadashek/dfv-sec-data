@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DIT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,90307034354.046982
 meta,fingerprint_rows,,665410755133.28284
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1039041058626.85
 meta,sha256,,b013f627a91f37ef7984cad7b6e0e3255fa67293e30e04dc7ba0dea76a5d116d
 meta,rows,,18
 meta,status,,A
-meta,counts,,1159;34;0
+meta,counts,,1283;34;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30
 grid,7,value,,,0.8465325,0.8912775,0.921069,0.934356,0.915588,0.9289425,0.9321525,1.019217,0.9913875,0.8969415,0.841749,0.8258265,0.8515455,0.876222,0.89853,0.919782,0.92932,0.976028
 grid,8,value,,,1010538035,1041631892,1174167758,1211052634,1236755388,1281855896,1294625223,1274984408,1322306658,1392388157,1521278763,1672378581,2010798385,2539994999,2710981108,2816688287,3123380227,3123380227
-grid,9,unconfirmed,,,,,1075445895,1142284094.6666667,1207325260,1243221306,1271078835.6666667,1283821842.3333333,1297305429.6666667,1329893074.3333333,1411991192.6666667,1528681833.6666667,1734818576.3333333,2074390655,2420591497.3333335,2689221464.6666665,2883683207.3333335,2883683207.3333335
+grid,9,value,,,,,1075445895,1142284094.6666667,1207325260,1243221306,1271078835.6666667,1283821842.3333333,1297305429.6666667,1329893074.3333333,1411991192.6666667,1528681833.6666667,1734818576.3333333,2074390655,2420591497.3333335,2689221464.6666665,2883683207.3333335,2883683207.3333335
 grid,10,value,,,,,,10.95656692,11.309733316666666,11.37291854,11.280923413333333,10.950287440000002,10.460137946666668,9.865567514,9.295888386,9.014028592333334,8.702756518666666,8.364077401,7.852598951333333,7.499413278,7.504060304333334,7.504060304333334
 grid,11,value,,,,,0.7439819668,0.7263842991999999,0.7281352037666666,0.6906569871,0.6708347235000001,0.6199152954666667,0.5910751354666667,0.5458341688666667,0.5179881142666667,0.5124552988333333,0.4819542132666667,0.48288849056666666,0.467279967,0.4805500266666667,0.47994100576666665,0.47994100576666665
 grid,12,value,,,,,0.16711798173333334,0.13918616800333333,0.10186575026,0.05903847860866667,0.09473466353866666,0.032786334188666666,0.04581412340333333,-0.040549433899999994,0.019511741003333336,0.04733744377333334,0.10264117264,0.09857816651666666,0.12075613968333333,0.10577232235,0.08275766387166668,0.08275766387166668
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,12,,,,,,A,A,A,A,A,A,A,A,A,G,A,A,A,G,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,9,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,18,0,A
 family,CT-1,,18,0,0,G
 family,CT-2,,18,0,0,G
 family,CT-3,,36,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,18,0,0,G
 family,CT-6,,51,0,0,G
 family,CT-7,,10,6,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,72,0,0,G
+family,SU-3,,52,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -331,13 +332,6 @@ finding,IN-3b,A,2018,da,2318146,2338771,"Depreciation 2,238,771 + AmortizationOf
 finding,IN-3b,A,2022,da,3643840,3672953,"Depreciation 3,572,953 + AmortizationOfIntangibleAssets 100,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-10-01..2022-09-30 (10-K 0001558370-22-018185))"
 finding,IN-3b,A,2026,da,9747871,9784167,"Depreciation 9,284,167 + AmortizationOfIntangibleAssets 500,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2025-10-01..2026-09-30 (10-K 0001104659-26-124512))"
 finding,IN-3b,A,TTM,da,9747871,9784167,"Depreciation 9,284,167 + AmortizationOfIntangibleAssets 500,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2025-10-01..2026-09-30 (10-K 0001104659-26-124512))"
-finding,CT-7,A,2011,retained_earnings,7329055,7615452,retained earnings change vs net income - dividends: 3.76% apart
-finding,CT-7,A,2012,retained_earnings,6627808,6896903,retained earnings change vs net income - dividends: 3.90% apart
-finding,CT-7,A,2013,retained_earnings,5183559,5388777,retained earnings change vs net income - dividends: 3.81% apart
-finding,CT-7,A,2014,retained_earnings,4296389,4491494,retained earnings change vs net income - dividends: 4.34% apart
-finding,CT-7,A,2015,retained_earnings,5698405,5893510,retained earnings change vs net income - dividends: 3.31% apart
-finding,CT-7,A,2016,retained_earnings,5165635,5325995,retained earnings change vs net income - dividends: 3.01% apart
-finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,IN-3f,A,2010,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:18816709>6119877:0001047469-11-009216
 finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:20771613>7578820:0001047469-11-009216
 finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:14353732>6258509:0001047469-12-010255
@@ -356,3 +350,10 @@ finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and s
 finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:126804775>16505259:0001104659-25-108504
 finding,IN-3f,A,2026,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:148254738>10964034:0001104659-26-124512
 finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:148254738>10964034:0001104659-26-124512
+finding,CT-7,A,2011,retained_earnings,7329055,7615452,retained earnings change vs net income - dividends: 3.76% apart
+finding,CT-7,A,2012,retained_earnings,6627808,6896903,retained earnings change vs net income - dividends: 3.90% apart
+finding,CT-7,A,2013,retained_earnings,5183559,5388777,retained earnings change vs net income - dividends: 3.81% apart
+finding,CT-7,A,2014,retained_earnings,4296389,4491494,retained earnings change vs net income - dividends: 4.34% apart
+finding,CT-7,A,2015,retained_earnings,5698405,5893510,retained earnings change vs net income - dividends: 3.31% apart
+finding,CT-7,A,2016,retained_earnings,5165635,5325995,retained earnings change vs net income - dividends: 3.01% apart
+finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow

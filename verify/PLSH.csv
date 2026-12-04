@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PLSH
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,447631234.06537604
 meta,fingerprint_rows,,916343251.77732205
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,17377399006.613441
 meta,sha256,,8bc0cdc1887d87820206ee8bc5aa7e9d7f3ce126767997df05977681e30d4d71
 meta,rows,,11
 meta,status,,R
-meta,counts,,635;52;6
+meta,counts,,664;52;6
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2024-05-06
 grid,5,value,,,,,,,,,,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,TTM
 grid,6,value,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,03-31
 grid,7,value,,,,,,,,,,,,,,,,,16.915706,14.862077,16.627458,18.311352
 grid,8,value,,,,,,,,,,852,213,0,0,0,345680,2071010,2059627,2300000,2384956,2763922
-grid,9,unconfirmed,,,,,,,,,,,,,,0,115226.66666666667,,,,2248194.3333333335,2482959.3333333335
+grid,9,value,,,,,,,,,,,,,,0,115226.66666666667,,,,2248194.3333333335,2482959.3333333335
 grid,10,value,,,,,,,,,,,,,,0,0.023483136493333334,,,,0.10276305078815175,0.12909113286666665
 grid,11,value,,,,,,,,,,,,,,,,,,,0.037145537922689334,0.05823807110333334
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,8,,,,,,,,,,,G,G,G,G,G,A,A,G,A,G,G
-gstat,9,,,,,,,,,,,,,,,A,A,,,,A,A
+gstat,9,,,,,,,,,,,,,,,G,A,,,,A,A
 gstat,10,,,,,,,,,,,,,,,G,A,,,,A,A
 gstat,11,,,,,,,,,,,,,,,,,,,,R,R
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,10,1,0,A
 family,CT-2,,4,0,3,R
 family,CT-3,,27,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,0,0,G
 family,CT-6,,23,7,0,A
 family,CT-7,,6,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,2,R
-family,SU-3,,,,,N
+family,SU-2,,20,0,2,R
+family,SU-3,,9,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -348,6 +349,7 @@ finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (sh
 finding,IN-3b,A,2017,debt,57796,735051,"NotesPayable 735,051 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2018,debt,591788,1083576,"DebtCurrent 491,788 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3d,A,2019,debt,185906,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-04-15), whose comparative balance sheet re-reports 70 other balances at that date"
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:646036>335510:0001654954-21-004263; ConvertibleNotesPayableCurrent:696286>335510:0001654954-21-004263; LongTermDebtCurrent:696286>335510:0001654954-21-004263
 finding,CT-1,A,2020,total_assets,71268,-166546,"assets vs liabilities + equity (+ minority interest): 142.79% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001654954-21-004263) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 237,814 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-2,R,2019,gross_profit,-1700454,-1593702,gross profit vs revenue - cost: 6.28% apart
 finding,CT-2,R,2020,gross_profit,-648616,-230833,gross profit vs revenue - cost: 64.41% apart
@@ -379,4 +381,3 @@ finding,CP-4,A,2016,interest_expense,,,interest_expense changes definition from 
 finding,CP-4,A,2018,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2023,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2016-11-14 0001415889-16-007400 first period 2016-09-30 (discontinued_operations, 2015-01-01..2015-09-30 213 > 0); 2020-11-18 0001654954-20-012678 first period 2020-09-30 (recast, 2019-04-01..2019-06-30 139,683 > 60,153); 2021-11-22 0001493152-21-029524 first period 2021-09-30 (recast, 2020-01-01..2020-09-30 2,045,290 > 8,305,630)"
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:646036>335510:0001654954-21-004263; ConvertibleNotesPayableCurrent:696286>335510:0001654954-21-004263; LongTermDebtCurrent:696286>335510:0001654954-21-004263

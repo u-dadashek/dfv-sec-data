@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BH-A
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,82264041345.621429
 meta,fingerprint_rows,,470467937739.4884
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2750819007219.3188
 meta,sha256,,aaf21fb74c582441f8e92d9fe882dbafbda952b77f5409037691684931095d3e
 meta,rows,,11
 meta,status,,R
-meta,counts,,645;35;1
+meta,counts,,646;35;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,,,
 grid,8,value,,,,,,,,,,,839804000,809894000,668838000,433683000,366106000,368231000,365318000,362114000,395261000,417944000
-grid,9,unconfirmed,,,,,,,,,,,,,772845333.3333334,637471666.6666666,489542333.3333333,389340000,366551666.6666667,365221000,374231000,391773000
+grid,9,value,,,,,,,,,,,,,772845333.3333334,637471666.6666666,489542333.3333333,389340000,366551666.6666667,365221000,374231000,391773000
 grid,10,value,,,,,,,,,,,,,,0.5975750324333333,0.4672157207,0.40407548903333335,0.4152029994666666,0.4283206192333333,0.4251772902666667,0.40946631573333336
 grid,11,value,,,,,,,,,,,,,0.14305039373333334,0.13841330703333335,0.16563024113333333,0.21968042456666667,0.2659886214666667,0.27557208559999996,0.2825721452,0.2895988777333333
 grid,12,value,,,,,,,,,,,,,,0.06291859699666667,0.13739227588666666,0.14470218352666667,0.13281663985666667,0.05449108914333333,0.04861603264,0.042487279536666665
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,,,
 gstat,8,,,,,,,,,,,,G,G,G,A,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,G,A,A,A,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,A,A,A,G,G,G,G
 gstat,11,,,,,,,,,,,,,,R,R,A,A,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,A,A,A,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,7,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,10,0,0,G
 family,CT-2,,6,2,1,R
 family,CT-3,,30,0,0,G
@@ -178,7 +179,7 @@ family,CT-5,,0,7,0,A
 family,CT-6,,27,2,0,A
 family,CT-7,,6,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
+family,SU-2,,1,0,0,G
 family,SU-3,,,,,N
 family,SU-4,,,,,N
 family,CP-1,,,,,N
@@ -291,7 +292,7 @@ instat,long_term_debt,,,,,,,,,,,,G,G,G,G,G,G,G,A,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,266117000,247921000,283757000,395631000,111240000,15366000,4839000,83997000,254380000,222553000
 instat,debt,,,,,,,,,,,,G,G,G,G,G,G,G,A,G,G
-insrc,debt,,,,,,,,,,,,LongTermDebtCurrent+LinesOfCreditCurrent+NotesPayableCurrent+LongTermDebtNoncurrent|0000921895-18-002914,LongTermDebtCurrent+NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0000921895-19-001263,LongTermDebtCurrent+NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0000921895-20-001318,LongTermDebtCurrent+NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-21-003517,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001726173-22-000004,LongTermDebtCurrent+FinanceLeaseLiability|0001726173-23-000009,LongTermDebtCurrent+LinesOfCreditCurrent+LongTermLineOfCredit+FinanceLeaseLiability|0001726173-24-000004;0001726173-25-000003;0001726173-24-000041,DebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-25-050620;0001726173-25-000003,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-012987,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-071730
+insrc,debt,,,,,,,,,,,,LongTermDebtCurrent+LinesOfCreditCurrent+NotesPayableCurrent+LongTermDebtNoncurrent|0000921895-18-002914,LongTermDebtCurrent+NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiabilityCurrent+FinanceLeaseLiabilityNoncurrent|0000921895-19-001263,LongTermDebtCurrent+NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0000921895-20-001318,LongTermDebtCurrent+NotesPayableCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-21-003517,LongTermDebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001726173-22-000004,LongTermDebtCurrent+FinanceLeaseLiability|0001726173-23-000009,LongTermDebtCurrent+LongTermLineOfCredit+FinanceLeaseLiability|0001726173-24-000004;0001726173-24-000041,DebtCurrent+LinesOfCreditCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-25-050620;0001726173-25-000003,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-012987,DebtCurrent+LongTermDebtNoncurrent+FinanceLeaseLiability|0001628280-26-071730
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 insrc,preferred_stock,,,,,,,,,,,,,,,,,,,,,

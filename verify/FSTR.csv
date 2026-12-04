@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,FSTR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,82478248959.234467
 meta,fingerprint_rows,,820267025228.0343
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2235269762230.9844
 meta,sha256,,e53e2dd491de6fecac8e019ff2ffee1c60910f5622152b8d28648462153a16ac
 meta,rows,,18
 meta,status,,R
-meta,counts,,1150;80;4
+meta,counts,,1262;81;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,950.7386,949.8082363999999,941.9001455,10.175,10.225,10.254,10.273,10.334,10.362,10.41,10.54,10.623,10.72,10.799,10.721,10.374,10.376833
 grid,8,value,,,,,575337000,588541000,597963000,607192000,624523000,483514000,536377000,626969000,655057000,497411000,513620000,497497000,543744000,530765000,540009000,588063000
-grid,9,unconfirmed,,,,,,,587280333.3333334,597898666.6666666,609892666.6666666,571743000,548138000,548953333.3333334,606134333.3333334,,,502842666.6666667,518287000,524002000,538172666.6666666,552945666.6666666
+grid,9,value,,,,,,,587280333.3333334,597898666.6666666,609892666.6666666,571743000,548138000,548953333.3333334,606134333.3333334,,,502842666.6666667,518287000,524002000,538172666.6666666,552945666.6666666
 grid,10,value,,,,,,,1.4912737266666667,1.4308869756666667,1.3250946223333333,1.174697527,1.1821487706666667,1.3212278626666667,1.5392418540000001,,,1.3763337923333332,1.4830138963333332,1.5497039843333333,1.622614111,1.686071931
 grid,11,value,,,,,,0.2880917796749723,0.3188202448,0.3031488478666667,0.2857260381333333,0.2580507145666667,0.2624827488,0.2836609166,0.30408488903333336,,,0.25628986353333333,0.2900565472,0.3219679934333333,0.35585298039999996,0.3646655796666667
 grid,12,value,,,,,,0.13043395374958328,0.07933274868,0.09781669717333334,0.08679764558666668,0.06474135617,0.04319249017333334,0.041924093946666664,0.03832302156333334,,,0.0018113974933333327,0.032109927766666664,0.027858084416666665,0.05327351714666667,0.08157044518333334
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,R,A,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G,G
-gstat,9,,,,,,,,A,A,A,A,A,A,A,,,A,A,A,A,A
+gstat,9,,,,,,,,G,G,G,G,G,G,A,,,G,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,G,G,A,,,G,G,G,G,G
 gstat,11,,,,,,,R,R,A,A,A,A,A,A,,,A,G,G,G,G
 gstat,12,,,,,,,A,A,A,A,A,A,A,A,,,A,A,A,A,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,14,1,1,R
 family,CT-3,,50,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,17,1,0,A
 family,CT-6,,41,6,0,A
 family,CT-7,,14,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,0,2,R
+family,SU-2,,67,0,0,G
+family,SU-3,,45,1,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -392,6 +393,7 @@ finding,CT-6,A,2019,revenue,655057000,616428000,"four quarters vs the year: 5.90
 finding,CT-6,A,2023,cfo,37376000,36956000,four quarters vs the year: 1.12% apart
 finding,CT-7,A,2018,retained_earnings,-23456000,-31168000,retained earnings change vs net income - dividends: 24.74% apart
 finding,SU-3,R,2010,shares_diluted,12001690.91,,"diluted 12,001,691 vs basic 950,738,600: not the same split basis"
+finding,SU-3,A,2012,shares_basic,941900145.5,10175000,"shares_basic 941,900,146 against FY2013's 10,175,000 (0.0108x): a product of the filer's splits (93, 100); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)"
 finding,SU-3,R,2012,shares_diluted,10234000,,"diluted 10,234,000 vs basic 941,900,146: not the same split basis"
 finding,CP-2,A,2017,net_income,4113000,,"restated: NetIncomeLoss first filed 4,113,000 (2018-02-28), latest 5,361,000 (2019-03-18)"
 finding,CP-2,A,2018,revenue,626969000,,"restated: RevenueFromContractWithCustomerIncludingAssessedTax first filed 626,969,000 (2019-03-18), latest 581,064,000 (2021-03-03)"

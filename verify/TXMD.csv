@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TXMD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-2840673275.6571889
 meta,fingerprint_rows,,-6679481980.9400349
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,-24726699630.671551
 meta,sha256,,6517daad062c2838e7ed984b09612effbd2970fb124837d3d67ffa5b39d1c71d
 meta,rows,,17
 meta,status,,R
-meta,counts,,957;31;8
+meta,counts,,1014;31;9
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,4.92706,5.51298,7.95984,9.028,10.441,11.532,11.569,11.574
 grid,8,value,,,,,2088177,3818013,8775598,15026219,20142898,19356450,16777713,16099460,49646937,64872280,86951000,69963000,1302000,1761000,3022000,3745000
-grid,9,unconfirmed,,,,,,,4893929.333333333,,,,18759020.333333332,17411207.666666668,27508036.666666668,43539559,67156739,,,24342000,2028333.3333333333,2842666.6666666665
+grid,9,value,,,,,,,4893929.333333333,,,,18759020.333333332,17411207.666666668,27508036.666666668,43539559,67156739,,,24342000,2028333.3333333333,2842666.6666666665
 grid,10,value,,,,,,,,,,,0.1999489354,0.12905184236333334,0.13861221703,0.19608594469666665,0.3309809423,,,0.20022375076,0.047126219899999995,0.07322960818666667
 grid,11,value,,,,,,,0.7732384945069065,,,,1.3328781251333333,0.8436251851666666,0.5185921209333334,0.386898103,0.5160538718666666,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,G,G,R,G,G,G,G,G
 gstat,8,,,,,,A,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,A,,,,A,A,A,A,A,,,A,A,A
+gstat,9,,,,,,,,A,,,,G,G,G,G,G,,,G,G,G
 gstat,10,,,,,,,,,,,,G,G,G,G,G,,,G,G,G
 gstat,11,,,,,,,,G,,,,G,G,G,G,G,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,16,0,0,G
 family,CT-2,,12,0,0,G
 family,CT-3,,34,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,7,0,1,R
 family,CT-6,,39,7,0,A
 family,CT-7,,14,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-2,,38,0,0,G
+family,SU-3,,19,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
 family,CP-3,,0,5,0,A
 family,CP-4,,0,1,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,340,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -360,4 +361,5 @@ finding,CP-3,A,2013,total_assets,62016393,5818095,total_assets moved 10.7x from 
 finding,CP-3,A,2019,equity,9201120,97524121,equity moved 0.0943x from the prior year
 finding,CP-3,A,2023,cash,4327000,38067000,cash moved 0.114x from the prior year
 finding,CP-4,A,2022,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
+finding,CP-5,R,2011,basis,0,1,"quarter 2011-09-30: basis 0, the README gives 1 (4 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-11-13 0001387131-12-003625 first period 2012-09-30 (recast, 2011-01-01..2011-09-30 2,100 > 1,533,731); 2015-03-12 0001387131-15-000875 first period 2014-12-31 (recast, 2013-01-01..2013-03-31 1,537,195 > 1,537); 2016-02-26 0001387131-16-004361 first period 2015-12-31 (recast, 2014-10-01..2014-12-31 4,257 > 4,257,000); 2023-04-07 0001564590-23-005514 first period 2022-12-31 (discontinued_operations, 2021-01-01..2021-12-31 86,951,000 > 2,573,000)"

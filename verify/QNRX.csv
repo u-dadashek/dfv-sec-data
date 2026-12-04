@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,QNRX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,435671699.63656402
 meta,fingerprint_rows,,441851044.62181401
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,13373133693.572514
 meta,sha256,,82e36860280dc7e84544b501716aff04b5de9f72ca51ec1627a9313e36952d66
 meta,rows,,6
 meta,status,,R
-meta,counts,,259;1;1
+meta,counts,,263;1;3
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,,,168.145655
 grid,8,value,,,,,,,,,,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -164,12 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,106,0,0,G
+family,IN-2,,104,0,2,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,6,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,6,0,0,G
@@ -178,7 +179,7 @@ family,CT-5,,,,,N
 family,CT-6,,10,0,0,G
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,0,0,1,R
+family,SU-2,,6,0,1,R
 family,SU-3,,,,,N
 family,SU-4,,,,,N
 family,CP-1,,,,,N
@@ -310,8 +311,8 @@ insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,,,,,,,,,,,-28069985,-37516747,-46203320,-55165792,-70970447,-86209983
 instat,retained_earnings,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001410578-23-000267,RetainedEarningsAccumulatedDeficit|0001410578-23-000267,RetainedEarningsAccumulatedDeficit|0001410578-24-000198,RetainedEarningsAccumulatedDeficit|0001410578-25-000336,RetainedEarningsAccumulatedDeficit|0001104659-26-035251,RetainedEarningsAccumulatedDeficit|0001104659-26-123342
-inexp,shares_outstanding,,,,,,,,,,,,,,,,55910.84665,403883.74665000004,987220,8948164,52441360,168145655
-instat,shares_outstanding,,,,,,,,,,,,,,,,G,G,G,G,G,G
+inexp,shares_outstanding,,,,,,,,,,,,,,,,55910846.65,403883746.65,987220,8948164,52441360,168145655
+instat,shares_outstanding,,,,,,,,,,,,,,,,R,R,G,G,G,G
 insrc,shares_outstanding,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0001410578-23-000267,CommonStockSharesOutstanding|0001410578-23-000267,CommonStockSharesOutstanding|0001410578-24-000198,CommonStockSharesOutstanding|0001410578-25-000336,CommonStockSharesOutstanding|0001104659-26-035251,CommonStockSharesOutstanding|0001104659-26-123342
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -322,5 +323,7 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,11907457,13313646,13939283.5,18049953.5,20585354
 instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-2,R,2021,shares_outstanding,55911.29702,55910846.65,rescaled by 0.001 with no split or unit slip in the SEC filings; the README selection gives 5.59108e+07 (CommonStockSharesOutstanding 2021-12-31 (10-K 0001410578-23-000267) x split factor 0.0166667)
+finding,IN-2,R,2022,shares_outstanding,403887,403883746.65,rescaled by 0.001 with no split or unit slip in the SEC filings; the README selection gives 4.03884e+08 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001410578-23-000267) x split factor 0.0166667)
 finding,SU-2,R,2021,shares_outstanding,55911.29702,,"shares_outstanding 55,911 is more than 100x away from the company median 8,948,164"
 finding,CP-3,A,2022,equity,7406774,657032,equity moved 11.3x from the prior year

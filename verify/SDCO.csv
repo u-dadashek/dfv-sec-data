@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SDCO
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,1771507985.41363
-meta,fingerprint_rows,,7796559037.5512896
-meta,fingerprint_cols,,41466535380.575142
-meta,sha256,,75ab9d3d512149dc1e96a4411868fcda75688f2cbc8aa42e394695ada391e01b
+meta,fingerprint,,434687872.9536888
+meta,fingerprint_rows,,606053192.68863511
+meta,fingerprint_cols,,9618939873.9388371
+meta,sha256,,b1b5a294ef8491ff5a10ca0aa5ad072dc7857b5f926ff6e23efcca395d30ccc9
 meta,rows,,6
 meta,status,,R
-meta,counts,,266;15;7
+meta,counts,,301;15;9
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-19
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,09-30
-grid,7,value,,,,,,,,,,,,,,,168.581135,205.225205,0.0009616566301369863,1.195526953,38.962221,66.888808
+grid,7,value,,,,,,,,,,,,,,,0.33716227000000004,0.41045041,0.0009616566301369863,1.195526953,38.962221,66.888808
 grid,8,value,,,,,,,,,,,,,,,,,,609549,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -35,14 +35,14 @@ grid,21,value,,,,,,,,,,,,,,,,,,0.5098580157230466,,
 grid,22,value,,,,,,,,,,,,,,,,,,0.5742538871894426,8.680203317978203e-05,2.0048197001806343e-05
 grid,23,value,,,,,,,,,,,,,,,,,,0,0,
 grid,24,value,,,,,,,,,,,,,,,,,,0.3904717403723812,0,
-grid,25,value,,,,,,,,,,,,,,,-0.004623886297,-0.004377376551,-883.9724838988609,-0.4964379920592221,-0.008877214674,-0.003647007733
-grid,26,value,,,,,,,,,,,,,,,-0.004623886297,-0.004377376551,-883.9724838988609,-0.4964379920592221,-0.008877214674,-0.003647007733
+grid,25,value,,,,,,,,,,,,,,,-2.311943148,-2.188688275,-883.9724838988609,-0.4964379920592221,-0.008877214674,-0.003647007733
+grid,26,value,,,,,,,,,,,,,,,-2.311943148,-2.188688275,-883.9724838988609,-0.4964379920592221,-0.008877214674,-0.003647007733
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
-grid,32,value,,,,,,,,,,,,,,,,,,-0.16393803525420717,-0.0014999460028071732,294.65627896374787
+grid,32,value,,,,,,,,,,,,,,,,,,0.6051683854135045,0.7266036869468379,294.65627896374787
 grid,33,value,,,,,,,,,,,,,,,,,,,,
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
@@ -50,7 +50,7 @@ grid,36,value,,,,,,,,,,,,,,,0,0,0,0,0,-0.02343490064
 grid,37,per_adj_share,,,,,,,,,,,,,,,,,-210446.33333333334,-109828,-55962,-502254.3333333333
 grid,38,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,39,value,,,,,,,,,,,,,,,,,,,,
-grid,40,value,,,,,,,,,,,,,,,-0.0003532008489562014,-0.0003141621907504003,-43.60704089777495,-0.21168573352942216,-0.0038633321237000326,-0.002188677065376916
+grid,40,value,,,,,,,,,,,,,,,-0.1766004244781007,-0.15708109537520015,-43.60704089777495,-0.21168573352942216,-0.0038633321237000326,-0.002188677065376916
 grid,41,per_adj_share,,,,,,,,,,,,,,,,,-55317.333333333336,-119828.33333333333,-148511.66666666666,-183332.66666666666
 grid,42,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,43,value,,,,,,,,,,,,,,,,,,,,
@@ -94,7 +94,7 @@ gstat,32,,,,,,,,,,,,,,,,,,,R,R,A
 gstat,33,,,,,,,,,,,,,,,,,,,,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
-gstat,36,,,,,,,,,,,,,,,,G,G,R,R,G,G
+gstat,36,,,,,,,,,,,,,,,,R,R,R,R,G,G
 gstat,37,,,,,,,,,,,,,,,,,,G,A,R,R
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -170,16 +170,17 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,2,0,1,R
 family,CT-2,,1,0,0,G
 family,CT-3,,9,0,0,G
 family,CT-4,,,,,N
-family,CT-5,,4,0,2,R
+family,CT-5,,2,0,4,R
 family,CT-6,,7,1,1,R
 family,CT-7,,3,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,23,0,0,G
+family,SU-3,,14,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -322,11 +323,11 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,,61652,2971.5
 instat,assets_avg,,,,,,,,,,,,,,,,,,,,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,,Assets|,Assets|
-finding,IN-2,A,2021,shares_basic,168581135,461.86612328767126,share basis differs from the SEC split chain by 365000; the README selection gives 461.866 (WeightedAverageNumberOfSharesOutstandingBasic 2021-01-01..2021-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
-finding,IN-2,A,2021,shares_outstanding,170257847,466.4598547945206,share basis differs from the SEC split chain by 365000; the README selection gives 466.46 (CommonStockSharesOutstanding 2021-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
-finding,IN-2,A,2022,shares_basic,205225205,562.2608356164384,share basis differs from the SEC split chain by 365000; the README selection gives 562.261 (WeightedAverageNumberOfSharesOutstandingBasic 2022-01-01..2022-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
-finding,IN-2,A,2022,shares_diluted,205225205,562.2608356164384,share basis differs from the SEC split chain by 365000; the README selection gives 562.261 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001493152-24-011679) x split factor 2.73973e-06)
-finding,IN-2,A,2022,shares_outstanding,216403374,592.8859561643836,share basis differs from the SEC split chain by 365000; the README selection gives 592.886 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
+finding,IN-2,A,2021,shares_basic,337162.27,461.86612328767126,share basis differs from the SEC split chain by 730; the README selection gives 461.866 (WeightedAverageNumberOfSharesOutstandingBasic 2021-01-01..2021-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
+finding,IN-2,A,2021,shares_outstanding,340515.694,466.4598547945206,share basis differs from the SEC split chain by 730; the README selection gives 466.46 (CommonStockSharesOutstanding 2021-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
+finding,IN-2,A,2022,shares_basic,410450.41,562.2608356164384,share basis differs from the SEC split chain by 730; the README selection gives 562.261 (WeightedAverageNumberOfSharesOutstandingBasic 2022-01-01..2022-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
+finding,IN-2,A,2022,shares_diluted,410450.41,562.2608356164384,share basis differs from the SEC split chain by 730; the README selection gives 562.261 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001493152-24-011679) x split factor 2.73973e-06)
+finding,IN-2,A,2022,shares_outstanding,432806.748,592.8859561643836,share basis differs from the SEC split chain by 730; the README selection gives 592.886 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001493152-23-012130) x split factor 2.73973e-06)
 finding,IN-2,R,2023,shares_basic,1758276.485,961.6566301369863,rescaled by 1828 with no split or unit slip in the SEC filings; the README selection gives 961.657 (WeightedAverageNumberOfSharesOutstandingBasic 2023-01-01..2023-12-31 (10-K 0001493152-24-011679) x split factor 2.73973e-06)
 finding,IN-2,R,2023,shares_diluted,1758276.485,961.6566301369863,rescaled by 1828 with no split or unit slip in the SEC filings; the README selection gives 961.657 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001493152-24-011679) x split factor 2.73973e-06)
 finding,IN-2,R,2023,shares_outstanding,3066573.44,1677.2053232876713,"rescaled by 1828 with no split or unit slip in the SEC filings; the README selection gives 1,677.21 (CommonStockSharesOutstanding 2023-12-31 (10-K 0001493152-24-011679) x split factor 2.73973e-06)"
@@ -336,6 +337,8 @@ finding,IN-2,A,2024,shares_outstanding,1049794,1435.4132712328767,"share basis d
 finding,IN-2,A,2024,total_liabilities,1497644,1243911,"equals Liabilities 2024-12-31 (10-K 0001493152-26-019213), not the README selection; the README selection gives 1.24391e+06 (Liabilities 2024-12-31 (10-Q 0001641172-25-019218))"
 finding,IN-3d,A,2024,debt,243121,,"NotesPayableCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-04-28), whose comparative balance sheet re-reports 37 other balances at that date"
 finding,CT-1,R,2024,total_assets,686536,904139,assets vs liabilities + equity (+ minority interest): 24.07% apart
+finding,CT-5,R,2021,eps,0,-0.43809468953925357,EPS vs net income to common / weighted shares: 100.00% apart
+finding,CT-5,R,2022,eps,0,-0.7029984450496712,EPS vs net income to common / weighted shares: 100.00% apart
 finding,CT-5,R,2023,eps,0,-0.11095183360767064,EPS vs net income to common / weighted shares: 100.00% apart
 finding,CT-5,R,2024,eps,0,0.12893561254574243,EPS vs net income to common / weighted shares: 100.00% apart
 finding,CT-6,A,2024,net_income,154146,-672060,"four quarters vs the year: 122.94% apart (an older year: quarters may be as first filed, the year restated)"

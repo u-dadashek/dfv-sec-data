@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CLNV
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,9406987701.125885
 meta,fingerprint_rows,,17660028191.562286
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,217368558530.44312
 meta,sha256,,9ae587028c93c60a2ab62d24447e85fc8b2039e7b296c239466da74d659bceaa
 meta,rows,,4
 meta,status,,R
-meta,counts,,226;10;2
+meta,counts,,246;10;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2025-11-19
 grid,5,value,,,,,,,,,,,,,,,,,2022,2023,2024,TTM
 grid,6,value,,,,,,,,,,,,,,,,,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,503.760709,712.831938,1086.840307
 grid,8,value,,,,,,,,,,,,,,,,,,257414,231040,248295
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,245583
+grid,9,value,,,,,,,,,,,,,,,,,,,,245583
 grid,10,value,,,,,,,,,,,,,,,,,,,,0.027473427753333335
 grid,11,value,,,,,,,,,,,,,,,,,,,,0.015065711716666666
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,,,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,,A
+gstat,9,,,,,,,,,,,,,,,,,,,,,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,R
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,3,0,A
 family,CT-1,,1,1,2,R
 family,CT-2,,3,0,0,G
 family,CT-3,,9,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,0,0,G
 family,CT-6,,9,1,0,A
 family,CT-7,,0,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,13,0,0,G
+family,SU-3,,7,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -322,6 +323,9 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncu
 inexp,assets_avg,,,,,,,,,,,,,,,,,,,5483944,11828809.5,15568320
 instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:2779199>1750000:0001903596-24-000247
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:6249800>1750000:0001903596-25-000196; ConvertibleNotesPayableCurrent:6044125>1750000:0001903596-25-000196
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:6986585>1750000:0001903596-25-000549; ConvertibleNotesPayableCurrent:6249425>1750000:0001903596-25-000549
 finding,CT-1,R,2022,total_assets,377153,-1422847,assets vs liabilities + equity (+ minority interest): 126.51% apart
 finding,CT-1,R,2023,total_assets,10590735,9772535,assets vs liabilities + equity (+ minority interest): 7.73% apart
 finding,CT-1,A,TTM,total_assets,20847742,20847742,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 278,884), which the liabilities and equity leave out"
@@ -331,6 +335,3 @@ finding,CT-7,A,2023,retained_earnings,-13635375,-12294283,retained earnings chan
 finding,CT-7,A,2024,retained_earnings,-16120911,-14003195,retained earnings change vs net income - dividends: 13.14% apart
 finding,CP-2,A,2023,net_income,-12294283,,"restated: NetIncomeLoss first filed -12,294,283 (2024-04-16), latest -14,269,566 (2025-04-15)"
 finding,CP-3,A,2023,total_assets,10590735,377153,total_assets moved 28.1x from the prior year
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:2779199>1750000:0001903596-24-000247
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:6249800>1750000:0001903596-25-000196; ConvertibleNotesPayableCurrent:6044125>1750000:0001903596-25-000196
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:6986585>1750000:0001903596-25-000549; ConvertibleNotesPayableCurrent:6249425>1750000:0001903596-25-000549

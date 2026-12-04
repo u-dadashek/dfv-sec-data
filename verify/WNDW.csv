@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WNDW
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,2919532821.8391376
 meta,fingerprint_rows,,23875828528.377136
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,68736266031.92746
 meta,sha256,,2d3b37a35a1866a4cc8cf3db6d47b0cad0f03f88f30d30da3d3b584d830c79f6
 meta,rows,,29
 meta,status,,R
-meta,counts,,1182;22;39
+meta,counts,,1278;22;39
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-12-01
 grid,5,value,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31,08-31
 grid,7,value,,,,,20.63836,22.686892,24.279448,25.131836,27.29554,31.299979,36.020453,22.260851,27.288251,53.107648,53.198399,53.198399,53.198399,55.817934,65.779045,65.779045
 grid,8,value,,,,,,,,,,,,,,,,0,0,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,-8.373375554270192,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,4,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,49,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,16,0,0,G
 family,CT-6,,32,2,0,A
 family,CT-7,,11,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,2,3,R
+family,SU-2,,60,0,0,G
+family,SU-3,,36,2,3,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -362,6 +363,10 @@ finding,IN-2,R,2021,shares_basic,106215296,53107648,rescaled by 2 with no split 
 finding,IN-2,R,2021,shares_diluted,52044634,26022317,rescaled by 2 with no split or unit slip in the SEC filings; the README selection gives 2.60223e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2020-09-01..2021-08-31 (10-K 0001171843-21-007579))
 finding,IN-2,R,2021,shares_outstanding,106396798,53198399,rescaled by 2 with no split or unit slip in the SEC filings; the README selection gives 5.31984e+07 (CommonStockSharesOutstanding 2021-08-31 (10-K 0001171843-21-007579))
 finding,IN-3d,A,2020,debt,2936082,,"DebtCurrent at 2020-08-31 is not reported again by the next 10-K (filed 2021-11-04), whose comparative balance sheet re-reports 38 other balances at that date"
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:2120192>593484:0001477932-15-007592
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:1650120>525298:0001477932-16-013701; LongTermDebtAndCapitalLeaseObligations:3618146>525298:0001477932-16-013701; NotesPayable:1349880>525298:0001477932-16-013701
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:3600000>600000:0001477932-17-005774; NotesPayable:2586623>600000:0001477932-17-005774
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:3600000>600000:0001477932-18-005816; NotesPayable:2336082>600000:0001477932-18-005816
 finding,CT-6,A,2020,net_income,-7353062,-7233781,four quarters vs the year: 1.62% apart
 finding,CT-6,A,2024,net_income,-3455415,-3055416,"four quarters vs the year: 11.58% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2013,retained_earnings,4272532,-4272532,retained earnings change vs net income - dividends: 200.00% apart
@@ -379,7 +384,3 @@ finding,CP-3,A,2019,cash,16604011,696826,cash moved 23.8x from the prior year
 finding,CP-3,A,2019,total_assets,18668497,929234,total_assets moved 20.1x from the prior year
 finding,CP-3,A,2023,cash,492610,8077849,cash moved 0.061x from the prior year
 finding,CP-3,A,2025,cash,6555642,1249446,cash moved 5.25x from the prior year
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:2120192>593484:0001477932-15-007592
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:1650120>525298:0001477932-16-013701; LongTermDebtAndCapitalLeaseObligations:3618146>525298:0001477932-16-013701; NotesPayable:1349880>525298:0001477932-16-013701
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:3600000>600000:0001477932-17-005774; NotesPayable:2586623>600000:0001477932-17-005774
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:3600000>600000:0001477932-18-005816; NotesPayable:2336082>600000:0001477932-18-005816

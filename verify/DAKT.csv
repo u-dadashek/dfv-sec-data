@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DAKT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,76680702062.651642
 meta,fingerprint_rows,,630475112513.96301
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1781238710740.2229
 meta,sha256,,19a81e91b39707efc59d195c02c42ff1e1372ba96db1ca3e1b913045ec460e2d
 meta,rows,,18
 meta,status,,A
-meta,counts,,1185;18;0
+meta,counts,,1307;18;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-02
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,05-01,04-30,04-28,04-27,04-26,05-02,04-30,04-29,04-28,04-27,05-02,05-01,04-30,04-29,04-27,04-26,05-02,08-01
 grid,7,value,,,40.908,41.422,41.869,42.28,42.886,43.514,43.99,44.114,44.457,44.926,45.031,44.989,45.188,45.404,45.901,47.587,48.564,48.09265
 grid,8,value,,,393185000,441676000,489526000,518322000,551970000,615942000,570168000,586539000,610530000,569704000,608932000,482033000,610970000,754196000,818083000,756477000,838706000,854299000
-grid,9,unconfirmed,,,,,441462333.3333333,483174666.6666667,519939333.3333333,562078000,579360000,590883000,589079000,588924333.3333334,596388666.6666666,553556333.3333334,567311666.6666666,615733000,727749666.6666666,776252000,804422000,816494000
+grid,9,value,,,,,441462333.3333333,483174666.6666667,519939333.3333333,562078000,579360000,590883000,589079000,588924333.3333334,596388666.6666666,553556333.3333334,567311666.6666666,615733000,727749666.6666666,776252000,804422000,816494000
 grid,10,value,,,,,,,1.594392694,1.6447049863333334,1.6219750436666667,1.6326720203333334,1.6453276873333333,1.6606496030000002,1.6686700533333332,1.528525709,1.4912274166666666,1.4820042916666667,1.5998641596666667,1.5899906486666666,1.5656791806666668,1.5120632379999999
 grid,11,value,,,,,,0.4682129190666667,0.4845093756,0.5021416473,0.46278437456666666,0.45953869776666667,0.462038809,0.47726251810000003,0.45558797186666666,0.4258127312333333,0.36742144186666664,0.34148882086666665,0.37244801166666663,0.4533560188666666,0.5201792772,0.5275386140333334
 grid,12,value,,,,,,0.10431552579666666,0.10765481299666667,0.1553469761,0.095665041821,0.08197506274766667,0.04895085326433333,0.05973401123666666,0.023109513696666667,0.05974042188,0.018277498449999995,0.02985035364666666,0.020812456613333336,0.12981302268333333,0.1605224778,0.1470479699
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,G,G,G,A,A,A,G,A,A,A,A,A,G,G,G
 gstat,12,,,,,,,G,G,A,A,A,A,A,A,A,A,A,A,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,18,0,0,G
 family,CT-3,,45,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,18,0,0,G
 family,CT-6,,50,1,0,A
 family,CT-7,,15,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,71,0,0,G
+family,SU-3,,51,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -333,10 +334,10 @@ finding,IN-3b,A,2020,da,17718000,17728000,"Depreciation 16,230,000 + Amortizatio
 finding,IN-3d,A,2012,debt,1818000,,"LongTermDebtCurrent at 2012-04-28 is not reported again by the next 10-K (filed 2013-06-12), whose comparative balance sheet re-reports 90 other balances at that date"
 finding,IN-3d,A,2013,debt,0,,"ShortTermBankLoansAndNotesPayable at 2013-04-27 is not reported again by the next 10-K (filed 2014-06-12), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,IN-3d,A,2020,debt,15000000,,"NotesPayable at 2020-05-02 is not reported again by the next 10-K (filed 2021-06-11), whose comparative balance sheet re-reports 85 other balances at that date"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:19843000>11987000:0000915779-25-000102
 finding,CT-4,A,2016,cash,-27991000,-28956000,CFO + CFI + CFF vs change in cash: 3.33% apart
 finding,CT-4,A,2020,cash,4559000,5015000,CFO + CFI + CFF vs change in cash: 9.09% apart
 finding,CT-4,A,2021,cash,40406000,37192000,CFO + CFI + CFF vs change in cash: 7.95% apart
 finding,CT-4,A,2022,cash,-61995000,-60447000,CFO + CFI + CFF vs change in cash: 2.50% apart
 finding,CT-6,A,2015,cfo,53168000,53513000,four quarters vs the year: 0.64% apart
 finding,CP-4,A,2011,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:19843000>11987000:0000915779-25-000102

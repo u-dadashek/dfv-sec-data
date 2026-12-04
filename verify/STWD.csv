@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,STWD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,4741598806656.5576
 meta,fingerprint_rows,,37590455327527.633
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,166556832798083.97
 meta,sha256,,a6e2965ae24ca76180349d137e7ef15dba1b26bae4bd06b4377c506da2afd357
 meta,rows,,17
 meta,status,,R
-meta,counts,,942;84;1
+meta,counts,,1033;84;1
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,49.13872,84.974604,113.72107,166.355599,218.781,234.142,241.794,262.079,288.484,289.712,282.483,296.826,315.728,310.507,320.569,349.991,364.056685
 grid,8,value,,,,77736000,206452000,259855000,565695000,702875000,735877000,784667000,879888000,1109280000,1196419000,1136155000,1170088000,1464716000,2049908000,1946843000,1844289000,2064925000
-grid,9,unconfirmed,,,,,,181347666.66666666,,,,741139666.6666666,800144000,924611666.6666666,1061862333.3333334,1147284666.6666667,1167554000,1256986333.3333333,1561570666.6666667,1820489000,1947013333.3333333,1952019000
+grid,9,value,,,,,,181347666.66666666,,,,741139666.6666666,800144000,924611666.6666666,1061862333.3333334,1147284666.6666667,1167554000,1256986333.3333333,1561570666.6666667,1820489000,1947013333.3333333,1952019000
 grid,10,value,,,,,,,,,,0.0077061865273333335,0.009824797489333334,0.013030629046333333,0.015272182806666668,0.015854419376666668,0.014953547036666667,0.015496401796666665,0.019929924159999998,0.025022393416666667,0.028806150883333336,0.031041083093333335
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,0.007400428305666667,0.006209689706466667,0.007394324237466666,0.005923158456133333,0.011767632983333333,0.0050052786223333335,0.007114031449,0.010549483339,0.02333636961666667,0.030825583243333333,0.034034984489999996
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,R,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,R,,,,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,R,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,13,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,0,3,0,A
+family,IN-3f,,0,8,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,32,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,14,0,A
 family,CT-6,,45,5,0,A
 family,CT-7,,7,8,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,55,0,0,G
+family,SU-3,,36,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -362,6 +363,14 @@ finding,IN-3b,A,TTM,da,136670000,,"accepted by exception EX4 (raw A): Amortizati
 finding,IN-3e,A,2024,interest_expense,1294131000,1348693000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 1,348,693,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2025,interest_expense,1188901000,1276987000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 1,276,987,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,TTM,interest_expense,1278912000,1366476000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseOperating 1,366,476,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:3137789000>1418022000:0001558370-16-003494
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:4019035000>1325243000:0001558370-16-003494
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:4154126000>2011544000:0001558370-17-000816
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:5773056000>2125235000:0001558370-18-001216
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:8683565000>1998831000:0001558370-19-001256
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:8906048000>1928622000:0001558370-20-001281
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:10146190000>1732520000:0001558370-21-001712
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:12576850000>1828590000:0001628280-22-012135
 finding,CT-4,A,2015,cash,92380000,113628000,CFO + CFI + CFF vs change in cash: 18.70% apart
 finding,CT-4,A,2018,cash,69385000,-129624000,CFO + CFI + CFF vs change in cash: 153.53% apart
 finding,CT-4,A,2019,cash,87654000,238564000,CFO + CFI + CFF vs change in cash: 63.26% apart
@@ -399,11 +408,3 @@ finding,CP-3,A,2013,total_assets,110770575000,4324373000,total_assets moved 25.6
 finding,CP-4,A,2015,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2013-08-06 0001104659-13-060107 first period 2013-06-30 (recast, 2012-04-01..2012-06-30 58,421,000 > 68,949,000); 2014-11-05 0001104659-14-076755 first period 2014-09-30 (discontinued_operations, 2013-07-01..2013-09-30 155,536,000 > 150,392,000)"
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:3137789000>1418022000:0001558370-16-003494
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:4019035000>1325243000:0001558370-16-003494
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:4154126000>2011544000:0001558370-17-000816
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:5773056000>2125235000:0001558370-18-001216
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:8683565000>1998831000:0001558370-19-001256
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:8906048000>1928622000:0001558370-20-001281
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:10146190000>1732520000:0001558370-21-001712
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: SecuredDebt:12576850000>1828590000:0001628280-22-012135

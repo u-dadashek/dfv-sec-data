@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ESOA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,19268600817.123653
 meta,fingerprint_rows,,139324193815.63397
 meta,fingerprint_cols,,429229828327.60754
 meta,sha256,,e3211741dda300a2f2cf65445f07c1f87233cf15ffd617c943a6c7a87e188545
 meta,rows,,17
-meta,status,,A
-meta,counts,,1055;59;0
+meta,status,,R
+meta,counts,,1172;59;1
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-10
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,06-30
 grid,7,value,,,,12.092307,12.113488,14.448336,14.461383,14.392194,14.239836,14.239836,14.239836,14.234571,14.064871,13.804835,13.621406,16.32379,16.646086,16.570289,16.643495,18.624017
 grid,8,value,,,,218287753,143426097,157738736,108820315,93273139,116800046,155481145,140495726,135482771,174541155,119194440,122465826,197590000,304104492,351876861,411001373,467366093
-grid,9,unconfirmed,,,,,,,,,,121851443.33333333,137592305.66666666,143819880.66666666,150173217.33333334,143072788.66666666,138733807,146416755.33333334,208053439.33333334,284523784.3333333,355660908.6666667,410081442.3333333
+grid,9,value,,,,,,,,,,121851443.33333333,137592305.66666666,143819880.66666666,150173217.33333334,143072788.66666666,138733807,146416755.33333334,208053439.33333334,284523784.3333333,355660908.6666667,410081442.3333333
 grid,10,value,,,,,,,,,,2.5471640956666666,2.6922208916666666,2.6247533336666664,,,,,,,,
 grid,11,value,,,,,,,,,,0.24151713853333334,0.21542305266666664,0.20790835703333332,0.2002104553,0.25058019893333333,0.24770245923333334,0.23627610836666668,0.23774335753333334,0.2827973773333334,0.2755956194333333,0.26775255150000005
 grid,12,value,,,,,,,,,,0.026967513300000006,0.03479053388666667,0.08313890908666667,0.046391281556666664,0.14258467417,0.08187075754999999,0.08475712384,0.047283090140000004,0.11303925669333333,0.08732743233666666,0.04231712153666667
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,G,G,G,,,,,,,,
 gstat,11,,,,,,,,,,,A,G,G,G,G,G,G,G,G,G,G
 gstat,12,,,,,,,,,,,A,A,A,A,G,G,G,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,17,0,0,G
 family,CT-3,,51,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,13,0,0,G
 family,CT-6,,35,5,0,A
 family,CT-7,,3,5,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,68,0,0,G
+family,SU-3,,49,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
 family,CP-3,,0,1,0,A
 family,CP-4,,0,2,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,340,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -380,4 +381,5 @@ finding,CP-2,A,2013,net_income,3570206,,"restated: NetIncomeLoss first filed 3,5
 finding,CP-3,A,2012,equity,6441365,54915716,equity moved 0.117x from the prior year
 finding,CP-4,A,2012,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2020,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
+finding,CP-5,R,2011,basis,0,1,"quarter 2011-06-30: basis 0, the README gives 1 (3 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-12-28 0001188112-12-003673 first period 2012-09-30 (recast, 2010-10-01..2010-12-31 33,955,121 > 3,400,000); 2013-02-14 0001188112-13-000387 first period 2012-12-31 (discontinued_operations, 2011-10-01..2011-12-31 49,600,000 > 25,124,478); 2014-05-12 0001571049-14-001708 first period 2014-03-31 (discontinued_operations, 2013-01-01..2013-03-31 24,700,000 > 20,555,537)"

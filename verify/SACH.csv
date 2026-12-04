@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SACH
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,21312237445.599552
 meta,fingerprint_rows,,89262871733.125717
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,748450808816.49133
 meta,sha256,,75d6454e441195c42ef2d519868b8c16377a5b2261927bff28e32b3a1dfe6971
 meta,rows,,11
 meta,status,,R
-meta,counts,,581;53;1
+meta,counts,,650;53;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,11.956246,15.425772,19.415237,22.118522,26.316286,37.741657,44.244988,47.413012,46.893413,47.954632
 grid,8,value,,,,,,,,,,4133495,6996877,11713370,12680506,18602895,30424552,52276025,65609138,57500000,21548000,15016000
-grid,9,unconfirmed,,,,,,,,,,,,7614580.666666667,10463584.333333334,14332257,20569317.666666668,33767824,49436571.666666664,58461721,48219046,31354666.666666668
+grid,9,value,,,,,,,,,,,,7614580.666666667,10463584.333333334,14332257,20569317.666666668,33767824,49436571.666666664,58461721,48219046,31354666.666666668
 grid,10,value,,,,,,,,,,,,,0.13213553496666666,0.12178522813333333,0.10238019466333333,0.10060719289666668,0.10361420556333334,0.1065952199,0.08625357750333333,0.06005218973333334
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,0.07583646023666667,0.07346273367333334,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,G,A,G,G,G,G,G,A,G,R,G
-gstat,9,,,,,,,,,,,,,A,A,A,A,A,A,A,R,R
+gstat,9,,,,,,,,,,,,,A,A,G,G,G,A,A,R,R
 gstat,10,,,,,,,,,,,,,,A,G,G,G,A,A,R,R
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,7,0,A
 family,IN-3e,,0,5,0,A
+family,IN-3f,,0,1,0,A
 family,CT-1,,11,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,19,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,9,2,0,A
 family,CT-6,,28,3,1,R
 family,CT-7,,0,6,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,41,0,0,G
+family,SU-3,,28,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -357,6 +358,7 @@ finding,IN-3e,A,2018,interest_expense,1370714,148171,"accepted by exception EX1 
 finding,IN-3e,A,2024,interest_expense,25300000,20483000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 20,483,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2025,interest_expense,22677000,11670000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 11,670,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,TTM,interest_expense,22724000,9370000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 9,370,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:9841613>301101:0001144204-18-018601
 finding,CT-5,A,2016,eps,0,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,A,2017,eps,0.38,0.40655302676107535,"EPS vs net income to common / weighted shares: 6.53% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001144204-18-018601); two-class or participating-security allocations are not income to common / shares"
 finding,CT-6,A,2017,revenue,6996877,7039108,four quarters vs the year: 0.60% apart
@@ -375,4 +377,3 @@ finding,CP-3,A,2019,debt,784081,27490984,debt moved 0.0285x from the prior year
 finding,CP-3,A,2020,debt,28110330,784081,debt moved 35.9x from the prior year
 finding,CP-3,A,2022,debt,288401750,33208952,debt moved 8.68x from the prior year
 finding,CP-4,A,2025,revenue,,,revenue changes definition from a revenue total tag to bank interest + noninterest income
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:9841613>301101:0001144204-18-018601

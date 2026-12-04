@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,KWY
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,24107902757.888466
 meta,fingerprint_rows,,205356991102.31567
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,789280887191.75293
 meta,sha256,,17a1943fa6fe28c366ebdb21d33194e7e0bf86d69e3ff61b652ab1ccb9a725e6
 meta,rows,,16
 meta,status,,R
-meta,counts,,899;95;1
+meta,counts,,1009;95;1
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,13.086,13.149,14.111,17.398,19.71,20.003,21.547,21.728,21.86,22.176,22.537,22.961,25.713,27.192,27.862,28.695512
 grid,8,value,,,,,228547000,150371000,172278000,188018000,159966000,176630000,193194000,52078000,59948000,61362000,91766000,93280000,103244000,109382000,134996000,155807000
-grid,9,unconfirmed,,,,,,,,,,,,,,57796000,71025333.33333333,,,101968666.66666667,115874000,133395000
+grid,9,value,,,,,,,,,,,,,,57796000,71025333.33333333,,,101968666.66666667,115874000,133395000
 grid,10,value,,,,,,,,,,,,,,0.13862044583333333,0.16530316843333334,,,0.4138169227333333,0.5473757755666667,0.6295911258333334
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,-0.006341001543333333,-0.009514948340000001,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,A,G,G,A,G,G,G,A,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,A,A,,,A,A,A
+gstat,9,,,,,,,,,,,,,,,G,A,,,G,G,G
 gstat,10,,,,,,,,,,,,,,,G,A,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,A,A,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,4,12,0,A
 family,CT-2,,,,,N
 family,CT-3,,29,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,12,3,1,R
 family,CT-6,,35,10,0,A
 family,CT-7,,2,12,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,64,0,0,G
+family,SU-3,,46,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,5,0,A
@@ -357,6 +358,8 @@ finding,IN-3b,A,2013,da,3838000,,"accepted by exception EX4 (raw A): Amortizatio
 finding,IN-3b,A,2014,da,1787000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,620,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001072627-15-000023)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2025,debt,70712000,82421000,"DebtCurrent 11,709,000 is reported at this date but not in debt (LongTermDebt + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
 finding,IN-3d,A,2019,debt,258529000,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-29), whose comparative balance sheet re-reports 112 other balances at that date"
+finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:28337000>8845000:0001072627-13-000013
+finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:23730000>13655000:0001072627-13-000013
 finding,CT-1,A,2014,total_assets,301722000,301722000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 6,330,000), which the liabilities and equity leave out"
 finding,CT-1,A,2015,total_assets,241022000,241022000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 6,394,000), which the liabilities and equity leave out"
 finding,CT-1,A,2016,total_assets,501021000,501021000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 6,427,000), which the liabilities and equity leave out"
@@ -416,5 +419,3 @@ finding,CP-3,A,2023,cash,9098000,64168000,cash moved 0.142x from the prior year
 finding,CP-4,A,2013,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2015,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-03-31 0001072627-14-000026 first period 2013-12-31 (discontinued_operations, 2012-01-01..2012-12-31 150,371,000 > 159,591,000); 2015-05-07 0001072627-15-000044 first period 2015-03-31 (discontinued_operations, 2014-01-01..2014-09-30 145,280,000 > 43,696,000); 2015-11-09 0001072627-15-000089 first period 2015-09-30 (discontinued_operations, 2014-01-01..2014-09-30 43,696,000 > 121,817,000); 2017-11-07 0001072627-17-000185 first period 2017-09-30 (discontinued_operations, 2016-01-01..2016-06-30 78,017,000 > 123,842,000); 2018-08-08 0001072627-18-000097 first period 2018-06-30 (discontinued_operations, 2017-04-01..2017-06-30 44,915,000 > 8,819,000); 2020-02-27 0001072627-20-000036 first period 2018-06-30 (discontinued_operations, 2017-04-01..2017-06-30 8,819,000 > 10,123,000); 2023-03-08 0001437749-23-005796 first period 2022-12-31 (discontinued_operations, 2021-01-01..2021-12-31 91,766,000 > 78,401,000)"
-finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:28337000>8845000:0001072627-13-000013
-finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:23730000>13655000:0001072627-13-000013

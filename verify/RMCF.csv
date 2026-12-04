@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RMCF
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,4010811095.9250922
 meta,fingerprint_rows,,36867436724.246864
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,104203812203.92091
 meta,sha256,,da0c0764342542253ecddeb85bb398fc715ebaa831b805f78a856c0cb1e176b1
 meta,rows,,16
 meta,status,,R
-meta,counts,,1003;40;5
+meta,counts,,1106;40;5
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-19
 grid,5,value,,,,,2013,2014,2015,2016,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,02-28,02-28,02-28,02-28,02-29,02-28,02-28,02-28,02-29,02-28,02-28,02-28,02-29,02-28,02-28,08-31
 grid,7,value,,,,,6.078575,6.100032,6.144426,,5.893618,5.843245,5.884337,5.931431,5.986371,6.067461,6.140687,6.226279,6.294411,7.079171,8.084372,9.518636
 grid,8,value,,,,,36315201,39184807,41508376,,40456895,38296377,38074695,34545447,31849796,23480705,32342579,30432352,27950687,29579000,27497000,27066000
-grid,9,unconfirmed,,,,,,,39002794.666666664,,,,38942655.666666664,36972173,34823312.666666664,29958649.333333332,29224360,,,29320679.666666668,28342229,28047333.333333332
+grid,9,value,,,,,,,39002794.666666664,,,,38942655.666666664,36972173,34823312.666666664,29958649.333333332,29224360,,,29320679.666666668,28342229,28047333.333333332
 grid,10,value,,,,,,,,,,,1.2808155922524957,1.2798547151000548,1.2453648766666667,1.1070671174666666,1.1055631581333334,,,1.3252466796666666,1.353004085,1.3548045756666667
 grid,11,value,,,,,,,0.5965254254,,,,0.4105644818325273,0.371354549045342,0.3367426463666667,0.25849846163333334,0.25179216606666666,,,0.3009963627,0.34404404439999997,0.32941007516666665
 grid,12,value,,,,,,,,,,,0.24363272892248536,0.21954714482105006,0.18054963403333332,0.06151940736666667,0.04118233709666667,,,-0.21777059180000002,-0.21286601290000004,-0.20029420016666669
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,G,G,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,A,,,,A,A,A,A,A,,,A,A,A
+gstat,9,,,,,,,,G,,,,G,G,G,G,G,,,G,G,G
 gstat,10,,,,,,,,,,,,G,G,G,G,G,,,G,G,G
 gstat,11,,,,,,,,R,,,,R,R,A,A,A,,,A,G,G
 gstat,12,,,,,,,,,,,,A,A,A,A,A,,,G,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,6,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,14,0,0,G
 family,CT-2,,5,6,4,R
 family,CT-3,,39,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,15,0,0,G
 family,CT-6,,27,3,0,A
 family,CT-7,,9,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,61,0,0,G
+family,SU-3,,42,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -344,6 +345,7 @@ finding,IN-3d,A,2016,debt,5085133,,"LongTermDebt at 2016-02-29 is not reported a
 finding,IN-3d,A,2017,debt,3831741,,"LongTermDebt at 2017-02-28 is not reported again by the next 10-K (filed 2018-05-15), whose comparative balance sheet re-reports 68 other balances at that date"
 finding,IN-3d,A,2018,debt,2529309,,"LongTermDebt at 2018-02-28 is not reported again by the next 10-K (filed 2019-05-29), whose comparative balance sheet re-reports 66 other balances at that date"
 finding,IN-3d,A,2025,debt,5957000,,"LinesOfCreditCurrent at 2025-02-28 is not reported again by the next 10-K (filed 2026-05-29), whose comparative balance sheet re-reports 67 other balances at that date"
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:6780000>316000:0001193125-26-425389
 finding,CT-2,R,2014,gross_profit,12048862,19571396,gross profit vs revenue - cost: 38.44% apart
 finding,CT-2,R,2015,gross_profit,11884991,21292543,gross profit vs revenue - cost: 44.18% apart
 finding,CT-2,R,2016,gross_profit,10898654,19994804,gross profit vs revenue - cost: 45.49% apart
@@ -366,4 +368,3 @@ finding,CP-2,A,2022,revenue,32342579,,"restated: RevenueFromContractWithCustomer
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2016,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2023-05-30 0001437749-23-016104 first period 2023-02-28 (discontinued_operations, 2022-06-01..2022-08-31 7,525,685 > 6,557,356)"
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:6780000>316000:0001193125-26-425389

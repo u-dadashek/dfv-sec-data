@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CPMD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,7273107309.3561106
 meta,fingerprint_rows,,20903897115.271645
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,187923818280.24887
 meta,sha256,,f2ba1d5082069052af5c120d4526ea3c7d906f413a8663b7f205b997996b063d
 meta,rows,,18
 meta,status,,R
-meta,counts,,972;38;3
+meta,counts,,1043;38;3
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-17
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,11.068869,15.338352,17.960741,17.960741,17.963431,31.174936,40.699951,74.686563,211.044357,308.93771,625.276406,662.501405,708.689905
 grid,8,value,,,,,,,0,0,0,0,0,0,0,0,0,0,0,820137,1362163,1180015
-grid,9,unconfirmed,,,,,,,,,0,0,0,0,0,0,0,0,0,273379,727433.3333333334,1120771.6666666667
+grid,9,value,,,,,,,,,0,0,0,0,0,0,0,0,0,273379,727433.3333333334,1120771.6666666667
 grid,10,value,,,,,,,,,,,0,0,0,0,0,0,,,,0.11668665296999998
 grid,11,value,,,,,,,,,,,,,,,,,,,-0.18935016683333336,-0.25412562236666664
 grid,12,value,,,,,,,,,,-97.406358716,,,,0.041583559463333336,-3.4291871943200003,-3.406927516733333,-3.5331525888,-0.07679633663333334,,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,G,G,G,G,G,G,G,A,G,G,G,G,G
 gstat,8,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,G,G,G,G,G,G,,,,G
 gstat,11,,,,,,,,,,,,,,,,,,,,G,G
 gstat,12,,,,,,,,,,,G,,,,A,A,A,A,A,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,15,0,1,R
 family,CT-2,,4,0,0,G
 family,CT-3,,37,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,10,0,2,R
 family,CT-6,,44,2,0,A
 family,CT-7,,15,1,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,46,0,0,G
+family,SU-3,,25,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -338,6 +339,8 @@ finding,IN-3d,A,2019,debt,17550677,,"ConvertibleNotesPayable at 2019-12-31 is no
 finding,IN-3d,A,2019,debt,17550677,,"NotesAndLoansPayable at 2019-12-31 is not reported again by the next 10-K (filed 2021-04-14), whose comparative balance sheet re-reports 46 other balances at that date"
 finding,IN-3d,A,2020,debt,997558,,"LongTermNotesPayable at 2020-12-31 is not reported again by the next 10-K (filed 2022-04-15), whose comparative balance sheet re-reports 40 other balances at that date"
 finding,IN-3d,A,2024,debt,7976503,,"NotesPayable at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-31), whose comparative balance sheet re-reports 62 other balances at that date"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:8223888>795205:0001683168-23-006237
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:7715858>1215557:0001683168-23-006237
 finding,CT-1,R,2010,total_assets,100,678100,assets vs liabilities + equity (+ minority interest): 99.99% apart
 finding,CT-4,A,2018,cash,464118,682059,CFO + CFI + CFF vs change in cash: 31.95% apart
 finding,CT-4,A,2019,cash,-575263,-680512,CFO + CFI + CFF vs change in cash: 15.47% apart
@@ -361,5 +364,3 @@ finding,CP-3,A,2025,debt,801460,7976503,debt moved 0.1x from the prior year
 finding,CP-4,A,2013,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2014,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2014,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:8223888>795205:0001683168-23-006237
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:7715858>1215557:0001683168-23-006237

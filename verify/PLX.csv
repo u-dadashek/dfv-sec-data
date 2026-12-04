@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PLX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,5676943893.3975048
 meta,fingerprint_rows,,35396911357.037239
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,143971388334.23297
 meta,sha256,,a9c0bf891fca6cd4b09326555cb7340dc217fc7d0f0c9139e127b01f2467c71e
 meta,rows,,18
 meta,status,,A
-meta,counts,,1047;38;0
+meta,counts,,1110;38;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,14.838213,29.148047,44.140233,48.472159,67.512527,72.530698,78.546234,84.318923
 grid,8,value,,,388000,6642000,8386000,34870000,10479000,13651000,4364000,9199000,19242000,34240000,54693000,62898000,38350000,47638000,65494000,53399000,52744000,84693000
-grid,9,unconfirmed,,,,,5138666.666666667,16632666.666666666,17911666.666666668,19666666.666666668,,,10935000,20893666.666666668,36058333.333333336,50610333.333333336,51980333.333333336,49628666.666666664,50494000,55510333.333333336,57212333.333333336,63612000
+grid,9,value,,,,,5138666.666666667,16632666.666666666,17911666.666666668,19666666.666666668,,,10935000,20893666.666666668,36058333.333333336,50610333.333333336,51980333.333333336,49628666.666666664,50494000,55510333.333333336,57212333.333333336,63612000
 grid,10,value,,,,,,,0.26244031046666666,0.2619137457,,,0.13378237822666667,0.2884003855,0.5965273866,0.8834894736333334,0.8928612829999999,0.7959006109666666,0.7372730812,0.7822411653666667,0.7626542300333333,0.7328671406333332
 grid,11,value,,,,,,0.42691009621000003,0.4228850007433333,0.4893752043333333,,,0.13560707277333334,0.43400522934,0.9488887585333333,1.2345210073333333,1.0895727672333333,0.8023289310333332,0.6862544354666666,0.6554413499999999,0.5405773000666666,0.5164628139333334
 grid,12,value,,,,,,,,,,,,,,,,,,-0.13575020372633334,0.004173504940333338,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,,,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,,,A,A,A,G,G,G,G,G,G,G
 gstat,10,,,,,,,,G,G,,,A,A,A,G,G,G,G,G,G,G
 gstat,11,,,,,,,A,A,A,,,A,A,A,A,G,G,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,G,G,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,13,5,0,A
 family,CT-3,,35,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,8,0,0,G
 family,CT-6,,46,2,0,A
 family,CT-7,,13,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,41,0,0,G
+family,SU-3,,22,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -338,6 +339,8 @@ finding,IN-2,A,2021,long_term_debt,,27887000,"blank, but the filing reports it: 
 finding,IN-2,A,2021,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2022,long_term_debt,,28187000,"blank, but the filing reports it: the README selection gives 2.8187e+07 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:67048000>2371000:0001144204-14-015468
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:67464000>912000:0001144204-15-015672
 finding,CT-2,A,2010,gross_profit,6861000,2259000,"gross profit vs revenue - cost: 67.07% apart; ruling X3: the filer reports this gross profit itself (0001144204-12-011082), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
 finding,CT-2,A,2011,gross_profit,1443000,6861000,"gross profit vs revenue - cost: 78.97% apart; ruling X3: the filer reports this gross profit itself (0001144204-12-011082), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
 finding,CT-2,A,2012,gross_profit,26280000,26726000,gross profit vs revenue - cost: 1.67% apart
@@ -358,5 +361,3 @@ finding,CP-3,A,2020,debt,4086000,55258000,debt moved 0.0739x from the prior year
 finding,CP-3,A,2021,debt,27887000,4086000,debt moved 6.83x from the prior year
 finding,CP-4,A,2016,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2016-03-08 0001144204-16-086642 first period 2015-12-31 (discontinued_operations, 2013-01-01..2013-12-31 10,479,000 > 0)"
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:67048000>2371000:0001144204-14-015468
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:67464000>912000:0001144204-15-015672

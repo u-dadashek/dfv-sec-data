@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,REX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,89571545917.320526
 meta,fingerprint_rows,,729818608777.85156
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2311649915101.9707
 meta,sha256,,853f876008d2793f96e9bf68673dbc0fe7c54588a6665f4a2a4325470450ba4c
 meta,rows,,18
 meta,status,,R
-meta,counts,,1088;29;6
+meta,counts,,1194;30;6
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-03
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,01-31,07-31
 grid,7,value,,,55.524,57.906,54.702,49.632,48.822,48.654,43.782,39.522,39.576,,37.908,37.002,107.676,35.276,34.964,35.272,33.208,33.17564
 grid,8,value,,,169777000,301407000,409952000,657737000,666091000,572230000,436488000,453799000,452586000,486671000,418034000,372846000,774802000,855000000,833384000,642491000,650487000,658576000
-grid,9,unconfirmed,,,,,293712000,,,632019333.3333334,558269666.6666666,487505666.6666667,447624333.3333333,464352000,452430333.3333333,425850333.3333333,521894000,667549333.3333334,821062000,776958333.3333334,708787333.3333334,650518000
+grid,9,value,,,,,293712000,,,632019333.3333334,558269666.6666666,487505666.6666667,447624333.3333333,464352000,452430333.3333333,425850333.3333333,521894000,667549333.3333334,821062000,776958333.3333334,708787333.3333334,650518000
 grid,10,value,,,,,,,,1.4840299039999998,1.297955172,1.1132512956666667,1.0055328246333335,1.0131166556333333,0.9516095763333333,0.8818558789666667,1.0420578886333334,1.2597610552666667,1.452563192666667,1.2602340844666666,1.0415088545,0.8770023525666666
 grid,11,value,,,,,,,,0.22787972522,0.27521240913333334,0.29815788516666664,0.20109169996666665,0.17793740613333334,0.10284928703333333,0.06718573175999999,0.13996176222666667,0.18693343596,0.2858778923333333,0.25998714056666666,0.27292348643333336,0.2837027606
 grid,12,value,,,,,,,,0.25749912494666666,0.2964696603,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,,G,G,R,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,,,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,G,G,R,R,R,A,A,A,R,R,R,G,R
 gstat,12,,,,,,,,,G,G,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,15,1,1,R
 family,CT-2,,16,0,2,R
 family,CT-3,,27,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,14,2,1,R
 family,CT-6,,44,4,0,A
 family,CT-7,,12,3,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,0,0,2,R
+family,SU-2,,65,0,0,G
+family,SU-3,,41,1,2,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -350,6 +351,7 @@ finding,CT-7,A,2023,retained_earnings,-1524000,27697000,retained earnings change
 finding,CT-7,A,2025,retained_earnings,58167000,71486000,retained earnings change vs net income - dividends: 18.63% apart
 finding,CT-7,A,2026,retained_earnings,-149611000,95074000,retained earnings change vs net income - dividends: 163.55% apart
 finding,SU-1,A,2012,acquisitions,12293000,,"acquisitions is positive (12,293,000); outlays are negative"
+finding,SU-3,A,2022,shares_basic,107676000,35276000,"shares_basic 107,676,000 against FY2023's 35,276,000 (0.3276x): a product of the filer's splits (3, 2); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)"
 finding,SU-3,R,2022,shares_diluted,35892000,,"diluted 35,892,000 vs basic 107,676,000: not the same split basis"
 finding,SU-3,R,2022,shares_outstanding,35520000,107676000,"shares outstanding 35,520,000 is 0.33x the weighted count 107,676,000"
 finding,CP-2,A,2011,revenue,301407000,,"restated: SalesRevenueNet first filed 301,407,000 (2012-04-09), latest 235,545,000 (2013-04-09)"

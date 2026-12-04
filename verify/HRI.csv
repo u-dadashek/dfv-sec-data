@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HRI
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1367117677434.5369
 meta,fingerprint_rows,,13906375300379.109
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,47276188957521.125
 meta,sha256,,bba9eea5123bd3beac87f6f29d9238552dfa1556a0bb3810f839520b98ff47cf
 meta,rows,,19
 meta,status,,R
-meta,counts,,1123;52;2
+meta,counts,,1252;52;7
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-27
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,21.5134,24.763733329999997,27.46273333,27.725466670000003,27.99626667,28.15333333,30.266666670000003,30.13333333,28.3,28.3,28.4,28.7,29.1,29.6,29.6,28.5,28.4,31.3,33.4
 grid,8,value,,8525055000,7101507000,7562534000,8298380000,9020807000,10771900000,11046000000,10535000000,1554800000,1754500000,1976700000,1999000000,1781300000,2073000000,2740000000,3282000000,3568000000,4376000000,4916000000
-grid,9,unconfirmed,,,,7729698666.666667,7654140333.333333,8293907000,9363695666.666666,10279569000,10784300000,,,1762000000,1910066666.6666667,1919000000,1951100000,2198100000,2698333333.3333335,3196666666.6666665,3742000000,4286666666.6666665
+grid,9,value,,,,7729698666.666667,7654140333.333333,8293907000,9363695666.666666,10279569000,10784300000,,,1762000000,1910066666.6666667,1919000000,1951100000,2198100000,2698333333.3333335,3196666666.6666665,3742000000,4286666666.6666665
 grid,10,value,,,,,,0.45605032163333337,0.4548758207333334,0.4490184561333333,0.4505438511,,,0.5018657019666667,0.5302047174666668,0.5238438691333333,0.5108560289,0.5062729544,0.5139874698,0.5021584132,0.46204206426666666,0.4110816328
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,G,G,G,G,G,G,G,G,A,G,G,G,G,A,A,G,G,G,G
-gstat,9,,,,,A,A,A,A,A,A,,,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,G,G,G,G,G,G,,,A,G,G,A,A,A,A,G,G
 gstat,10,,,,,,,G,G,G,G,,,A,G,G,A,A,A,A,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,1,R
 family,CT-2,,4,0,0,G
 family,CT-3,,33,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,15,3,1,R
 family,CT-6,,36,15,0,A
 family,CT-7,,7,9,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,75,0,0,G
+family,SU-3,,54,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
 family,CP-3,,0,4,0,A
 family,CP-4,,0,2,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,5,R
 family,DV-1,,380,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -375,4 +376,9 @@ finding,CP-3,A,2016,equity,317700000,2711000000,equity moved 0.117x from the pri
 finding,CP-3,A,2016,total_assets,3463300000,23358000000,total_assets moved 0.148x from the prior year
 finding,CP-4,A,2011,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2014,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
+finding,CP-5,R,2015,basis,0,1,"quarter 2015-03-31: basis 0, the README gives 1 (1 break(s))"
+finding,CP-5,R,2015,basis,0,1,"quarter 2015-06-30: basis 0, the README gives 1 (1 break(s))"
+finding,CP-5,R,2015,basis,0,1,"quarter 2015-09-30: basis 0, the README gives 1 (1 break(s))"
+finding,CP-5,R,2015,basis,0,1,"quarter 2015-12-31: basis 0, the README gives 1 (1 break(s))"
+finding,CP-5,R,2016,basis,0,1,"quarter 2016-03-31: basis 0, the README gives 1 (1 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2016-08-09 0001364479-16-000099 first period 2016-06-30 (recast, 2015-04-01..2015-06-30 2,692,000,000 > 422,700,000)"

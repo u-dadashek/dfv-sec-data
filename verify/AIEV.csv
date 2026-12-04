@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AIEV
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1517590713.0149491
 meta,fingerprint_rows,,4617953206.8069115
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,39461906793.09993
 meta,sha256,,2821ce2d588d11c83f65f1d20690c0a67815a76843b28efeb2b64ffd22a35be9
 meta,rows,,5
 meta,status,,R
-meta,counts,,244;19;11
+meta,counts,,274;19;12
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-13
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,06-30
 grid,7,value,,,,,,,,,,,,,,,,5.452529,7.240883,44.736947,50.724664,82.597432
 grid,8,value,,,,,,,,,,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -95,7 +95,7 @@ gstat,33,,,,,,,,,,,,,,,,,,R,G,,
 gstat,34,,,,,,,,,,,,,,,,,,,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
 gstat,36,,,,,,,,,,,,,,,,,R,R,G,G,G
-gstat,37,,,,,,,,,,,,,,,,,,,A,A,G
+gstat,37,,,,,,,,,,,,,,,,,,,A,A,R
 gstat,38,,,,,,,,,,,,,,,,,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,,,,,,,,,,,,,R,R,A,G,G
@@ -170,16 +170,17 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,3,2,0,A
 family,CT-2,,,,,N
 family,CT-3,,9,0,0,G
 family,CT-4,,2,1,0,A
 family,CT-5,,3,0,2,R
-family,CT-6,,6,4,0,A
+family,CT-6,,5,4,1,R
 family,CT-7,,1,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,1,R
+family,SU-2,,20,0,0,G
+family,SU-3,,11,1,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -347,6 +348,7 @@ finding,CT-6,A,2022,net_income,537881,404616,"four quarters vs the year: 24.78% 
 finding,CT-6,A,2023,cfo,-2579809,-760686,"four quarters vs the year: 70.51% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,net_income,1336935,-1815644,"four quarters vs the year: 173.63% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,cfo,-1227253,-1528232,"four quarters vs the year: 19.69% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,R,TTM,net_income,-1786086,-1612372,four quarters vs the year: 9.73% apart
 finding,CT-7,A,2023,retained_earnings,-3321556,1336935,retained earnings change vs net income - dividends: 140.25% apart
 finding,CT-7,A,2024,retained_earnings,-30812488,-2502351,retained earnings change vs net income - dividends: 91.88% apart
 finding,SU-3,A,2022,shares_outstanding,63888125,27262645,"shares outstanding 63,888,125 is 2.34x the weighted count 27,262,645"

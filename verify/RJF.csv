@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RJF
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,4367696583549.792
 meta,fingerprint_rows,,29757709382361.629
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,143223029485522.91
 meta,sha256,,7c7672dd876b12d908eda94991358c395b66d9a2789d02950d304a02a0e0b2e3
 meta,rows,,20
 meta,status,,R
-meta,counts,,1139;72;4
+meta,counts,,1273;72;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-24
 grid,5,value,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30,09-30
 grid,7,value,174.165,175.782,179.0025,183.672,196.209,206.598,209.9025,213.822,212.6595,214.9125,217.9065,211.5,206.4,205.7,209.9,211.8,207.1,202,194.8,192.009147
 grid,8,value,3204932000,2602519000,2979516000,3399886000,3897900000,4595798000,4965460000,5308164000,5520344000,6524875000,7475821000,8023000000,8168000000,9910000000,11308000000,12992000000,14923000000,15912000000,17539000000,17539000000
-grid,9,unconfirmed,,,2928989000,2993973666.6666665,3425767333.3333335,3964528000,4486386000,4956474000,5264656000,5784461000,6507013333.333333,7341232000,7888940333.333333,8700333333.333334,9795333333.333334,11403333333.333334,13074333333.333334,14609000000,16124666666.666666,16124666666.666666
+grid,9,value,,,2928989000,2993973666.6666665,3425767333.3333335,3964528000,4486386000,4956474000,5264656000,5784461000,6507013333.333333,7341232000,7888940333.333333,8700333333.333334,9795333333.333334,11403333333.333334,13074333333.333334,14609000000,16124666666.666666,16124666666.666666
 grid,10,value,,,,,,,,,0.2056082463,0.1999768547,0.19786150296666669,0.20462966073333333,0.20217863116666668,0.19364675106666665,0.1762701236666667,0.16754862819999997,0.16880186939999997,0.17798026379999998,0.1876260958,0.1876260958
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,0.040084905457000004,0.05278547635333333,,,,,,0.03442670874,0.06202840456,0.06202840456
@@ -67,7 +67,7 @@ gstat,5,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,A,A,,,,,,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,0,2,0,A
 family,IN-3d,,0,5,0,A
 family,IN-3e,,0,4,0,A
+family,IN-3f,,0,2,0,A
 family,CT-1,,19,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,33,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,13,3,4,R
 family,CT-6,,45,1,0,A
 family,CT-7,,10,7,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,78,0,0,G
+family,SU-3,,56,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -368,6 +369,8 @@ finding,IN-3e,A,2024,interest_expense,2119000000,2130000000,"accepted by excepti
 finding,IN-3e,A,2025,interest_expense,1853000000,2147000000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 2,147,000,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2026,interest_expense,1734000000,2247000000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 2,247,000,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,TTM,interest_expense,1734000000,2247000000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 2,247,000,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2037000000>8000000:0000720005-22-000044
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2038000000>1000000:0000720005-23-000022
 finding,CT-4,A,2015,cash,452127000,401943000,CFO + CFI + CFF vs change in cash: 11.10% apart
 finding,CT-4,A,2019,cash,53000000,456694000,CFO + CFI + CFF vs change in cash: 88.39% apart
 finding,CT-4,A,2020,cash,3662000000,1433000000,CFO + CFI + CFF vs change in cash: 60.87% apart
@@ -396,5 +399,3 @@ finding,CP-4,A,2013,cfo,,,cfo changes definition from total operating cash flow 
 finding,CP-4,A,2014,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2023,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2037000000>8000000:0000720005-22-000044
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: SeniorNotes:2038000000>1000000:0000720005-23-000022

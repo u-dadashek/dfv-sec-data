@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BRLS
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3308444316.5638409
 meta,fingerprint_rows,,14787277137.812346
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,118988779920.99748
 meta,sha256,,36def8c7bba6971e2d6888ad739f1f90d19968c4f137aed5fb0c77422a52e6c2
 meta,rows,,6
 meta,status,,R
-meta,counts,,332;23;7
+meta,counts,,355;23;7
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-30
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,03-31
 grid,7,value,,,,,,,,,,,,,,,,,10.75006,20.309934,21.42865,21.463306
 grid,8,value,,,,,,,,,,,,,,,,,31377045,29100391,31475628,32032879
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,30651021.333333332,30869632.666666668
+grid,9,value,,,,,,,,,,,,,,,,,,,30651021.333333332,30869632.666666668
 grid,10,value,,,,,,,,,,,,,,,,,,,0.4444298305,0.5359181976333334
 grid,11,value,,,,,,,,,,,,,,,,,0.6343120976666666,0.32057614702666665,0.014789490603333332,0.05738639938
 grid,12,value,,,,,,,,,,,,,,,,,,,-0.07092711838,
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,5,0,1,R
 family,CT-2,,0,0,4,R
 family,CT-3,,13,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,0,1,R
 family,CT-6,,9,5,0,A
 family,CT-7,,1,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,1,R
-family,SU-3,,0,1,0,A
+family,SU-2,,15,0,1,R
+family,SU-3,,8,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -332,6 +333,7 @@ finding,IN-2,A,TTM,long_term_debt,980694,5746069,"follows the published debt tot
 finding,IN-2,A,TTM,short_term_debt,7601661,8269999,"equals NotesAndLoansPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 8.27e+06 (short-term debt)"
 finding,IN-3b,A,TTM,debt,8582355,11272611,"NotesPayableCurrent 2,690,256 is reported at this date but not in debt (NotesAndLoansPayable + FinanceLeaseLiabilityCurrent + FinanceLeaseLiabilityNoncurrent)"
 finding,IN-3d,A,2024,debt,13009953,,"ConvertibleNotesPayableCurrent at 2024-12-31 is not reported again by the next 10-K (filed 2026-06-02), whose comparative balance sheet re-reports 49 other balances at that date"
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:47300000>29838661:0001213900-24-045327; ConvertibleNotesPayableCurrent:47300000>29838661:0001628280-24-037185; ConvertibleNotesPayableCurrent:47300000>29838661:0001628280-25-017861
 finding,CT-1,R,2023,total_assets,22044036,79769128,assets vs liabilities + equity (+ minority interest): 72.37% apart
 finding,CT-2,R,2023,gross_profit,-1303719,88358,gross profit vs revenue - cost: 106.78% apart
 finding,CT-2,R,2024,gross_profit,2189511,3621008,gross profit vs revenue - cost: 39.53% apart
@@ -351,4 +353,3 @@ finding,SU-2,R,2022,shares_outstanding,160000,,"shares_outstanding 160,000 is mo
 finding,SU-3,A,2023,shares_outstanding,21378890,10750060,"accepted by exception EX2 (raw A): shares outstanding 21,378,890 is 1.99x the weighted count 10,750,060 (a cover-page count, dated after the period end)"
 finding,CP-2,A,2023,net_income,-2941403,,"restated: NetIncomeLoss first filed -2,941,403 (2024-04-15), latest -27,479,247 (2025-04-15)"
 finding,CP-3,A,2023,total_assets,22044036,179449742,total_assets moved 0.123x from the prior year
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:47300000>29838661:0001213900-24-045327; ConvertibleNotesPayableCurrent:47300000>29838661:0001628280-24-037185; ConvertibleNotesPayableCurrent:47300000>29838661:0001628280-25-017861

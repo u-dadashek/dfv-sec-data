@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BSRR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,196283557954.86166
 meta,fingerprint_rows,,1404202991348.6392
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,6766158444443.4697
 meta,sha256,,06f4fe059a73365e4ab5f0cc77d97cbed585d2ccae7a707745f3afeb4159f1a2
 meta,rows,,18
 meta,status,,R
-meta,counts,,1047;42;2
+meta,counts,,1164;42;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-30
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,12.109717,14.036667,14.103805,14.155927,14.001958,13.460605,13.530293,14.172196,15.261794,15.311113,15.216749,15.241957,14.955756,14.706141,14.284401,13.49656,12.966397
 grid,8,value,,,75248000,74043000,67603000,68707000,65627000,68156000,77841000,84420000,97480000,113958000,120846000,130985000,137105000,140385000,142805000,151550000,155275000,156931000
-grid,9,unconfirmed,,,,,72298000,70117666.66666667,67312333.33333333,67496666.66666667,70541333.33333333,76805666.66666667,86580333.33333333,98619333.33333333,110761333.33333333,121929666.66666667,129645333.33333333,136158333.33333334,140098333.33333334,144913333.33333334,149876666.66666666,154585333.33333334
+grid,9,value,,,,,72298000,70117666.66666667,67312333.33333333,67496666.66666667,70541333.33333333,76805666.66666667,86580333.33333333,98619333.33333333,110761333.33333333,121929666.66666667,129645333.33333333,136158333.33333334,140098333.33333334,144913333.33333334,149876666.66666666,154585333.33333334
 grid,10,value,,,,,,,0.04906637965333333,0.04678693210333334,0.04538312773,0.044718603073333335,0.04466954093,0.04518018646666667,0.046229876450000006,0.04638761282,0.04463082519666667,0.04229342444666667,0.04024870917666667,0.040139530033333336,0.04063735461666667,0.04183148140666667
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,0.029538818046666665,0.02943541130666667,0.026874304636666665,0.024596092979999998,0.01928629195,0.020144689206666667,0.01899642701,0.023660086633333337,0.020933854703333334,0.021761103556666665,0.017781380513333334,0.02248087711666667,0.026727073466666668,0.030272057583333335,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,R,R
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,R,R
+gstat,9,,,,,,A,A,A,G,G,G,G,G,G,G,G,G,G,G,R,R
 gstat,10,,,,,,,,A,G,G,G,G,G,G,G,G,G,G,G,R,R
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,G,G,A,A,A,A,A,A,A,G,G,G,G,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,11,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,0,2,0,A
+family,IN-3f,,0,2,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,49,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,17,1,0,A
 family,CT-6,,41,5,2,R
 family,CT-7,,3,12,0,A
 family,SU-1,,0,2,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,68,0,0,G
+family,SU-3,,49,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -338,6 +339,8 @@ finding,IN-3b,A,2020,debt,142900000,182038000,"OtherShortTermBorrowings 182,038,
 finding,IN-3d,A,2017,debt,21900000,,"LongTermDebt at 2017-12-31 is not reported again by the next 10-K (filed 2019-03-14), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,IN-3e,A,2025,interest_expense,50122000,124686000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 124,686,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,TTM,interest_expense,47946000,125338000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 125,338,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: OtherShortTermBorrowings:5974000>0:0001144204-14-015517
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: OtherShortTermBorrowings:45711000>20000000:0001558370-20-002465; OtherShortTermBorrowings:45711000>20000000:0001558370-21-002904
 finding,CT-5,A,2009,eps,0.86,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2011,revenue,67603000,67949000,four quarters vs the year: 0.51% apart
 finding,CT-6,A,2014,cfo,28544000,29146000,"four quarters vs the year: 2.07% apart (an older year: quarters may be as first filed, the year restated)"
@@ -364,5 +367,3 @@ finding,CP-4,A,2015,cfo,,,cfo changes definition from total operating cash flow 
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2019,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2025,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: OtherShortTermBorrowings:5974000>0:0001144204-14-015517
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: OtherShortTermBorrowings:45711000>20000000:0001558370-20-002465; OtherShortTermBorrowings:45711000>20000000:0001558370-21-002904

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,5459906965413.6348
 meta,fingerprint_rows,,35385248118216
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,163454360494954.5
 meta,sha256,,28d46967488e58a1421bd69018f9033d5df9cd20b0dea794beae0634fa8562f9
 meta,rows,,20
 meta,status,,A
-meta,counts,,1247;50;0
+meta,counts,,1347;49;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,1348.87,1301.48,1298.38,1310,1280,1250,1211,1165,1134,1098,1067,1041,1017,1002,988,968,944,925,905,886.3013698999999
 grid,8,value,4067599000,4991600000,5098684000,5539000000,6714000000,7391000000,8346000000,9473000000,9667000000,10776000000,12497000000,21831000000,24980000000,23616000000,29845000000,22237000000,25098000000,28167000000,32791000000,36288000000
-grid,9,unconfirmed,,,4719294333.333333,5209761333.333333,5783894666.666667,6548000000,7483666666.666667,8403333333.333333,9162000000,9972000000,10980000000,15034666666.666666,,,26147000000,,,25167333333.333332,28685333333.333332,32415333333.333332
+grid,9,value,,,4719294333.333333,5209761333.333333,5783894666.666667,6548000000,7483666666.666667,8403333333.333333,9162000000,9972000000,10980000000,15034666666.666666,,,26147000000,,,25167333333.333332,28685333333.333332,32415333333.333332
 grid,10,value,,,,,0.6993649464333332,0.6684303999666668,0.6503419781,0.6347212021333334,0.6258814467333333,0.6232210724999999,0.6179184876333333,0.7290570992333333,,,0.8377083027333333,,,0.6076133574,0.6273767825666666,0.6383359131
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,0.3434440410233333,0.5173000886666667,0.5391018434666667,0.5908918375333333,0.5658493633666667,0.5458771563666667,0.48615554633333335,0.4869931269,0.4659127299666667,,,0.3801015202,,,0.41564835763333335,0.4413200821666667,0.44318260463333337
@@ -67,7 +67,7 @@ gstat,5,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,G,G,G,G,G,G,G,G,G,G,G,A,G,A,A,G,G,G,G,G
-gstat,9,,,,A,A,A,A,A,A,A,A,A,A,,,A,,,A,A,A
+gstat,9,,,,G,G,G,G,G,G,G,G,G,A,,,A,,,G,G,G
 gstat,10,,,,,,G,G,G,G,G,G,G,A,,,A,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,A,A,A,A,A,A,A,A,A,,,A,,,A,A,A
@@ -91,7 +91,7 @@ gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,32,,,,,,G,G,G,G,G,G,G,G,,,G,,,G,G,G
-gstat,33,,G,A,A,A,A,G,A,A,A,A,A,A,A,A,A,A,A,A,A,G
+gstat,33,,G,A,A,A,A,G,A,A,A,A,A,A,A,A,A,A,A,A,G,G
 gstat,34,,,,A,A,A,A,A,A,A,A,A,A,,,A,,,A,A,A
 gstat,35,,,,,,,,A,A,A,A,A,A,,,,,,,,
 gstat,36,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
@@ -166,10 +166,11 @@ panel,C17,value,0,,G
 panel,C18,value,0,,G
 family,IN-2,,682,12,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,18,0,A
+family,IN-3b,,0,17,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,19,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,51,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,20,0,0,G
 family,CT-6,,48,6,0,A
 family,CT-7,,16,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,61,0,0,G
+family,SU-3,,39,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -351,7 +352,6 @@ finding,IN-3b,A,2021,da,726000000,,"accepted by exception EX4 (raw A): Amortizat
 finding,IN-3b,A,2022,da,750000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 414,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001141391-23-000020)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2023,da,799000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 457,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0001141391-24-000022)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2024,da,897000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 523,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0001141391-25-000011)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2025,da,1143000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 760,000,000 is reported beside a combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001141391-26-000013)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2009,debt,21598000,,"LongTermDebtCurrent at 2009-12-31 is not reported again by the next 10-K (filed 2011-02-24), whose comparative balance sheet re-reports 79 other balances at that date"
 finding,CT-4,A,2008,cash,-136499000,-154135000,CFO + CFI + CFF vs change in cash: 11.44% apart
 finding,CT-4,A,2010,cash,1075000000,1011561000,CFO + CFI + CFF vs change in cash: 5.90% apart

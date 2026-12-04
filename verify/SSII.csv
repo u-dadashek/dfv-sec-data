@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SSII
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,5491576858.458086
 meta,fingerprint_rows,,17643214228.083073
 meta,fingerprint_cols,,140045743557.26669
-meta,sha256,,6d43cd8b0957b0d865deefd850652453fe897983a4dac2269c93b933f429113a
+meta,sha256,,a62083a0e01303232201daecda59e645126c6c6197a3f74535d2d3204fb56699
 meta,rows,,11
 meta,status,,R
-meta,counts,,603;26;22
+meta,counts,,660;26;22
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,21.535656,23.372299,28.480973,40.878824,144.866674,170.847444,190.009159,200.488427
 grid,8,value,,,,,,,,,,,,,,,,1436147,5875314,20649528,42484747,45948444
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,9320329.666666666,23003196.333333332,36360906.333333336
+grid,9,value,,,,,,,,,,,,,,,,,,9320329.666666666,23003196.333333332,36360906.333333336
 grid,10,value,,,,,,,,,,,,,,,,,,0.5004218005494231,0.5438439125669768,0.6136035410999999
 grid,11,value,,,,,,,,,,,,,,,,,,0.08221143005149724,0.16908227177741972,0.2417365443
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,R,R,R,R,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,R,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -143,33 +143,34 @@ panel,AB28,delever,200.488427,90.63195243999999,G
 panel,AB29,delever,200.488427,0,G
 panel,AB25,adj_shares,,,G
 panel,AB30,adj_shares,200.488427,,G
-panel,AI17,value,0,,G
-panel,AJ17,value,0,,G
+panel,AI17,value,1,,G
+panel,AJ17,value,21.5,,G
 panel,AI18,value,1,,G
 panel,AJ18,value,17.1576,,G
 panel,AI19,value,1,,G
 panel,AJ19,value,300,,G
 panel,AI20,value,2,,G
-panel,AJ20,value,317.1576,,G
+panel,AJ20,value,338.6576,,G
 panel,AI21,value,2,,G
-panel,AJ21,value,317.1576,,G
+panel,AJ21,value,338.6576,,G
 panel,AI22,value,2,,G
-panel,AJ22,value,317.1576,,G
+panel,AJ22,value,338.6576,,G
 panel,AI23,value,3,,G
-panel,AJ23,value,5514.156599999999,,G
-panel,C12,value,0,,G
+panel,AJ23,value,5535.656599999999,,G
+panel,C12,value,1,,G
 panel,C13,value,1,,G
 panel,C14,value,1,,G
 panel,C15,value,2,,G
 panel,C16,value,2,,G
-panel,C17,value,317.1576,,G
-panel,C18,value,5514.156599999999,,G
+panel,C17,value,338.6576,,G
+panel,C18,value,5535.656599999999,,G
 family,IN-2,,300,7,19,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,0,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,10,0,1,R
 family,CT-2,,4,1,0,A
 family,CT-3,,26,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,7,0,1,R
 family,CT-6,,21,3,0,A
 family,CT-7,,7,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,35,0,0,G
+family,SU-3,,22,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -349,6 +350,7 @@ finding,IN-2,R,2022,shares_diluted,102197060,40878824,no reported fact or docume
 finding,IN-2,R,2022,shares_outstanding,134719345,53887738,no reported fact or documented sum of facts equals this value; the README selection gives 5.38877e+07 (CommonStockSharesOutstanding 2022-12-31 (10-K 0001213900-23-025143))
 finding,IN-2,A,2022,total_liabilities,9659070,4051229,"equals Liabilities 2022-12-31 (10-K/A 0001213900-24-106251), not the README selection; the README selection gives 4.05123e+06 (Liabilities 2022-12-31 (10-Q 0001213900-23-064089))"
 finding,IN-3b,R,2023,debt,510189,16980000,"LineOfCredit 16,980,000 is reported at this date, more than the whole debt total (LongTermDebt)"
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:3000000>589897:0001213900-24-106251
 finding,CT-1,R,2022,total_assets,4371441,9979283,assets vs liabilities + equity (+ minority interest): 56.19% apart
 finding,CT-2,A,2023,gross_profit,713447,709051,gross profit vs revenue - cost: 0.62% apart
 finding,CT-4,A,2022,cash,945590,-188597,CFO + CFI + CFF vs change in cash: 119.94% apart
@@ -369,4 +371,3 @@ finding,CP-3,A,2023,total_assets,25479086,4371441,total_assets moved 5.83x from 
 finding,CP-3,A,2024,debt,7450000,510189,debt moved 14.6x from the prior year
 finding,CP-3,A,2025,cash,3206406,466500,cash moved 6.87x from the prior year
 finding,CP-4,A,2017,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:3000000>589897:0001213900-24-106251

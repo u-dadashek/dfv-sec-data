@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ORCL
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,20016566105188.184
 meta,fingerprint_rows,,164490363549813.91
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,670182243184928.25
 meta,sha256,,cfd64e06080dfea4c80c7d952cf557d7a14ef0cd29c4cf9462e43a111f0066ab
 meta,rows,,20
 meta,status,,A
-meta,counts,,1320;53;0
+meta,counts,,1456;53;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-11
 grid,5,value,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,05-31,08-31
 grid,7,value,5133,5070,5014,5048,5015,4769,4528,4404,4221,4115,4121,3634,3211,2945,2700,2696,2744,2789,2860,3024
 grid,8,value,22430000000,23252000000,26820000000,35622000000,37121000000,37180000000,38275000000,38226000000,37047000000,37792000000,39831000000,39506000000,39068000000,40479000000,42440000000,49954000000,52961000000,57399000000,67357000000,71776000000
-grid,9,unconfirmed,,,24167333333.333332,28564666666.666668,33187666666.666668,36641000000,37525333333.333336,37893666666.666664,37849333333.333336,37688333333.333336,38223333333.333336,39043000000,39468333333.333336,39684333333.333336,40662333333.333336,44291000000,48451666666.666664,53438000000,59239000000,65510666666.666664
+grid,9,value,,,24167333333.333332,28564666666.666668,33187666666.666668,36641000000,37525333333.333336,37893666666.666664,37849333333.333336,37688333333.333336,38223333333.333336,39043000000,39468333333.333336,39684333333.333336,40662333333.333336,44291000000,48451666666.666664,53438000000,59239000000,65510666666.666664
 grid,10,value,,,,,0.5027690708666667,0.49350554319999995,0.46595983569999994,0.4296800402666667,0.3856099971,0.33932384513333336,0.3101778494333333,0.306284858,0.3205502822,0.3324734113666667,0.34334502240000003,0.3638124790333333,0.3825782357666667,0.38859073476666667,0.35632604566666665,0.32702829306666664
 grid,11,value,,,,0.6737194504666667,,,,,,0.38438509963333334,0.36024301333333336,,,,,,,,,
 grid,12,value,,,,0.225808785,0.2521662867,0.29337042213333336,0.3046011482,0.29412291630000004,0.2831771857,0.25748712916666666,0.2788299819666667,0.25860251203333334,0.2477855515,0.19300200196666664,0.1614748732,0.13732348133333333,0.123600841,0.12736030343333335,0.129744973,0.1405082923
@@ -67,7 +67,7 @@ gstat,5,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,G,G,G,G,G,G,G,G,G,G,A,A,A,G,G,G,G,G,G,G
-gstat,9,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,G,G,G,G,G,G,G,G,A,A,A,A,A,G,G,G,G,G
 gstat,10,,,,,,G,G,G,G,G,G,A,A,A,A,A,G,G,G,G,G
 gstat,11,,,,,A,,,,,,A,G,,,,,,,,,
 gstat,12,,,,,A,A,A,A,A,A,A,G,G,G,A,A,A,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,19,0,0,G
 family,CT-2,,4,0,0,G
 family,CT-3,,55,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,20,0,0,G
 family,CT-6,,48,6,0,A
 family,CT-7,,1,16,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,79,0,0,G
+family,SU-3,,57,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -340,6 +341,7 @@ finding,IN-2,A,2025,debt,95502000000,102773000000,"leaves out NotesPayableCurren
 finding,IN-2,A,2025,long_term_debt,88231000000,95502000000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,A,2026,debt,137242000000,144441000000,"leaves out NotesPayableCurrent 7,199,000,000 that the README total includes; the README selection gives 1.44441e+11 (DebtCurrent + NotesPayableCurrent + LongTermNotesPayable + FinanceLeaseLiability)"
 finding,IN-2,A,2026,long_term_debt,130043000000,137242000000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: DebtCurrent:3749000000>0:0001564590-22-023675; LongTermNotesPayable:72110000000>0:0001564590-22-023675; NotesPayableCurrent:3749000000>0:0001564590-22-023675
 finding,CT-4,A,2009,cash,1234000000,733000000,CFO + CFI + CFF vs change in cash: 40.60% apart
 finding,CT-4,A,2011,cash,5649000000,6249000000,CFO + CFI + CFF vs change in cash: 9.60% apart
 finding,CT-4,A,2012,cash,-737000000,-1208000000,CFO + CFI + CFF vs change in cash: 38.99% apart
@@ -374,4 +376,3 @@ finding,CP-2,A,2018,revenue,39831000000,,"restated: Revenues first filed 39,831,
 finding,CP-3,A,2024,equity,8704000000,1073000000,equity moved 8.11x from the prior year
 finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: DebtCurrent:3749000000>0:0001564590-22-023675; LongTermNotesPayable:72110000000>0:0001564590-22-023675; NotesPayableCurrent:3749000000>0:0001564590-22-023675

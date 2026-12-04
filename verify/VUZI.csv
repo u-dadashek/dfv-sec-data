@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VUZI
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1297650281.0880485
 meta,fingerprint_rows,,9418636214.306797
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,47059104796.929665
 meta,sha256,,390d8095da9f57c55d8e2dbe4a02c24cd6b680003a3a17ba1f707f75cfe9f552
 meta,rows,,18
 meta,status,,R
-meta,counts,,1133;27;4
+meta,counts,,1209;27;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,0.046617708509999994,3.536865,5.988595,,,,,,30.348452,38.109765,61.125215,63.708986,63.432422,67.836002,77.595699,84.647359
 grid,8,value,,,11886098,12255414,13054296,3228228,2389053,3032076,2749984,2127378,5537753,8094368,6670604,11581496,13164933,11835882,12129139,5754556,6280611,5462276
-grid,9,unconfirmed,,,,,12398602.666666666,,,2883119,2723704.3333333335,2636479.3333333335,,,,8782156,10472344.333333334,12194103.666666666,12376651.333333334,9906525.666666666,8054768.666666667,5832481
+grid,9,value,,,,,12398602.666666666,,,2883119,2723704.3333333335,2636479.3333333335,,,,8782156,10472344.333333334,12194103.666666666,12376651.333333334,9906525.666666666,8054768.666666667,5832481
 grid,10,value,,,,,,,,0.8702547748999999,0.6884107096333333,0.42106500930000007,,,,0.25244467963333334,0.20904010516666668,0.16719817731,0.10900593841,0.09588359842333334,0.12046396884666667,0.13434450961333333
 grid,11,value,,,,,,,,0.31651041659999996,0.21572344634333332,0.060666677476666674,,,,-0.010203755806666664,-0.014282908023333332,0.07635361713666666,0.022441709846666668,-0.09443064173,-0.12142062291666667,-0.1324715588533333
 grid,12,value,,,,,,,,-1.4783911953333335,-1.6107319350000002,-1.60379274,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,R,G,G,,,,,,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,A,G,G,G,G,A,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,,,A,A,A,,,,A,A,A,A,A,A,A
+gstat,9,,,,,,A,,,G,G,A,,,,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,G,G,A,,,,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,G,G,G,,,,G,G,G,G,G,A,A
 gstat,12,,,,,,,,,G,A,A,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,15,2,0,A
 family,CT-2,,18,0,0,G
 family,CT-3,,43,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,11,0,0,G
 family,CT-6,,43,5,0,A
 family,CT-7,,15,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,0,0,3,R
-family,SU-3,,0,0,1,R
+family,SU-2,,47,0,3,R
+family,SU-3,,29,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -332,6 +333,7 @@ finding,IN-3b,A,2013,debt,269816,278467,"NotesPayable 278,467 is reported at thi
 finding,IN-3b,A,2015,da,380841,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 286,450 is reported beside a combined D&A (DepreciationAndAmortization 2015-01-01..2015-12-31 (10-K 0001144204-16-091496)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2022,da,1788584,2100699,"Depreciation 869,502 + AmortizationOfIntangibleAssets 1,231,197 exceed the combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001558370-23-002560))"
 finding,IN-3d,A,2017,debt,0,,"LongTermDebt at 2017-12-31 is not reported again by the next 10-K (filed 2019-03-15), whose comparative balance sheet re-reports 76 other balances at that date"
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:2806942>1217421:0001144204-15-020102
 finding,CT-1,A,2025,total_assets,40071807,40071807,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 10,000,000), which the liabilities and equity leave out"
 finding,CT-1,A,TTM,total_assets,28781084,28781084,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 10,000,000), which the liabilities and equity leave out"
 finding,CT-6,A,2011,revenue,13054296,9550726,"four quarters vs the year: 26.84% apart (an older year: quarters may be as first filed, the year restated)"
@@ -352,4 +354,3 @@ finding,CP-3,A,2015,total_assets,19562629,3700162,total_assets moved 5.29x from 
 finding,CP-4,A,2014,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2015,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-11-19 0001144204-12-063848 first period 2012-09-30 (discontinued_operations, 2011-01-01..2011-09-30 9,245,045 > 2,917,829); 2018-03-16 0001144204-18-015310 first period 2017-12-31 (recast, 2016-04-01..2016-06-30 560,877 > 561); 2019-03-15 0001144204-19-014093 first period 2018-12-31 (recast, 2017-10-01..2017-12-31 1,597 > 1,597,000)"
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:2806942>1217421:0001144204-15-020102

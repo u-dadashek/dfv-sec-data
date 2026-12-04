@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ETD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,120787771401.03368
 meta,fingerprint_rows,,1234273507057.9426
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,3286478294148.9868
 meta,sha256,,32a4ea790d2cea346acd8de7f14a1e60209e3fde8297a7c5df1de2c7457f70ad
 meta,rows,,20
 meta,status,,R
-meta,counts,,1251;27;28
+meta,counts,,1373;27;28
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2020,2021,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,12-31,06-30,12-31,06-30,06-30,06-30,06-30,06-30,09-30
 grid,7,value,28.982,28.758,28.824,28.864,28.918,28.874,28.072,27.679,27.321,26.695,26.044,,25.265,,25.413,25.473,25.525,25.554,25.539,25.204416
 grid,8,value,590054000,678960000,729373000,729083000,746659000,754600000,794202000,763385000,766784000,746684000,589837000,589837000,685169000,685169000,817762000,791382000,646221000,614649000,579487000,562105000
-grid,9,unconfirmed,,,666129000,712472000,735038333.3333334,743447333.3333334,765153666.6666666,770729000,774790333.3333334,758951000,701101666.6666666,642119333.3333334,621614333.3333334,653391666.6666666,729366666.6666666,764771000,751788333.3333334,684084000,613452333.3333334,585413666.6666666
+grid,9,value,,,666129000,712472000,735038333.3333334,743447333.3333334,765153666.6666666,770729000,774790333.3333334,758951000,701101666.6666666,642119333.3333334,621614333.3333334,653391666.6666666,729366666.6666666,764771000,751788333.3333334,684084000,613452333.3333334,585413666.6666666
 grid,10,value,,,,1.1262703653333332,1.1584785306666667,1.1752497906666666,1.2375430446666666,1.2903555786666667,1.3569340433333332,1.387799248,1.2905916713333332,,,,,,1.0376469720990673,0.9256002250333334,0.8307496883000001,0.8155115831
 grid,11,value,,,0.6183743214333334,0.7018563406333334,0.7419555610333334,0.7671132214666666,0.7970977177666666,0.8140845140666667,0.8278719833666667,0.8257879174666667,0.7473942019,,,,,,0.7688418607936286,0.7103663550666667,0.6324532620333333,0.6193891470333334
 grid,12,value,,,0.07869126188,0.08715967071333335,0.09934555523333333,0.1262544246,0.12801194843333333,0.13700342926666667,0.12170775740666667,0.10586643128333333,0.07845544625333334,,,,,,0.16759410156690535,0.15468983596666666,0.11342039417,0.08306787430333333
@@ -67,7 +67,7 @@ gstat,5,,G,G,G,G,G,G,G,G,G,G,G,A,G,A,G,G,G,G,G,G
 gstat,6,,G,G,G,G,G,G,G,G,G,G,G,A,G,A,G,G,G,G,G,G
 gstat,7,,G,G,G,G,G,G,G,G,G,G,G,,G,,G,G,G,G,G,G
 gstat,8,,G,G,G,G,G,G,G,G,G,G,G,A,G,A,A,G,G,G,G,G
-gstat,9,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,G,G,G,G,G,G,G,G,G,A,A,A,A,A,A,G,G,G
 gstat,10,,,,,G,G,G,G,G,G,G,G,,,,,,A,G,G,G
 gstat,11,,,,G,G,G,G,G,G,G,G,G,,,,,,G,G,A,A
 gstat,12,,,,G,G,G,G,G,G,G,G,G,,,,,,G,G,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,6,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,4,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,18,0,0,G
 family,CT-3,,43,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,18,0,0,G
 family,CT-6,,50,3,0,A
 family,CT-7,,11,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,73,0,0,G
+family,SU-3,,49,0,0,G
 family,SU-4,,0,2,0,A
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -363,6 +364,10 @@ finding,IN-3d,A,2022,debt,1114000,,"FinanceLeaseLiability at 2022-06-30 is not r
 finding,IN-3d,A,2023,debt,582000,,"FinanceLeaseLiability at 2023-06-30 is not reported again by the next 10-K (filed 2024-08-23), whose comparative balance sheet re-reports 90 other balances at that date"
 finding,IN-3d,A,2024,debt,994000,,"FinanceLeaseLiability at 2024-06-30 is not reported again by the next 10-K (filed 2025-08-22), whose comparative balance sheet re-reports 92 other balances at that date"
 finding,IN-3d,A,2025,debt,690000,,"FinanceLeaseLiability at 2025-06-30 is not reported again by the next 10-K (filed 2026-09-03), whose comparative balance sheet re-reports 88 other balances at that date"
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: OtherLongTermDebtNoncurrent:29273000>14339000:0001437749-17-013590
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: OtherLongTermDebtNoncurrent:24207000>1680000:0001437749-18-014320
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: FinanceLeaseLiability:295000>0:0001437749-21-001497
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: FinanceLeaseLiability:1311000>0:0001437749-21-020534; FinanceLeaseLiabilityNoncurrent:788000>0:0001437749-21-020534
 finding,CT-4,A,2026,cash,-3647000,-2550000,CFO + CFI + CFF vs change in cash: 30.08% apart
 finding,CT-6,A,2020,revenue,589837000,571226000,"four quarters vs the year: 3.16% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,revenue,685169000,745705000,"four quarters vs the year: 8.12% apart (an older year: quarters may be as first filed, the year restated)"
@@ -373,7 +378,3 @@ finding,SU-4,A,2020,period_end,,,fiscal year end 12-31 differs from the newest (
 finding,SU-4,A,2021,period_end,,,fiscal year end 12-31 differs from the newest (06-30)
 finding,CP-3,A,2020,debt,50000000,1066000,debt moved 46.9x from the prior year
 finding,CP-4,A,2016,revenue,,,revenue changes definition from goods and services revenue lines to a revenue total tag
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: OtherLongTermDebtNoncurrent:29273000>14339000:0001437749-17-013590
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: OtherLongTermDebtNoncurrent:24207000>1680000:0001437749-18-014320
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: FinanceLeaseLiability:295000>0:0001437749-21-001497
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: FinanceLeaseLiability:1311000>0:0001437749-21-020534; FinanceLeaseLiabilityNoncurrent:788000>0:0001437749-21-020534

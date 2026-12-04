@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NUTX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,32073162260.427452
 meta,fingerprint_rows,,77474621292.243744
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,1063040571075.0468
 meta,sha256,,15bdcc38e493eb848b7d256853ae80ff10dfec47f5f1350da9b9eaf4f95e6276
 meta,rows,,17
 meta,status,,R
-meta,counts,,973;80;47
+meta,counts,,1026;80;47
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,23.957034,2.310040533333334e-06,2.433197422222223e-06,2.5927443555555565e-06,3.527799733333334e-06,,,,0.026346298311111113,0.026346298311111113,4.232516940999999,4.408319329,5.090787,6.361427,6.857504
 grid,8,value,,,,874774,1783904,1593886,1461183,1068617,474679,0,23166,60224,1366419,1585952,18793783,219294306,247646316,479948633,875257000,796529000
-grid,9,unconfirmed,,,,,,1417521.3333333333,1612991,1374562,1001493,514432,,,,,7248718,,,315629751.6666667,534283983,717244877.6666666
+grid,9,value,,,,,,1417521.3333333333,1612991,1374562,1001493,514432,,,,,7248718,,,315629751.6666667,534283983,717244877.6666666
 grid,10,value,,,,,,,1.2202645219038553,1.4658596996904238,1.1042931029019794,0.5682545261647908,,,,,0.42747358689528775,,,0.6795180932503327,0.8733622514,0.9403715888666667
 grid,11,value,,,,,,0.7112238939666667,0.9331776024461996,2.0940437891368116,1.6942545872000894,1.3862281393872233,,,,,1.6283532445408617,,,0.14903086675366958,0.33980120148333337,0.47116125836666667
 grid,12,value,,,,,,,,,,,,,,,-16.633221441710102,,,0.06940171855511108,0.1594365257,0.29816425446666667
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,A,R,R,R,R,,,,R,R,R,R,G,G,G
 gstat,8,,,,,G,G,G,G,G,G,A,G,G,G,G,A,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,,,,,A,,,A,A,A
+gstat,9,,,,,,,G,G,G,G,A,,,,,A,,,G,G,G
 gstat,10,,,,,,,,G,G,G,A,,,,,A,,,G,G,G
 gstat,11,,,,,,,G,G,G,R,R,,,,,R,,,A,G,G
 gstat,12,,,,,,,,,,,,,,,,R,,,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,3,0,A
 family,CT-1,,10,0,3,R
 family,CT-2,,12,0,0,G
 family,CT-3,,39,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,9,1,2,R
 family,CT-6,,38,8,2,R
 family,CT-7,,11,4,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,15,R
-family,SU-3,,0,0,4,R
+family,SU-2,,31,0,15,R
+family,SU-3,,22,0,4,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,6,0,A
@@ -386,6 +387,9 @@ finding,IN-3b,A,2023,da,17591572,,"accepted by exception EX4 (raw A): Amortizati
 finding,IN-3b,A,2024,da,18971972,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,500,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-01-01..2024-12-31 (10-K 0001479681-25-000006)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2025,da,20530000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0001628280-26-015168)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,da,21618000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 1,300,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2025-12-31 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:599996>299996:0001607062-20-000125; LongTermNotesPayable:602724>299996:0001607062-20-000125; NotesPayable:779779>299996:0001607062-20-000125
+finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:2112060>366933:0001607062-20-000125; ConvertibleNotesPayableCurrent:2112060>366933:0001607062-20-000125
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:100000>0:0001607062-21-000074; LongTermNotesPayable:150000>0:0001607062-21-000074; NotesPayable:462890>0:0001607062-21-000074; NotesPayableCurrent:312890>0:0001607062-21-000074
 finding,CT-1,R,2015,total_assets,7367996,7637996,assets vs liabilities + equity (+ minority interest): 3.53% apart
 finding,CT-1,R,2018,total_assets,2618466,3179800,assets vs liabilities + equity (+ minority interest): 17.65% apart
 finding,CT-1,R,2021,total_assets,85733528,125247103,assets vs liabilities + equity (+ minority interest): 31.55% apart
@@ -446,6 +450,3 @@ finding,CP-3,A,2021,total_assets,85733528,169857,total_assets moved 505x from th
 finding,CP-3,A,2022,total_assets,431751985,85733528,total_assets moved 5.04x from the prior year
 finding,CP-4,A,2013,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2017-08-18 0001607062-17-000278 first period 2017-06-30 (discontinued_operations, 2016-04-01..2016-06-30 589,951 > 0); 2020-05-14 0001607062-20-000125 first period 2019-12-31 (recast, 2018-01-01..2018-12-31 60,224 > 1,366,996); 2022-08-22 0001607062-22-000548 first period 2022-06-30 (recast, 2021-01-01..2021-06-30 7,304,850 > 150,157,914); 2023-05-15 0001558370-23-009892 first period 2023-03-31 (recast, 2022-01-01..2022-03-31 1,506,650 > 79,127,242)"
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:599996>299996:0001607062-20-000125; LongTermNotesPayable:602724>299996:0001607062-20-000125; NotesPayable:779779>299996:0001607062-20-000125
-finding,IN-3f,A,2019,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:2112060>366933:0001607062-20-000125; ConvertibleNotesPayableCurrent:2112060>366933:0001607062-20-000125
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:100000>0:0001607062-21-000074; LongTermNotesPayable:150000>0:0001607062-21-000074; NotesPayable:462890>0:0001607062-21-000074; NotesPayableCurrent:312890>0:0001607062-21-000074

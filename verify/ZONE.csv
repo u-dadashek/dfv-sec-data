@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ZONE
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,-325812677.22362381
 meta,fingerprint_rows,,-571486395.85553062
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,9144937357.185648
 meta,sha256,,0a13318480ce1532161635998db8ac9771c0523e043641002004a86a3bfd93f2
 meta,rows,,4
 meta,status,,A
-meta,counts,,237;8;0
+meta,counts,,242;8;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-18
 grid,5,value,,,,,,,,,,,,,,,,,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,,,,,,,,,06-30,06-30,06-30,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,,,8.481171
 grid,8,value,,,,,,,,,,,,,,,,,1604973,2072834,3406434,3877308
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,2361413.6666666665,3118858.6666666665
+grid,9,value,,,,,,,,,,,,,,,,,,,2361413.6666666665,3118858.6666666665
 grid,10,value,,,,,,,,,,,,,,,,,,,0.20271567180000002,0.1319391726966667
 grid,11,value,,,,,,,,,,,,,,,,,,,0.10705906446333334,0.06623764736333333
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,,,G
 gstat,8,,,,,,,,,,,,,,,,,,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,3,0,0,G
 family,CT-2,,4,0,0,G
 family,CT-3,,9,0,0,G
@@ -178,7 +179,7 @@ family,CT-5,,,,,N
 family,CT-6,,12,0,0,G
 family,CT-7,,2,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
+family,SU-2,,5,0,0,G
 family,SU-3,,,,,N
 family,SU-4,,,,,N
 family,CP-1,,,,,N
@@ -326,7 +327,7 @@ finding,IN-2,A,2026,long_term_debt,0,800000,"NotesPayable 800,000 counted on the
 finding,IN-2,A,2026,short_term_debt,800000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-3b,A,2025,da,203777,203778,"Depreciation 10,414 + AmortizationOfIntangibleAssets 193,364 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-07-01..2025-06-30 (10-K 0001213900-25-079975))"
 finding,IN-3b,A,TTM,da,181423,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 173,962 is reported beside a combined D&A (DepreciationDepletionAndAmortization YTD 2026-09-30 + FY 2026-06-30 - YTD 2025-09-30); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:3880202>800000:0001213900-25-079975
 finding,CP-3,A,2026,cash,15435213,1460997,cash moved 10.6x from the prior year
 finding,CP-3,A,2026,equity,51512808,1465982,equity moved 35.1x from the prior year
 finding,CP-3,A,2026,total_assets,52507592,8466821,total_assets moved 6.2x from the prior year
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:3880202>800000:0001213900-25-079975

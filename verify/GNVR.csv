@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GNVR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,337915111.53044546
 meta,fingerprint_rows,,1344651415.3320041
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,8025754955.5115261
 meta,sha256,,90a9bb1dcdc4e121c9802d2c63d769ba21da99020bb845451f5b53ddaacc4362
 meta,rows,,8
 meta,status,,R
-meta,counts,,399;24;1
+meta,counts,,431;24;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-14
 grid,5,value,,,,,,,,,,,,,2019,2020,2021,2021,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,09-30,09-30,09-30,12-31,09-30,09-30,09-30,06-30
 grid,7,value,,,,,,,,,,,,,,,,22.493382,19.545725,19.879772,25.695496,36.41012
 grid,8,value,,,,,,,,,,,,,0,0,0,0,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,0,0,,,,
+grid,9,value,,,,,,,,,,,,,,,0,0,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,G,G,G,A,G,G,G,G
 gstat,6,,,,,,,,,,,,,,G,G,G,A,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,G,G,G,G,,,,
-gstat,9,,,,,,,,,,,,,,,,A,A,,,,
+gstat,9,,,,,,,,,,,,,,,,G,G,,,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,7,0,1,R
 family,CT-2,,,,,N
 family,CT-3,,17,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,1,0,A
 family,CT-6,,14,3,0,A
 family,CT-7,,4,2,0,A
 family,SU-1,,0,3,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,21,0,0,G
+family,SU-3,,11,0,0,G
 family,SU-4,,0,1,0,A
 family,CP-1,,0,1,0,A
 family,CP-2,,,,,N
@@ -332,6 +333,7 @@ finding,IN-2,A,2025,short_term_debt,48750,0,"equals LoansPayableCurrent, which t
 finding,IN-3b,A,2023,debt,1368250,2187750,"NotesPayableCurrent 819,500 is reported at this date but not in debt (LongTermDebt + LoansPayableCurrent)"
 finding,IN-3b,A,2024,debt,953258,1850258,"NotesPayableCurrent 897,000 is reported at this date but not in debt (LongTermDebt + LoansPayableCurrent)"
 finding,IN-3d,A,2023,debt,1368250,,"LongTermDebt at 2023-09-30 is not reported again by the next 10-K (filed 2025-08-01), whose comparative balance sheet re-reports 34 other balances at that date"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1632250>344167:0001477932-23-001798
 finding,CT-1,R,2021,total_assets,0,2710177,assets vs liabilities + equity (+ minority interest): 100.00% apart
 finding,CT-4,A,2021,cash,236648,0,CFO + CFI + CFF vs change in cash: 100.00% apart
 finding,CT-5,A,2023,eps,-0.07,-0.08735828422839266,"EPS vs net income to common / weighted shares: 19.87% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0001493152-24-002475); two-class or participating-security allocations are not income to common / shares"
@@ -346,4 +348,3 @@ finding,SU-1,A,2021,total_assets,0,,total_assets is not positive; ruling Z1: the
 finding,SU-4,A,2021,period_end,,,fiscal year end 12-31 differs from the newest (09-30)
 finding,CP-1,A,2023,period_end,,,638 days between fiscal years 2021-12-31 and 2023-09-30: a year is missing inside the run
 finding,CP-4,A,2021,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1632250>344167:0001477932-23-001798

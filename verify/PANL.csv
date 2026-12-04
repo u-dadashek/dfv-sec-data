@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PANL
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,64344228172.155952
 meta,fingerprint_rows,,399386654190.5813
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2029245211069.0842
 meta,sha256,,be30e9659bfa12758a7dc1c8ad5664558ddf292b26c72921b5444833420494ba
 meta,rows,,14
 meta,status,,A
-meta,counts,,856;36;0
+meta,counts,,945;36;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,18.726308,34.784733,35.158917,38.414383,42.248776,42.752413,43.417879,43.997311,44.398987,44.773899,45.391855,63.802958,65.473772
 grid,8,value,,,,,,,392470972,398276205,287333241,238016498,385945564,372970373,412197819,382895991,718104388,699706906,499267834,536536246,632041000,760636000
-grid,9,unconfirmed,,,,,,,,,359360139.3333333,307875314.6666667,303765101,332310811.6666667,390371252,389354727.6666667,504399399.3333333,600235761.6666666,639026376,578503662,555948360,643071082
+grid,9,value,,,,,,,,,359360139.3333333,307875314.6666667,303765101,332310811.6666667,390371252,389354727.6666667,504399399.3333333,600235761.6666666,639026376,578503662,555948360,643071082
 grid,10,value,,,,,,,,,,0.8923860721333333,0.8193705248666667,0.8287737335666666,0.9055688305666667,0.8523936186666666,0.9824206535000001,1.0085478835666668,0.9631690999,0.7674350560000001,0.6728795456333333,0.7068661347999999
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,0.058616149753333326,0.05067135719666666,0.04867201957,0.05568893611333333,0.07281863797666667,0.06403306959666667,0.06317798358666667,0.10034201541,0.11290698759666667,0.10815462079666667,0.057732725973333336,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,A,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,A,A,A,A,A,A,A,A,G,G,G,
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,6,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,4,0,A
 family,CT-1,,14,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,37,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,13,1,0,A
 family,CT-6,,36,3,0,A
 family,CT-7,,8,4,0,A
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,53,0,0,G
+family,SU-3,,36,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -340,6 +341,10 @@ finding,IN-3d,A,2016,debt,128794208,,"LongTermDebt at 2016-12-31 is not reported
 finding,IN-3d,A,2019,debt,176687816,,"FinanceLeaseLiability at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-15), whose comparative balance sheet re-reports 60 other balances at that date"
 finding,IN-3d,A,2019,debt,176687816,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-15), whose comparative balance sheet re-reports 60 other balances at that date"
 finding,IN-3d,A,2020,debt,162643058,,"FinanceLeaseLiability at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-16), whose comparative balance sheet re-reports 62 other balances at that date"
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:99198035>18980512:0001606909-25-000097; LongTermDebtAndCapitalLeaseObligations:151315122>18980512:0001606909-25-000097
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:129296740>25267105:0001606909-25-000097; LongTermDebtAndCapitalLeaseObligations:257183904>25267105:0001606909-25-000097
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:114067000>27896000:0001606909-26-000010; LongTermDebtAndCapitalLeaseObligations:249642000>27896000:0001606909-26-000010; LongTermDebtNoncurrent:97157000>27896000:0001606909-26-000010
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:228666000>35775000:0001628280-26-071162
 finding,CT-4,A,2017,cash,10108863,12208863,CFO + CFI + CFF vs change in cash: 17.20% apart
 finding,CT-4,A,2018,cash,17582923,19082923,CFO + CFI + CFF vs change in cash: 7.86% apart
 finding,CT-4,A,2020,cash,-4657875,-3657875,CFO + CFI + CFF vs change in cash: 21.47% apart
@@ -354,7 +359,3 @@ finding,CT-7,A,2020,retained_earnings,10443225,10817027,retained earnings change
 finding,SU-1,A,2018,issuance,-50812,,issuance is negative
 finding,SU-3,A,2014,shares_outstanding,34756980,18726308,"shares outstanding 34,756,980 is 1.86x the weighted count 18,726,308"
 finding,CP-4,A,2017,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:99198035>18980512:0001606909-25-000097; LongTermDebtAndCapitalLeaseObligations:151315122>18980512:0001606909-25-000097
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:129296740>25267105:0001606909-25-000097; LongTermDebtAndCapitalLeaseObligations:257183904>25267105:0001606909-25-000097
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebt:114067000>27896000:0001606909-26-000010; LongTermDebtAndCapitalLeaseObligations:249642000>27896000:0001606909-26-000010; LongTermDebtNoncurrent:97157000>27896000:0001606909-26-000010
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:228666000>35775000:0001628280-26-071162

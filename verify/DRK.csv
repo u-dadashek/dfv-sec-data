@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,DRK
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,-1857825814.0391374
-meta,fingerprint_rows,,-3345198863.5134926
-meta,fingerprint_cols,,-36661347512.651024
-meta,sha256,,5e06838a6408b3b69cf5142e0fe527ba8b4d4b7959a1623d3c88ddde54e7b6e2
+meta,fingerprint,,-1876700096.0624006
+meta,fingerprint_rows,,-3485869383.4898815
+meta,fingerprint_cols,,-37141394823.088387
+meta,sha256,,96f6ae0add9e5f2f010d37883d09897da63d6846135d1d516991df123c84c8e4
 meta,rows,,10
 meta,status,,R
-meta,counts,,600;29;14
+meta,counts,,649;29;20
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,,,,2016,2017,2018,2019,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,0.0035517857142857144,0.008889285714285714,0.02369802857142857,0.03846442857142857,0.4408929714,0.9470629571,1.2129302,1.9801626,2.914607,10.576805
 grid,8,value,,,,,,,,,,,76393000,12599000,9030000,5579000,3720000,6077000,21906000,16608000,11181000,10122000
-grid,9,unconfirmed,,,,,,,,,,,,,,,6109666.666666667,5125333.333333333,10567666.666666666,14863666.666666666,16565000,12637000
+grid,9,value,,,,,,,,,,,,,,,6109666.666666667,5125333.333333333,10567666.666666666,14863666.666666666,16565000,12637000
 grid,10,value,,,,,,,,,,,,,,,,,,0.24933569116333335,0.3471082726333334,0.3526561994333333
 grid,11,value,,,,,,,,,,,,,,,,,,0.08342401250666666,0.11346266992,
 grid,12,value,,,,,,,,,,,,,,,-0.5148959093692093,-0.4055711671916396,-0.3772896715226113,-0.4275897188,-0.5452929997666667,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,R,R,R,R,A,G,G,G,G,G
 gstat,8,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,A,A,
 gstat,12,,,,,,,,,,,,,,,,A,A,A,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,7,3,0,A
 family,CT-2,,4,0,2,R
 family,CT-3,,24,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,9,0,0,G
 family,CT-6,,23,0,0,G
 family,CT-7,,5,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,28,0,6,R
+family,SU-3,,21,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,,,,N
@@ -322,18 +323,18 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncu
 inexp,assets_avg,,,,,,,,,,,,,87918000,47283000,9846000,,179470000,64339500,44445500,34174000,28343500
 instat,assets_avg,,,,,,,,,,,,,G,G,G,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2016,eps,-396.7751194,-19274.811463046757,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives -19,274.8 (net income to common / weighted shares)"
-finding,IN-2,R,2016,shares_basic,172541.0608,3551.785714285714,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives 3,551.79 (WeightedAverageNumberOfSharesOutstandingBasic 2016-01-01..2016-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
-finding,IN-2,R,2016,shares_outstanding,231008.9718,4755.357142857143,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives 4,755.36 (CommonStockSharesOutstanding 2016-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
-finding,IN-2,R,2017,eps,-60.63500522,-2945.5685014061874,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives -2,945.57 (net income to common / weighted shares)"
-finding,IN-2,R,2017,shares_basic,431829.7641,8889.285714285714,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives 8,889.29 (WeightedAverageNumberOfSharesOutstandingBasic 2017-01-01..2017-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
-finding,IN-2,R,2017,shares_outstanding,617296.2236,12707.142857142857,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives 12,707.1 (CommonStockSharesOutstanding 2017-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
-finding,IN-2,R,2018,eps,-22.76543502,-1105.9147777211124,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives -1,105.91 (net income to common / weighted shares)"
-finding,IN-2,R,2018,shares_basic,1151218.941,23698.02857142857,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives 23,698 (WeightedAverageNumberOfSharesOutstandingBasic 2018-01-01..2018-12-31 (10-K 0001591956-19-000008) x split factor 0.0142857)"
-finding,IN-2,R,2018,shares_outstanding,1540042,31702.014285714286,"rescaled by 49 with no split or unit slip in the SEC filings; the README selection gives 31,702 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001591956-19-000008) x split factor 0.0142857)"
-finding,IN-2,R,2019,eps,-0.9164319599,-111.29763677757929,rescaled by 121 with no split or unit slip in the SEC filings; the README selection gives -111.298 (net income to common / weighted shares)
-finding,IN-2,R,2019,shares_basic,4671377.895,38464.42857142857,"rescaled by 121 with no split or unit slip in the SEC filings; the README selection gives 38,464.4 (WeightedAverageNumberOfSharesOutstandingBasic 2019-01-01..2019-12-31 (10-K 0001591956-20-000005) x split factor 0.0142857)"
-finding,IN-2,R,2019,shares_outstanding,3850105,31702.014285714286,"rescaled by 121 with no split or unit slip in the SEC filings; the README selection gives 31,702 (CommonStockSharesOutstanding 2019-12-31 (10-K 0001591956-20-000005) x split factor 0.0142857)"
+finding,IN-2,R,2016,eps,-27774.25835,-19274.811463046757,"no reported fact or documented sum of facts equals this value; the README selection gives -19,274.8 (net income to common / weighted shares)"
+finding,IN-2,R,2016,shares_basic,2464.872297,3551.785714285714,"no reported fact or documented sum of facts equals this value; the README selection gives 3,551.79 (WeightedAverageNumberOfSharesOutstandingBasic 2016-01-01..2016-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
+finding,IN-2,R,2016,shares_outstanding,3300.128169,4755.357142857143,"no reported fact or documented sum of facts equals this value; the README selection gives 4,755.36 (CommonStockSharesOutstanding 2016-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
+finding,IN-2,R,2017,eps,-4244.450365,-2945.5685014061874,"no reported fact or documented sum of facts equals this value; the README selection gives -2,945.57 (net income to common / weighted shares)"
+finding,IN-2,R,2017,shares_basic,6168.99663,8889.285714285714,"no reported fact or documented sum of facts equals this value; the README selection gives 8,889.29 (WeightedAverageNumberOfSharesOutstandingBasic 2017-01-01..2017-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
+finding,IN-2,R,2017,shares_outstanding,8818.51748,12707.142857142857,"no reported fact or documented sum of facts equals this value; the README selection gives 12,707.1 (CommonStockSharesOutstanding 2017-12-31 (10-K 0001591956-18-000014) x split factor 0.00178571)"
+finding,IN-2,R,2018,eps,-1593.580452,-1105.9147777211124,"no reported fact or documented sum of facts equals this value; the README selection gives -1,105.91 (net income to common / weighted shares)"
+finding,IN-2,R,2018,shares_basic,16445.98487,23698.02857142857,"no reported fact or documented sum of facts equals this value; the README selection gives 23,698 (WeightedAverageNumberOfSharesOutstandingBasic 2018-01-01..2018-12-31 (10-K 0001591956-19-000008) x split factor 0.0142857)"
+finding,IN-2,R,2018,shares_outstanding,22000.6,31702.014285714286,"no reported fact or documented sum of facts equals this value; the README selection gives 31,702 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001591956-19-000008) x split factor 0.0142857)"
+finding,IN-2,R,2019,eps,-64.1502372,-111.29763677757929,no reported fact or documented sum of facts equals this value; the README selection gives -111.298 (net income to common / weighted shares)
+finding,IN-2,R,2019,shares_basic,66733.96993,38464.42857142857,"no reported fact or documented sum of facts equals this value; the README selection gives 38,464.4 (WeightedAverageNumberOfSharesOutstandingBasic 2019-01-01..2019-12-31 (10-K 0001591956-20-000005) x split factor 0.0142857)"
+finding,IN-2,R,2019,shares_outstanding,55001.5,31702.014285714286,"no reported fact or documented sum of facts equals this value; the README selection gives 31,702 (CommonStockSharesOutstanding 2019-12-31 (10-K 0001591956-20-000005) x split factor 0.0142857)"
 finding,IN-2,A,2022,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2016,da,6187000,6200000,"Depreciation 1,100,000 + AmortizationOfIntangibleAssets 5,100,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001591956-18-000014))"
@@ -352,6 +353,12 @@ finding,CT-4,A,2023,cash,-957000,-751000,CFO + CFI + CFF vs change in cash: 21.5
 finding,CT-7,A,2021,retained_earnings,-23599000,-17289000,retained earnings change vs net income - dividends: 26.74% apart
 finding,CT-7,A,2022,retained_earnings,-204537000,-192801000,retained earnings change vs net income - dividends: 5.74% apart
 finding,CT-7,A,2023,retained_earnings,-27639000,-23330000,retained earnings change vs net income - dividends: 15.59% apart
+finding,SU-2,R,2016,shares,2464.872297,,"shares 2,465 is more than 100x away from the company median 947,063"
+finding,SU-2,R,2016,shares_basic,2464.872297,,"shares_basic 2,465 is more than 100x away from the company median 947,063"
+finding,SU-2,R,2016,shares_outstanding,3300.128169,,"shares_outstanding 3,300 is more than 100x away from the company median 947,063"
+finding,SU-2,R,2017,shares,6168.99663,,"shares 6,169 is more than 100x away from the company median 947,063"
+finding,SU-2,R,2017,shares_basic,6168.99663,,"shares_basic 6,169 is more than 100x away from the company median 947,063"
+finding,SU-2,R,2017,shares_outstanding,8818.51748,,"shares_outstanding 8,819 is more than 100x away from the company median 947,063"
 finding,SU-3,A,2021,shares_outstanding,908091.4714,440892.9714,"shares outstanding 908,091 is 2.06x the weighted count 440,893"
 finding,CP-1,A,2021,period_end,,,731 days between fiscal years 2019-12-31 and 2021-12-31: a year is missing inside the run
 finding,CP-3,A,2018,cash,341000,4598000,cash moved 0.0742x from the prior year

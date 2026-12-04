@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BW
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,100698251719.12315
 meta,fingerprint_rows,,824304296071.80957
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2607201504619.7886
 meta,sha256,,e0204b0afa962c5acde9582e9e96b8709965e691292da98536516a592df47615
 meta,rows,,14
 meta,status,,A
-meta,counts,,940;56;0
+meta,counts,,1025;56;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,5.5950875,5.423863099999999,5.3487070999999995,5.0129,4.6935,,31.514,48.71,82.391,88.256,89.011,91.717,105.421,145.446
 grid,8,value,,,,,,,1767651000,1486029000,1757295000,1578263000,1557735000,1062388000,859111000,566317000,723363000,889815000,999354000,717333000,587676000,985921000
-grid,9,unconfirmed,,,,,,,,,1670325000,1607195666.6666667,1631097666.6666667,,,829272000,716263666.6666666,726498333.3333334,,,,
+grid,9,value,,,,,,,,,1670325000,1607195666.6666667,1631097666.6666667,,,829272000,716263666.6666666,726498333.3333334,,,,
 grid,10,value,,,,,,,,,,,1.0622686987333332,,,1.0698666933,1.0462074574,0.9483940941666668,,,,
 grid,11,value,,,,,,,,,,0.0940555306,0.06403902505666667,,,0.1335737384,0.2820395019,0.2618258075,,,,
 grid,12,value,,,,,,,,,,0.009137025656666667,-0.006632380406666667,,,-0.12750113894,-0.09530943543999999,-0.03771519917266667,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,G,G,G,G,G,,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,G,G,G,G,A,G,G,G,G,A,G,A,G,G
-gstat,9,,,,,,,,,,A,A,A,,,A,A,A,,,,
+gstat,9,,,,,,,,,,G,G,A,,,G,G,A,,,,
 gstat,10,,,,,,,,,,,,A,,,G,G,A,,,,
 gstat,11,,,,,,,,,,,A,A,,,A,A,A,,,,
 gstat,12,,,,,,,,,,,A,A,,,A,A,A,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,10,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,13,0,0,G
 family,CT-2,,13,1,0,A
 family,CT-3,,38,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,12,1,0,A
 family,CT-6,,33,5,0,A
 family,CT-7,,5,6,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,51,0,0,G
+family,SU-3,,34,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,6,0,A
@@ -344,6 +345,8 @@ finding,IN-3d,A,2022,debt,368450000,,"FinanceLeaseLiability at 2022-12-31 is not
 finding,IN-3d,A,2023,debt,371616000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 109 other balances at that date"
 finding,IN-3d,A,2024,debt,495509000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-16), whose comparative balance sheet re-reports 99 other balances at that date"
 finding,IN-3d,A,2024,debt,495509000,,"SeniorNotes at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-16), whose comparative balance sheet re-reports 99 other balances at that date"
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:160141000>103473000:0001630805-18-000132
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:145506000>61298000:0001630805-19-000020; LinesOfCreditCurrent:145506000>61298000:0001630805-20-000026
 finding,CT-2,A,2016,gross_profit,-179117000,179117000,"gross profit vs revenue - cost: 200.00% apart; ruling X3: the filer reports this gross profit itself (0001630805-17-000017), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
 finding,CT-4,A,2014,cash,38811000,27341000,CFO + CFI + CFF vs change in cash: 29.55% apart
 finding,CT-4,A,2015,cash,178157000,146533000,CFO + CFI + CFF vs change in cash: 17.75% apart
@@ -376,5 +379,3 @@ finding,CP-2,A,2024,revenue,717333000,,"restated: RevenueFromContractWithCustome
 finding,CP-3,A,2016,debt,24041000,2005000,debt moved 12x from the prior year
 finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-08-09 0001630805-18-000104 first period 2018-06-30 (discontinued_operations, 2017-04-01..2017-06-30 349,829,000 > 306,231,000); 2023-11-09 0001630805-23-000030 first period 2023-09-30 (discontinued_operations, 2022-01-01..2022-09-30 639,938,000 > 611,494,000); 2025-03-31 0001630805-25-000007 first period 2024-12-31 (discontinued_operations, 2022-01-01..2022-12-31 847,918,000 > 609,437,000); 2026-03-16 0001630805-26-000018 first period 2025-12-31 (discontinued_operations, 2023-01-01..2023-12-31 727,315,000 > 587,448,000)"
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:160141000>103473000:0001630805-18-000132
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:145506000>61298000:0001630805-19-000020; LinesOfCreditCurrent:145506000>61298000:0001630805-20-000026

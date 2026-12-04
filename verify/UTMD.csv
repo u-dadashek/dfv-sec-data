@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,UTMD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,16626663388.937323
 meta,fingerprint_rows,,132309409166.07217
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,506314037236.07056
 meta,sha256,,fe153ce2b17e02b3b3e9b3d0a5a51c32d0678655601ec31485aee02baf41bf0e
 meta,rows,,18
 meta,status,,A
-meta,counts,,1166;48;0
+meta,counts,,1283;48;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,3.621,3.631,3.677,3.728,3.747,3.752,3.751,3.718,3.73,3.721,3.658,3.647,3.637,3.629,3.503,3.24,3.175
 grid,8,value,,,25916000,25121000,37860000,41552000,40493000,41278000,40157000,39298000,41414000,41998000,46904000,42178000,49054000,52281000,50224000,40903000,38520000,34918000
-grid,9,unconfirmed,,,,,29632333.333333332,34844333.333333336,39968333.333333336,41107666.666666664,40642666.666666664,40244333.333333336,40289666.666666664,40903333.333333336,43438666.666666664,43693333.333333336,46045333.333333336,47837666.666666664,50519666.666666664,47802666.666666664,43215666.666666664,38113666.666666664
+grid,9,value,,,,,29632333.333333332,34844333.333333336,39968333.333333336,41107666.666666664,40642666.666666664,40244333.333333336,40289666.666666664,40903333.333333336,43438666.666666664,43693333.333333336,46045333.333333336,47837666.666666664,50519666.666666664,47802666.666666664,43215666.666666664,38113666.666666664
 grid,10,value,,,,,,,0.5664886571,0.5220040239666667,0.5083909168999999,0.5053507304666667,0.4986895055333333,0.47706854289999995,0.4580863114,0.42158382326666666,0.4199692419666667,0.4162735627,0.4184565272666667,0.3803274564333334,0.3395874607666667,0.3034139703666667
 grid,11,value,,,,,,0.3484897030333333,0.3528321079666667,0.3806915573,0.40097788430000003,0.43599997593333334,0.4676669246666667,0.5036609048666666,0.4932290726333333,0.4683822138666667,0.476699019,0.5499209381666667,0.6434476312666667,0.6583323500666667,0.6378736798333334,0.5578560843666667
 grid,12,value,,,,,,0.2461762099,0.23669162026666665,0.2692705085666666,0.2825338025,0.32681976766666665,,,,0.2715010703333333,0.2661767536,0.32463529883333336,0.38791743710000004,0.4030434257666667,0.4100429387666667,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,G,G,A,A,A,A,A,A,A,G,A,A,A,A,A
 gstat,12,,,,,,,G,G,A,A,A,,,,A,G,A,A,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,18,0,0,G
 family,CT-3,,40,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,17,1,0,A
 family,CT-6,,48,0,0,G
 family,CT-7,,9,6,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,68,0,0,G
+family,SU-3,,49,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -348,6 +349,8 @@ finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (sho
 finding,IN-3b,A,2014,debt,5065,3899065,"NotesPayableCurrent 3,894,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3b,A,2014,debt,5065,3894000,"NotesPayableCurrent 3,894,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2023,debt,0,295000,"LongTermDebtAndCapitalLeaseObligations 295,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:282000>0:0001096906-25-000308
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:225000>0:0001096906-26-000395
 finding,CT-4,A,2014,cash,5994000,4879000,CFO + CFI + CFF vs change in cash: 18.60% apart
 finding,CT-4,A,2015,cash,4664000,4004000,CFO + CFI + CFF vs change in cash: 14.15% apart
 finding,CT-4,A,2016,cash,4886000,3018000,CFO + CFI + CFF vs change in cash: 38.23% apart
@@ -368,5 +371,3 @@ finding,CP-3,A,2011,debt,21672000,1124000,debt moved 19.3x from the prior year
 finding,CP-3,A,2014,debt,5065,9117000,debt moved 0.000556x from the prior year
 finding,CP-4,A,2016,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2019,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:282000>0:0001096906-25-000308
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:225000>0:0001096906-26-000395

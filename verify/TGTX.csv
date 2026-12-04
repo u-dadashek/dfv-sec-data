@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TGTX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,28412570844.540623
 meta,fingerprint_rows,,43513996144.882248
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,900989993215.63855
 meta,sha256,,18194ee93ff1cef9b06a70e5d5bb6af31d21a8f84f3669e27ef5f948442cb10c
 meta,rows,,16
 meta,status,,R
-meta,counts,,917;45;1
+meta,counts,,973;45;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,115.333693,132.222753,135.411258,141.955112,145.317418,144.316786,151.159605
 grid,8,value,,,,,,,,,,152000,152000,152000,152000,152000,6689000,2785000,233662000,329004000,616287000,897763000
-grid,9,unconfirmed,,,,,,,,,,,,152000,152000,152000,2331000,3208666.6666666665,81045333.33333333,188483666.66666666,392984333.3333333,614351333.3333334
+grid,9,value,,,,,,,,,,,,152000,152000,152000,2331000,3208666.6666666665,81045333.33333333,188483666.66666666,392984333.3333333,614351333.3333334
 grid,10,value,,,,,,,,,,,,0.0018280754666666667,0.0016366859929999999,0.0010992224715333334,0.0049753119551999994,0.007803559795866667,0.3054328592603333,0.542748875527,0.7898889585000001,0.7208073462
 grid,11,value,,,,,,,,,,,,,,,,,0.7095565571766667,1.0423585094466665,1.2025629344,0.7773302451333333
 grid,12,value,,,,,,,-0.6702858806099999,-2.093360086766667,-2.2610443473333333,,,,-7.218365206333334,-8.209449350666667,-6.818221761666667,-6.671574613333334,-3.2882208449333334,-1.8133820659766666,-0.19556007074333334,-0.08619375177666666
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,12,,,,,,,,A,A,A,,,,G,G,G,G,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,9,0,0,G
 family,CT-2,,6,0,0,G
 family,CT-3,,37,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,1,R
 family,CT-6,,38,1,0,A
 family,CT-7,,10,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,37,0,0,G
+family,SU-3,,19,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -359,6 +360,7 @@ finding,IN-3b,A,2019,debt,29160000,30000000,"OtherLongTermDebt 30,000,000 is rep
 finding,IN-3b,A,2021,debt,67763000,70000000,"OtherLongTermDebt 70,000,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3d,A,2022,debt,71135000,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-29), whose comparative balance sheet re-reports 58 other balances at that date"
 finding,IN-3d,A,2023,debt,100403000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-03), whose comparative balance sheet re-reports 58 other balances at that date"
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:18350000>67000:0001654954-19-002189; NotesPayable:18417000>67000:0001654954-19-002189
 finding,CT-5,R,2022,eps,-1.46,-1.652831554079499,EPS vs net income to common / weighted shares: 11.67% apart
 finding,CT-6,A,2013,cfo,-10824231,-10739110,four quarters vs the year: 0.79% apart
 finding,CT-7,A,2022,retained_earnings,-198335000,-223812000,retained earnings change vs net income - dividends: 11.38% apart
@@ -367,4 +369,3 @@ finding,CP-4,A,2013,cfo,,,cfo changes definition from total operating cash flow 
 finding,CP-4,A,2017,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2019,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2023,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:18350000>67000:0001654954-19-002189; NotesPayable:18417000>67000:0001654954-19-002189

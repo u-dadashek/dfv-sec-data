@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PSIX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,49315853148.648582
 meta,fingerprint_rows,,346912495033.45245
 meta,fingerprint_cols,,1199946446182.175
-meta,sha256,,6669780f93ce2682048b7c2cc6ef21ad3585154b0424c4c9506f7733b2de30d2
+meta,sha256,,62819b2472e33d4e5cd0fc1c3f1219649aa7dfa36140bd3741092f05d506e01e
 meta,rows,,18
 meta,status,,R
-meta,counts,,1136;33;2
+meta,counts,,1229;33;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,10.705,10.808,10.931,13.787,18.585,21.512,22.872,22.908,22.938,22.96,22.983,23.022,23.066
 grid,8,value,,,82902000,100521000,154969000,202342000,237842000,347580000,362387000,339465000,416616000,496038000,546076000,417639000,456255000,481333000,458973000,475967000,722405000,674434000
-grid,9,unconfirmed,,,,,112797333.33333333,152610666.66666666,198384333.33333334,262588000,315936333.3333333,349810666.6666667,372822666.6666667,417373000,486243333.3333333,486584333.3333333,473323333.3333333,451742333.3333333,465520333.3333333,472091000,552448333.3333334,624268666.6666666
+grid,9,value,,,,,112797333.33333333,152610666.66666666,198384333.33333334,262588000,315936333.3333333,349810666.6666667,372822666.6666667,417373000,486243333.3333333,486584333.3333333,473323333.3333333,451742333.3333333,465520333.3333333,472091000,552448333.3333334,624268666.6666666
 grid,10,value,,,,,,,2.379986109666667,2.158161261,1.7127491373333334,1.3492699023333332,1.2968329906666665,1.524707301,1.7619581796666666,1.6849743783333333,1.5894271916666665,1.503435061,1.543977913,1.541669776,1.6641250920000001,1.6483188653333334
 grid,11,value,,,,,,0.34936672636666666,0.37260122836666665,0.3359432553333333,0.2702218930333333,0.18395016856666666,0.1654890715,0.17349167483333336,0.2425519477,0.2478168222,0.22697367776666666,0.22068588596666663,0.2815311732333333,0.4064235135,0.4672751514,0.48155431249999997
 grid,12,value,,,,,,0.04773452917999999,-0.008773481690000003,-0.02962247891,-0.06012904218666667,0.02060333568666667,0.02263437159333333,0.037383458380000005,-0.0018463191099999988,-0.013307501616666667,-0.07598153185333334,-0.10398938841666666,0.02464850804666666,0.18389181644666666,0.20705541296666666,0.21565241543333333
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,G,G,G,A,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,A,A,A,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,G,G,A,A,A,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,G,G,R,R,R,R,G,G,A,A,A,G,G,G,G
 gstat,12,,,,,,,G,G,A,A,A,A,G,G,A,A,A,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,5,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,16,0,2,R
 family,CT-3,,47,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,13,0,0,G
 family,CT-6,,45,3,0,A
 family,CT-7,,13,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,56,0,0,G
+family,SU-3,,37,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -338,6 +339,11 @@ finding,IN-3b,A,2024,debt,120184000,120314000,"LongTermDebtAndCapitalLeaseObliga
 finding,IN-3b,A,2024,debt,120184000,120877000,"NotesPayableCurrent 693,000 is reported at this date but not in debt (LongTermDebtCurrent + ShortTermBorrowings + LongTermDebtNoncurrent + FinanceLeaseLiability)"
 finding,IN-3d,A,2017,debt,91494000,,"ShortTermBorrowings at 2017-12-31 is not reported again by the next 10-K (filed 2019-12-27), whose comparative balance sheet re-reports 87 other balances at that date"
 finding,IN-3d,A,2023,debt,145174000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-24), whose comparative balance sheet re-reports 94 other balances at that date"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:17933000>9000000:0001193125-14-403670
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:71000000>5695000:0001193125-15-091420; LongTermDebt:80391000>5695000:0001137091-19-000016; LongTermLineOfCredit:78030000>5695000:0001137091-19-000016; LongTermLineOfCredit:78030000>5695000:0001193125-15-091420
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:97000000>53820000:0001193125-16-482422; LongTermDebt:151104000>53820000:0001137091-19-000016; LongTermLineOfCredit:97299000>53820000:0001137091-19-000016; LongTermLineOfCredit:97299000>53820000:0001193125-16-482422
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:96617000>1617000:0001628280-26-013207; LongTermLineOfCredit:95000000>1617000:0001628280-26-013207; NotesPayable:2810000>1617000:0001628280-26-013207
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:37719000>3801000:0001628280-26-071065; LongTermLineOfCredit:35000000>3801000:0001628280-26-071065
 finding,CT-2,R,2014,gross_profit,67045000,64040000,gross profit vs revenue - cost: 4.48% apart
 finding,CT-2,R,2015,gross_profit,62834000,51239000,gross profit vs revenue - cost: 18.45% apart
 finding,CT-4,A,2020,cash,24264000,20965000,CFO + CFI + CFF vs change in cash: 13.60% apart
@@ -352,8 +358,3 @@ finding,CP-3,A,2013,cash,6306000,543000,cash moved 11.6x from the prior year
 finding,CP-3,A,2020,cash,20968000,3000,cash moved 6.99e+03x from the prior year
 finding,CP-4,A,2014,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2014,revenue,,,revenue changes definition from goods and services revenue lines to a revenue total tag
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermLineOfCredit:17933000>9000000:0001193125-14-403670
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:71000000>5695000:0001193125-15-091420; LongTermDebt:80391000>5695000:0001137091-19-000016; LongTermLineOfCredit:78030000>5695000:0001137091-19-000016; LongTermLineOfCredit:78030000>5695000:0001193125-15-091420
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:97000000>53820000:0001193125-16-482422; LongTermDebt:151104000>53820000:0001137091-19-000016; LongTermLineOfCredit:97299000>53820000:0001137091-19-000016; LongTermLineOfCredit:97299000>53820000:0001193125-16-482422
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:96617000>1617000:0001628280-26-013207; LongTermLineOfCredit:95000000>1617000:0001628280-26-013207; NotesPayable:2810000>1617000:0001628280-26-013207
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtAndCapitalLeaseObligations:37719000>3801000:0001628280-26-071065; LongTermLineOfCredit:35000000>3801000:0001628280-26-071065

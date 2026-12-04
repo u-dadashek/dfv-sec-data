@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,PALX
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,293519715.02576327
 meta,fingerprint_rows,,419286545.87090552
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,8726220655.7372913
 meta,sha256,,029d7468d78dcea09998fb5b6c25aa304707bb3bee01eeb75d68d36a5cfedd95
 meta,rows,,4
 meta,status,,R
-meta,counts,,180;10;6
+meta,counts,,205;10;6
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,5,1.523566,6.710995,27.636539
 grid,8,value,,,,,,,,,,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,4,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,5,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,0,0,G
 family,CT-6,,5,1,0,A
 family,CT-7,,1,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,16,0,0,G
+family,SU-3,,9,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -330,11 +331,11 @@ finding,IN-2,R,2024,eps,-0.09517145959,-0.029,no reported fact or documented sum
 finding,IN-2,A,2024,shares_basic,1523566,5000000,"equals WeightedAverageNumberOfDilutedSharesOutstanding, which the README does not list for shares_basic (undocumented tag); the README selection gives 5e+06 (WeightedAverageNumberOfSharesOutstandingBasic 2024-01-01..2024-12-31 (10-K 0001013762-25-004263))"
 finding,IN-2,A,2024,shares_diluted,1523566,5000000,"equals WeightedAverageNumberOfDilutedSharesOutstanding, which the README does not list for shares_diluted (undocumented tag); the README selection gives 5e+06 (WeightedAverageNumberOfDilutedSharesOutstanding 2024-01-01..2024-12-31 (10-K 0001013762-25-004263))"
 finding,IN-2,R,2024,shares_outstanding,1523566,5000000,no reported fact or documented sum of facts equals this value; the README selection gives 5e+06 (CommonStockSharesOutstanding 2024-12-31 (10-K 0001013762-25-004263))
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:79563>10000:0001213900-24-028690
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:275000>0:0001213900-25-044348
 finding,CT-6,A,2024,net_income,-145866,-16198,"four quarters vs the year: 88.90% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2025,retained_earnings,-2923955,-3163196,retained earnings change vs net income - dividends: 7.56% apart
 finding,SU-3,A,2025,shares_outstanding,18770686,6710995,"shares outstanding 18,770,686 is 2.80x the weighted count 6,710,995; ruling X2: both counts are the filing's own facts as filed (0001493152-26-014270)"
 finding,CP-2,A,2024,net_income,-145866,,"restated: NetIncomeLoss first filed -145,866 (2025-03-28), latest -16,198 (2026-03-31)"
 finding,CP-3,A,2025,cash,8121445,134657,cash moved 60.3x from the prior year
 finding,CP-3,A,2025,total_assets,8434145,29180,total_assets moved 289x from the prior year
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:79563>10000:0001213900-24-028690
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:275000>0:0001213900-25-044348

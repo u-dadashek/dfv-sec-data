@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WWR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,3687780390.236516
-meta,fingerprint_rows,,6499827969.8231802
-meta,fingerprint_cols,,136997162041.65384
-meta,sha256,,44616ae2a47e8480152b2d1ad365fe01ce2fa4f39afcea2fe4760167c954b2ea
+meta,fingerprint,,3552735191.8965158
+meta,fingerprint_rows,,4303197961.9231806
+meta,fingerprint_cols,,134701393919.87381
+meta,sha256,,58983c02e6cd8a6bcac1c306364a075b67a2bcb0396214975cd8ce442f242265
 meta,rows,,18
 meta,status,,R
-meta,counts,,875;76;4
+meta,counts,,926;76;6
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,8.79919,32.653089,44.9095,52.037463,58.538139,86.023787,130.774682
 grid,8,value,,,4673169,,,,,,,,,0,0,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,1,0,0,G
 family,CT-3,,31,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,1,R
 family,CT-6,,29,0,0,G
 family,CT-7,,13,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,0,0,3,R
-family,SU-3,,0,1,0,A
+family,SU-2,,33,0,5,R
+family,SU-3,,18,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -332,7 +333,7 @@ finding,IN-2,A,2010,net_income_common,-11803719,-10354567,"equals NetIncomeLossA
 finding,IN-2,A,2010,operating_income,-12149192,-10700040,"equals OperatingIncomeLoss 2010-01-01..2010-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.07e+07 (OperatingIncomeLoss 2010-01-01..2010-12-31 (10-K 0001047469-12-002438))"
 finding,IN-2,A,2010,pretax_income,-11803719,-10354567,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2010-01-01..2010-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.03546e+07 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2010-01-01..2010-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2010,retained_earnings,-140749548,-135378138,"equals RetainedEarningsAccumulatedDeficit 2010-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.35378e+08 (RetainedEarningsAccumulatedDeficit 2010-12-31 (10-K 0001047469-12-002438))"
-finding,IN-2,A,2010,shares_outstanding,92430306,15405.051,"share basis differs from the SEC split chain by 6000; the README selection gives 15,405.1 (CommonStockSharesOutstanding 2010-12-31 (10-K 0001047469-12-002438) x split factor 0.000166667)"
+finding,IN-2,A,2010,shares_outstanding,1848606.12,15405.051,"share basis differs from the SEC split chain by 120; the README selection gives 15,405.1 (CommonStockSharesOutstanding 2010-12-31 (10-K 0001047469-12-002438) x split factor 0.000166667)"
 finding,IN-2,A,2010,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2010,tangible_equity,27305457,32676867,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 3.26769e+07 (equity - goodwill and intangibles)"
 finding,IN-2,A,2010,total_assets,37190105,42561515,"equals Assets 2010-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives 4.25615e+07 (Assets 2010-12-31 (10-K 0001047469-12-002438))"
@@ -345,7 +346,7 @@ finding,IN-2,A,2011,net_income_common,-11065842,-11199397,"equals NetIncomeLossA
 finding,IN-2,A,2011,operating_income,-11242194,-11375749,"equals OperatingIncomeLoss 2011-01-01..2011-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.13757e+07 (OperatingIncomeLoss 2011-01-01..2011-12-31 (10-K 0001047469-12-002438))"
 finding,IN-2,A,2011,pretax_income,-11065842,-11199397,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2011-01-01..2011-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.11994e+07 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2011-01-01..2011-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2011,retained_earnings,-151815390,-146577535,"equals RetainedEarningsAccumulatedDeficit 2011-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.46578e+08 (RetainedEarningsAccumulatedDeficit 2011-12-31 (10-K 0001047469-12-002438))"
-finding,IN-2,A,2011,shares_outstanding,9400501,15667.501,"share basis differs from the SEC split chain by 600; the README selection gives 15,667.5 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001047469-12-002438) x split factor 0.000166667)"
+finding,IN-2,A,2011,shares_outstanding,188010.02,15667.501,"share basis differs from the SEC split chain by 12; the README selection gives 15,667.5 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001047469-12-002438) x split factor 0.000166667)"
 finding,IN-2,A,2011,tangible_equity,18173438,23411293,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 2.34113e+07 (equity - goodwill and intangibles)"
 finding,IN-2,A,2011,total_assets,26167074,31404929,"equals Assets 2011-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives 3.14049e+07 (Assets 2011-12-31 (10-K 0001047469-12-002438))"
 finding,IN-2,A,2012,cash,4666000,4664596,"equals CashAndCashEquivalentsAtCarryingValue 2012-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives 4.6646e+06 (CashAndCashEquivalentsAtCarryingValue 2012-12-31 (10-K 0001047469-13-002966))"
@@ -360,7 +361,7 @@ finding,IN-2,A,2012,net_income_common,-19360853,-15624373,"equals NetIncomeLossA
 finding,IN-2,A,2012,operating_income,-19572782,-15836302,"equals OperatingIncomeLoss 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.58363e+07 (OperatingIncomeLoss 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,pretax_income,-19360853,-15624373,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.56244e+07 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,retained_earnings,-171176243,-162201908,"equals RetainedEarningsAccumulatedDeficit 2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.62202e+08 (RetainedEarningsAccumulatedDeficit 2012-12-31 (10-K 0001047469-13-002966))"
-finding,IN-2,A,2012,shares_outstanding,16150163,26916.93833333333,"share basis differs from the SEC split chain by 600; the README selection gives 26,916.9 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001047469-13-002966) x split factor 0.00166667)"
+finding,IN-2,A,2012,shares_outstanding,323003.26,26916.93833333333,"share basis differs from the SEC split chain by 12; the README selection gives 26,916.9 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001047469-13-002966) x split factor 0.00166667)"
 finding,IN-2,A,2012,short_term_debt,10112140,5112140,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,IN-2,A,2012,tangible_equity,36170000,45143377,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 4.51434e+07 (equity - goodwill and intangibles)"
 finding,IN-2,A,2012,total_assets,49604435,58578770,"equals Assets 2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives 5.85788e+07 (Assets 2012-12-31 (10-K 0001047469-13-002966))"
@@ -377,7 +378,7 @@ finding,IN-2,A,2013,equity,25244000,25243388,"equals StockholdersEquity 2013-12-
 finding,IN-2,A,2013,interest_expense,408000,408062,"equals InterestExpense 2013-01-01..2013-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives 408,062 (InterestExpense 2013-01-01..2013-12-31 (10-K 0001047469-14-003100))"
 finding,IN-2,A,2013,issuance,3600000,3599432,"equals ProceedsFromIssuanceOfCommonStock 2013-01-01..2013-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives 3.59943e+06 (ProceedsFromIssuanceOfCommonStock 2013-01-01..2013-12-31 (10-K 0001047469-14-003100))"
 finding,IN-2,A,2013,retained_earnings,-191470000,-191470046,"equals RetainedEarningsAccumulatedDeficit 2013-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives -1.9147e+08 (RetainedEarningsAccumulatedDeficit 2013-12-31 (10-K 0001047469-14-003100))"
-finding,IN-2,A,2013,shares_outstanding,19820258,33033.76333333333,"share basis differs from the SEC split chain by 600; the README selection gives 33,033.8 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001047469-14-003100) x split factor 0.00166667)"
+finding,IN-2,A,2013,shares_outstanding,396405.16,33033.76333333333,"share basis differs from the SEC split chain by 12; the README selection gives 33,033.8 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001047469-14-003100) x split factor 0.00166667)"
 finding,IN-2,A,2013,tangible_equity,25244000,25243388,"equals equity - goodwill and intangibles, not the README selection; the README selection gives 2.52434e+07 (equity - goodwill and intangibles)"
 finding,IN-2,A,2013,total_assets,36655000,36654817,"equals Assets 2013-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives 3.66548e+07 (Assets 2013-12-31 (10-K 0001047469-14-003100))"
 finding,IN-2,A,2013,total_liabilities,11411000,11411429,"equals Liabilities 2013-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives 1.14114e+07 (Liabilities 2013-12-31 (10-K 0001047469-14-003100))"
@@ -390,9 +391,11 @@ finding,IN-3d,A,2024,debt,15000,,"FinanceLeaseLiability at 2024-12-31 is not rep
 finding,CT-4,A,2017,cash,449000,745000,CFO + CFI + CFF vs change in cash: 39.73% apart
 finding,CT-4,A,2020,cash,44658000,48445000,CFO + CFI + CFF vs change in cash: 7.82% apart
 finding,CT-5,R,2020,eps,-1.58,-2.6791102362831123,EPS vs net income to common / weighted shares: 41.03% apart
-finding,SU-2,R,2014,shares_outstanding,41987.78167,,"shares_outstanding 41,988 is more than 100x away from the company median 44,909,500"
-finding,SU-2,R,2015,shares_outstanding,90443.72,,"shares_outstanding 90,444 is more than 100x away from the company median 44,909,500"
-finding,SU-2,R,2016,shares_outstanding,333347.88,,"shares_outstanding 333,348 is more than 100x away from the company median 44,909,500"
+finding,SU-2,R,2011,shares_outstanding,188010.02,,"shares_outstanding 188,010 is more than 100x away from the company median 35,279,563"
+finding,SU-2,R,2012,shares_outstanding,323003.26,,"shares_outstanding 323,003 is more than 100x away from the company median 35,279,563"
+finding,SU-2,R,2014,shares_outstanding,41987.78167,,"shares_outstanding 41,988 is more than 100x away from the company median 35,279,563"
+finding,SU-2,R,2015,shares_outstanding,90443.72,,"shares_outstanding 90,444 is more than 100x away from the company median 35,279,563"
+finding,SU-2,R,2016,shares_outstanding,333347.88,,"shares_outstanding 333,348 is more than 100x away from the company median 35,279,563"
 finding,SU-3,A,2020,shares_outstanding,19171859,8799190,"shares outstanding 19,171,859 is 2.18x the weighted count 8,799,190"
 finding,CP-3,A,2011,cash,2890263,15386472,cash moved 0.188x from the prior year
 finding,CP-3,A,2012,debt,11062140,515161,debt moved 21.5x from the prior year

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BOLD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,782744837.40482402
 meta,fingerprint_rows,,1592946086.7063642
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,35625451413.920448
 meta,sha256,,bfa7bda30a0e3917057aa2ea251ce589e2a0480f3707a159f9e52be36969c8da
 meta,rows,,4
 meta,status,,R
-meta,counts,,217;3;2
+meta,counts,,241;2;3
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,,,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,1.216,16.984,22.36,23.109
 grid,8,value,,,,,,,,,,,,,,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -35,14 +35,14 @@ grid,21,value,,,,,,,,,,,,,,,,,,,,
 grid,22,value,,,,,,,,,,,,,,,,,106.82072368421052,12.153144135657088,7.024105545617173,2.7519148383746592
 grid,23,value,,,,,,,,,,,,,,,,,,,,
 grid,24,value,,,,,,,,,,,,,,,,,,,,
-grid,25,value,,,,,,,,,,,,,,,,,-104.5082237,8.869642016,4.412075134,2.670907439
-grid,26,value,,,,,,,,,,,,,,,,,-104.5082237,8.869642016,4.412075134,2.670907439
+grid,25,value,,,,,,,,,,,,,,,,,-104.5082237,8.869642016015073,4.412075134168157,2.670907439
+grid,26,value,,,,,,,,,,,,,,,,,-104.5082237,8.869642016015073,4.412075134168157,2.670907439
 grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
-grid,32,value,,,,,,,,,,,,,,,,,,,,35.72637704066667
+grid,32,value,,,,,,,,,,,,,,,,,,,,35.72637704079289
 grid,33,value,,,,,,,,,,,,,,,,,-44.27549342105263,-4.249941121055111,-2.7862701252236137,-2.4716344281448785
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,,-62773666.666666664,-63866333.333333336
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
@@ -164,12 +164,13 @@ panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,737.9161,,G
 panel,C18,value,2253.01034,,G
-family,IN-2,,107,2,0,A
+family,IN-2,,107,1,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,3,1,0,A
 family,CT-2,,,,,N
 family,CT-3,,8,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,0,0,G
 family,CT-6,,8,0,0,G
 family,CT-7,,2,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,0,0,1,R
-family,SU-3,,0,0,1,R
+family,SU-2,,15,0,1,R
+family,SU-3,,9,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -311,7 +312,7 @@ inexp,retained_earnings,,,,,,,,,,,,,,,,,,-136109000,-201472000,-259669000,-30228
 instat,retained_earnings,,,,,,,,,,,,,,,,,,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0000950170-25-045725,RetainedEarningsAccumulatedDeficit|0000950170-25-045725,RetainedEarningsAccumulatedDeficit|0001193125-26-097543,RetainedEarningsAccumulatedDeficit|0001193125-26-454406
 inexp,shares_outstanding,,,,,,,,,,,,,,,,,,1248000,22300000,22407000,23109000
-instat,shares_outstanding,,,,,,,,,,,,,,,,,,G,A,G,G
+instat,shares_outstanding,,,,,,,,,,,,,,,,,,G,R,G,G
 insrc,shares_outstanding,,,,,,,,,,,,,,,,,,CommonStockSharesOutstanding|0000950170-25-045725,CommonStockSharesOutstanding|0000950170-25-045725,CommonStockSharesOutstanding|0001193125-26-097543,CommonStockSharesOutstanding|0001193125-26-454406
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,2195000,0,3167000,0
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,G,A,G,G
@@ -323,7 +324,7 @@ inexp,assets_avg,,,,,,,,,,,,,,,,,,,168151500,181734000,116157500
 instat,assets_avg,,,,,,,,,,,,,,,,,,,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|
 finding,IN-2,A,2024,operating_lease_current,,0,"blank, while the filing reports zero (OperatingLeaseLiabilityCurrent 2024-12-31 (10-Q 0000950170-25-067496))"
-finding,IN-2,A,2024,shares_outstanding,22300,22300000,share basis differs from the SEC split chain by 0.001; the README selection gives 2.23e+07 (CommonStockSharesOutstanding 2024-12-31 (10-K 0000950170-25-045725) x 1000 (unit repair))
+finding,IN-2,R,2024,shares_outstanding,22300,22300000,rescaled by 0.001 with no split or unit slip in the SEC filings; the README selection gives 2.23e+07 (CommonStockSharesOutstanding 2024-12-31 (10-K 0000950170-25-045725) x 1000 (unit repair))
 finding,CT-1,A,2023,total_assets,129894000,129894000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 247,617,000), which the liabilities and equity leave out"
 finding,SU-2,R,2024,shares_outstanding,22300,,"shares_outstanding 22,300 is more than 100x away from the company median 22,360,000"
 finding,SU-3,R,2024,shares_outstanding,22300,16984000,"shares outstanding 22,300 is 0.00x the weighted count 16,984,000"

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SGLA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,2283054402.637959
 meta,fingerprint_rows,,4901402900.7570438
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,51109103979.724289
 meta,sha256,,b505476e6e4022b0da1ba20063fdcd67a198b857fc4ed61643b9f99cfcf42679
 meta,rows,,8
 meta,status,,R
-meta,counts,,407;36;8
+meta,counts,,429;37;8
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,,,,,12-31,12-31,12-31,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,,,,,,,,,,,,0.002920158732,1.460364,,,161.809738,161.918478,162.093238
 grid,8,value,,,,,,,,,,,,,,,,636482,2088028,1338300,1422451,2202984
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,1354270,1616259.6666666667,
+grid,9,value,,,,,,,,,,,,,,,,,,1354270,1616259.6666666667,
 grid,10,value,,,,,,,,,,,,,,,,,,,0.3754246769666667,
 grid,11,value,,,,,,,,,,,,,,,,,,-0.14736984434,-0.14983552700666666,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,A,A,A,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,A,A,A,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,R,R,,,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,G,G,G,A,A
-gstat,9,,,,,,,,,,,,,,,,,,,A,A,
+gstat,9,,,,,,,,,,,,,,,,,,,G,A,
 gstat,10,,,,,,,,,,,,,,,,,,,,A,
 gstat,11,,,,,,,,,,,,,,,,,,,A,A,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,5,0,0,G
 family,CT-2,,5,0,0,G
 family,CT-3,,16,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,1,0,A
 family,CT-6,,7,9,0,A
 family,CT-7,,5,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,7,R
-family,SU-3,,0,0,1,R
+family,SU-2,,14,0,7,R
+family,SU-3,,8,1,1,R
 family,SU-4,,0,3,0,A
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -360,6 +361,7 @@ finding,SU-2,R,2021,shares_outstanding,1460079,,"shares_outstanding 1,460,079 is
 finding,SU-2,R,2022,shares,1460364,,"shares 1,460,364 is more than 100x away from the company median 161,809,738"
 finding,SU-2,R,2022,shares_basic,1460364,,"shares_basic 1,460,364 is more than 100x away from the company median 161,809,738"
 finding,SU-2,R,2022,shares_outstanding,1460535,,"shares_outstanding 1,460,535 is more than 100x away from the company median 161,809,738"
+finding,SU-3,A,2021,shares_basic,2920.158732,1460364,"shares_basic 2,920 against FY2022's 1,460,364 (500.1x): a product of the filer's splits (0.002, 111); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)"
 finding,SU-3,R,2021,shares_outstanding,1460079,2920.158732,"shares outstanding 1,460,079 is 500.00x the weighted count 2,920"
 finding,SU-4,A,2020,period_end,,,fiscal year end 12-31 differs from the newest (06-30)
 finding,SU-4,A,2021,period_end,,,fiscal year end 12-31 differs from the newest (06-30)

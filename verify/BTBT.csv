@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BTBT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,17032949819.217632
 meta,fingerprint_rows,,34077059489.275341
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,607920458692.48254
 meta,sha256,,e5a6afee1d4300e54b65ba120260f18acbe538288152d4f5b70dd63dc3cf0088
 meta,rows,,5
 meta,status,,A
-meta,counts,,289;11;0
+meta,counts,,320;11;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,78.614174,87.534052,140.346322,257.881684,360.844922
 grid,8,value,,,,,,,,,,,,,,,,32296593,44916131,108050720,113560320,119443320
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,61754481.333333336,88842390.33333333,113684786.66666667
+grid,9,value,,,,,,,,,,,,,,,,,,61754481.333333336,88842390.33333333,113684786.66666667
 grid,10,value,,,,,,,,,,,,,,,,,,,,0.17113773733666668
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,4,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,10,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,0,0,G
 family,CT-6,,8,1,0,A
 family,CT-7,,1,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,19,0,0,G
+family,SU-3,,12,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -328,8 +329,8 @@ finding,IN-2,A,2024,long_term_debt,,785372,"blank, but the filing reports it: th
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,,123202192,"blank, but the filing reports it: the README selection gives 1.23202e+08 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:445330000>72556000:0001213900-26-118350
 finding,CT-6,A,TTM,net_income,-413742584,-421807584,four quarters vs the year: 1.91% apart
 finding,CT-7,A,2024,retained_earnings,48699631,28305810,retained earnings change vs net income - dividends: 41.88% apart
 finding,CP-3,A,2024,cash,95201335,16860934,cash moved 5.65x from the prior year
 finding,CP-3,A,2025,debt,123202192,785372,debt moved 157x from the prior year
-finding,IN-3f,A,TTM,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:445330000>72556000:0001213900-26-118350

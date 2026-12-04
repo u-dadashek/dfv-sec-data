@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,HGTY
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,66735818362.948166
 meta,fingerprint_rows,,224884221190.55325
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,2022822727666.905
 meta,sha256,,d778d8d50dd8ae2ce73442f529ac1a81b65f21e136a217bdc174c26fb7e0fc16
 meta,rows,,7
 meta,status,,R
-meta,counts,,413;27;7
+meta,counts,,426;26;7
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,0.1,82.327,,,,,347.066915
 grid,8,value,,,,,,,,,,,,,,499548000,619079000,787588000,1000213000,1200038000,1456389000,1378221000
-grid,9,unconfirmed,,,,,,,,,,,,,,,,635405000,802293333.3333334,995946333.3333334,1218880000,1344882666.6666667
+grid,9,value,,,,,,,,,,,,,,,,635405000,802293333.3333334,995946333.3333334,1218880000,1344882666.6666667
 grid,10,value,,,,,,,,,,,,,,,,,0.7026311374695298,0.6955009059,0.7277724052666666,0.7052384602333334
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,0.0679528137939973,0.04683819586884861,0.06779061388666667,0.08915088631666666,0.11504617594666666
@@ -66,19 +66,19 @@ grid,52,value,,,,,,,,,,,,,,0,0,0,0,0.013691627986975074,,
 gstat,5,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,R,A,,,,,G
-gstat,8,,,,,,,,,,,,,,,G,A,G,A,A,G,G
-gstat,9,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,8,,,,,,,,,,,,,,,G,G,G,A,A,G,G
+gstat,9,,,,,,,,,,,,,,,,,G,A,A,A,A
 gstat,10,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,A,A,A,A,A
 gstat,13,,,,,,,,,,,,,,,,,R,G,A,A,A
 gstat,14,,,,,,,,,,,,,,,,,R,G,A,A,A
 gstat,15,,,,,,,,,,,,,,,,,,,,,
-gstat,16,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,16,,,,,,,,,,,,,,,,,G,A,A,A,A
 gstat,17,,,,,,,,,,,,,,,,,A,A,A,A,A
-gstat,18,,,,,,,,,,,,,,,,,A,A,A,A,A
-gstat,19,,,,,,,,,,,,,,,,,A,A,A,A,A
-gstat,20,,,,,,,,,,,,,,,,,A,A,A,A,A
+gstat,18,,,,,,,,,,,,,,,,,G,A,A,A,A
+gstat,19,,,,,,,,,,,,,,,,,G,A,A,A,A
+gstat,20,,,,,,,,,,,,,,,,,G,A,A,A,A
 gstat,21,,,,,,,,,,,,,,,R,A,,,,,G
 gstat,22,,,,,,,,,,,,,,,R,A,,,,,A
 gstat,23,,,,,,,,,,,,,,,R,A,,,,,
@@ -170,16 +170,17 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,2,4,0,A
 family,CT-2,,,,,N
 family,CT-3,,20,0,0,G
 family,CT-4,,0,5,0,A
 family,CT-5,,2,0,1,R
-family,CT-6,,15,5,0,A
+family,CT-6,,16,4,0,A
 family,CT-7,,0,5,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,3,R
-family,SU-3,,0,1,0,A
+family,SU-2,,9,0,3,R
+family,SU-3,,3,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -339,7 +340,6 @@ finding,CT-4,A,2024,cash,-488462000,-3542000,CFO + CFI + CFF vs change in cash: 
 finding,CT-4,A,2025,cash,63717000,55393000,CFO + CFI + CFF vs change in cash: 13.06% apart
 finding,CT-5,R,2022,eps,0.39,,EPS has the opposite sign to net income to common
 finding,CT-6,A,2020,net_income,10166000,10039000,four quarters vs the year: 1.25% apart
-finding,CT-6,A,2021,revenue,619079000,535625000,"four quarters vs the year: 13.48% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,32078000,14051000,"four quarters vs the year: 56.20% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,revenue,1000213000,1027117000,"four quarters vs the year: 2.62% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2024,revenue,1200038000,1241510000,"four quarters vs the year: 3.34% apart (an older year: quarters may be as first filed, the year restated)"

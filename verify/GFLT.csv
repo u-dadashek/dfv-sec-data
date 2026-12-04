@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GFLT
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,315769298.1823892
 meta,fingerprint_rows,,1479812000.0889666
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,8019542703.6277628
 meta,sha256,,499321bcd3222017eeb18ed850f22bdef92f7370824d723a958e8a16f985f790
 meta,rows,,9
 meta,status,,R
-meta,counts,,514;32;1
+meta,counts,,552;32;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,2020,2021,2022,2023,2023,2024,2025,2026,TTM
 grid,6,value,,,,,,,,,,,,02-29,02-28,02-28,02-28,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,,,,,,,,,,,,20.311058,21.076764,,10.4384,10.65199,11.697555,13.105234
 grid,8,value,,,,,,,,,,,,0,4019,28942,1884,0,5234,7894,6120,0
-grid,9,unconfirmed,,,,,,,,,,,,,,10987,11615,10275.333333333334,2372.6666666666665,4376,6416,4671.333333333333
+grid,9,value,,,,,,,,,,,,,,10987,11615,10275.333333333334,2372.6666666666665,4376,6416,4671.333333333333
 grid,10,value,,,,,,,,,,,,,,,0.11344445804999999,,,,0.004178769269,0.0028743914290000005
 grid,11,value,,,,,,,,,,,,,,,,,,-0.11973756118000001,-0.13014477009333333,-0.10943174249
 grid,12,value,,,,,,,,,,,,,,,,,,-1.8334872566666667,-1.6829281610000002,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,A,A,A,A,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,A,A,A,A,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,A,A,,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,G,,,,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,12,,,,,,,,,,,,,,,,,,,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,9,0,0,G
 family,CT-2,,7,0,0,G
 family,CT-3,,20,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,0,1,R
 family,CT-6,,13,2,0,A
 family,CT-7,,5,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,25,0,0,G
+family,SU-3,,13,0,0,G
 family,SU-4,,0,4,0,A
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -337,6 +338,7 @@ finding,IN-2,A,2023,short_term_debt,125000,0,"equals NotesPayable, which the REA
 finding,IN-3b,A,2024,da,33628,112124,"Depreciation 79,500 + AmortizationOfIntangibleAssets 32,624 exceed the combined D&A (DepreciationDepletionAndAmortization 2023-07-01..2024-06-30 (10-K 0001683168-25-007139))"
 finding,IN-3b,A,2025,da,33340,157455,"Depreciation 124,920 + AmortizationOfIntangibleAssets 32,535 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-07-01..2025-06-30 (10-K 0001683168-25-007139))"
 finding,IN-3b,A,2026,da,32938,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 32,535 is reported beside a combined D&A (DepreciationAndAmortization 2025-07-01..2026-06-30 (10-K 0001683168-26-007433)); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:105000>50500:0001654954-24-012526
 finding,CT-4,A,2023,cash,-11821,2371,CFO + CFI + CFF vs change in cash: 120.06% apart
 finding,CT-4,A,2023,cash,-156075,250372,CFO + CFI + CFF vs change in cash: 162.34% apart
 finding,CT-5,R,2022,eps,-0.08,,EPS has the opposite sign to net income to common
@@ -354,4 +356,3 @@ finding,CP-2,A,2024,net_income,-1232668,,"restated: NetIncomeLoss first filed -1
 finding,CP-3,A,2026,cash,2463716,49830,cash moved 49.4x from the prior year
 finding,CP-3,A,2026,equity,4526335,295468,equity moved 15.3x from the prior year
 finding,CP-3,A,2026,total_assets,4728172,686053,total_assets moved 6.89x from the prior year
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:105000>50500:0001654954-24-012526

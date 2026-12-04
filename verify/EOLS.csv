@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,EOLS
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,11818762433.411589
 meta,fingerprint_rows,,51467982061.397583
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,366637512582.28326
 meta,sha256,,8f04d7ba487aac47f1fbeaf1a507c5765c69a30065d965e8e5cb5b117ea45f41
 meta,rows,,10
 meta,status,,R
-meta,counts,,654;20;2
+meta,counts,,704;20;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,,,,,,,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,33.737838,49.773101,56.065297,56.918721,62.016853,64.468913,66.142117
 grid,8,value,,,,,,,,,,,,0,34925000,56540000,99673000,148616000,202085000,266274000,297176000,325473000
-grid,9,unconfirmed,,,,,,,,,,,,,,30488333.333333332,63712666.666666664,101609666.66666667,150124666.66666666,205658333.33333334,255178333.33333334,296307666.6666667
+grid,9,value,,,,,,,,,,,,,,30488333.333333332,63712666.666666664,101609666.66666667,150124666.66666666,205658333.33333334,255178333.33333334,296307666.6666667
 grid,10,value,,,,,,,,,,,,,,0.14032801326666666,0.2827533144,0.4537998224,0.7370581084666666,1.015718898,1.2203569013333333,1.2847745143333333
 grid,11,value,,,,,,,,,,,,,,0.20665628183333332,0.3748978059333334,0.5350296052,0.7729337006666667,1.0220060892333334,1.1626938476666666,1.0966548298333334
 grid,12,value,,,,,,,,,,,,,-0.47364113673333336,-0.6174223845333333,-0.6251769731333333,-0.5151231711666667,-0.39245241420000004,-0.28877451623666667,-0.13228859047,-0.05875351150666666
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,G,G,R,R,R,R,G
 gstat,12,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,6,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,10,0,0,G
 family,CT-2,,7,0,2,R
 family,CT-3,,25,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,7,0,0,G
 family,CT-6,,28,0,0,G
 family,CT-7,,8,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,31,0,0,G
+family,SU-3,,19,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -339,8 +340,8 @@ finding,IN-3d,A,2019,debt,73508000,,"LongTermDebt at 2019-12-31 is not reported 
 finding,IN-3d,A,2021,debt,71222000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-08), whose comparative balance sheet re-reports 68 other balances at that date"
 finding,IN-3d,A,2022,debt,71879000,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-07), whose comparative balance sheet re-reports 65 other balances at that date"
 finding,IN-3d,A,2023,debt,120359000,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-04), whose comparative balance sheet re-reports 66 other balances at that date"
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:16904000>0:0001570562-19-000038; LongTermNotesPayable:16904000>0:0001570562-19-000070
 finding,CT-2,R,2022,gross_profit,89774000,92729000,gross profit vs revenue - cost: 3.19% apart
 finding,CT-2,R,2023,gross_profit,137571000,140526000,gross profit vs revenue - cost: 2.10% apart
 finding,CP-4,A,2019,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2021,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:16904000>0:0001570562-19-000038; LongTermNotesPayable:16904000>0:0001570562-19-000070

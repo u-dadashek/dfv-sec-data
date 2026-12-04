@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BLNK
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,4623767047.2591896
 meta,fingerprint_rows,,16262843159.885965
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,195084612403.65128
 meta,sha256,,ffad74b524568d1383931f07036c0a094dabaa05f009d46d81736c84ee45b33d
 meta,rows,,17
 meta,status,,R
-meta,counts,,1052;52;2
+meta,counts,,1125;52;2
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,3.068456,20.667306,26.237486,30.045095,41.90534,46.922434,63.466398,100.84497,109.107002,145.188351
 grid,8,value,,,,0,62289,258064,466403,2791644,3957795,3326021,2500357,2686237,2759190,6231000,20940000,61139000,140598000,126197000,103520000,
-grid,9,unconfirmed,,,,,,106784.33333333333,262252,,,3358486.6666666665,3261391,2837538.3333333335,2648594.6666666665,3892142.3333333335,9976730,29436666.666666668,74225666.66666667,109311333.33333333,123438333.33333333,
+grid,9,value,,,,,,106784.33333333333,262252,,,3358486.6666666665,3261391,2837538.3333333335,2648594.6666666665,3892142.3333333335,9976730,29436666.666666668,74225666.66666667,109311333.33333333,123438333.33333333,
 grid,10,value,,,,,,,0.07832808508333333,,,0.7280097613666667,1.0277441462333334,0.8331373967000001,0.4908687385333333,0.21876425743333336,0.19768198716666666,0.21149870526666667,0.2395555941333333,0.31718698193333333,0.43901373550000006,
 grid,11,value,,,,,,0.009774250638166667,-0.05036164906183333,,,-0.014362675066666683,0.3338071395333333,1.0780893481333333,1.0155683870033334,0.9196489946366667,0.08711349868333333,0.07512108875333333,0.07893519368666667,0.14595975897333333,0.2096207281,0.27379734606666667
 grid,12,value,,,,,,,,,,,,,,,,,,-0.3120086977666667,-0.33359350866666665,-0.26504170899999996
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,R,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,A,G,G,G,G,G,G,G,G,A,A,G,G,A,G,
-gstat,9,,,,,,,A,A,,,A,A,A,A,A,A,A,A,A,A,
+gstat,9,,,,,,,A,A,,,G,G,G,G,A,A,A,A,A,A,
 gstat,10,,,,,,,,A,,,G,G,G,G,A,A,A,A,A,A,
 gstat,11,,,,,,,G,G,,,A,A,A,A,A,A,A,A,A,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,8,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,4,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,13,3,0,A
 family,CT-2,,16,0,0,G
 family,CT-3,,47,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,10,0,0,G
 family,CT-6,,39,8,0,A
 family,CT-7,,11,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,1,R
-family,SU-3,,0,0,1,R
+family,SU-2,,46,0,1,R
+family,SU-3,,27,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
@@ -338,6 +339,8 @@ finding,IN-3d,A,2011,debt,3750,,"ConvertibleNotesPayableCurrent at 2011-12-31 is
 finding,IN-3d,A,2022,debt,724000,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-18), whose comparative balance sheet re-reports 70 other balances at that date"
 finding,IN-3d,A,2023,debt,7467000,,"FinanceLeaseLiability at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-09), whose comparative balance sheet re-reports 83 other balances at that date"
 finding,IN-3d,A,2024,debt,396000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-31), whose comparative balance sheet re-reports 86 other balances at that date"
+finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:122433>56941:0001213900-13-001885
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: DebtCurrent:2415539>568941:0001213900-14-002837
 finding,CT-1,A,2015,total_assets,3674126,3674126,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 825,000), which the liabilities and equity leave out"
 finding,CT-1,A,2016,total_assets,1910881,1910881,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 825,000), which the liabilities and equity leave out"
 finding,CT-1,A,2017,total_assets,2687013,2687013,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests 825,000), which the liabilities and equity leave out"
@@ -374,5 +377,3 @@ finding,CP-3,A,2023,debt,7467000,724000,debt moved 10.3x from the prior year
 finding,CP-3,A,2024,debt,396000,7467000,debt moved 0.053x from the prior year
 finding,CP-4,A,2011,revenue,,,revenue changes definition from goods and services revenue lines to a revenue total tag
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2016-05-23 0001493152-16-010161 first period 2015-09-30 (recast, 2014-07-01..2014-09-30 1,019,986 > 905,749)"
-finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:122433>56941:0001213900-13-001885
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: DebtCurrent:2415539>568941:0001213900-14-002837

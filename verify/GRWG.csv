@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GRWG
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,15109582868.611532
 meta,fingerprint_rows,,80059218398.671967
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,453079782915.92865
 meta,sha256,,d3de9baec34fc79f5250dcf1ca3ad28c3658fcad0f5bcc823a23cc60ef714a88
 meta,rows,,12
 meta,status,,A
-meta,counts,,771;25;0
+meta,counts,,851;25;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,6.563271,9.153053,14.510582,23.49265,32.833594,43.944879,59.223,60.813,61.181,60.176,59.671,58.953943
 grid,8,value,,,,,,,,,3455146,7980471,14363886,29000730,79734000,193365479,422489000,278166000,225882000,188866000,161741000,164210000
-grid,9,unconfirmed,,,,,,,,,,,8599834.333333334,17115029,41032872,100700069.66666667,231862826.33333334,298006826.3333333,308845666.6666667,230971333.33333334,192163000,171605666.66666666
+grid,9,value,,,,,,,,,,,8599834.333333334,17115029,41032872,100700069.66666667,231862826.33333334,298006826.3333333,308845666.6666667,230971333.33333334,192163000,171605666.66666666
 grid,10,value,,,,,,,,,,,,1.881676992,1.6199164913333333,1.2236479005,1.1413982354999999,0.895172411,0.8751111525,0.8336654342666666,0.9228208757666666,1.0039635384333334
 grid,11,value,,,,,,,,,,,0.5195804627,0.42817259536666663,0.3640204377,0.32468513390000003,0.3278295247,0.3061750632,0.32721316656666666,0.34660828326666665,0.3837430450333333,0.41965823173333333
 grid,12,value,,,,,,,,,,,-0.47931612046666666,-0.30813873937999997,-0.20068160408666666,-0.05269367091899999,-0.027754935332333336,-0.015370153932333333,-0.045301666233333336,-0.10032782810666667,-0.1560596375,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,12,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,7,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,12,0,0,G
 family,CT-2,,7,0,0,G
 family,CT-3,,32,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,12,0,0,G
 family,CT-6,,31,2,0,A
 family,CT-7,,8,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,47,0,0,G
+family,SU-3,,33,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -335,6 +336,7 @@ finding,IN-3d,A,2020,debt,16532101,,"FinanceLeaseLiability at 2020-12-31 is not 
 finding,IN-3d,A,2021,debt,158000,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-16), whose comparative balance sheet re-reports 72 other balances at that date"
 finding,IN-3d,A,2022,debt,50000,,"LongTermDebtNoncurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-13), whose comparative balance sheet re-reports 69 other balances at that date"
 finding,IN-3d,A,2023,debt,0,,"LongTermDebtCurrent at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-13), whose comparative balance sheet re-reports 69 other balances at that date"
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:2044113>812439:0001213900-19-005471
 finding,CT-6,A,2016,cfo,-1470907,-1435066,"four quarters vs the year: 2.44% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2019,net_income,1878804,1322000,"four quarters vs the year: 29.64% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2020,retained_earnings,4245630,5328378,retained earnings change vs net income - dividends: 20.32% apart
@@ -346,4 +348,3 @@ finding,CP-3,A,2020,debt,16532101,352310,debt moved 46.9x from the prior year
 finding,CP-3,A,2020,equity,316997251,53891743,equity moved 5.88x from the prior year
 finding,CP-3,A,2021,debt,158000,16532101,debt moved 0.00956x from the prior year
 finding,CP-4,A,2016,revenue,,,revenue changes definition from goods and services revenue lines to a revenue total tag
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:2044113>812439:0001213900-19-005471

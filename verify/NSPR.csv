@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NSPR
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,705581860.78706825
 meta,fingerprint_rows,,-5135007581.9452696
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,-21933489417.179672
 meta,sha256,,6039185f837da9d5a0d7d89701bfe2e9a650f5e5f60f979b199a00bf37c5eada
 meta,rows,,18
 meta,status,,R
-meta,counts,,1057;31;7
+meta,counts,,1101;31;7
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,06-30,06-30,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,7.346022,7.871814,24.268181,41.92836,64.32581,47.119438
 grid,8,value,,,3411000,4949000,6004000,5349000,4873000,2818000,2310000,1894000,2761000,3601000,3721000,2485000,4495000,5171000,6205000,7009000,8979000,10560000
-grid,9,unconfirmed,,,,,4788000,5434000,5408666.666666667,4346666.666666667,3333666.6666666665,2340666.6666666665,2321666.6666666665,2752000,3361000,3269000,3567000,4050333.3333333335,5290333.333333333,6128333.333333333,7397666.666666667,8849333.333333334
+grid,9,value,,,,,4788000,5434000,5408666.666666667,4346666.666666667,3333666.6666666665,2340666.6666666665,2321666.6666666665,2752000,3361000,3269000,3567000,4050333.3333333335,5290333.333333333,6128333.333333333,7397666.666666667,8849333.333333334
 grid,10,value,,,,,,,,,0.23075237025515996,0.22597861979949996,0.29156897806934023,0.33273276322530704,0.36103210761430043,0.30230996876666666,0.22392940449999998,0.16558549,0.16290351506666667,0.1602499851,0.15820060996666666,0.16381683966666669
 grid,11,value,,,,,,0.5331200319333333,0.47689429486666673,0.34179947058317506,0.15722817084570315,0.02946932916675206,0.06016520692892537,0.21351339983306394,0.2532807099786817,0.17732003101999996,0.07218053216666666,0.03305893613666667,0.09754418225,0.12972236933666667,0.1692441002,0.13039237445666665
 grid,12,value,,,,,,-1.0655858656666666,-1.17687725,-1.9797093562933383,-2.950581626649811,-3.81213964461602,-3.7645337242587122,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,G,G,G,G,G,A
 gstat,8,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+gstat,9,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,A,A,A,A,A,A,A,A,G,G,G,G,G,G,G
 gstat,12,,,,,,,A,A,A,A,A,A,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,16,1,0,A
 family,CT-2,,18,0,0,G
 family,CT-3,,40,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,0,G
 family,CT-6,,48,0,0,G
 family,CT-7,,12,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,4,R
-family,SU-3,,0,1,0,A
+family,SU-2,,30,0,4,R
+family,SU-3,,14,1,0,A
 family,SU-4,,0,2,0,A
 family,CP-1,,0,1,0,A
 family,CP-2,,,,,N
@@ -337,6 +338,7 @@ finding,IN-3b,A,2015,debt,5010000,9244000,"LongTermDebtCurrent 4,234,000 is repo
 finding,IN-3c,A,2014,debt,12704000,8895000,"LoansPayableCurrent and LongTermDebtCurrent carry the same 3,809,000 and both are counted"
 finding,IN-3d,A,2014,debt,12704000,,"LoansPayableCurrent at 2014-12-31 is not reported again by the next 10-K (filed 2016-03-28), whose comparative balance sheet re-reports 52 other balances at that date"
 finding,IN-3d,A,2015,debt,5010000,,"LongTermDebt at 2015-12-31 is not reported again by the next 10-K (filed 2017-02-16), whose comparative balance sheet re-reports 55 other balances at that date"
+finding,IN-3f,A,2010,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:1044000>430000:0001521536-12-000186
 finding,CT-1,A,2017,total_assets,6107000,6107000,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 274,000), which the liabilities and equity leave out"
 finding,CT-4,A,2011,cash,4679000,4458000,CFO + CFI + CFF vs change in cash: 4.72% apart
 finding,CT-4,A,2012,cash,2443000,5190000,CFO + CFI + CFF vs change in cash: 52.93% apart
@@ -359,4 +361,3 @@ finding,CP-4,A,2012,interest_expense,,,interest_expense changes definition from 
 finding,CP-4,A,2014,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2015,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-4,A,2017,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
-finding,IN-3f,A,2010,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:1044000>430000:0001521536-12-000186

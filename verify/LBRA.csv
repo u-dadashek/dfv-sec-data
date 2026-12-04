@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LBRA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3824680983.3933759
 meta,fingerprint_rows,,12085647821.868917
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,86349728608.092545
 meta,sha256,,7114ce7a2a7b87c96735e2aec5fbe573e34cb3d80867c4697411d8cc9152aa89
 meta,rows,,14
 meta,status,,R
-meta,counts,,791;79;25
+meta,counts,,821;80;25
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,0.001997050612,0.002569022314,0.005192191295,0.36533,2.660302,36.902227,65.293659
 grid,8,value,,,,,,,43750,175000,131250,,6410620,7333847,41048138,15448045,30660984,48929124,68681818,15710330,48272312,5970852
-grid,9,unconfirmed,,,,,,,,,116666.66666666667,,,,,,,,49423975.333333336,,,
+grid,9,value,,,,,,,,,116666.66666666667,,,,,,,,49423975.333333336,,,
 grid,10,value,,,,,,,,,,,,,,,,,1.2008450788135516,,,
 grid,11,value,,,,,,,,,,,,,,,,,0.7221474511435684,,,
 grid,12,value,,,,,,,,,,,,,,,,,-0.01004769755480181,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,R,R,R,R,A,R,R
 gstat,8,,,,,,,,G,G,G,,G,G,A,A,G,G,A,G,A,A
-gstat,9,,,,,,,,,,A,,,,,,,,A,,,
+gstat,9,,,,,,,,,,G,,,,,,,,A,,,
 gstat,10,,,,,,,,,,,,,,,,,,A,,,
 gstat,11,,,,,,,,,,,,,,,,,,A,,,
 gstat,12,,,,,,,,,,,,,,,,,,A,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,0,2,0,A
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,12,1,1,R
 family,CT-2,,10,0,0,G
 family,CT-3,,33,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,6,0,1,R
 family,CT-6,,26,13,0,A
 family,CT-7,,5,7,0,A
 family,SU-1,,0,2,0,A
-family,SU-2,,0,0,16,R
-family,SU-3,,0,4,3,R
+family,SU-2,,19,0,16,R
+family,SU-3,,11,5,3,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,5,0,A
@@ -363,6 +364,8 @@ finding,IN-2,A,2025,short_term_debt,6476121,0,"equals NotesPayable, which the RE
 finding,IN-3c,A,2020,debt,7001495,6700414,"LinesOfCreditCurrent 301,081 is counted beside NotesPayableCurrent 875,728, which may already hold it"
 finding,IN-3c,A,2025,debt,52401687,29650503,"ConvertibleNotesPayable and SecuredDebt carry the same 22,751,184 and both are counted"
 finding,IN-3d,A,2017,debt,3447008,,"LongTermDebtAndCapitalLeaseObligationsCurrent at 2017-12-31 is not reported again by the next 10-K (filed 2019-04-15), whose comparative balance sheet re-reports 45 other balances at that date"
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:28602754>7668585:0001213900-24-036197; SecuredDebt:24860000>7668585:0001213900-24-036197
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:23074286>8620147:0001213900-25-026414; SecuredDebt:23074286>8620147:0001213900-25-026414
 finding,CT-1,R,2017,total_assets,8084455,8742979,assets vs liabilities + equity (+ minority interest): 7.53% apart
 finding,CT-1,A,2018,total_assets,6052279,6164290,assets vs liabilities + equity (+ minority interest): 1.82% apart
 finding,CT-4,A,2020,cash,9690964,1558419,CFO + CFI + CFF vs change in cash: 83.92% apart
@@ -411,6 +414,7 @@ finding,SU-2,R,TTM,shares_diluted,754772114.3,,"shares_diluted 754,772,114 is mo
 finding,SU-3,R,2021,shares_diluted,6044.482361,,"diluted 6,044 vs basic 2,569: not the same split basis"
 finding,SU-3,A,2022,shares_outstanding,8824.806699,5192.191295,"shares outstanding 8,825 is 1.70x the weighted count 5,192"
 finding,SU-3,R,2023,shares_outstanding,142278,56770.97028,"shares outstanding 142,278 is 2.51x the weighted count 56,771"
+finding,SU-3,A,2024,shares_basic,2660302,36902227,"shares_basic 2,660,302 against FY2025's 36,902,227 (13.87x): a product of the filer's splits (75, 0.04, 0.2, 5, 0.25, 0.0434783, 0.01, 0.0666667, 15); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)"
 finding,SU-3,A,2024,shares_outstanding,25400386,2660302,"shares outstanding 25,400,386 is 9.55x the weighted count 2,660,302; ruling X2: both counts are the filing's own facts as filed (0001213900-25-026414)"
 finding,SU-3,A,2025,shares_diluted,967906046,,"diluted 967,906,046 vs basic 36,902,227: not the same split basis; ruling X2: both counts are the filing's own facts as filed (0001213900-26-036917)"
 finding,SU-3,A,2025,shares_outstanding,61918659,36902227,"shares outstanding 61,918,659 is 1.68x the weighted count 36,902,227"
@@ -424,5 +428,3 @@ finding,CP-3,A,2017,total_assets,8084455,375,total_assets moved 2.16e+04x from t
 finding,CP-3,A,2020,cash,1797179,238760,cash moved 7.53x from the prior year
 finding,CP-3,A,2022,debt,54205042,3501688,debt moved 15.5x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-08-17 0001477932-18-004179 first period 2018-06-30 (recast, 2017-04-01..2017-06-30 1,788,106 > 1,583,005); 2020-11-23 0001213900-20-038819 first period 2020-09-30 (discontinued_operations, 2019-07-01..2019-09-30 13,544,365 > 1,412,262); 2021-11-15 0001213900-21-059400 first period 2021-09-30 (discontinued_operations, 2020-01-01..2020-09-30 8,234,979 > 4,327,294); 2024-05-15 0001213900-24-043698 first period 2024-03-31 (discontinued_operations, 2023-01-01..2023-03-31 15,403,538 > 12,965,603); 2025-05-15 0001213900-25-044253 first period 2025-03-31 (discontinued_operations, 2024-01-01..2024-03-31 14,913,497 > 2,084,454); 2026-05-15 0001213900-26-057499 first period 2026-03-31 (discontinued_operations, 2025-01-01..2025-03-31 10,083,472 > 2,770,791)"
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:28602754>7668585:0001213900-24-036197; SecuredDebt:24860000>7668585:0001213900-24-036197
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:23074286>8620147:0001213900-25-026414; SecuredDebt:23074286>8620147:0001213900-25-026414

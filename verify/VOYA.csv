@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VOYA
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,11757981871906.588
-meta,fingerprint_rows,,99060361828951.531
-meta,fingerprint_cols,,410717440691511.19
-meta,sha256,,6d2a035b8b415c5e9d34a03afc2f3843de66d2ff57b1e4faf3285771d9059786
+meta,fingerprint,,11757981871915.588
+meta,fingerprint_rows,,99060361828996.531
+meta,fingerprint_cols,,410717440692132.19
+meta,sha256,,0df95e763d828b21b7c8cb808434183e74f8113bffd983d8683af28c2f1cf279
 meta,rows,,16
 meta,status,,R
-meta,counts,,927;42;2
+meta,counts,,1037;42;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-04
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,230,230,250.6,253.1,225.4,200.8,184.1,163.2,141,127.4,116.7,100.7,102.7,99.2,95.8,89.684232
 grid,8,value,,,,,9718800000,9615300000,8758500000,11070900000,11341200000,10782200000,8618000000,8514000000,7476000000,7649000000,4230000000,5922000000,7348000000,8050000000,8189000000,8063000000
-grid,9,unconfirmed,,,,,,,9364200000,9814900000,10390200000,11064766666.666666,,,,,6451666666.666667,5933666666.666667,5833333333.333333,7106666666.666667,7862333333.333333,8100666666.666667
+grid,9,value,,,,,,,9364200000,9814900000,10390200000,11064766666.666666,,,,,6451666666.666667,5933666666.666667,5833333333.333333,7106666666.666667,7862333333.333333,8100666666.666667
 grid,10,value,,,,,,,,,0.046807974186666663,0.05008072073666667,,,,,0.037966320313333336,0.03498592007,0.03652631766666667,0.04522988580666667,0.04877849884333333,0.047713844156666664
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,0.01321009169,0.013268682693333332,0.013797221399999999,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,G,A,A,G,A,G,G,A,G,G,G,G,G
-gstat,9,,,,,,,,A,A,A,A,,,,,A,A,A,A,A,A
+gstat,9,,,,,,,,G,G,A,A,,,,,A,A,A,G,G,G
 gstat,10,,,,,,,,,,A,A,,,,,A,A,A,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,A,G,G,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,6,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,15,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,37,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,14,0,2,R
 family,CT-6,,35,9,0,A
 family,CT-7,,,,,N
 family,SU-1,,0,1,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,64,0,0,G
+family,SU-3,,46,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,10,0,A
@@ -365,4 +366,4 @@ finding,CP-2,A,2021,revenue,4230000000,,"restated: Revenues first filed 4,230,00
 finding,CP-4,A,2013,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2017,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
 finding,CP-4,A,2020,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-02-23 0001535929-18-000006 first period 2017-12-31 (discontinued_operations, 2016-01-01..2016-03-31 3,009,300,000 > 2,266,000,000); 2020-02-21 0001535929-20-000012 first period 2019-12-31 (discontinued_operations, 2019-01-01..2019-03-31 2,197,000,000 > 1,822,000,000)"
+finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-02-23 0001535929-18-000006 first period 2017-12-31 (discontinued_operations, 2016-01-01..2016-03-31 3,009,300,000 > 2,266,000,000); 2019-02-22 0001535929-19-000018 first period 2018-12-31 (discontinued_operations, 2018-01-01..2018-03-31 2,023,000,000 > 1,967,000,000); 2020-02-21 0001535929-20-000012 first period 2019-12-31 (discontinued_operations, 2019-01-01..2019-03-31 2,197,000,000 > 1,822,000,000)"

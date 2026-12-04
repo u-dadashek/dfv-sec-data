@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MMLP
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,146361423907.84494
 meta,fingerprint_rows,,1433514651257.3311
 meta,fingerprint_cols,,4197440572624.1963
 meta,sha256,,5e2a8e79704e548046dba50bab4999adc868607e536fbd76e86a29216a10c658
 meta,rows,,18
-meta,status,,A
-meta,counts,,992;36;0
+meta,status,,R
+meta,counts,,1009;36;10
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-26
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,,,,39.124686
 grid,8,value,,,662385000,889462000,1253939000,1498080000,1642281000,1653009000,1036844000,827391000,973386000,972655000,847118000,672142000,882431000,1018878000,797963000,707622000,716113000,807178000
-grid,9,unconfirmed,,,,,935262000,,,,1444044666.6666667,1172414666.6666667,945873666.6666666,,,,800563666.6666666,857817000,899757333.3333334,841487666.6666666,740566000,743637666.6666666
+grid,9,value,,,,,935262000,,,,1444044666.6666667,1172414666.6666667,945873666.6666666,,,,800563666.6666666,857817000,899757333.3333334,841487666.6666666,740566000,743637666.6666666
 grid,10,value,,,,,,,,,1.1708454631666667,0.8621664081999999,0.7061873487333333,,,,1.1911810053666667,1.4430271946666666,1.5636539096666666,1.50648158,1.3802072866666666,1.4010292493333332
 grid,11,value,,,,,,,,,0.2813971033,0.2687650381666667,0.2895902854666667,,,,0.5614605571333334,0.6038683142333333,0.6882400357333333,0.7415836518000001,0.7750289613666667,0.7490625872000001
 grid,12,value,,,,,,,,,0.08365101058,0.06937157199333334,0.05813153199666667,,,,0.08549753514999998,0.06264750400333334,0.13355424766666665,0.14940386765333333,0.17478014890000002,0.08877698629666668
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,,,,G
 gstat,8,,,,G,G,A,G,A,A,G,G,A,A,G,G,G,G,G,G,G,G
-gstat,9,,,,,,A,,,,A,A,A,,,,A,A,A,A,A,A
+gstat,9,,,,,,A,,,,A,A,A,,,,G,G,G,G,G,G
 gstat,10,,,,,,,,,,A,A,A,,,,G,G,G,G,G,G
 gstat,11,,,,,,,,,,G,G,A,,,,G,G,G,G,G,G
 gstat,12,,,,,,,,,,G,G,G,,,,A,A,A,A,A,A
@@ -170,6 +170,7 @@ family,IN-3b,,0,10,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,,,,N
 family,CT-2,,18,0,0,G
 family,CT-3,,34,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,,,,N
 family,CT-6,,41,6,0,A
 family,CT-7,,,,,N
 family,SU-1,,,,,N
-family,SU-2,,,,,N
+family,SU-2,,17,0,0,G
 family,SU-3,,,,,N
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,6,0,A
 family,CP-3,,0,5,0,A
 family,CP-4,,,,,N
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,10,R
 family,DV-1,,360,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -357,4 +358,14 @@ finding,CP-3,A,2012,cash,5162000,266000,cash moved 19.4x from the prior year
 finding,CP-3,A,2014,cash,42000,16542000,cash moved 0.00254x from the prior year
 finding,CP-3,A,2019,cash,2856000,237000,cash moved 12.1x from the prior year
 finding,CP-3,A,2021,cash,52000,4958000,cash moved 0.0105x from the prior year
+finding,CP-5,R,2011,basis,1,2,"quarter 2011-06-30: basis 1, the README gives 2 (5 break(s))"
+finding,CP-5,R,2011,basis,1,2,"quarter 2011-09-30: basis 1, the README gives 2 (5 break(s))"
+finding,CP-5,R,2012,basis,2,3,"quarter 2012-03-31: basis 2, the README gives 3 (5 break(s))"
+finding,CP-5,R,2012,basis,2,3,"quarter 2012-06-30: basis 2, the README gives 3 (5 break(s))"
+finding,CP-5,R,2012,basis,2,3,"quarter 2012-09-30: basis 2, the README gives 3 (5 break(s))"
+finding,CP-5,R,2012,basis,2,3,"quarter 2012-12-31: basis 2, the README gives 3 (5 break(s))"
+finding,CP-5,R,2013,basis,2,3,"quarter 2013-03-31: basis 2, the README gives 3 (5 break(s))"
+finding,CP-5,R,2013,basis,2,3,"quarter 2013-06-30: basis 2, the README gives 3 (5 break(s))"
+finding,CP-5,R,2013,basis,2,3,"quarter 2013-09-30: basis 2, the README gives 3 (5 break(s))"
+finding,CP-5,R,2014,basis,2,3,"quarter 2014-09-30: basis 2, the README gives 3 (5 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2012-08-06 0001140361-12-035339 first period 2012-06-30 (discontinued_operations, 2011-01-01..2011-06-30 575,241,000 > 519,098,000); 2013-03-04 0001176334-13-000050 first period 2012-12-31 (discontinued_operations, 2012-04-01..2012-06-30 294,806,000 > 333,844,000); 2015-03-02 0001176334-15-000045 first period 2014-12-31 (discontinued_operations, 2014-04-01..2014-06-30 421,450,000 > 403,261,000); 2019-04-26 0001176334-19-000070 first period 2019-03-31 (discontinued_operations, 2018-01-01..2018-03-31 284,204,000 > 307,074,000); 2020-02-14 0001176334-20-000023 first period 2019-12-31 (discontinued_operations, 2018-01-01..2018-03-31 307,074,000 > 291,718,000)"

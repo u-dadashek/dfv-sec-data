@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SCWO
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,346447942.41898566
-meta,fingerprint_rows,,3465090871.3906078
-meta,fingerprint_cols,,11617900959.852028
-meta,sha256,,c9092b04f657bff1e4a612a19e3ebeaaaf9651e6bb149d5e318a1ec64e038667
+meta,fingerprint,,78446012.318985671
+meta,fingerprint_rows,,167889945.79060724
+meta,fingerprint_cols,,7061868796.1520252
+meta,sha256,,4f7cea746a0744b5994755d4dd32d55c689beb59894d7e94497df29f0beb65ef
 meta,rows,,19
 meta,status,,R
-meta,counts,,990;50;4
+meta,counts,,1027;50;4
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,12.4820904,9.4002888,,13.036766199999999,13.449134800000001,15.231134,17.874708
 grid,8,value,,,,33842,193391,193692,359362,428747,529861,587613,852443,190094,24000,40000,48100,3015521,743952,445445,215037,1787877
-grid,9,unconfirmed,,,,,,140308.33333333334,248815,327267,439323.3333333333,515407,656639,543383.3333333334,355512.3333333333,84698,,,1269191,1401639.3333333333,468144.6666666667,816119.6666666666
+grid,9,value,,,,,,140308.33333333334,248815,327267,439323.3333333333,515407,656639,543383.3333333334,355512.3333333333,84698,,,1269191,1401639.3333333333,468144.6666666667,816119.6666666666
 grid,10,value,,,,,,,1.6644998149333334,0.7293991979333333,1.1237326893,1.5086462843333333,1.8003432286666665,1.4468542001333333,0.9714769821666667,0.5084380701027366,,,0.11163741425809263,0.11748696431666666,0.03214569096666667,0.0650956563
 grid,11,value,,,,,,1.0648839658333333,0.7027494197333334,0.8259969319666668,1.3234390682333335,,,,,,,,-0.024007774186974223,-0.07216893266333334,-0.19625045703333333,-0.12456312236333333
 grid,12,value,,,,,,,,,,,,,,-19.031472263344497,,,-1.4521702111238317,-1.3841859410000001,-1.5706353779999997,-1.3069216764
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,R,G,,G,G,G,G
 gstat,8,,,,,G,G,G,G,G,G,G,G,G,G,A,G,G,G,G,G,G
-gstat,9,,,,,,,A,A,A,A,A,A,A,A,A,,,A,A,A,A
+gstat,9,,,,,,,G,G,G,G,G,G,G,G,A,,,G,G,G,G
 gstat,10,,,,,,,,G,G,G,G,G,G,G,A,,,G,G,G,G
 gstat,11,,,,,,,G,G,G,G,,,,,,,,G,G,G,G
 gstat,12,,,,,,,,,,,,,,,R,,,G,G,G,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,16,0,1,R
 family,CT-2,,8,0,0,G
 family,CT-3,,38,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,2,0,A
 family,CT-6,,41,5,0,A
 family,CT-7,,9,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,29,0,0,G
+family,SU-3,,8,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -322,27 +323,27 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurr
 inexp,assets_avg,,,,,,49772.5,389132.5,588879.5,396915.5,315252,332927.5,435968,306461.5,70826.5,70650,6258631.5,11165143.5,13019045.5,17652546.5,15294590.5,11461245.5
 instat,assets_avg,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2010,shares_outstanding,28043065,5608613,share basis differs from the SEC split chain by 5; the README selection gives 5.60861e+06 (CommonStockSharesOutstanding 2010-12-31 (10-K 0001019056-12-000489) x split factor 0.2)
-finding,IN-2,A,2011,shares_outstanding,25624565,5124913,share basis differs from the SEC split chain by 5; the README selection gives 5.12491e+06 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001019056-12-000489) x split factor 0.2)
-finding,IN-2,A,2012,shares_outstanding,26011565,5202313,share basis differs from the SEC split chain by 5; the README selection gives 5.20231e+06 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001019056-13-000657) x split factor 0.2)
-finding,IN-2,A,2013,shares_outstanding,27600106,5520021.2,share basis differs from the SEC split chain by 5; the README selection gives 5.52002e+06 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001019056-14-000404) x split factor 0.2)
-finding,IN-2,A,2014,shares_outstanding,31750106,6350021.2,share basis differs from the SEC split chain by 5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001575705-15-000022) x split factor 0.2)
+finding,IN-2,A,2010,shares_outstanding,2804306.5,5608613,share basis differs from the SEC split chain by 0.5; the README selection gives 5.60861e+06 (CommonStockSharesOutstanding 2010-12-31 (10-K 0001019056-12-000489) x split factor 0.2)
+finding,IN-2,A,2011,shares_outstanding,2562456.5,5124913,share basis differs from the SEC split chain by 0.5; the README selection gives 5.12491e+06 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001019056-12-000489) x split factor 0.2)
+finding,IN-2,A,2012,shares_outstanding,2601156.5,5202313,share basis differs from the SEC split chain by 0.5; the README selection gives 5.20231e+06 (CommonStockSharesOutstanding 2012-12-31 (10-K 0001019056-13-000657) x split factor 0.2)
+finding,IN-2,A,2013,shares_outstanding,2760010.6,5520021.2,share basis differs from the SEC split chain by 0.5; the README selection gives 5.52002e+06 (CommonStockSharesOutstanding 2013-12-31 (10-K 0001019056-14-000404) x split factor 0.2)
+finding,IN-2,A,2014,shares_outstanding,3175010.6,6350021.2,share basis differs from the SEC split chain by 0.5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001575705-15-000022) x split factor 0.2)
 finding,IN-2,A,2015,long_term_debt,0,400000,"NotesPayable 400,000 counted on the other side; the README does not say which side it is on; the README selection gives 400,000 (debt - short-term debt)"
-finding,IN-2,A,2015,shares_outstanding,31750106,6350021.2,share basis differs from the SEC split chain by 5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2015-12-31 (10-K 0001575705-16-000103) x split factor 0.2)
+finding,IN-2,A,2015,shares_outstanding,3175010.6,6350021.2,share basis differs from the SEC split chain by 0.5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2015-12-31 (10-K 0001575705-16-000103) x split factor 0.2)
 finding,IN-2,A,2015,short_term_debt,400000,0,"equals DebtInstrumentFairValue, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2016,goodwill_intangibles,18276,668578,"equals IntangibleAssetsNetIncludingGoodwill, which the README does not list for goodwill_intangibles (undocumented tag); the README selection gives 668,578 (IntangibleAssetsNetIncludingGoodwill 2016-12-31 (10-Q 0001575705-17-000061))"
 finding,IN-2,A,2016,long_term_debt,0,400000,"NotesPayable 400,000 counted on the other side; the README does not say which side it is on; the README selection gives 400,000 (debt - short-term debt)"
-finding,IN-2,A,2016,shares_outstanding,31750106,6350021.2,share basis differs from the SEC split chain by 5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2016-12-31 (10-K 0001575705-17-000055) x split factor 0.2)
+finding,IN-2,A,2016,shares_outstanding,3175010.6,6350021.2,share basis differs from the SEC split chain by 0.5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2016-12-31 (10-K 0001575705-17-000055) x split factor 0.2)
 finding,IN-2,A,2016,short_term_debt,400000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2016,tangible_equity,-159176,-809478,"equals equity - goodwill and intangibles, not the README selection; the README selection gives -809,478 (equity - goodwill and intangibles)"
 finding,IN-2,A,2017,long_term_debt,0,150000,"NotesPayable 150,000 counted on the other side; the README does not say which side it is on; the README selection gives 150,000 (debt - short-term debt)"
-finding,IN-2,A,2017,shares_outstanding,31750106,6350021.2,share basis differs from the SEC split chain by 5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2017-12-31 (10-K 0001575705-18-000074) x split factor 0.2)
+finding,IN-2,A,2017,shares_outstanding,3175010.6,6350021.2,share basis differs from the SEC split chain by 0.5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2017-12-31 (10-K 0001575705-18-000074) x split factor 0.2)
 finding,IN-2,A,2017,short_term_debt,150000,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2018,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
-finding,IN-2,A,2018,shares_outstanding,31750106,6350021.2,share basis differs from the SEC split chain by 5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001575705-19-000038) x split factor 0.2)
+finding,IN-2,A,2018,shares_outstanding,3175010.6,6350021.2,share basis differs from the SEC split chain by 0.5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2018-12-31 (10-K 0001575705-19-000038) x split factor 0.2)
 finding,IN-2,A,2018,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2019,long_term_debt,,306253,"blank, but the filing reports it: the README selection gives 306,253 (debt - short-term debt)"
-finding,IN-2,A,2019,shares_outstanding,31750106,6350021.2,share basis differs from the SEC split chain by 5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2019-12-31 (10-K 0001575705-20-000049) x split factor 0.2)
+finding,IN-2,A,2019,shares_outstanding,3175010.6,6350021.2,share basis differs from the SEC split chain by 0.5; the README selection gives 6.35002e+06 (CommonStockSharesOutstanding 2019-12-31 (10-K 0001575705-20-000049) x split factor 0.2)
 finding,IN-2,A,2019,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,R,2020,eps,-0.03819553034,-0.042754056644230036,no reported fact or documented sum of facts equals this value; the README selection gives -0.0427541 (net income to common / weighted shares)
 finding,IN-2,R,2020,shares_basic,13971791.86,12482090.4,no reported fact or documented sum of facts equals this value; the README selection gives 1.24821e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2020-01-01..2020-12-31 (10-K 0001654954-22-002303) x split factor 0.2)
@@ -356,6 +357,7 @@ finding,IN-3b,A,2019,debt,306253,325000,"NotesPayable 325,000 is reported at thi
 finding,IN-3b,A,TTM,debt,3455473,3505684,"NotesPayableCurrent 50,211 is reported at this date but not in debt (NotesPayable + ConvertibleDebtNoncurrent + FinanceLeaseLiabilityCurrent)"
 finding,IN-3d,A,2016,debt,400000,,"NotesPayable at 2016-12-31 is not reported again by the next 10-K (filed 2018-04-17), whose comparative balance sheet re-reports 40 other balances at that date"
 finding,IN-3d,A,2019,debt,306253,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-09), whose comparative balance sheet re-reports 40 other balances at that date"
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:194422>97176:0001575705-21-000287
 finding,CT-1,R,2020,total_assets,103807,130386,assets vs liabilities + equity (+ minority interest): 20.38% apart
 finding,CT-5,A,2023,eps,-0.6,-0.6215898847675891,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
 finding,CT-5,A,2024,eps,-0.9,-0.9245289146778423,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis
@@ -375,4 +377,3 @@ finding,CP-4,A,2017,da,,,da changes definition from a combined D&A tag to deprec
 finding,CP-4,A,2020,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
 finding,CP-4,A,2021,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2021-11-02 0001654954-21-011627 first period 2021-09-30 (recast, 2020-07-01..2020-09-30 6,000 > 32,763)"
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:194422>97176:0001575705-21-000287

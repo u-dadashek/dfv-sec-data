@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,NUMD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,3188902599.2317882
 meta,fingerprint_rows,,19842061546.049561
 meta,fingerprint_cols,,72335963245.898102
-meta,sha256,,4a2c504353f205f3cd209127a8db1e03a37cd21fbad02d4b5182c89b4350bb4d
+meta,sha256,,e8b3ac4a82fa987c21d8a0929174750d4583d8ed1f721f790042fee173f8e147
 meta,rows,,15
 meta,status,,R
-meta,counts,,850;20;1
+meta,counts,,946;20;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-14
 grid,5,value,,,,,,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,06-30
 grid,7,value,,,,,,22.635331,27.819829,32.787397,35.397266,37.21936,37.45875,41.785309,45.545644,54.514524,73.374113,79.951209,81.673948,83.548469,83.548469,83.548469
 grid,8,value,,,,,,0,0,0,0,0,0,0,0,0,,,,,,
-grid,9,unconfirmed,,,,,,,,0,0,0,0,0,0,0,,,,,,
+grid,9,value,,,,,,,,0,0,0,0,0,0,0,,,,,,
 grid,10,value,,,,,,,,0,0,0,0,0,0,0,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,-1.7344301200666665,-3.511474311666667,-5.471887422999999,-7.787112981333333,-6.356260679333334,-8.571894827,-6.179089330666667,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,G,G,G,G,A,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,G,G,G,G,G,G,G,G,G,,,,,,
-gstat,9,,,,,,,,,A,A,A,A,A,A,A,,,,,,
+gstat,9,,,,,,,,,G,G,G,G,G,G,G,,,,,,
 gstat,10,,,,,,,,,G,G,G,G,G,G,G,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,G,A,A,A,G,G,G,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,4,0,A
 family,CT-1,,15,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,40,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,14,0,1,R
 family,CT-6,,32,2,0,A
 family,CT-7,,11,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,57,0,0,G
+family,SU-3,,39,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -331,6 +332,10 @@ finding,IN-2,A,2019,pretax_income,-269575,,"equals IncomeLossFromContinuingOpera
 finding,IN-2,A,2020,pretax_income,-522340,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-3d,A,2019,debt,230100,,"LoansPayableCurrent at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-31), whose comparative balance sheet re-reports 41 other balances at that date"
 finding,IN-3d,A,2020,debt,9384,,"ConvertibleNotesPayableCurrent at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-31), whose comparative balance sheet re-reports 35 other balances at that date"
+finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:199384>130100:0001548123-14-000036
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:230100>130100:0001548123-15-000056
+finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:234683>130100:0001548123-16-000531
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:315902>130100:0001548123-17-000088; ConvertibleNotesPayableCurrent:315902>130100:0001548123-17-000217
 finding,CT-5,R,2015,eps,-0.25,-0.03135544423120136,EPS vs net income to common / weighted shares: 87.46% apart
 finding,CT-6,A,2015,cfo,-329383,-182907,"four quarters vs the year: 44.47% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2015,net_income,-1109897,-8884216,"four quarters vs the year: 87.51% apart (an older year: quarters may be as first filed, the year restated)"
@@ -339,7 +344,3 @@ finding,SU-3,A,2016,shares_diluted,75030231,,"diluted 75,030,231 vs basic 37,219
 finding,CP-2,A,2015,net_income,-1109897,,"restated: NetIncomeLoss first filed -1,109,897 (2016-04-13), latest -8,884,217 (2017-04-19)"
 finding,CP-4,A,2021,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:199384>130100:0001548123-14-000036
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:230100>130100:0001548123-15-000056
-finding,IN-3f,A,2015,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:234683>130100:0001548123-16-000531
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:315902>130100:0001548123-17-000088; ConvertibleNotesPayableCurrent:315902>130100:0001548123-17-000217

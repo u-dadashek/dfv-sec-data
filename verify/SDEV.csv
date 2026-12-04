@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SDEV
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,10325955858.009514
 meta,fingerprint_rows,,179007859746.92471
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,141637158508.47845
 meta,sha256,,add21c9dac1d5acf12133e73206138971f19ef5e3581137c8cf20f6b32c882e9
 meta,rows,,18
 meta,status,,R
-meta,counts,,1043;39;16
+meta,counts,,1132;39;20
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-29
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,7.841701134e-10,0.0001524296005,0.00016842013610000002,0.00019243534579999999,0.0002495163953,0.0003242935504,0.0004548186658,0.0015369734220000001,0.002503463087,0.002764363018,0.00353546363,0.005730323103,0.0071321905500000005,0.009204096170999999,0.02409643811,0.6792,5.82,51.751359
 grid,8,value,,,15684000,9754000,11019000,6947000,3254000,370000,4381000,11897000,18230000,12508000,6599000,9934000,8421000,14404000,14726000,9781000,,
-grid,9,unconfirmed,,,,,12152333.333333334,9240000,7073333.333333333,3523666.6666666665,,,11502666.666666666,14211666.666666666,12445666.666666666,9680333.333333334,8318000,,,,,
+grid,9,value,,,,,12152333.333333334,9240000,7073333.333333333,3523666.6666666665,,,11502666.666666666,14211666.666666666,12445666.666666666,9680333.333333334,8318000,,,,,
 grid,10,value,,,,,,,0.42712664506666664,0.20440286617,,,1.0965803626,1.293982448,1.1200508754333334,0.8930094490666667,0.6072215451666666,,,,,
 grid,11,value,,,,,,,,0.03998451078866667,,,1.6704354053333332,1.8778791443333331,1.720443697333333,1.5770818543333334,1.0975286366666666,,,,,
 grid,12,value,,,,,,-1.4061705069,-3.317455739333333,,,,,,,,-1.2771581585,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,R,G,G,G,G,G,G,G,G,G,G,G,G,G,R,R,R,R
 gstat,8,,,,G,G,G,G,G,G,A,G,G,G,G,G,A,G,A,A,,
-gstat,9,,,,,,A,A,A,A,,,A,A,A,A,A,,,,,
+gstat,9,,,,,,G,G,G,G,,,A,G,G,G,A,,,,,
 gstat,10,,,,,,,,G,G,,,A,G,G,G,A,,,,,
 gstat,11,,,,,,,,,R,,,A,A,G,G,G,,,,,
 gstat,12,,,,,,,G,G,,,,,,,,A,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,0,1,0,A
+family,IN-3f,,,,,N
 family,CT-1,,12,1,0,A
 family,CT-2,,10,0,3,R
 family,CT-3,,36,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,8,7,2,R
 family,CT-6,,38,7,0,A
 family,CT-7,,6,5,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,10,R
-family,SU-3,,0,1,1,R
+family,SU-2,,51,0,10,R
+family,SU-3,,38,1,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
 family,CP-3,,0,4,0,A
 family,CP-4,,0,1,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,4,R
 family,DV-1,,360,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -376,4 +377,8 @@ finding,CP-3,A,2020,equity,12318000,973000,equity moved 12.7x from the prior yea
 finding,CP-3,A,2024,cash,430000,3130000,cash moved 0.137x from the prior year
 finding,CP-3,A,2025,cash,7958000,430000,cash moved 18.5x from the prior year
 finding,CP-4,A,2022,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
+finding,CP-5,R,2014,basis,0,1,"quarter 2014-06-30: basis 0, the README gives 1 (5 break(s))"
+finding,CP-5,R,2014,basis,0,1,"quarter 2014-09-30: basis 0, the README gives 1 (5 break(s))"
+finding,CP-5,R,2014,basis,0,1,"quarter 2014-12-31: basis 0, the README gives 1 (5 break(s))"
+finding,CP-5,R,2015,basis,0,1,"quarter 2015-03-31: basis 0, the README gives 1 (5 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2015-08-13 0001437749-15-015745 first period 2015-06-30 (recast, 2014-01-01..2014-06-30 202,000 > 411,000); 2022-11-14 0001437749-22-027275 first period 2022-09-30 (recast, 2021-07-01..2021-09-30 1,840,000 > 2,265,000); 2024-05-09 0001437749-24-015679 first period 2024-03-31 (discontinued_operations, 2023-01-01..2023-03-31 3,124,000 > 2,339,000); 2025-11-07 0001437749-25-033852 first period 2025-09-30 (discontinued_operations, 2024-07-01..2024-09-30 2,441,000 > 0); 2026-10-29 0001437749-26-033940 first period 2026-09-30 (discontinued_operations, 2025-07-01..2025-09-30 521,000 > 0)"

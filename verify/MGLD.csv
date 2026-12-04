@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MGLD
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,4893580708.2136698
 meta,fingerprint_rows,,32297451752.825233
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,126189035555.84039
 meta,sha256,,3511f14accd69a9f670ff57a072c21c0047ba7e512610e22642f3e0c0b720bbc
 meta,rows,,17
 meta,status,,R
-meta,counts,,1040;90;3
+meta,counts,,1146;90;3
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,,,10.21794839,10.30294907,10.454175509999999,20.54373834,29.55846157,29.55846157,29.559139,32.588418,37.390524,37.445919,39.034611,40.370659,40.396,41.701,42.956,42.76
 grid,8,value,,,,945741,2431687,2207756,2268127,223565,4225385,32011121,28710589,26948623,26748988,39904448,,34876734,32836000,30154000,25313000,29461000
-grid,9,unconfirmed,,,,,,1861728,2302523.3333333335,,,,,29223444.333333332,27469400,31200686.333333332,,,,32622244.666666668,,
+grid,9,value,,,,,,1861728,2302523.3333333335,,,,,29223444.333333332,27469400,31200686.333333332,,,,32622244.666666668,,
 grid,10,value,,,,,,,5.490891509612439,,,,,1.4918807713333333,1.2437304913333334,1.2722141980000001,,,,0.9679306416000001,,
 grid,11,value,,,,,,2.5954132407451773,2.476544323134909,,,,,1.9234952336666666,1.7478642803333333,1.8837555613333334,,,,1.4208579486666668,,
 grid,12,value,,,,,,,,,,,,0.26683903095,0.14560433285000002,0.26616928884999996,0.2519440610873333,0.245316134654,-0.033501489746,-0.11666952643333334,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,A,A,A,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,G,A,G,A,G,G,G,G,G,,G,G,A,A,A
-gstat,9,,,,,,,A,A,,,,,A,A,A,,,,A,,
+gstat,9,,,,,,,G,A,,,,,G,G,G,,,,A,,
 gstat,10,,,,,,,,A,,,,,G,G,G,,,,A,,
 gstat,11,,,,,,,A,A,,,,,A,A,A,,,,A,,
 gstat,12,,,,,,,,,,,,,A,A,A,A,A,A,A,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,4,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,8,0,A
 family,IN-3e,,0,1,0,A
+family,IN-3f,,0,1,0,A
 family,CT-1,,15,1,1,R
 family,CT-2,,16,0,0,G
 family,CT-3,,46,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,13,2,1,R
 family,CT-6,,33,11,0,A
 family,CT-7,,11,4,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,63,0,0,G
+family,SU-3,,43,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -283,15 +284,15 @@ insrc,current_liabilities,,,,,LiabilitiesCurrent|0001354488-12-005436,Liabilitie
 inexp,total_liabilities,,,,,850686,801336,755675,1381031,286501,2828680,4384042,6125152,4060278,5274429,6221016,6271303,4903057,6285000,7433000,4753000,4476000
 instat,total_liabilities,,,,,G,G,G,G,G,A,G,G,G,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,Liabilities|0001354488-12-005436,Liabilities|0001354488-12-005436,Liabilities|0001354488-13-005701,Liabilities|0001354488-14-005065,Liabilities|0001354488-16-007600,Liabilities|0001654954-16-004203,Liabilities|0001437749-17-017136,Liabilities|0001437749-18-017579,Liabilities|0001437749-19-019251,Liabilities|0001437749-20-020370,Liabilities|0001437749-21-022532,Liabilities|0001437749-22-023190,Liabilities|0001437749-23-026697,Liabilities|0001493152-24-037019,Liabilities|0001493152-25-014286,Liabilities|0001493152-26-043341,Liabilities|0001493152-26-050461
-inexp,short_term_debt,,,,,,0,0,50000,8500,8500,0,46705,0,13196,15094,33496,717604,648000,1268000,,
+inexp,short_term_debt,,,,,,0,0,50000,8500,8500,0,46705,0,13196,15094,33496,358802,648000,1268000,,
 instat,short_term_debt,,,,,,A,G,G,G,G,A,G,A,G,G,G,A,G,A,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,88672,204700,0,0,0,89993,149491,87297,359845,379804,459178,197524,101000,1402000,,
 instat,long_term_debt,,,,,,A,G,G,G,G,A,G,A,G,G,G,G,G,A,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
-inexp,debt,,,,,,88672,204700,50000,8500,8500,89993,196196,87297,373041,394898,492674,915128,749000,2670000,,
+inexp,debt,,,,,,88672,204700,50000,8500,8500,89993,196196,87297,373041,394898,492674,556326,749000,2670000,,
 instat,debt,,,,,,G,G,G,G,G,G,G,G,G,G,G,A,G,G,,
-insrc,debt,,,,,,ConvertibleDebtNoncurrent|0001354488-12-005436,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001354488-14-005065;0001354488-13-006346,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001354488-14-005065,NotesPayableCurrent|0001354488-15-004590,NotesPayableCurrent+LongTermNotesPayable|0001654954-16-003000;0001437749-17-017136,NotesPayable|0001437749-17-017136,NotesPayableCurrent+LongTermNotesPayable|0001437749-18-017579,NotesPayable|0001437749-19-019251,NotesPayableCurrent+LongTermNotesPayable|0001437749-20-020370,NotesPayableCurrent+LongTermNotesPayable+FinanceLeaseLiability|0001437749-21-022532;0001437749-22-003270,NotesPayableCurrent+LongTermNotesPayable|0001437749-22-023190,LoansPayableCurrent+NotesPayableCurrent+LongTermNotesPayable+FinanceLeaseLiability|0001493152-23-040591;0001437749-23-026697,LoansPayableCurrent+NotesPayableCurrent+FinanceLeaseLiability|0001493152-24-037019;0001493152-24-044271,LoansPayableCurrent+NotesPayable+FinanceLeaseLiability|0001493152-25-014286,,
+insrc,debt,,,,,,ConvertibleDebtNoncurrent|0001354488-12-005436,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001354488-14-005065;0001354488-13-006346,NotesPayableCurrent+ConvertibleDebtNoncurrent|0001354488-14-005065,NotesPayableCurrent|0001354488-15-004590,NotesPayableCurrent+LongTermNotesPayable|0001654954-16-003000;0001437749-17-017136,NotesPayable|0001437749-17-017136,NotesPayableCurrent+LongTermNotesPayable|0001437749-18-017579,NotesPayable|0001437749-19-019251,NotesPayableCurrent+LongTermNotesPayable|0001437749-20-020370,NotesPayableCurrent+LongTermNotesPayable+FinanceLeaseLiability|0001437749-21-022532;0001437749-22-003270,NotesPayableCurrent+LongTermNotesPayable|0001437749-22-023190,NotesPayableCurrent+LongTermNotesPayable+FinanceLeaseLiability|0001437749-23-026697;0001493152-23-040591,LoansPayableCurrent+NotesPayableCurrent+FinanceLeaseLiability|0001493152-24-037019;0001493152-24-044271,LoansPayableCurrent+NotesPayable+FinanceLeaseLiability|0001493152-25-014286,,
 inexp,preferred_stock,,,,,596,206,206,206,0,0,,437,53,53,49,49,49,,,,
 instat,preferred_stock,,,,,G,G,G,G,G,G,,G,G,G,G,G,G,,,,
 insrc,preferred_stock,,,,,PreferredStockValue|0001354488-12-005436,PreferredStockValue|0001354488-12-005436,PreferredStockValue|0001354488-13-005701,PreferredStockValue|0001354488-14-005065,PreferredStockValue|0001354488-15-004590,PreferredStockValue|0001654954-16-003000,,PreferredStockValue|0001437749-18-017579,PreferredStockValue|0001437749-19-019251,PreferredStockValue|0001437749-20-020370,PreferredStockValue|0001437749-21-022532,PreferredStockValue|0001437749-22-023190,PreferredStockValue|0001437749-23-026697,,,,
@@ -355,8 +356,8 @@ finding,IN-2,A,2022,gross_profit,,28634340,blank; only a filing after the year's
 finding,IN-2,A,2022,interest_expense,16401,31512,"equals InterestPaidNet 2021-07-01..2022-06-30 (10-K 0001437749-22-023190) [cash paid], not the README selection; the README selection gives 31,512 (InterestExpense 2021-07-01..2022-06-30 (10-K 0001437749-23-026697))"
 finding,IN-2,A,2022,operating_income,2374522,2380401,"equals pretax income + interest expense, not the README selection; the README selection gives 2.3804e+06 (OperatingIncomeLoss 2021-07-01..2022-06-30 (10-K 0001437749-23-026697))"
 finding,IN-2,A,2022,revenue,,37829123,blank; only a filing after the year's own 10-K reports 3.78291e+07 (Revenues 2021-07-01..2022-06-30 (10-K 0001437749-23-026697)) (D11)
-finding,IN-2,A,2023,debt,915326,915128,"a sum of reported debt balances (LoansPayableCurrent + NotesPayableCurrent + LongTermNotesPayable + FinanceLeaseLiability), not the README composition; the README selection gives 915,128 (LoansPayableCurrent + NotesPayableCurrent + LongTermNotesPayable + FinanceLeaseLiability)"
-finding,IN-2,A,2023,short_term_debt,717802,717604,"follows the published debt total, which is not the README selection (short-term debt)"
+finding,IN-2,A,2023,debt,915326,556326,"a sum of reported debt balances (LoansPayableCurrent + NotesPayableCurrent + LongTermNotesPayable + FinanceLeaseLiability), not the README composition; the README selection gives 556,326 (NotesPayableCurrent + LongTermNotesPayable + FinanceLeaseLiability)"
+finding,IN-2,A,2023,short_term_debt,717802,358802,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,IN-2,A,2023,short_term_investments,11481000,11480981,"equals ShortTermInvestments 2023-06-30 (10-Q 0001493152-24-006611), not the README selection; the README selection gives 1.1481e+07 (ShortTermInvestments 2023-06-30 (10-Q 0001493152-23-040591))"
 finding,IN-2,A,2025,long_term_debt,102000,1402000,"equals FinanceLeaseLiability, which the README does not list for long_term_debt (undocumented tag); the README selection gives 1.402e+06 (debt - short-term debt)"
 finding,IN-2,A,2025,short_term_debt,2568000,1268000,"NotesPayable 1,300,000 counted on the other side; the README does not say which side it is on; the README selection gives 1.268e+06 (short-term debt)"
@@ -374,6 +375,7 @@ finding,IN-3d,A,2024,debt,749000,,"FinanceLeaseLiability at 2024-06-30 is not re
 finding,IN-3d,A,2025,debt,2670000,,"FinanceLeaseLiability at 2025-06-30 is not reported again by the next 10-K (filed 2026-09-18), whose comparative balance sheet re-reports 78 other balances at that date"
 finding,IN-3d,A,2025,debt,2670000,,"LoansPayableCurrent at 2025-06-30 is not reported again by the next 10-K (filed 2026-09-18), whose comparative balance sheet re-reports 78 other balances at that date"
 finding,IN-3e,A,2022,interest_expense,16401,31512,"cash interest paid is used while InterestExpense 31,512 is reported for the period"
+finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:28590>-525378:0001354488-12-005436; LongTermNotesPayable:40000>-525378:0001471242-12-000745
 finding,CT-1,R,2016,total_assets,4764983,5885180,assets vs liabilities + equity (+ minority interest): 19.03% apart
 finding,CT-1,A,2017,total_assets,19595883,19595883,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 2,011,934), which the liabilities and equity leave out"
 finding,CT-4,A,2013,cash,-126496,-74989,CFO + CFI + CFF vs change in cash: 40.72% apart
@@ -414,4 +416,3 @@ finding,CP-3,A,2017,equity,13199907,1936303,equity moved 6.82x from the prior ye
 finding,CP-4,A,2022,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2023,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2015-05-20 0001354488-15-002592 first period 2015-03-31 (recast, 2014-01-01..2014-03-31 668,560 > 0); 2017-05-17 0001437749-17-009488 first period 2017-03-31 (recast, 2016-01-01..2016-03-31 970,654 > 7,115,023); 2026-05-08 0001493152-26-021973 first period 2026-03-31 (discontinued_operations, 2024-07-01..2025-03-31 22,940,000 > 17,926,000)"
-finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleDebtNoncurrent:28590>-525378:0001354488-12-005436; LongTermNotesPayable:40000>-525378:0001471242-12-000745

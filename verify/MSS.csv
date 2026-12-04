@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,MSS
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,2709188587.6752882
 meta,fingerprint_rows,,6933268910.7666645
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,75149241358.09166
 meta,sha256,,608afcccf21ace90ba0b77badddf97b71925de90697bc91c77c3f35c012fdbf2
 meta,rows,,5
 meta,status,,A
-meta,counts,,314;22;0
+meta,counts,,341;22;0
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-03-17
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,04-30,04-30,04-30,04-30,01-31
 grid,7,value,,,,,,,,,,,,,,,,16,16,17.913869,17.450476,20.96542523
 grid,8,value,,,,,,,,,,,,,,,,41984221,55399112,58043161,124217480,118702265
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,51808831.333333336,,
+grid,9,value,,,,,,,,,,,,,,,,,,51808831.333333336,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,0.28625825926666665,,
 grid,12,value,,,,,,,,,,,,,,,,,,0.006413283729999999,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,A,,
+gstat,9,,,,,,,,,,,,,,,,,,,G,,
 gstat,10,,,,,,,,,,,,,,,,,,,,,
 gstat,11,,,,,,,,,,,,,,,,,,,A,,
 gstat,12,,,,,,,,,,,,,,,,,,,A,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,5,0,0,G
 family,CT-2,,5,0,0,G
 family,CT-3,,12,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,5,0,0,G
 family,CT-6,,8,4,0,A
 family,CT-7,,2,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,17,0,0,G
+family,SU-3,,10,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -331,6 +332,8 @@ finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (sho
 finding,IN-3b,A,2023,debt,2995157,3145157,"NotesPayableCurrent 150,000 is reported at this date but not in debt (LongTermDebt + LoansPayableCurrent)"
 finding,IN-3b,A,2025,da,1035485,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 559,099 is reported beside a combined D&A (DepreciationAndAmortization 2024-05-01..2025-04-30 (10-K 0001213900-25-075991)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,da,916893,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 559,099 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-01-31 + FY 2025-04-30 - YTD 2025-01-31); no Depreciation fact shows whether it is inside (D13)"
+finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:15126065>2561299:0001213900-24-068336
+finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:4887094>2616050:0001213900-25-075991; SecuredDebt:15200000>2616050:0001213900-25-075991
 finding,CT-4,A,2023,cash,1598436,1671705,CFO + CFI + CFF vs change in cash: 4.38% apart
 finding,CT-4,A,2025,cash,-1300039,775360,CFO + CFI + CFF vs change in cash: 159.64% apart
 finding,CT-6,A,2023,net_income,-1639301,1278456,"four quarters vs the year: 177.99% apart (an older year: quarters may be as first filed, the year restated)"
@@ -342,5 +345,3 @@ finding,CP-2,A,2023,net_income,-1639301,,"restated: NetIncomeLoss first filed -1
 finding,CP-3,A,2023,debt,2995157,553402,debt moved 5.41x from the prior year
 finding,CP-3,A,2024,equity,10497997,524310,equity moved 20x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2025-09-22 0001213900-25-090145 first period 2025-07-31 (discontinued_operations, 2024-05-01..2024-07-31 29,649,380 > 28,178,091)"
-finding,IN-3f,A,2024,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:15126065>2561299:0001213900-24-068336
-finding,IN-3f,A,2025,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:4887094>2616050:0001213900-25-075991; SecuredDebt:15200000>2616050:0001213900-25-075991

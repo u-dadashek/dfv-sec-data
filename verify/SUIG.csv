@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SUIG
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,-26004863.272811301
-meta,fingerprint_rows,,1473974095.2709422
-meta,fingerprint_cols,,42485626410.295143
-meta,sha256,,7935628f54f92a3edcba4e8a51568fe3cfcdaa3f3151844461f5003139530439
+meta,fingerprint,,-27140644.074741691
+meta,fingerprint_rows,,1464331877.0434229
+meta,fingerprint_cols,,42466318121.510788
+meta,sha256,,9d6f9ca08b6cc567a8e0e5d396d6006684a31450d379efda2ebf46f05179c5e8
 meta,rows,,13
 meta,status,,R
-meta,counts,,511;21;2
+meta,counts,,557;21;4
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,,,,2006,2007,2008,2009,2010,2011,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,4.830690554999999,4.795241667,5.333028,6.249913,6.385255,40.212397,76.802872
 grid,8,value,,,,,,,,,,,,3000,,,,,,3301119,3898631,2425631
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,3208460.3333333335
+grid,9,value,,,,,,,,,,,,,,,,,,,,3208460.3333333335
 grid,10,value,,,,,,,,,,,,,,,,,,,,0.07074567454066667
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,A,A,G,G,G,A,G
 gstat,8,,,,,,,,,,,,,G,,,,,,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,,,,A
+gstat,9,,,,,,,,,,,,,,,,,,,,,G
 gstat,10,,,,,,,,,,,,,,,,,,,,,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -164,12 +164,13 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,205,11,2,R
+family,IN-2,,203,11,4,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,0,1,0,A
+family,IN-3f,,,,,N
 family,CT-1,,9,0,0,G
 family,CT-2,,1,0,0,G
 family,CT-3,,15,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,3,0,0,G
 family,CT-6,,12,0,0,G
 family,CT-7,,1,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,30,0,0,G
+family,SU-3,,18,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,,,,N
@@ -311,7 +312,7 @@ inexp,retained_earnings,,,,,,,,,,,,,,,-1159665,-1159665,-1159665,-1159665,-11596
 instat,retained_earnings,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,,,,,,,,,,,,RetainedEarningsAccumulatedDeficit|0001410578-22-000370,RetainedEarningsAccumulatedDeficit|0001410578-22-000370,RetainedEarningsAccumulatedDeficit|0001654954-23-004793,RetainedEarningsAccumulatedDeficit|0001654954-24-004122,RetainedEarningsAccumulatedDeficit|0001654954-25-002487,RetainedEarningsAccumulatedDeficit|0001654954-26-001672,RetainedEarningsAccumulatedDeficit|0001193125-26-452129
 inexp,shares_outstanding,,,,,,,,,,,,,1000747.6363636364,1043656.7272727273,10785913,10790413,6185255,6385255,6385255,76802872,76802872
-instat,shares_outstanding,,,,,,,,,,,,,G,G,A,A,G,G,G,G,G
+instat,shares_outstanding,,,,,,,,,,,,,R,R,A,A,G,G,G,G,G
 insrc,shares_outstanding,,,,,,,,,,,,,CommonStockSharesOutstanding|0001144204-12-012067,CommonStockSharesOutstanding|0001144204-12-012067,CommonStockSharesOutstanding|0001410578-22-000370,CommonStockSharesOutstanding|0001410578-22-000370,CommonStockSharesOutstanding|0001654954-23-004793,CommonStockSharesOutstanding|0001654954-24-004122,CommonStockSharesOutstanding|0001654954-25-002487,CommonStockSharesOutstanding|0001654954-26-001672,CommonStockSharesOutstanding|0001193125-26-452129
 inexp,operating_lease_current,,,,,,,,,,,,,,,,5654,16562,9283,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,G,G,G,,,
@@ -322,6 +323,8 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurren
 inexp,assets_avg,,,,,,,,,,,,,,12949,,14604357,17631700,18920743.5,19790066.5,105419206,287125354
 instat,assets_avg,,,,,,,,,,,,,,G,,A,A,A,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-2,R,2010,shares_outstanding,444776.8435,1000747.6363636364,no reported fact or documented sum of facts equals this value; the README selection gives 1.00075e+06 (CommonStockSharesOutstanding 2010-12-31 (10-K 0001144204-12-012067) x split factor 0.0909091)
+finding,IN-2,R,2011,shares_outstanding,463847.5556,1043656.7272727273,no reported fact or documented sum of facts equals this value; the README selection gives 1.04366e+06 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001144204-12-012067) x split factor 0.0909091)
 finding,IN-2,R,2020,eps,0.4500000104,0.2,no reported fact or documented sum of facts equals this value; the README selection gives 0.2 (EarningsPerShareBasic 2020-01-01..2020-12-31 (10-K 0001410578-22-000370))
 finding,IN-2,A,2020,shares_basic,4830690.555,10869054,"equals WeightedAverageNumberOfDilutedSharesOutstanding, which the README does not list for shares_basic (undocumented tag); the README selection gives 1.08691e+07 (WeightedAverageNumberOfSharesOutstandingBasic 2020-01-01..2020-12-31 (10-K 0001410578-22-000370))"
 finding,IN-2,A,2020,shares_diluted,4830690.555,10869054,"equals WeightedAverageNumberOfDilutedSharesOutstanding, which the README does not list for shares_diluted (undocumented tag); the README selection gives 1.08691e+07 (WeightedAverageNumberOfDilutedSharesOutstanding 2020-01-01..2020-12-31 (10-K 0001410578-22-000370))"

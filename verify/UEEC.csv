@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,UEEC
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,4049645178.0475559
 meta,fingerprint_rows,,21150665226.701412
 meta,fingerprint_cols,,85618497339.247116
-meta,sha256,,301bb769ed80337ddde009391d6842f363db5c3c3788fa79bb7ca8b42803b1fd
+meta,sha256,,786c57f76e9cfe3941b863818f8a71640af86c19ac0a6813378548feb0144300
 meta,rows,,17
 meta,status,,R
-meta,counts,,958;27;3
+meta,counts,,989;27;3
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-17
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,,239.080282,248.173249,256.981335,263.685588
 grid,8,value,,,,69071,,,3060,162677,53266,242007,645652,45862,4927,643,59,37500,0,0,0,0
-grid,9,unconfirmed,,,,,,,,,73001,152650,313641.6666666667,311173.6666666667,,,1876.3333333333333,12734,12519.666666666666,12500,0,0
+grid,9,value,,,,,,,,,73001,152650,313641.6666666667,311173.6666666667,,,1876.3333333333333,12734,12519.666666666666,12500,0,0
 grid,10,value,,,,,,,,,1.2456997461833332,1.883862895,1.452635192,1.1053192329333335,,,0.017430581427566667,0.0677970468909,0.0664167979739,0.06625552903333333,0,0
 grid,11,value,,,,,,,,,0.9920718066399999,1.2266557379333334,0.7244336308,0.3771272223,,,0.018802792173333333,0.021782326053333332,0.020909154256666663,,,
 grid,12,value,,,,,,,,,,,,,,,,,-44.82506719833333,-8.271728431666666,-9.100514296666667,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,8,,,,,G,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,,,,A,A,A,A,,,A,A,A,A,A,A
+gstat,9,,,,,,,,,,G,G,G,G,,,G,G,G,G,G,G
 gstat,10,,,,,,,,,,G,G,G,G,,,G,G,G,G,G,G
 gstat,11,,,,,,,,,,G,G,R,R,,,G,G,G,,,
 gstat,12,,,,,,,,,,,,,,,,,,G,G,G,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,16,0,1,R
 family,CT-2,,9,0,2,R
 family,CT-3,,40,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,5,0,A
 family,CT-6,,44,1,0,A
 family,CT-7,,14,1,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,25,0,0,G
+family,SU-3,,6,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,4,0,A
@@ -291,7 +292,7 @@ instat,long_term_debt,,,,,G,G,G,G,G,G,G,G,G,G,,G,A,G,,G,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,146335,409398,448099,625224,542776,112190,178328,268328,8121,365785,,0,18272,9136,,50000,1729
 instat,debt,,,,,G,G,G,G,G,G,G,G,G,G,,G,A,G,,G,G
-insrc,debt,,,,,DebtCurrent|0001096938-11-000019,ShortTermBorrowings|0001477932-13-002955,ShortTermBorrowings|0001477932-13-002957,ShortTermBorrowings|0001477932-14-001795,ShortTermBorrowings|0001477932-15-003450,ShortTermBorrowings|0001477932-16-010265,ShortTermBorrowings|0001477932-17-002659,ShortTermBorrowings|0001477932-18-001906,ShortTermBorrowings|0001477932-19-001364,LoansPayableCurrent+NotesPayableCurrent+ConvertibleNotesPayableCurrent|0001477932-21-001799;0001477932-20-003845,,NotesPayable+ConvertibleNotesPayable|0001477932-22-003316;0001477932-22-001949,NotesAndLoansPayable+NotesPayable|0001477932-24-001671;0001477932-23-001788,NotesAndLoansPayable+NotesPayable|0001477932-24-001671,,ConvertibleNotesPayableCurrent+NotesPayable|0001477932-26-002286;0001477932-26-003228,NotesPayable|0001477932-26-007116
+insrc,debt,,,,,DebtCurrent|0001096938-11-000019,ShortTermBorrowings|0001477932-13-002955,ShortTermBorrowings|0001477932-13-002957,ShortTermBorrowings|0001477932-14-001795,ShortTermBorrowings|0001477932-15-003450,ShortTermBorrowings|0001477932-16-010265,ShortTermBorrowings|0001477932-17-002659,ShortTermBorrowings|0001477932-18-001906,ShortTermBorrowings|0001477932-19-001364,NotesPayableCurrent+ConvertibleNotesPayableCurrent|0001477932-20-003845,,NotesPayable+ConvertibleNotesPayable|0001477932-22-003316;0001477932-22-001949,NotesAndLoansPayable+NotesPayable|0001477932-24-001671;0001477932-23-001788,NotesAndLoansPayable+NotesPayable|0001477932-24-001671,,ConvertibleNotesPayableCurrent+NotesPayable|0001477932-26-002286;0001477932-26-003228,NotesPayable|0001477932-26-007116
 inexp,preferred_stock,,,,,,,,,,,,,,,0,0,0,0,0,0,0
 instat,preferred_stock,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 insrc,preferred_stock,,,,,,,,,,,,,,,PreferredStockValue|0001477932-21-005628,PreferredStockValue|0001477932-22-001949,PreferredStockValue|0001477932-23-001788,PreferredStockValue|0001477932-25-002110,PreferredStockValue|0001477932-25-002110,PreferredStockValue|0001477932-26-002286,PreferredStockValue|0001477932-26-007116
@@ -335,6 +336,7 @@ finding,IN-3d,A,2018,debt,8121,,"ShortTermBorrowings at 2018-12-31 is not report
 finding,IN-3d,A,2019,debt,365785,,"NotesPayableCurrent at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-30), whose comparative balance sheet re-reports 33 other balances at that date"
 finding,IN-3d,A,2021,debt,0,,"ConvertibleNotesPayable at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-28), whose comparative balance sheet re-reports 37 other balances at that date"
 finding,IN-3d,A,2023,debt,9136,,"NotesPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-28), whose comparative balance sheet re-reports 45 other balances at that date"
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:456032>207840:0001477932-21-001799; ConvertibleNotesPayableCurrent:456032>207840:0001477932-21-003065
 finding,CT-1,R,2017,total_assets,813560,530908,assets vs liabilities + equity (+ minority interest): 34.74% apart
 finding,CT-2,R,2017,gross_profit,578636,544663,gross profit vs revenue - cost: 5.87% apart
 finding,CT-2,R,2018,gross_profit,-50839,23592,gross profit vs revenue - cost: 146.41% apart
@@ -351,4 +353,3 @@ finding,CP-2,A,2018,net_income,-6006135,,"restated: NetIncomeLoss first filed -6
 finding,CP-2,A,2018,revenue,45862,,"restated: Revenues first filed 45,862 (2019-04-01), latest 34,876 (2020-07-09)"
 finding,CP-4,A,2014,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2020-07-09 0001477932-20-003845 first period 2019-12-31 (recast, 2017-01-01..2017-12-31 645,652 > 183,174)"
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:456032>207840:0001477932-21-001799; ConvertibleNotesPayableCurrent:456032>207840:0001477932-21-003065

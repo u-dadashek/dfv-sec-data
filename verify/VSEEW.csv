@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,VSEEW
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
-meta,fingerprint,,-112193677.35676789
-meta,fingerprint_rows,,82400680.399448365
-meta,fingerprint_cols,,2763453774.4876647
-meta,sha256,,387009f4c0c05894633a6ce2f720dd84c1a4d9cce20adea9faaf9861416c04f2
+meta,fingerprint,,-258661121.92039299
+meta,fingerprint_rows,,-608143696.55760455
+meta,fingerprint_cols,,-724127409.10659051
+meta,sha256,,b621f416b80203ba7e6f5bd0e2d1d759ff22aae277eef4a5218f1ee37bc4105b
 meta,rows,,5
 meta,status,,R
-meta,counts,,296;18;10
+meta,counts,,323;19;10
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-17
 grid,5,value,,,,,,,,,,,,,,,,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,,0.15926523750000002,0.051204412500000004,0.1276877956,0.251841416,0.806078
 grid,8,value,,,,,,,,,,,,,,,,,5765889,10421352,14618184,6583941.333
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,10268475,
+grid,9,value,,,,,,,,,,,,,,,,,,,10268475,
 grid,10,value,,,,,,,,,,,,,,,,,,,0.9907331887526927,
 grid,11,value,,,,,,,,,,,,,,,,,,,1.1981136784145732,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -170,16 +170,17 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,1,1,1,R
 family,CT-2,,4,0,0,G
 family,CT-3,,12,0,0,G
 family,CT-4,,3,0,0,G
-family,CT-5,,4,0,0,G
+family,CT-5,,3,1,0,A
 family,CT-6,,9,4,0,A
 family,CT-7,,1,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,0,1,R
+family,SU-2,,18,0,0,G
+family,SU-3,,10,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
@@ -322,29 +323,30 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncur
 inexp,assets_avg,,,,,,,,,,,,,,,,,62789481,4502433.5,10399139.5,21202753.5,19059595.5
 instat,assets_avg,,,,,,,,,,,,,,,,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,R,2022,eps,-0.1,-20,rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives -20 (EarningsPerShareBasic 2022-01-01..2022-12-31 (10-K 0001104659-23-044299) / split factor 0.0125)
-finding,IN-2,R,2022,shares_basic,31853047.5,159265.23750000002,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 159,265 (WeightedAverageNumberOfSharesOutstandingBasic 2022-01-01..2022-12-31 (10-K 0001104659-23-044299) x split factor 0.0125)"
-finding,IN-2,R,2022,shares_diluted,31853047.5,159265.23750000002,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 159,265 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001104659-23-044299) x split factor 0.0125)"
-finding,IN-2,R,2022,shares_outstanding,10440307.5,52201.537500000006,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 52,201.5 (cover page 2023-04-07 (10-K 0001104659-23-044299) x split factor 0.0125)"
+finding,IN-2,R,2022,eps,-8,-20,no reported fact or documented sum of facts equals this value; the README selection gives -20 (EarningsPerShareBasic 2022-01-01..2022-12-31 (10-K 0001104659-23-044299) / split factor 0.0125)
+finding,IN-2,R,2022,shares_basic,398163.0938,159265.23750000002,"no reported fact or documented sum of facts equals this value; the README selection gives 159,265 (WeightedAverageNumberOfSharesOutstandingBasic 2022-01-01..2022-12-31 (10-K 0001104659-23-044299) x split factor 0.0125)"
+finding,IN-2,R,2022,shares_diluted,398163.0938,159265.23750000002,"no reported fact or documented sum of facts equals this value; the README selection gives 159,265 (WeightedAverageNumberOfDilutedSharesOutstanding 2022-01-01..2022-12-31 (10-K 0001104659-23-044299) x split factor 0.0125)"
+finding,IN-2,R,2022,shares_outstanding,130503.8438,52201.537500000006,"no reported fact or documented sum of facts equals this value; the README selection gives 52,201.5 (cover page 2023-04-07 (10-K 0001104659-23-044299) x split factor 0.0125)"
 finding,IN-2,A,2023,debt,543000,220000,"a sum of reported debt balances (LongTermDebt + LoansPayableCurrent), not the README composition; the README selection gives 220,000 (LongTermDebt)"
-finding,IN-2,R,2023,eps,-0.432,-86.4,rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives -86.4 (EarningsPerShareBasic 2023-01-01..2023-12-31 (10-K 0001104659-24-046607) / split factor 0.0125)
+finding,IN-2,R,2023,eps,-34.56,-86.4,no reported fact or documented sum of facts equals this value; the README selection gives -86.4 (EarningsPerShareBasic 2023-01-01..2023-12-31 (10-K 0001104659-24-046607) / split factor 0.0125)
 finding,IN-2,A,2023,income_tax,,1838490,blank; only a filing after the year's own 10-K reports 1.83849e+06 (IncomeTaxExpenseBenefit 2023-01-01..2023-12-31 (10-K 0001558370-25-011813)) (D11)
 finding,IN-2,A,2023,receivables,603480,628480,"equals AccountsReceivableNetCurrent, not the README selection; the README selection gives 628,480 (AccountsReceivableNetCurrent)"
-finding,IN-2,R,2023,shares_basic,10240882.5,51204.412500000006,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 51,204.4 (WeightedAverageNumberOfSharesOutstandingBasic 2023-01-01..2023-12-31 (10-K 0001104659-24-046607) x split factor 0.0125)"
-finding,IN-2,R,2023,shares_diluted,10240882.5,51204.412500000006,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 51,204.4 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001104659-24-046607) x split factor 0.0125)"
-finding,IN-2,R,2023,shares_outstanding,11599107.5,57995.537500000006,"rescaled by 200 with no split or unit slip in the SEC filings; the README selection gives 57,995.5 (CommonStockSharesOutstanding 2023-12-31 (10-Q 0001558370-24-012936) x split factor 0.0125)"
+finding,IN-2,R,2023,shares_basic,128011.0313,51204.412500000006,"no reported fact or documented sum of facts equals this value; the README selection gives 51,204.4 (WeightedAverageNumberOfSharesOutstandingBasic 2023-01-01..2023-12-31 (10-K 0001104659-24-046607) x split factor 0.0125)"
+finding,IN-2,R,2023,shares_diluted,128011.0313,51204.412500000006,"no reported fact or documented sum of facts equals this value; the README selection gives 51,204.4 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001104659-24-046607) x split factor 0.0125)"
+finding,IN-2,R,2023,shares_outstanding,144988.8438,57995.537500000006,"no reported fact or documented sum of facts equals this value; the README selection gives 57,995.5 (CommonStockSharesOutstanding 2023-12-31 (10-Q 0001558370-24-012936) x split factor 0.0125)"
 finding,IN-2,A,2023,short_term_debt,543000,220000,"follows the published debt total, which is not the README selection (short-term debt)"
 finding,IN-3b,A,TTM,da,2484798.667,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 2,209,998 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-01-01..2026-09-30 x 4 / 3 (annualized from 3 new-basis quarters)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2022,debt,292800,,"NotesPayableCurrent at 2022-12-31 is not reported again by the next 10-K (filed 2024-04-12), whose comparative balance sheet re-reports 24 other balances at that date"
 finding,CT-1,A,2022,total_assets,7634367,7634367,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 7,395,349), which the liabilities and equity leave out"
 finding,CT-1,R,2023,total_assets,1370500,-236736,assets vs liabilities + equity (+ minority interest): 117.27% apart
+finding,CT-5,A,2022,eps,-8,-8.14365030433667,EPS vs net income to common / weighted shares: 1.76% apart
 finding,CT-6,A,2023,cfo,-962042,-632595,"four quarters vs the year: 34.24% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,net_income,-4413866,-3762930,"four quarters vs the year: 14.75% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2025,revenue,14618184,10621523,"four quarters vs the year: 27.34% apart (quarters on another basis than the row: restated after a basis break, D15)"
 finding,CT-6,A,TTM,revenue,6583941.333,10144773,"four quarters vs the year: 35.10% apart (quarters on another basis than the row: restated after a basis break, D15)"
 finding,CT-7,A,2023,retained_earnings,-5096537,-4413866,retained earnings change vs net income - dividends: 13.39% apart
 finding,CT-7,A,2024,retained_earnings,-54887420,-57702015,retained earnings change vs net income - dividends: 4.88% apart
-finding,SU-3,R,2022,shares_outstanding,10440307.5,31853047.5,"shares outstanding 10,440,308 is 0.33x the weighted count 31,853,048"
+finding,SU-3,R,2022,shares_outstanding,130503.8438,398163.0938,"shares outstanding 130,504 is 0.33x the weighted count 398,163"
 finding,CP-2,A,2023,net_income,-4413866,,"restated: NetIncomeLoss first filed -4,413,866 (2024-04-12), latest -3,762,930 (2025-08-29)"
 finding,CP-3,A,2023,total_assets,1370500,7634367,total_assets moved 0.18x from the prior year
 finding,CP-3,A,2024,total_assets,19992488,1370500,total_assets moved 14.6x from the prior year

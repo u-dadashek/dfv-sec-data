@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SLG
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,1379447647538.5156
 meta,fingerprint_rows,,13672332304538.168
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,49197372554475.672
 meta,sha256,,c77baf672e96e7fe48f733ea495963819b12a5314c9299b4ff4f43e830640f28
 meta,rows,,19
 meta,status,,R
-meta,counts,,1036;107;2
+meta,counts,,1165;107;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-05-01
 grid,5,value,,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,03-31
 grid,7,value,,57.996,69.735,78.101,83.762,89.319,92.269,95.774,99.345,100.185,98.571,86.753,81.733,72.552,65.74,63.917,63.809,65.062,70.443,71.124
 grid,8,value,,1065015000,995847000,1101246000,1263428000,1400255000,1469077000,1519978000,1662829000,1863981000,1511473000,1227392000,1238995000,1052744000,843991000,826739000,913710000,886272000,1003046000,1016280000
-grid,9,unconfirmed,,,,1054036000,1120173666.6666667,1254976333.3333333,1377586666.6666667,,,1682262666.6666667,1679427666.6666667,1534282000,1325953333.3333333,1173043666.6666667,1045243333.3333334,907824666.6666666,,,934342666.6666666,968532666.6666666
+grid,9,value,,,,1054036000,1120173666.6666667,1254976333.3333333,1377586666.6666667,,,1682262666.6666667,1679427666.6666667,1534282000,1325953333.3333333,1173043666.6666667,1045243333.3333334,907824666.6666666,,,934342666.6666666,968532666.6666666
 grid,10,value,,,,,,0.10117382613333332,0.10085233253333332,,,0.09652934496666667,0.09868565440666667,0.09929512116354174,0.09674440683332325,0.09165346170894224,0.08575230625206716,0.07691398935895233,,,0.0883978166,0.08980870374
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,0.015842722692,0.016935489392,0.02191157871153322,0.01636216749966979,0.019098624175961018,0.0149772021464278,0.023652656839624562,,,,
@@ -67,7 +67,7 @@ gstat,5,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,G,G,A,G,A,A,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,A,A,A,A,,,A,A,A,A,A,A,A,,,A,A
+gstat,9,,,,,A,A,A,A,,,G,G,G,G,G,G,G,,,G,G
 gstat,10,,,,,,,A,A,,,G,G,G,G,G,G,G,,,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,A,A,A,A,A,A,A,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,0,18,0,A
 family,CT-2,,,,,N
 family,CT-3,,41,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,14,5,0,A
 family,CT-6,,36,15,0,A
 family,CT-7,,2,14,0,A
 family,SU-1,,0,2,0,A
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,75,0,0,G
+family,SU-3,,54,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,7,0,A
@@ -359,6 +360,8 @@ finding,IN-3d,A,2014,debt,8468974000,,"LongTermDebt at 2014-12-31 is not reporte
 finding,IN-3d,A,2015,debt,11388332000,,"LongTermDebt at 2015-12-31 is not reported again by the next 10-K (filed 2017-02-21), whose comparative balance sheet re-reports 69 other balances at that date"
 finding,IN-3d,A,2016,debt,7748233000,,"NotesAndLoansPayable at 2016-12-31 is not reported again by the next 10-K (filed 2018-02-23), whose comparative balance sheet re-reports 79 other balances at that date"
 finding,IN-3d,A,2022,debt,3331781000,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-02-23), whose comparative balance sheet re-reports 64 other balances at that date"
+finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:350000000>-6094496000:0001047469-12-001784; SecuredDebt:4314741000>-6094496000:0001047469-12-001784; SeniorNotes:1270656000>-6094496000:0001047469-12-001784
+finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:70000000>-6520420000:0001047469-13-001830; SecuredDebt:4615464000>-6520420000:0001047469-13-001830; SeniorNotes:1734956000>-6520420000:0001047469-13-001830
 finding,CT-1,A,2009,total_assets,10487577000,9878268000,"assets vs liabilities + equity (+ minority interest): 5.81% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001047469-11-001531) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 609,309,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2010,total_assets,11300294000,10697496000,"assets vs liabilities + equity (+ minority interest): 5.33% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001047469-11-001531) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 602,798,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,2011,total_assets,13483852000,12809060000,"assets vs liabilities + equity (+ minority interest): 5.00% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001047469-12-001784) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 674,792,000 between them is redeemable or temporary equity the identity leaves out"
@@ -429,5 +432,3 @@ finding,CP-2,A,2021,revenue,843991000,,"restated: Revenues first filed 843,991,0
 finding,CP-2,A,2022,revenue,826739000,,"restated: Revenues first filed 826,739,000 (2023-02-17), latest 919,454,000 (2025-04-17)"
 finding,CP-4,A,2009,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2011-08-09 0001104659-11-045184 first period 2011-06-30 (discontinued_operations, 2010-04-01..2010-06-30 259,721,000 > 251,572,000); 2014-08-11 0001040971-14-000012 first period 2014-06-30 (discontinued_operations, 2013-01-01..2013-06-30 730,613,000 > 707,565,000); 2015-02-24 0001040971-15-000003 first period 2014-12-31 (discontinued_operations, 2013-04-01..2013-06-30 353,944,000 > 340,888,000); 2024-02-23 0001040971-24-000010 first period 2023-12-31 (recast, 2022-01-01..2022-12-31 826,739,000 > 919,454,000)"
-finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:350000000>-6094496000:0001047469-12-001784; SecuredDebt:4314741000>-6094496000:0001047469-12-001784; SeniorNotes:1270656000>-6094496000:0001047469-12-001784
-finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: LineOfCredit:70000000>-6520420000:0001047469-13-001830; SecuredDebt:4615464000>-6520420000:0001047469-13-001830; SeniorNotes:1734956000>-6520420000:0001047469-13-001830

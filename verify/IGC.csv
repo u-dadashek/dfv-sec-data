@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IGC
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,2168233853.8990798
 meta,fingerprint_rows,,15563110736.26482
 meta,fingerprint_cols,,68215380102.007324
-meta,sha256,,c90e2030d14d8855115db5b66fd9398035f9492bd86699a446d7870d6021b099
+meta,sha256,,bfc43f485e7640eb1264b57ac6b05d44271211ec20775b05a35bcb42b4ede072
 meta,rows,,16
 meta,status,,A
-meta,counts,,1041;28;0
+meta,counts,,1134;28;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-06
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,03-31,09-30
 grid,7,value,,,,,1.510892,2.9089357999999996,6.966798,8.205684,14.755893,16.38729,25.658544,27.937287,35.393407,39.490014,41.963382,49.991631,52.576258,58.839868,76.517175,114.350306
 grid,8,value,,,,,4073919,4199551,8030016,2273155,7680257,6366550,580372,2192590,5116000,4072000,898000,397000,911000,1345000,1271000,
-grid,9,unconfirmed,,,,,,,5434495.333333333,4834240.666666667,5994476,5439987.333333333,4875726.333333333,3046504,2629654,3793530,3362000,1789000,735333.3333333334,884333.3333333334,1175666.6666666667,
+grid,9,value,,,,,,,5434495.333333333,4834240.666666667,5994476,5439987.333333333,4875726.333333333,3046504,2629654,3793530,3362000,1789000,735333.3333333334,884333.3333333334,1175666.6666666667,
 grid,10,value,,,,,,,,0.22571415453333335,0.2957462248666667,0.28378112093333335,0.25564468129333334,0.1871660227266667,0.15412625609333333,0.1840755103666667,0.12727718656,0.05623752823,0.027251776163333335,0.05113212610666667,0.09234689340333334,
 grid,11,value,,,,,,,0.022952797117666665,0.027363769139999997,0.045616283996666666,0.03370317826,0.034294804320000004,0.027344632631,0.016129209744333333,0.010227440859666667,0.009045405041666668,0.008025811538333332,0.016377527896333333,0.042675445650000005,0.06346037140666667,
 grid,12,value,,,,,,,-0.03196956459333334,-0.11686047586,-0.10376304732666668,-0.10856928689666667,-0.12367430746333334,-0.14073139813,-0.2548072863,-0.37304120376666666,-0.48041536039999994,-0.5185022072333333,-0.5276023958666667,-0.5739553425333334,-0.6249921775,
@@ -67,7 +67,7 @@ gstat,5,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,G,G,G,G,G,G,A,G,G,G,G,G,G,G,G,
-gstat,9,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,
+gstat,9,,,,,,,,G,G,G,G,A,A,A,G,G,G,G,G,G,
 gstat,10,,,,,,,,,G,G,G,A,A,A,G,G,G,G,G,G,
 gstat,11,,,,,,,,A,A,A,A,G,G,G,G,G,G,G,G,G,
 gstat,12,,,,,,,,A,A,A,A,G,G,A,A,A,G,G,G,A,
@@ -170,6 +170,7 @@ family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,0,1,0,A
+family,IN-3f,,0,6,0,A
 family,CT-1,,15,1,0,A
 family,CT-2,,15,0,0,G
 family,CT-3,,41,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,14,1,0,A
 family,CT-6,,40,5,0,A
 family,CT-7,,13,1,0,A
 family,SU-1,,0,4,0,A
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,56,0,0,G
+family,SU-3,,37,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -326,6 +327,12 @@ finding,IN-3b,A,2015,debt,1604260,1800000,"LongTermNotesPayable 1,800,000 is rep
 finding,IN-3b,A,2025,da,618000,639000,"Depreciation 567,000 + AmortizationOfIntangibleAssets 72,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2024-04-01..2025-03-31 (10-K 0001185185-25-000706))"
 finding,IN-3d,A,2022,debt,147000,,"ShortTermBorrowings at 2022-03-31 is not reported again by the next 10-K (filed 2023-07-07), whose comparative balance sheet re-reports 71 other balances at that date"
 finding,IN-3e,A,2019,interest_expense,14000,14000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 14,000 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:3920000>901343:0001185185-12-001484
+finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>420020:0001185185-12-001484; NotesPayableCurrent:1800000>420020:0001185185-12-001906
+finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:1800000>0:0001185185-14-001804; LongTermNotesPayable:1800000>0:0001185185-15-001808
+finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>829229:0001185185-16-004982
+finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>452080:0001185185-17-001544
+finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>0:0001185185-18-001155; NotesPayableCurrent:1800000>0:0001185185-19-000890
 finding,CT-1,A,2011,total_assets,18162069,15079685,"assets vs liabilities + equity (+ minority interest): 16.97% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001185185-12-001484) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 3,082,384 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2013,cash,517832,501473,CFO + CFI + CFF vs change in cash: 3.16% apart
 finding,CT-4,A,2014,cash,-2674,-37856,CFO + CFI + CFF vs change in cash: 92.94% apart
@@ -344,9 +351,3 @@ finding,SU-3,A,2012,shares_outstanding,6006173.7,2908935.8,"shares outstanding 6
 finding,CP-3,A,2019,cash,25610000,1658496,cash moved 15.4x from the prior year
 finding,CP-4,A,2019,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
 finding,CP-4,A,2021,interest_expense,,,interest_expense changes definition from cash interest paid to income-statement interest
-finding,IN-3f,A,2011,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:3920000>901343:0001185185-12-001484
-finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>420020:0001185185-12-001484; NotesPayableCurrent:1800000>420020:0001185185-12-001906
-finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermNotesPayable:1800000>0:0001185185-14-001804; LongTermNotesPayable:1800000>0:0001185185-15-001808
-finding,IN-3f,A,2016,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>829229:0001185185-16-004982
-finding,IN-3f,A,2017,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>452080:0001185185-17-001544
-finding,IN-3f,A,2018,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayableCurrent:1800000>0:0001185185-18-001155; NotesPayableCurrent:1800000>0:0001185185-19-000890

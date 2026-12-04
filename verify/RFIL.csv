@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RFIL
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,7525766815.7985582
 meta,fingerprint_rows,,50769746417.461845
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,197950142868.06778
 meta,sha256,,5fb3e016bd1c6897db459b5a4853f2ce4ba75af5fa93401d201b1c29ff0e27fe
 meta,rows,,17
 meta,status,,R
-meta,counts,,1091;38;1
+meta,counts,,1202;38;1
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-09-14
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,10-31,07-31
 grid,7,value,,,,,6.382845,6.90889,7.600029,8.215688,8.494111,8.78651,8.840895,9.105406,9.358836,9.678822,9.978683,10.120254,10.283449,10.481835,10.647587,10.847761
 grid,8,value,,,,16322178,19433503,30232653,36625000,23115000,32804000,30241000,30964000,50196000,55325000,43044000,57424000,85254000,72168000,64857000,80586000,86307000
-grid,9,unconfirmed,,,,,,21996111.333333332,,,30848000,,,,,49521666.666666664,51931000,61907333.333333336,71615333.33333333,,,77250000
+grid,9,value,,,,,,21996111.333333332,,,30848000,,,,,49521666.666666664,51931000,61907333.333333336,71615333.33333333,,,77250000
 grid,10,value,,,,,,,,,1.0707191824333333,,,,,1.4721961166666666,1.313993524,1.1968684203333333,1.1113915606,,,1.0508491936666666
 grid,11,value,,,,,,0.5477007257333334,,,0.7075078296,,,,,0.7137749789666666,0.5230703390333333,0.4121349728666666,0.34223503163333335,,,0.3699095211
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,A,G,G,A,G,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,A,,,A,,,,,A,A,A,A,,,A
+gstat,9,,,,,,,A,,,A,,,,,G,G,G,G,,,G
 gstat,10,,,,,,,,,,A,,,,,G,G,G,G,,,G
 gstat,11,,,,,,,G,,,G,,,,,A,G,G,G,,,G
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,13,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,15,0,0,G
 family,CT-2,,16,0,1,R
 family,CT-3,,39,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,16,1,0,A
 family,CT-6,,45,3,0,A
 family,CT-7,,12,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,65,0,0,G
+family,SU-3,,46,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,6,0,A
@@ -360,4 +361,4 @@ finding,CP-3,A,2025,cash,5079000,839000,cash moved 6.05x from the prior year
 finding,CP-4,A,2018,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
 finding,CP-4,A,2019,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2023,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,CP-5,A,all,basis_break,,,"basis break(s): 2013-09-12 0001144204-13-050368 first period 2013-07-31 (discontinued_operations, 2011-11-01..2012-07-31 19,703,354 > 19,229,000); 2014-09-11 0001144204-14-055349 first period 2014-07-31 (discontinued_operations, 2012-11-01..2013-07-31 29,146,000 > 28,220,000); 2016-03-21 0001144204-16-089213 first period 2016-01-31 (discontinued_operations, 2014-11-01..2015-01-31 2,200,000 > 6,894,000); 2017-03-15 0001144204-17-014615 first period 2017-01-31 (discontinued_operations, 2014-11-01..2015-10-31 30,908,000 > 6,784,000); 2018-12-20 0001144204-18-065721 first period 2018-10-31 (discontinued_operations, 2016-11-01..2017-10-31 30,964,000 > 22,983,000); 2025-01-21 0001437749-25-001497 first period 2024-10-31 (recast, 2021-11-01..2022-10-31 85,254,000 > 72,168,000)"
+finding,CP-5,A,all,basis_break,,,"basis break(s): 2013-09-12 0001144204-13-050368 first period 2013-07-31 (discontinued_operations, 2011-11-01..2012-07-31 19,703,354 > 19,229,000); 2014-09-11 0001144204-14-055349 first period 2014-07-31 (discontinued_operations, 2012-11-01..2013-07-31 29,146,000 > 28,220,000); 2016-06-14 0001144204-16-108113 first period 2016-04-30 (discontinued_operations, 2014-11-01..2015-04-30 14,969,000 > 13,909,000); 2017-03-15 0001144204-17-014615 first period 2017-01-31 (discontinued_operations, 2014-11-01..2015-10-31 30,908,000 > 6,784,000); 2018-12-20 0001144204-18-065721 first period 2018-10-31 (discontinued_operations, 2016-11-01..2017-10-31 30,964,000 > 22,983,000); 2025-01-21 0001437749-25-001497 first period 2024-10-31 (recast, 2021-11-01..2022-10-31 85,254,000 > 72,168,000)"

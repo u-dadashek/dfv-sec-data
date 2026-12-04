@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,RAVE
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,2477549814.9634824
 meta,fingerprint_rows,,17523465001.327023
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,63046002316.824425
 meta,sha256,,df483110a32b70dce48ac690026860f5fe1c7939267c7fae299bfaf1d0ceef8f
 meta,rows,,17
 meta,status,,R
-meta,counts,,999;48;50
+meta,counts,,1092;48;50
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,,06-26,06-24,06-30,06-29,06-28,06-26,06-25,06-24,06-30,06-28,06-27,06-26,06-25,06-30,06-29,06-28,09-27
 grid,7,value,,,,8.011,8.017,8.031,8.635,9.744,10.317,10.617,13.854,15.07,15.144,17.307,17.993,15.323,14.446,14.499,14.212,14.211566
 grid,8,value,,,,43036,43001,41181000,42224000,48199000,60811000,57113000,15120000,12319000,10028000,8593000,10692000,11889000,12150000,12039000,12910000,13019000
-grid,9,unconfirmed,,,,,,13755679,,,50411333.333333336,55374333.333333336,,,12489000,10313333.333333334,9771000,10391333.333333334,11577000,12026000,12366333.333333334,12656000
+grid,9,value,,,,,,13755679,,,50411333.333333336,55374333.333333336,,,12489000,10313333.333333334,9771000,10391333.333333334,11577000,12026000,12366333.333333334,12656000
 grid,10,value,,,,,,,,,,,,,1.2065868312333332,0.9641780373333333,0.8043454355333334,0.7142470678333334,0.7352118304333333,0.7593897176666666,0.7558546752333334,0.7206051002666666
 grid,11,value,,,,,,0.6473569578479649,,,,,,,1.330003435,1.485484284,1.3583040360666665,1.3286200620666666,,,,
 grid,12,value,,,,,,,,,,,,,-0.08394229208333333,0.28132122295,0.1354150036,0.06641915263333333,0.09927316113333333,0.42377531653333333,0.5392974694333333,0.7042183300333335
@@ -67,7 +67,7 @@ gstat,5,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,R,R,R,R,R,R,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,G,G,R,A,G,A,A,G,G,G,G,G,G,G,G,G,G
-gstat,9,,,,,,,R,,,A,A,,,A,A,A,A,A,A,A,A
+gstat,9,,,,,,,R,,,A,A,,,G,G,G,G,G,G,G,G
 gstat,10,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,A,,,,,,,G,A,A,A,,,,
 gstat,12,,,,,,,,,,,,,,A,A,A,A,A,A,A,G
@@ -170,6 +170,7 @@ family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
+family,IN-3f,,0,1,0,A
 family,CT-1,,17,0,0,G
 family,CT-2,,10,0,0,G
 family,CT-3,,40,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,14,2,1,R
 family,CT-6,,37,5,0,A
 family,CT-7,,13,2,0,A
 family,SU-1,,,,,N
-family,SU-2,,0,0,23,R
-family,SU-3,,0,0,1,R
+family,SU-2,,45,0,23,R
+family,SU-3,,48,0,1,R
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -375,6 +376,7 @@ finding,IN-3b,A,2018,da,835000,874000,"Depreciation 835,000 + AmortizationOfInta
 finding,IN-3d,A,2015,debt,0,,"DebtCurrent at 2015-06-28 is not reported again by the next 10-K (filed 2016-09-23), whose comparative balance sheet re-reports 35 other balances at that date"
 finding,IN-3d,A,2018,debt,0,,"ShortTermBorrowings at 2018-06-24 is not reported again by the next 10-K (filed 2019-09-30), whose comparative balance sheet re-reports 61 other balances at that date"
 finding,IN-3d,A,2023,debt,0,,"ShortTermBorrowings at 2023-06-25 is not reported again by the next 10-K (filed 2024-09-26), whose comparative balance sheet re-reports 60 other balances at that date"
+finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1576000>250000:0001140361-21-031888
 finding,CT-4,A,2014,cash,1877000,2795081,CFO + CFI + CFF vs change in cash: 32.85% apart
 finding,CT-4,A,2017,cash,-422000,-653000,CFO + CFI + CFF vs change in cash: 35.38% apart
 finding,CT-4,A,2021,cash,5127000,5361000,CFO + CFI + CFF vs change in cash: 4.36% apart
@@ -419,4 +421,3 @@ finding,CP-3,A,2016,cash,1104000,5958000,cash moved 0.185x from the prior year
 finding,CP-3,A,2020,equity,503000,4434000,equity moved 0.113x from the prior year
 finding,CP-3,A,2021,equity,5733000,503000,equity moved 11.4x from the prior year
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-07-30 0001010549-14-000375 first period 2014-03-30 (discontinued_operations, 2012-12-25..2013-03-24 9,781 > 9,781,000); 2018-02-06 0001010549-18-000042 first period 2017-12-24 (discontinued_operations, 2016-09-26..2016-12-25 14,792,000 > 6,780,000)"
-finding,IN-3f,A,2021,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:1576000>250000:0001140361-21-031888

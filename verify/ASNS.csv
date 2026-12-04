@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,ASNS
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,73009528.876227275
 meta,fingerprint_rows,,269467876.63096946
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,3449516942.7016706
 meta,sha256,,2e54efa08ba8a7231acdaa54ec0468c39ad0847774b56aea5f34eb2198145c2a
 meta,rows,,6
 meta,status,,A
-meta,counts,,377;16;0
+meta,counts,,412;16;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,,0.02048788,0.11621238,0.2412717,0.5146049,1.454785,28.85076
 grid,8,value,,,,,,,,,,,,,,,8545000,8831000,5606000,7760000,3671000,4537000
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,7660666.666666667,7399000,5679000,5322666.666666667
+grid,9,value,,,,,,,,,,,,,,,,,7660666.666666667,7399000,5679000,5322666.666666667
 grid,10,value,,,,,,,,,,,,,,,,,,0.7113883529999999,0.5473593707000001,0.5857605605
 grid,11,value,,,,,,,,,,,,,,,,,0.5404857990333333,0.43634861936666663,0.3624868800666667,0.4197714868666667
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -67,7 +67,7 @@ gstat,5,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,,G,G,G,G,A,G
 gstat,8,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,9,,,,,,,,,,,,,,,,,,A,A,A,A
+gstat,9,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,10,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,A,A,A,A
 gstat,12,,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,0,2,0,A
 family,CT-1,,4,2,0,A
 family,CT-2,,6,0,0,G
 family,CT-3,,15,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,4,1,0,A
 family,CT-6,,18,0,0,G
 family,CT-7,,4,0,0,G
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,0,1,0,A
+family,SU-2,,22,0,0,G
+family,SU-3,,13,1,0,A
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
@@ -326,6 +327,8 @@ finding,IN-2,A,2024,debt,924000,150000,"a sum of reported debt balances (LongTer
 finding,IN-2,A,2024,short_term_debt,774000,0,"equals LinesOfCreditCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,150000,"blank, but the filing reports it: the README selection gives 150,000 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
+finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:3190000>544000:0001213900-23-024106; LongTermLineOfCredit:4625000>544000:0001213900-23-024106
+finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:3154000>1333000:0001213900-24-026069
 finding,CT-1,A,2023,total_assets,11223000,11064000,assets vs liabilities + equity (+ minority interest): 1.42% apart
 finding,CT-1,A,2024,total_assets,8225000,7997000,"assets vs liabilities + equity (+ minority interest): 2.77% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001013762-25-001251) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 228,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-4,A,2023,cash,1005000,-3323000,CFO + CFI + CFF vs change in cash: 130.24% apart
@@ -336,5 +339,3 @@ finding,CP-3,A,2022,cash,3943000,693000,cash moved 5.69x from the prior year
 finding,CP-3,A,2023,cash,620000,3943000,cash moved 0.157x from the prior year
 finding,CP-3,A,2023,equity,229000,3265000,equity moved 0.0701x from the prior year
 finding,CP-3,A,2024,equity,2757000,229000,equity moved 12x from the prior year
-finding,IN-3f,A,2022,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:3190000>544000:0001213900-23-024106; LongTermLineOfCredit:4625000>544000:0001213900-23-024106
-finding,IN-3f,A,2023,debt,,,same-filing debt composition unresolved; total and split withheld: LongTermDebtNoncurrent:3154000>1333000:0001213900-24-026069

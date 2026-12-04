@@ -1,25 +1,25 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,GROW
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,6598950914.3450203
 meta,fingerprint_rows,,55560296694.175438
 meta,fingerprint_cols,,215031890127.17725
 meta,sha256,,134b0a9e942d21ea78ad1ba5a575a399313108725e5bfe456cd293369365ef81
 meta,rows,,18
-meta,status,,A
-meta,counts,,1042;65;0
+meta,status,,R
+meta,counts,,1134;65;1
 meta,insider_as_of,,2026-12-04
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
 grid,6,value,,,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,09-30
 grid,7,value,,,15.339038,15.384435,15.441464,15.482612,15.459022,15.399831,15.294893,15.212008,15.158067,15.138351,15.108394,15.067044,15.010138,14.638833,14.1823,13.343506,12.674691,12.505405960000001
 grid,8,value,,,35030153,41933626,23850609,,,,,6763000,6261000,4917000,4476000,21654000,24714000,15074000,10984000,10845000,14399000,10657000
-grid,9,unconfirmed,,,,,33604796,,,,,,,5980333.333333333,,,16948000,20480666.666666668,16924000,12301000,,
+grid,9,value,,,,,33604796,,,,,,,5980333.333333333,,,16948000,20480666.666666668,16924000,12301000,,
 grid,10,value,,,,,,,,,,,,0.22582273690000002,,,0.3821134223,0.40012563120000005,0.2901395612,0.2284372365,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,0.24654384935333332,0.07577355454666666,,
@@ -67,7 +67,7 @@ gstat,5,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,8,,,,G,G,G,,,,,G,G,A,G,G,G,G,G,A,A,G
-gstat,9,,,,,,A,,,,,,,A,,,A,A,A,A,,
+gstat,9,,,,,,G,,,,,,,A,,,G,G,G,A,,
 gstat,10,,,,,,,,,,,,,A,,,G,G,G,A,,
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,A,A,,
@@ -170,6 +170,7 @@ family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,12,0,A
 family,IN-3e,,0,4,0,A
+family,IN-3f,,,,,N
 family,CT-1,,17,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,34,0,0,G
@@ -178,14 +179,14 @@ family,CT-5,,18,0,0,G
 family,CT-6,,40,6,0,A
 family,CT-7,,9,6,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,56,0,0,G
+family,SU-3,,36,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
 family,CP-3,,0,1,0,A
 family,CP-4,,0,1,0,A
-family,CP-5,,0,1,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,360,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -386,4 +387,5 @@ finding,CP-2,A,2019,revenue,4917000,,"restated: RevenueFromContractWithCustomerI
 finding,CP-2,A,2022,net_income,5499000,,"restated: NetIncomeLoss first filed 5,499,000 (2022-09-02), latest 3,440,000 (2023-11-16)"
 finding,CP-3,A,2021,cash,14436000,1936000,cash moved 7.46x from the prior year
 finding,CP-4,A,2024,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
+finding,CP-5,R,2013,basis,0,1,"quarter 2013-03-31: basis 0, the README gives 1 (3 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-05-12 0000754811-14-000056 first period 2014-03-31 (discontinued_operations, 2012-07-01..2013-03-31 15,241,018 > 13,858,747); 2020-02-11 0001185185-20-000164 first period 2019-12-31 (discontinued_operations, 2018-10-01..2018-12-31 1,799,000 > 793,000); 2026-09-03 0001437749-26-029613 first period 2026-06-30 (recast, 2024-07-01..2025-06-30 8,452,000 > 10,845,000)"

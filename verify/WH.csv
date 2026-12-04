@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,WH
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,363083052673.80518
 meta,fingerprint_rows,,1940864262678.3979
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,13241570313431.826
 meta,sha256,,aa9b73a42c1eb736d6edd96b16a9ed36ff94536388d9382d82c21db1f7a6167e
 meta,rows,,11
 meta,status,,R
-meta,counts,,704;19;2
+meta,counts,,774;16;2
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-22
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,99.8,99.8,99.5,96.5,93.4,93.4,90.3,84.4,79.5,76.8,72.900802
 grid,8,value,,,,,,,,,,1269000000,1280000000,1868000000,2053000000,1300000000,1565000000,1498000000,1397000000,1408000000,1429000000,1446000000
-grid,9,unconfirmed,,,,,,,,,,,,1472333333.3333333,1733666666.6666667,1740333333.3333333,1639333333.3333333,1454333333.3333333,1486666666.6666667,1434333333.3333333,1411333333.3333333,1427666666.6666667
+grid,9,value,,,,,,,,,,,,1472333333.3333333,1733666666.6666667,1740333333.3333333,1639333333.3333333,1454333333.3333333,1486666666.6666667,1434333333.3333333,1411333333.3333333,1427666666.6666667
 grid,10,value,,,,,,,,,,,,,0.5253807117136001,0.41345130790815876,0.35543029470000004,0.33049870193333336,0.3502496683,0.3468872771666667,0.34123028383333337,0.33776855483333335
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,0.11553907800951664,0.07372535618951666,0.03936025880720896,0.06029073755666667,0.09097091290999999,0.1298354302,0.12241066226666668,0.1202421743,0.11869055316666667
@@ -66,23 +66,23 @@ grid,52,value,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0
 gstat,5,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-gstat,8,,,,,,,,,,,G,G,G,G,G,A,A,A,G,G,G
-gstat,9,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
-gstat,10,,,,,,,,,,,,,,G,G,A,A,A,A,A,G
+gstat,8,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
+gstat,9,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
+gstat,10,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,A,A,A,A,G,G,A,A,A
 gstat,13,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
 gstat,14,,,,,,,,,,,,,,R,G,G,G,G,G,G,G
 gstat,15,,,,,,,,,,,,,,,,,,,,,
-gstat,16,,,,,,,,,,,,,G,G,G,A,A,A,A,A,G
-gstat,17,,,,,,,,,,,,,A,A,A,A,A,A,A,A,G
-gstat,18,,,,,,,,,,,,,G,G,G,A,A,A,A,A,G
-gstat,19,,,,,,,,,,,,,G,G,G,A,A,A,A,A,G
-gstat,20,,,,,,,,,,,,,G,G,G,A,A,A,A,A,G
-gstat,21,,,,,,,,,,,G,G,G,G,G,A,A,A,G,G,G
+gstat,16,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
+gstat,17,,,,,,,,,,,,,A,A,A,A,G,G,G,G,G
+gstat,18,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
+gstat,19,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
+gstat,20,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
+gstat,21,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,22,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
-gstat,23,,,,,,,,,,,,R,G,G,G,A,A,A,A,A,G
-gstat,24,,,,,,,,,,,,R,G,G,G,A,A,A,A,A,G
+gstat,23,,,,,,,,,,,,R,G,G,G,G,G,G,A,A,G
+gstat,24,,,,,,,,,,,,R,G,G,G,G,G,G,A,A,G
 gstat,25,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,27,,,,,,,,,,,,,,,,,,,,,
@@ -110,7 +110,7 @@ gstat,48,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,50,,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,G,A,G,A,G,G,G,G,A,G
-gstat,52,,,,,,,,,,,,R,G,G,G,A,A,A,A,A,G
+gstat,52,,,,,,,,,,,,R,G,G,G,G,G,G,A,A,G
 panel,C11,mcap_plus,2656000000,,G
 panel,C22,over_ev,485000000,,G
 panel,C26,over_price,5.185128141662968,,G
@@ -170,16 +170,17 @@ family,IN-3b,,0,4,1,R
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
+family,IN-3f,,,,,N
 family,CT-1,,10,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,32,0,0,G
 family,CT-4,,7,2,0,A
 family,CT-5,,11,0,0,G
-family,CT-6,,25,5,0,A
+family,CT-6,,24,2,0,A
 family,CT-7,,5,3,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,42,0,0,G
+family,SU-3,,29,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,2,0,A
@@ -333,9 +334,6 @@ finding,CT-4,A,2024,cash,50000000,37000000,CFO + CFI + CFF vs change in cash: 26
 finding,CT-4,A,2025,cash,-50000000,-39000000,CFO + CFI + CFF vs change in cash: 22.00% apart
 finding,CT-6,A,2018,net_income,162000000,161000000,four quarters vs the year: 0.62% apart
 finding,CT-6,A,2019,net_income,157000000,133000000,"four quarters vs the year: 15.29% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2021,revenue,1565000000,1244000000,"four quarters vs the year: 20.51% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2022,revenue,1498000000,1354000000,"four quarters vs the year: 9.61% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2023,revenue,1397000000,1385000000,four quarters vs the year: 0.86% apart
 finding,CT-7,A,2018,retained_earnings,69000000,85000000,retained earnings change vs net income - dividends: 18.82% apart
 finding,CT-7,A,2020,retained_earnings,-195000000,-185000000,retained earnings change vs net income - dividends: 5.13% apart
 finding,CT-7,A,2025,retained_earnings,-183000000,66000000,retained earnings change vs net income - dividends: 136.07% apart

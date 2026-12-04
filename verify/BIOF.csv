@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,BIOF
-meta,layout_version,,3
-meta,verifier_commit,,0b5a14f57996
+meta,layout_version,,4
+meta,verifier_commit,,b25e5103658f
 meta,history_layout,,full
 meta,fingerprint,,7434807534.7750378
 meta,fingerprint_rows,,29508576759.839714
@@ -9,17 +9,17 @@ meta,fingerprint_cols,,175478562202.43414
 meta,sha256,,61cb657b5ba7b4769fbd18eccfd70673d944c2eceef82703fb912377255f0f6e
 meta,rows,,13
 meta,status,,A
-meta,counts,,691;45;0
+meta,counts,,738;45;0
 meta,insider_as_of,,
 meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-0b5a14f57996
+meta,run_id,,2026-12-04-b25e5103658f
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,2013,2014,2015,2016,2017,2019,2020,2021,2022,2023,2024,2025,TTM
 grid,6,value,,,,,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,09-30
 grid,7,value,,,,,,,,,,,,,,229.878617,269.643759,278.830924,299.950813,303.851512,312.189351,324.41898
 grid,8,value,,,,,,,,,,,,134319,60000,,,,,,,
-grid,9,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
@@ -170,6 +170,7 @@ family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,2,0,A
 family,IN-3e,,0,4,0,A
+family,IN-3f,,0,1,0,A
 family,CT-1,,13,0,0,G
 family,CT-2,,,,,N
 family,CT-3,,33,0,0,G
@@ -178,8 +179,8 @@ family,CT-5,,7,1,0,A
 family,CT-6,,21,3,0,A
 family,CT-7,,6,5,0,A
 family,SU-1,,,,,N
-family,SU-2,,,,,N
-family,SU-3,,,,,N
+family,SU-2,,31,0,0,G
+family,SU-3,,16,0,0,G
 family,SU-4,,,,,N
 family,CP-1,,0,1,0,A
 family,CP-2,,0,1,0,A
@@ -350,6 +351,7 @@ finding,IN-3e,A,2014,interest_expense,11145,1629,"accepted by exception EX1 (raw
 finding,IN-3e,A,2015,interest_expense,59527,3582,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 3,582 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2016,interest_expense,512046,59892,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty 59,892 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2017,interest_expense,65355,123737,"accepted by exception EX1 (raw A): cash interest paid is used while InterestExpenseRelatedParty -123,737 is reported for the period (not an expense tag the README lists)"
+finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:3133462>100000:0001493152-21-008113
 finding,CT-4,A,2019,cash,5901,55554,CFO + CFI + CFF vs change in cash: 89.38% apart
 finding,CT-5,A,2019,eps,0.01,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-6,A,2013,cfo,-413772,-517556,"four quarters vs the year: 20.05% apart (an older year: quarters may be as first filed, the year restated)"
@@ -366,4 +368,3 @@ finding,CP-3,A,2017,equity,780265,5341905,equity moved 0.146x from the prior yea
 finding,CP-3,A,2019,total_assets,609586,4589858,total_assets moved 0.133x from the prior year
 finding,CP-3,A,2022,cash,211901,1164664,cash moved 0.182x from the prior year
 finding,CP-4,A,2014,interest_expense,,,interest_expense changes definition from income-statement interest to cash interest paid
-finding,IN-3f,A,2020,debt,,,same-filing debt composition unresolved; total and split withheld: NotesPayable:3133462>100000:0001493152-21-008113
