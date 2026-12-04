@@ -3,16 +3,16 @@ meta,ticker,,XTIA
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,1191107860.6213701
-meta,fingerprint_rows,,16060392584.347097
-meta,fingerprint_cols,,58153872933.506073
-meta,sha256,,92dcb954a8d69fcea5eea7d23f7014e14faf6cca7e1504a3bfed3b62cdbec35a
+meta,fingerprint,,1191107859.6213701
+meta,fingerprint_rows,,16060392580.347097
+meta,fingerprint_cols,,58153872864.506073
+meta,sha256,,59149e677eb6cd5aaa0eae09455e2f7e7865b4be882c88c1d0fb4dfdcdc7c4d1
 meta,rows,,14
 meta,status,,R
-meta,counts,,891;59;41
-meta,insider_as_of,,2026-12-03
-meta,checked_at,,2026-12-03
-meta,run_id,,2026-12-03-0b5a14f57996
+meta,counts,,890;60;38
+meta,insider_as_of,,2026-12-04
+meta,checked_at,,2026-12-04
+meta,run_id,,2026-12-04-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -66,7 +66,7 @@ grid,52,value,,,,,,,0,0,0,0,0,0,0,0.33456525054650826,0.5853404862356628,0.11051
 gstat,5,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,,,R,R,R,R,R,R,R
-gstat,8,,,,,,,,G,G,G,G,A,G,G,G,G,A,G,G,A,R
+gstat,8,,,,,,,,G,G,G,G,A,G,G,G,G,A,A,G,A,R
 gstat,9,,,,,,,,,,A,A,A,,,A,A,A,,,,
 gstat,10,,,,,,,,,,,G,A,,,G,G,A,,,,
 gstat,11,,,,,,,,,,G,G,G,,,G,A,A,,,,
@@ -146,9 +146,9 @@ panel,AB30,adj_shares,38.477789,,R
 panel,AI17,value,0,,G
 panel,AJ17,value,0,,G
 panel,AI18,value,1,,G
-panel,AJ18,value,11.5,,G
-panel,AI19,value,1,,G
-panel,AJ19,value,86.87439,,G
+panel,AJ18,value,3.6,,G
+panel,AI19,value,2,,G
+panel,AJ19,value,94.77439,,G
 panel,AI20,value,2,,G
 panel,AJ20,value,98.37439,,G
 panel,AI21,value,2,,G
@@ -159,7 +159,7 @@ panel,AI23,value,2,,G
 panel,AJ23,value,98.37439,,G
 panel,C12,value,0,,G
 panel,C13,value,1,,G
-panel,C14,value,1,,G
+panel,C14,value,2,,G
 panel,C15,value,2,,G
 panel,C16,value,2,,G
 panel,C17,value,98.37439,,G
@@ -175,7 +175,7 @@ family,CT-2,,14,0,0,G
 family,CT-3,,42,0,0,G
 family,CT-4,,10,2,0,A
 family,CT-5,,6,1,0,A
-family,CT-6,,35,7,0,A
+family,CT-6,,34,8,0,A
 family,CT-7,,9,3,0,A
 family,SU-1,,0,1,0,A
 family,SU-2,,0,0,17,R
@@ -185,7 +185,7 @@ family,CP-1,,,,,N
 family,CP-2,,0,3,0,A
 family,CP-3,,0,6,0,A
 family,CP-4,,,,,N
-family,CP-5,,0,1,5,R
+family,CP-5,,0,1,2,R
 family,DV-1,,280,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -378,9 +378,10 @@ finding,CT-5,A,2021,eps,-786645.7462,-782288.5266163498,EPS vs net income to com
 finding,CT-6,A,2017,cfo,2319000,2249000,"four quarters vs the year: 3.02% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2017,revenue,45134000,30376000,"four quarters vs the year: 32.70% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,-63394000,-64198000,four quarters vs the year: 1.25% apart
-finding,CT-6,A,2022,revenue,19418000,12945000,"four quarters vs the year: 33.34% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2022,revenue,19418000,6109000,"four quarters vs the year: 68.54% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,cfo,-29213000,-4181000,"four quarters vs the year: 85.69% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2023,net_income,-45947000,-25066000,"four quarters vs the year: 45.45% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2023,revenue,4562000,-2615000,"four quarters vs the year: 157.32% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2025,revenue,22490000,22974000,"four quarters vs the year: 2.11% apart (quarters on another basis than the row: restated after a basis break, D15)"
 finding,CT-7,A,2018,retained_earnings,-23286000,-24572000,retained earnings change vs net income - dividends: 5.23% apart
 finding,CT-7,A,2023,retained_earnings,-44857000,-45947000,retained earnings change vs net income - dividends: 2.37% apart
@@ -416,9 +417,6 @@ finding,CP-3,A,2018,cash,1008000,141000,cash moved 7.15x from the prior year
 finding,CP-3,A,2020,equity,44639000,6022000,equity moved 7.41x from the prior year
 finding,CP-3,A,2023,equity,6339000,32197000,equity moved 0.197x from the prior year
 finding,CP-3,A,2024,debt,2722000,27284000,debt moved 0.0998x from the prior year
-finding,CP-5,R,2022,basis,1,2,"quarter 2022-12-31: basis 1, the README gives 2 (4 break(s))"
-finding,CP-5,R,2023,basis,3,2,"FY 2023-12-31: basis 3, the README gives 2 (4 break(s))"
-finding,CP-5,R,2023,basis,3,2,"quarter 2023-12-31: basis 3, the README gives 2 (4 break(s))"
 finding,CP-5,R,2025,basis,4,3,"FY 2025-12-31: basis 4, the README gives 3 (4 break(s))"
 finding,CP-5,R,2025,basis,4,3,"quarter 2025-12-31: basis 4, the README gives 3 (4 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2018-11-06 0001213900-18-014922 first period 2018-09-30 (discontinued_operations, 2017-07-01..2017-09-30 11,924,000 > 871,000); 2023-05-16 0001628280-23-018311 first period 2023-03-31 (discontinued_operations, 2022-01-01..2022-03-31 5,231,000 > 2,649,000); 2024-05-20 0001628280-24-024396 first period 2024-03-31 (recast, 2023-01-01..2023-03-31 3,104,000 > 0); 2026-10-20 0001628280-26-066538 first period 2026-06-30 (discontinued_operations, 2025-04-01..2025-06-30 600,000 > 0)"

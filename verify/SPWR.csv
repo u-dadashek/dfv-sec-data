@@ -3,16 +3,16 @@ meta,ticker,,SPWR
 meta,layout_version,,3
 meta,verifier_commit,,0b5a14f57996
 meta,history_layout,,full
-meta,fingerprint,,7446469152.6679296
-meta,fingerprint_rows,,19655886547.92643
-meta,fingerprint_cols,,237199640710.27484
-meta,sha256,,24537d168949d9949b3280c017edc57c9a62448cd771546da37f8c5ea80aad4e
+meta,fingerprint,,7557880153.1667862
+meta,fingerprint_rows,,19990119549.422997
+meta,fingerprint_cols,,241247573737.71198
+meta,sha256,,da3444c4121156b1b26cf10999f5138f13bf1b4857e41134eeb9e19eba5fe4b5
 meta,rows,,6
 meta,status,,R
-meta,counts,,347;36;5
+meta,counts,,345;38;5
 meta,insider_as_of,,
-meta,checked_at,,2026-12-03
-meta,run_id,,2026-12-03-0b5a14f57996
+meta,checked_at,,2026-12-04
+meta,run_id,,2026-12-04-0b5a14f57996
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-21
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -23,7 +23,7 @@ grid,9,unconfirmed,,,,,,,,,,,,,,,,,,87611000,165452666.66666666,
 grid,10,value,,,,,,,,,,,,,,,,,,0.6536490098666666,1.1086077664333331,
 grid,11,value,,,,,,,,,,,,,,,,,,0.25188901647333334,0.4190019516666667,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
-grid,13,value,,,,,,,,,,,,,,,,,,-1.6943928624433333,-1.7679423963666665,
+grid,13,value,,,,,,,,,,,,,,,,,,-1.5281073534766667,-1.6016568874,
 grid,14,value,,,,,,,,,,,,,,,,,,,,
 grid,15,value,,,,,,,,,,,,,,,,,,0.2881877771333333,0.33233081670000003,
 grid,16,value,,,,,,,,,,,,,,,,,,-0.4161241845266667,-0.42386470226666667,
@@ -164,7 +164,7 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,188,7,3,R
+family,IN-2,,186,9,3,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
@@ -287,10 +287,10 @@ inexp,short_term_debt,,,,,,,,,,,,,,,,,20403000,28657000,1500000,24300000,0
 instat,short_term_debt,,,,,,,,,,,,,,,,,G,G,G,G,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,,,,50796000,90594000,151260000,167892000,179800000
-instat,long_term_debt,,,,,,,,,,,,,,,,,A,A,G,G,A
+instat,long_term_debt,,,,,,,,,,,,,,,,,A,A,A,G,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,,,71199000,119251000,152760000,192192000,179800000
-instat,debt,,,,,,,,,,,,,,,,,A,A,G,G,G
+instat,debt,,,,,,,,,,,,,,,,,A,A,A,G,G
 insrc,debt,,,,,,,,,,,,,,,,,NotesAndLoansPayable+NotesPayable+ConvertibleNotesPayable+OtherLongTermDebtNoncurrent+FinanceLeaseLiabilityNoncurrent|0001213900-24-028747;0001213900-23-087084,NotesAndLoansPayable+NotesPayable+ConvertibleNotesPayable|0001213900-24-028747;0001213900-25-037748,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0001213900-25-037748;0001213900-25-075811,ShortTermBorrowings+LongTermDebt+FinanceLeaseLiability|0001213900-26-043623,LongTermDebt|0001213900-26-092710
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -327,6 +327,8 @@ finding,IN-2,A,2022,debt,113372000,71199000,"a sum of reported debt balances (No
 finding,IN-2,A,2022,long_term_debt,92969000,50796000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,A,2023,debt,90594000,119251000,"leaves out NotesPayable 28,657,000 that the README total includes; the README selection gives 1.19251e+08 (NotesAndLoansPayable + NotesPayable + ConvertibleNotesPayable)"
 finding,IN-2,A,2023,long_term_debt,61937000,90594000,"equals ConvertibleNotesPayable, which the README does not list for long_term_debt (undocumented tag); the README selection gives 9.0594e+07 (debt - short-term debt)"
+finding,IN-2,A,2024,debt,189897000,152760000,"a sum of reported debt balances (LongTermDebt + ShortTermBorrowings + FinanceLeaseLiability), not the README composition; the README selection gives 1.5276e+08 (ShortTermBorrowings + LongTermDebt + FinanceLeaseLiability)"
+finding,IN-2,A,2024,long_term_debt,188397000,151260000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
 finding,IN-2,R,TTM,eps,0.2108590245,0.21085774716446282,not the share-days count of the twelve months; the README selection gives 0.210858 (net income to common / TTM weighted shares)
 finding,IN-2,A,TTM,long_term_debt,,179800000,"blank, but the filing reports it: the README selection gives 1.798e+08 (debt - short-term debt)"
 finding,IN-2,R,TTM,shares_basic,115185964,115186661.75,not the share-days count of the twelve months; the README selection gives 1.15187e+08 (WeightedAverageNumberOfSharesOutstandingBasic share-days of four quarters to 2026-06-28)
@@ -338,7 +340,7 @@ finding,IN-3b,A,2024,da,2736000,,"accepted by exception EX4 (raw A): Amortizatio
 finding,IN-3b,A,2025,da,3000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,200,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2024-12-30..2025-12-28 (10-K 0001213900-26-043623)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,TTM,da,13534000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 10,000,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2025-12-29..2026-06-28 x 4 / 2 (annualized from 2 new-basis quarters)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2023,debt,90594000,,"NotesAndLoansPayable at 2023-12-31 is not reported again by the next 10-K (filed 2025-04-30), whose comparative balance sheet re-reports 69 other balances at that date"
-finding,IN-3d,A,2024,debt,152760000,,"ShortTermBorrowings at 2024-12-29 is not reported again by the next 10-K (filed 2026-04-14), whose comparative balance sheet re-reports 89 other balances at that date"
+finding,IN-3d,A,2024,debt,189897000,,"ShortTermBorrowings at 2024-12-29 is not reported again by the next 10-K (filed 2026-04-14), whose comparative balance sheet re-reports 89 other balances at that date"
 finding,CT-1,A,2021,total_assets,346220403,346220403,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 345,000,000), which the liabilities and equity leave out"
 finding,CT-1,A,2022,total_assets,350120913,350120913,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 349,927,313), which the liabilities and equity leave out"
 finding,CT-4,A,2023,cash,-2016000,2520077,CFO + CFI + CFF vs change in cash: 180.00% apart
