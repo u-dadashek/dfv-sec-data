@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,SERV
+meta,layout_version,1
+meta,verify_counts,418;21;7
+meta,verify_status,R
+meta,groups,20
+meta,red_groups,4
+meta,amber_groups,16
+meta,findings,28
+meta,dqc_status,checked
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,1
+meta,dqc_errors,4
+meta,dqc_warnings,0
+dqc,1,DQC.US.0204,"The concept us-gaap:PropertyPlantAndEquipmentGross with a value of 250,661 has been used with the axis FiniteLivedIntangibleAssetsByMajorClassAxis and the member us-gaap:OfficeEquipmentMember. The me…",0001213900-24-018566,2,2,0,DocumentType;FiniteLivedIntangibleAssetsByMajorClassAxis;OfficeEquipmentMember;PropertyPlantAndEquipmentByTypeAxis;PropertyPlantAndEquipmentGross,
+dqc,2,DQC.US.0015,"us-gaap:StockIssuedDuringPeriodValueRestrictedStockAwardGross has a value of -9,838 which is less than zero. This element should not have a negative value. The preparer should consider if the value i…",0001213900-24-018566,1,1,0,StockIssuedDuringPeriodValueRestrictedStockAwardGross,
+dqc,3,DQC.US.0128,"The concept us-gaap:StockIssuedDuringPeriodValueRestrictedStockAwardGross with a value of 13,735 and dimensions of us-gaap:StatementClassOfStockAxis=us-gaap:RestrictedStockMember is greater than the…",0001213900-24-018566,1,1,0,RestrictedStockMember;StatementClassOfStockAxis;StockIssuedDuringPeriodValueRestrictedStockAwardGross,
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,2bbae76d8c,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),1,1,0,139,92,
+group,2,bf3d222a39,IN-2,eps,EarningsPerShareBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,143,89,
+group,3,8f27f4f3a4,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,156,77,
+group,4,590b5d8462,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,157,77,
+group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
+group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
+group,7,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2102,0
+group,8,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
+group,9,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1063,0
+group,10,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,12,949,0
+group,11,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
+group,12,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,37,431,
+group,13,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,52,305,
+group,14,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,64,246,
+group,15,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,81,189,
+group,16,030b1d516a,IN-3d,debt,LongTermNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,129,104,
+group,17,3f13c6ca9c,CP-3,debt,NotesPayable,debt moved <n>x from the prior year,1,0,1,162,76,
+group,18,14480faa7d,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,169,72,
+group,19,bc759e685e,IN-2,long_term_debt,,"blank, while the filing reports zero (debt - short-term debt)",1,0,1,205,55,
+group,20,cf95e6be62,IN-2,long_term_debt,FinanceLeaseLiabilityCurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,374,20,
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

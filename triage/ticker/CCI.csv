@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,CCI
+meta,layout_version,1
+meta,verify_counts,1359;76;0
+meta,verify_status,A
+meta,groups,21
+meta,red_groups,0
+meta,amber_groups,21
+meta,findings,76
+meta,dqc_status,checked
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,2
+meta,dqc_errors,160
+meta,dqc_warnings,0
+dqc,1,DQC.US.0179,The date reported for us-gaap:DividendsPayableDateDeclaredDayMonthAndYear of 2023-05-01 is greater than or equal to the date reported for us-gaap:DividendsPayableDateOfRecordDayMonthAndYear of 2023-0…,0001051470-24-000062,30,30,0,CommonStockMember;DividendsAxis;DividendsPayableDateDeclaredDayMonthAndYear;DividendsPayableDateOfRecordDayMonthAndYear;RegularDividendQ1Y2024Member;StatementClassOfStockAxis,
+dqc,2,DQC.US.0015,"us-gaap:DeferredTaxAssetsGross has a value of -17,000,000 which is less than zero. This element should not have a negative value. The preparer should consider if the value is input correctly for this…",0001051470-24-000062,29,29,0,DeferredTaxAssetsGross;ForeignCountryMember;IncomeTaxAuthorityAxis;DeferredTaxAssetsLiabilitiesNet;RepaymentsOfLinesOfCredit;PaymentsOfFinancingCosts,
+dqc,3,DQC.US.0163,"A value of 52,000,000 has been reported for the concept us-gaap:PaymentsToAcquireProductiveAssets. This represents additions to PPE and is used in the segment note as a descendant of a segment report…",0001051470-24-000062,24,24,0,CorporateAndOtherMember;DocumentType;PaymentsToAcquireProductiveAssets;ScheduleOfSegmentReportingInformationBySegmentTable;SegmentExpenditureAdditionToLongLivedAssets;StatementBusinessSegmentsAxis,
+dqc,4,DQC.US.0220,The filing has used the StatementTable in the notes in the role 9954521 - Disclosure - Operating Segments and Concentrations of Credit Risk (Major Customers) (Details). The StatementTable is not inte…,0001051470-24-000062,14,14,0,DocumentType;StatementTable,
+dqc,5,DQC.US.0081,"The line item concept us-gaap:DirectCostsOfLeasedAndRentedPropertyOrEquipment with a value of 1,664,000,000 and a calculation parent of us-gaap:CostsAndExpenses is represented as a sibling of us-gaap…",0001051470-24-000062,8,8,0,CostOfGoodsAndServicesSold;CostsAndExpenses;DirectCostsOfLeasedAndRentedPropertyOrEquipment;AssetImpairmentCharges;GoodwillAndIntangibleAssetImpairment;NetCashProvidedByUsedInOperatingActivities,99284b2c56
+dqc,6,DQC.US.0196,"us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax has a value of -4,000,000 and has been used with the Accumulated Other Comprehensive Income Member. This fact value has been used with the Stat…",0001051470-24-000062,8,8,0,AccumulatedOtherComprehensiveIncomeLossBeforeTax1;AccumulatedOtherComprehensiveIncomeLossNetOfTax;AccumulatedTranslationAdjustmentMember;AociBeforeTaxAttributableToParent;AociIncludingPortionAttributableToNoncontrollingInterestTax;AociTaxAttributableToParent,4cc536c6b5
+dqc,7,DQC.US.0150,The disclosure 9954522 - Disclosure - Operating Segments and Concentrations of Credit Risk Operating Segment Results (Details) includes an inconsistent addition of a dimensional member. The value of…,0001051470-24-000062,7,7,0,CorporateAndOtherMember;FiberMember;RestructuringCharges;StatementBusinessSegmentsAxis;TowersMember;SegmentGAsharebasedcompensationMember,
+dqc,8,DQC.US.0088,"The element us-gaap:OperatingLeaseExpense with a value of 708,000,000 has been reported in the filing but the element OperatingLeaseCost is missing from the filing. Please check that the value for Op…",0001051470-24-000062,6,6,0,DocumentType;OperatingLeaseCost;OperatingLeaseExpense,
+dqc,9,DQC.US.0119,"The company has reported a value for the concept representing Income before income tax, Non Controlling Interest and Equity Method Investments with a value of 1,528,000,000. However the company has n…",0001051470-24-000062,6,6,0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest;IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,
+dqc,10,DQC.US.0126,"The statement 9952154 - Statement - Consolidated Statement of Cash Flows includes an inconsistent calculation. The value of the concept us-gaap:NetCashProvidedByUsedInFinancingActivities of -1,708,00…",0001051470-25-000089,4,4,0,NetCashProvidedByUsedInFinancingActivities;PaymentsForRepurchaseOfCommonStock;PaymentsOfDividendsCommonStock;PaymentsOfFinancingCosts;ProceedsFromIssuanceOfLongTermDebt;ProceedsFromLinesOfCredit,99284b2c56
+dqc,11,DQC.US.0183,"The value 106,000,000 for us-gaap:AssetImpairmentCharges has been broken down using the axis BalanceSheetLocationAxis. This is a duration element. Duration elements should not be used with the balanc…",0001051470-25-000089,4,4,0,AssetImpairmentCharges;BalanceSheetLocationAxis;CancelledGreenfieldSmallCellNodesWriteOffChargesMember;ImpairedLongLivedAssetsHeldAndUsedByTypeAxis;PropertyPlantAndEquipmentMember;StatementOfFinancialPositionLocationActivityAccrualAxis,
+dqc,12,DQC.US.0109,The concept us-gaap:ConcentrationRiskPercentage1 with value 0.76 should always be used with the ConcentrationRiskByTypeAxis the ConcentrationRiskByBenchmarkAxis and a third axis to identify the risk…,0001051470-24-000062,3,3,0,ConcentrationRiskByBenchmarkAxis;ConcentrationRiskByTypeAxis;ConcentrationRiskPercentage1;ConcentrationRiskThresholdPercentage;CustomerConcentrationRiskMember;SalesRevenueNetMember,
+dqc,13,DQC.US.0228,"The value of the RepaymentsOfLongTermDebt with a value of 2,089,000,000 should be greater than the concept RepaymentsOfOtherLongTermDebt with a value of 2,089,000,000. Other items should role up into…",0001051470-24-000062,3,3,0,DocumentType;RepaymentsOfLongTermDebt;RepaymentsOfOtherLongTermDebt,
+dqc,14,DQC.US.0001,The member ExtendedMaturityMember is inappropriately used on the axis srt:StatementScenarioAxis. The only members allowed on this axis are extension members defined by the filer and the elements defi…,0001051470-24-000062,2,2,0,DocumentType;ExtendedMaturityMember;StatementScenarioAxis,
+dqc,15,DQC.US.0099,The following elements are in the presentation linkbase of 0000006 - Statement - Consolidated Statement of Cash Flows but are not included in any calculation relationship in the filing. us-gaap:CashC…,0001051470-24-000062,2,2,0,AdditionalCashFlowElementsAndSupplementalCashFlowInformationAbstract;CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect;CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract;DocumentType;IncomeTaxesPaidNetAbstract;InterestPaidAbstract,
+dqc,16,DQC.US.0137,"The element us-gaap:FinanceLeaseRightOfUseAsset with a value of 4,300,000,000 has been used in the filing with the axis BalanceSheetLocationAxis. This is the only fact reported with this element. Rat…",0001051470-24-000062,2,2,0,BalanceSheetLocationAxis;FinanceLeaseRightOfUseAsset;FinanceLeaseRightOfUseAssetStatementOfFinancialPositionExtensibleList;PropertyPlantAndEquipmentMember,
+dqc,17,DQC.US.0187,"Property, Plant and Equipment, Gross with a value of 31,039,000,000 is not equal to the combined total of Property, Plant and Equipment, Net and Accumulated Depreciation, Depletion and Amortization,…",0001051470-25-000089,2,2,0,DocumentType;PropertyPlantAndEquipmentGross,
+dqc,18,DQC.US.0189,The filing has reported a value for the element us-gaap:DebtInstrumentInterestRateStatedPercentage with a value of 0.0175 using the axis VariableRateAxis in the role 9955535 - Disclosure - Debt and O…,0001051470-25-000089,2,2,0,DebtInstrumentInterestRateStatedPercentage;DebtInstrumentTable;DebtInstrumentVariableInterestRateTypeExtensibleEnumeration;DocumentType;InvestmentVariableInterestRateTypeExtensibleEnumeration;MaximumMember,
+dqc,19,DQC.US.0221,"The filing has reported values for segment facts, but has not reported a value for NumberOfReportableSegments. The filer should report a value for NumberOfReportableSegments even if it only has one s…",0001051470-24-000062,2,2,0,DocumentType;NumberOfReportableSegments;NumberOfReportableSegmentsDisclosedByDefinitionFlag;NumberOfReportableSegmentsNotDisclosedFlag,
+dqc,20,DQC.US.0135,The element us-gaap:DiscontinuedOperationGainLossOnDisposalOfDiscontinuedOperationNetOfTax has been used in the filing but does not appear in the financial statements of the filing. This disclosure s…,0001051470-25-000089,1,1,0,DiscontinuedOperationGainLossOnDisposalOfDiscontinuedOperationNetOfTax;DiscontinuedOperationGainLossOnDisposalStatementOfIncomeOrComprehensiveIncomeExtensibleEnumeration;DiscontinuedOperationGainLossOnDisposalStatementOfIncomeOrComprehensiveIncomeExtensibleEnumerationNotDisclosedFlag;MaximumMember;RangeAxis;SubsequentEventMember,
+group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,6,0,6,1,3734,0
+group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2808,0
+group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
+group,4,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",14,0,14,8,1468,0
+group,5,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,856,0
+group,6,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,17,781,0
+group,7,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
+group,8,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
+group,9,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,33,462,
+group,10,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",15,0,15,39,380,
+group,11,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,311,
+group,12,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
+group,13,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,71,221,
+group,14,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
+group,15,cc6751c7f3,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,83,186,
+group,16,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
+group,17,703ddd91bd,IN-2,long_term_debt,LongTermDebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",15,0,15,97,149,
+group,18,cd77cb7601,CP-4,da,Depreciation,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,128,104,
+group,19,09bb2696a9,CT-6,net_income,ProfitLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,181,67,
+group,20,0e7da08034,CT-1,total_assets,TemporaryEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",3,0,3,244,41,
+group,21,eb96b9eb6e,IN-2,net_income,NetIncomeLoss,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,290,30,
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

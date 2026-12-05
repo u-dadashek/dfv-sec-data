@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,SPB
+meta,layout_version,1
+meta,verify_counts,1240;87;49
+meta,verify_status,R
+meta,groups,68
+meta,red_groups,18
+meta,amber_groups,50
+meta,findings,136
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,3,3,0,28,481,
+group,2,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",1,1,0,91,170,
+group,3,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),6,6,0,95,153,
+group,4,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,1,1,0,101,140,
+group,5,f2b87c55f2,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,122,112,
+group,6,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),4,4,0,124,110,
+group,7,4b38201d5f,IN-2,total_assets,Assets,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,133,100,
+group,8,6d0b09a929,IN-2,equity,StockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,141,90,
+group,9,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),7,7,0,149,82,
+group,10,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),7,7,0,152,80,
+group,11,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),7,7,0,160,76,
+group,12,fab2052a5c,IN-2,total_liabilities,Liabilities,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,167,73,
+group,13,8e330e8c18,CT-2,gross_profit,Revenues,gross profit vs revenue - cost: <n>% apart,2,2,0,250,39,
+group,14,b9c0a181d2,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing>)),2,2,0,304,27,
+group,15,ab46579587,IN-2,minority_interest,MinorityInterest,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,350,21,
+group,16,454bd01e27,IN-2,gross_profit,GrossProfit,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,533,9,
+group,17,4f8065067a,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x <n> (unit repair)),1,1,0,559,8,
+group,18,3b15238f90,IN-2,shares_outstanding,CommonStockSharesOutstanding,"blank, but the filing reports it: the README selection gives <n> (<fact> x <n> (unit repair))",1,1,0,1243,1,
+group,19,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3734,0
+group,20,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,5,0,5,2,2808,0
+group,21,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,22,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
+group,23,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1584,0
+group,24,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
+group,25,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",8,0,8,8,1468,0
+group,26,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,0,2,14,870,1
+group,27,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,823,0
+group,28,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,17,781,0
+group,29,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,770,0
+group,30,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
+group,31,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,32,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,27,485,
+group,33,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
+group,34,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,36,448,
+group,35,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,311,
+group,36,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
+group,37,92f7bcc714,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,"blank, while the filing reports zero (<fact>)",2,0,2,63,247,
+group,38,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,66,234,
+group,39,a6581953e2,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tags>),8,0,8,68,227,
+group,40,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,

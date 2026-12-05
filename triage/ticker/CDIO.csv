@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,CDIO
+meta,layout_version,1
+meta,verify_counts,367;33;2
+meta,verify_status,R
+meta,groups,18
+meta,red_groups,2
+meta,amber_groups,16
+meta,findings,35
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,1,1,12,949,0
+group,2,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,124,110,
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2808,0
+group,4,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,5,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,0,2,14,870,1
+group,6,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",2,0,2,25,509,0
+group,7,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,49,321,
+group,8,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
+group,9,eee0e82bb1,IN-2,equity,StockholdersEquity,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,147,85,
+group,10,5111b94a42,IN-2,total_assets,Assets,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,173,70,
+group,11,0e035f3ed9,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,186,64,
+group,12,303b726f14,IN-2,total_liabilities,Liabilities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,190,63,
+group,13,ac0a19291b,IN-2,current_assets,AssetsCurrent,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,199,58,
+group,14,e5557255db,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),3,0,3,345,22,
+group,15,7547c5ac47,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),4,0,4,352,21,
+group,16,c146c7372c,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),4,0,4,353,21,
+group,17,ef75798904,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),4,0,4,386,18,
+group,18,fe64e9bded,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,"equals Cash <date> (<filing>), not the README selection; the README selection gives <n> (<fact>)",1,0,1,797,4,
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

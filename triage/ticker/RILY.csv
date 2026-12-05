@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,RILY
+meta,layout_version,1
+meta,verify_counts,1232;89;4
+meta,verify_status,R
+meta,groups,64
+meta,red_groups,4
+meta,amber_groups,60
+meta,findings,93
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,2,1,1,51,311,
+group,2,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",1,1,0,91,170,
+group,3,cb6f5664a2,IN-2,ebitda,,"blank, but the filing reports it: the README selection gives <n> (operating income + D&A)",1,1,0,258,37,
+group,4,17f97893a5,IN-2,debt,NotesAndLoansPayable,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<tags>),1,1,0,965,2,
+group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,4,0,4,1,3734,0
+group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,6,0,6,2,2808,0
+group,7,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2005,0
+group,8,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
+group,9,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,7,1548,0
+group,10,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),2,0,2,9,1150,0
+group,11,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,12,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,889,0
+group,13,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,17,781,0
+group,14,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",4,0,4,18,770,0
+group,15,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,16,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,27,485,
+group,17,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,29,478,
+group,18,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,34,460,
+group,19,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,36,448,
+group,20,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
+group,21,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,4,0,4,45,354,
+group,22,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",3,0,3,48,325,
+group,23,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,52,305,
+group,24,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
+group,25,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,81,189,
+group,26,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,1,0,1,90,172,
+group,27,57eae8ae6f,IN-2,long_term_debt,,"follows the published debt total, which is not the README selection (debt - short-term debt)",1,0,1,92,163,
+group,28,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
+group,29,2e773af48a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",2,0,2,100,141,
+group,30,33d60deb15,IN-2,short_term_debt,LinesOfCreditCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,138,94,
+group,31,54a4d10037,IN-3c,debt,LinesOfCreditCurrent,<tag> <n> is counted beside <tag> <n> which may already hold it,2,0,2,161,76,
+group,32,4d66487a64,IN-2,equity,StockholdersEquity,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,164,75,
+group,33,91ec99b778,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,215,51,
+group,34,d5545203f6,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,225,47,
+group,35,e8503bda6d,IN-2,eps,EarningsPerShareBasic,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,239,43,
+group,36,54841724ef,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,257,38,
+group,37,d255e3eb13,IN-2,total_assets,Assets,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,271,35,
+group,38,5fa7bc2468,IN-3f,debt,LineOfCredit,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,291,30,
+group,39,effb3749c6,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,298,29,
+group,40,bb6d54d500,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,299,28,

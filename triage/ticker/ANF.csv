@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,ANF
+meta,layout_version,1
+meta,verify_counts,1340;48;3
+meta,verify_status,R
+meta,groups,14
+meta,red_groups,2
+meta,amber_groups,12
+meta,findings,51
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,2,0,14,870,1
+group,2,0cc281692a,SU-3,shares_outstanding,SharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,537,9,
+group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,12,0,12,1,3734,0
+group,4,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,10,0,10,2,2808,0
+group,5,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",6,0,6,4,2005,0
+group,6,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",6,0,6,5,1939,0
+group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1584,0
+group,8,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
+group,9,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,44,358,
+group,10,09bb2696a9,CT-6,net_income,ProfitLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,181,67,
+group,11,b263967e63,CP-2,net_income,ProfitLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,207,54,
+group,12,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",2,0,2,211,53,
+group,13,63671e2e18,IN-3c,debt,LongTermDebtCurrent,<tag> and <tag> carry the same <n> and both are counted,2,0,2,222,47,
+group,14,c48d095664,IN-2,net_income,ProfitLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,370,20,
+group,15
+group,16
+group,17
+group,18
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

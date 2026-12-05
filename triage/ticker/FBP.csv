@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,FBP
+meta,layout_version,1
+meta,verify_counts,1148;48;2
+meta,verify_status,R
+meta,groups,15
+meta,red_groups,2
+meta,amber_groups,13
+meta,findings,50
+meta,dqc_status,checked
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,2
+meta,dqc_errors,94
+meta,dqc_warnings,0
+dqc,1,DQC.US.0137,"The element us-gaap:DerivativeGainLossOnDerivativeNet with a value of -20,000 has been used in the filing with the axis IncomeStatementLocationAxis. This is the only fact reported with this element.…",0001057706-25-000002,27,27,0,DerivativeGainLossOnDerivativeNet;DerivativeGainLossStatementOfIncomeOrComprehensiveIncomeExtensibleEnumeration;FeesAndCommissionsMortgageBankingAndServicingMember;FinancialInstrumentAxis;HedgingDesignationAxis;IncomeStatementLocationAxis,
+dqc,2,DQC.US.0161,"The filing has reported a value for the element fbp:FinancialInstrumentsOwnedAndPledgedAsCollateralAmountEligibleToBeRepledgedByCounterpartyAmortizedCost with a value of 60,081,000 using the axis Inv…",0001057706-24-000004,20,20,0,DocumentType;FinancialInstrumentAxis;FinancialInstrumentsOwnedAndPledgedAsCollateralAmountEligibleToBeRepledgedByCounterpartyAmortizedCost;InvestmentTypeAxis;InvestmentTypeExtensibleEnumeration;RepurchaseAgreementsMember,
+dqc,3,DQC.US.0216,Extension member 'fbp:PRAndVIMember' is used on StatementGeographicalAxis in the role 'http://www.firstbankpr.com/role/LOANSHELDFORINVESTMENTLoanPortfolioHeldForInvestmentDetails' with the member rep…,0001057706-25-000002,9,9,0,NonUsMember;PRAndVIMember;StatementGeographicalAxis,
+dqc,4,DQC.US.0249,"The filing has reported a value for the element fbp:CumulativeEffectOfNewAccountingPrincipleInPeriodOfAdoption1 with a value of -32,400,000 using the axis AdjustmentsForNewAccountingPronouncementsAxi…",0001057706-24-000004,7,7,0,AccountingStandardUpdate201613Member;AccountingStandardsUpdateExtensibleList;AdjustmentsForNewAccountingPronouncementsAxis;CumulativeEffectOfNewAccountingPrincipleInPeriodOfAdoption1;CumulativeEffectPeriodOfAdoptionAdjustmentMember;CumulativeEffectPeriodOfAdoptionAxis,
+dqc,5,DQC.US.0135,The element us-gaap:FairValueMeasurementWithUnobservableInputsReconciliationRecurringBasisAssetGainLossIncludedInEarnings1 has been used in the filing but does not appear in the financial statements…,0001057706-24-000004,6,6,0,FairValueMeasurementWithUnobservableInputsReconciliationRecurringBasisAssetGainLossIncludedInEarnings1;FairValueRecurringBasisUnobservableInputReconciliationAssetGainLossStatementOfIncomeExtensibleList;FairValueRecurringBasisUnobservableInputReconciliationAssetGainLossStatementOfIncomeExtensibleListNotDisclosedFlag;InvestmentTypeAxis;RealEstateAcquiredInSatisfactionOfDebtMember;FairValueByFairValueHierarchyLevelAxis,
+dqc,6,DQC.US.0171,"The element us-gaap:ScheduleOfUnrealizedLossOnInvestmentsTableTextBlock with a value of <div style=""position:absolute; width:197.2px; height:12.3px; left:21px;",0001057706-25-000002,4,4,0,DocumentType;ScheduleOfUnrealizedLossOnInvestmentsTableTextBlock;TextBlockContainer274;TextBlockContainer276;TextBlockContainer316;TextBlockContainer300,
+dqc,7,DQC.US.0018,The following elements have the following values. All of these values should have the same sign of either negative or positive: us-gaap:OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIP…,0001057706-25-000002,3,3,0,OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIPensionAndOtherPostretirementBenefitPlansForNetGainLossBeforeTax;OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIPensionAndOtherPostretirementBenefitPlansForNetGainLossNetOfTax;OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIPensionAndOtherPostretirementBenefitPlansForNetGainLossTax,
+dqc,8,DQC.US.0179,The filing includes a value of 2024-03-08 for using the concept us-gaap:DividendPayableDateToBePaidDayMonthAndYear with no DividendsAxis member defined. When reporting dividend dates in a filing the…,0001057706-24-000004,3,3,0,DividendPayableDateToBePaidDayMonthAndYear;DividendsAxis;SubsequentEventMember;SubsequentEventTypeAxis;DividendsPayableDateOfRecordDayMonthAndYear;DividendsPayableDateDeclaredDayMonthAndYear,
+dqc,9,DQC.US.0211,The filer has reported an extensible enumeration fact value of OtherNoninterestExpense using the concept us-gaap:DefinedBenefitPlanNetPeriodicBenefitCostCreditExcludingServiceCostStatementOfIncomeOrC…,0001057706-25-000002,3,3,0,DefinedBenefitPlanNetPeriodicBenefitCostCreditExcludingServiceCostStatementOfIncomeOrComprehensiveIncomeExtensibleList;DocumentType;NetPeriodicDefinedBenefitsExpenseReversalOfExpenseExcludingServiceCostComponent;OtherNoninterestExpense;OtherPostretirementBenefitPlansDefinedBenefitMember;RetirementPlanTypeAxis,
+dqc,10,DQC.US.0087,"The element us-gaap:OperatingLeaseLiability with a value of 81,954,000 has been used in the filing but does not appear in the financial statements of the filing. This disclosure should appear in the…",0001057706-24-000004,2,2,0,OperatingLeaseLiability;OperatingLeaseLiabilityStatementOfFinancialPositionExtensibleList,
+dqc,11,DQC.US.0124,"The element us-gaap:OperatingLeaseRightOfUseAsset with a value of 78,855,000 has been used in the filing but does not appear in the financial statements of the filing. This disclosure should appear i…",0001057706-24-000004,2,2,0,OperatingLeaseRightOfUseAsset;OperatingLeaseRightOfUseAssetStatementOfFinancialPositionExtensibleList,
+dqc,12,DQC.US.0187,"Property Plant And Equipment Gross with a value of 367,759,000 is not equal to the combined total of Property Plant And Equipment Net and Accumulated Depreciation Depletion And Amortization Property…",0001057706-24-000004,2,2,0,DocumentType;PropertyPlantAndEquipmentGross,
+dqc,13,DQC.US.0196,"fbp:CumulativeEffectOfNewAccountingPrincipleInPeriodOfAdoption1 has a value of -48,600,000 and has been used with a Retained Earnings Member. When an instant element is used with the StatementEquityC…",0001057706-25-000002,2,2,0,AccountingStandardUpdate201613Member;AdjustmentsForNewAccountingPronouncementsAxis;CumulativeEffectOfNewAccountingPrincipleInPeriodOfAdoption1;CumulativeEffectPeriodOfAdoptionAdjustmentMember;CumulativeEffectPeriodOfAdoptionAxis;LimitedLiabilityCompanyLlcMembersEquityIncludingPortionAttributableToNoncontrollingInterest,
+dqc,14,DQC.US.0220,The filing has used the StatementTable in the notes in the role 040402 - Disclosure - LOANS HELD FOR INVESTMENT - Loan Portfolio Held for Investment (Parenthetical) (Detail). The StatementTable is no…,0001057706-24-000004,2,2,0,DocumentType;StatementTable,
+dqc,15,DQC.US.0167,In the statement 000500 - Statement - CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME (LOSS) the filer has defined multiple root calculation elements. It is expected that the calculation tree in this…,0001057706-24-000004,1,1,0,ComprehensiveIncomeNetOfTax;DocumentType;OtherComprehensiveIncomeLossTax,
+dqc,16,DQC.US.0231,The calculation network 000400 - Statement - CONSOLIDATED STATEMENTS OF INCOME has used the aggregate concept InterestExpenseLongTermDebt. The calculation relationship also contains the other concept…,0001057706-25-000002,1,1,0,DocumentType;InterestExpenseLongTermDebt;InterestExpenseOtherLongTermDebt,
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,1,1,12,949,0
+group,2,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,1,0,51,311,
+group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
+group,4,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2005,0
+group,5,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,1939,0
+group,6,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),16,0,16,9,1150,0
+group,7,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",14,0,14,18,770,0
+group,8,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
+group,9,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
+group,10,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,27,485,
+group,11,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,372,
+group,12,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
+group,13,8bbf392bf0,CP-3,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,cash moved <n>x from the prior year,1,0,1,136,95,
+group,14,435d1b2728,CP-4,revenue,Revenues,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,231,46,
+group,15,be08f06de0,IN-2,dividends_paid,PaymentsOfDividends,"blank, while the filing reports zero (<fact>)",1,0,1,355,21,
+group,16
+group,17
+group,18
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,THRY
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
 meta,fingerprint,,138683550452.38367
 meta,fingerprint_rows,,1086768536087.7826
@@ -9,10 +9,10 @@ meta,fingerprint_cols,,4282372923334.6602
 meta,sha256,,b5c430fff19a2edd1f681da61debc2628397d0f3bb2474092f091a66c106bbaa
 meta,rows,,13
 meta,status,,R
-meta,counts,,868;25;2
-meta,insider_as_of,,2026-12-04
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,counts,,868;21;2
+meta,insider_as_of,,2026-12-05
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,2011,2012,2013,2014,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,,,,,,,,,0,0,0,0,0,0,0,0
 grid,24,value,,,,,,,,,,,,,26.615407840073363,25.21784915035429,21.54864192893444,15.94588824199373,12.164721859331483,8.648759253304679,6.9973311048449265,6.751365504962371
 grid,25,value,,,,,,,,,,,,7.47126952,0.6673990592,6.242298244,9.36444263,11.13296573,4.397599308,5.301775974,5.000688188,2.533635168909799
 grid,26,value,,,,,,,,,,,,-8.605355697,-17.86448068,-14.09958397,-13.0848384,-6.362094114,-4.852277094,-2.440803902,-1.412115173,-1.527259098967303
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,0.11955069764531956,3.084253040668564,-0.1606645417271988,-0.2475637337726213,-0.32979224057557854,-0.24096078900299056
+grid,28,value,,,,,,,,,,,,,,,,,-0.2327964105709499,1.8184990404395416,-0.10495961710440405,-0.47984704183643145
+grid,29,value,,,,,,,,,,,,,,,,,,,,
+grid,30,value,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,,,,,,,,,,0.6310577029999999,3.4885222246666667,-0.6148996456666665,-1.3542222187999997,-2.0440925153666667,
 grid,33,value,,,,,,,,,,,,7.488380496194578,10.094790252585327,9.470464991341993,8.792277758922829,5.466894944687566,-3.9387168761343725,0.5247390500166239,2.204585982658761,-3.3589515892635733
@@ -70,7 +70,7 @@ gstat,8,,,,,,,,,G,G,G,G,G,G,A,G,G,G,G,A,A
 gstat,9,,,,,,,,,,,G,G,G,G,A,A,A,G,G,A,
 gstat,10,,,,,,,,,,,,,,,,,A,G,G,A,
 gstat,11,,,,,,,,,,,,R,,,,A,A,A,G,A,
-gstat,12,,,,,,,,,,,,R,,,,A,A,A,A,A,
+gstat,12,,,,,,,,,,,,R,,,,A,A,A,G,A,
 gstat,13,,,,,,,,,,,,G,,,,G,G,G,G,G,
 gstat,14,,,,,,,,,,,,G,,,,G,G,G,G,G,
 gstat,15,,,,,,,,,,,G,G,,,,A,A,G,G,A,
@@ -85,15 +85,15 @@ gstat,23,,,,,,,,,,,,,,A,A,A,G,G,G,A,R
 gstat,24,,,,,,,,,,,,,,A,A,A,G,G,G,A,R
 gstat,25,,,,,,,,,,,,,G,G,G,G,G,G,G,G,R
 gstat,26,,,,,,,,,,,,,G,G,G,G,G,G,G,G,R
-gstat,27,,,,,,,,,,,,,,,,,,,,,
-gstat,28,,,,,,,,,,,,,,,,,,,,,
+gstat,27,,,,,,,,,,,,,,,,G,G,G,G,G,R
+gstat,28,,,,,,,,,,,,,,,,,,G,G,G,R
 gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,G,G,G,G,G,
-gstat,33,,,,,,,,,,,,,A,G,G,G,G,A,A,A,R
-gstat,34,,,,,,,,,,,A,A,A,A,A,G,G,A,A,A,
-gstat,35,,,,,,,,,,,,,,,A,A,A,A,A,A,
+gstat,33,,,,,,,,,,,,,G,G,G,G,G,G,G,G,R
+gstat,34,,,,,,,,,,,A,A,A,A,G,G,G,G,G,G,
+gstat,35,,,,,,,,,,,,,,,A,A,A,A,G,G,
 gstat,36,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,
 gstat,38,,,,,,,,,,,,,,,G,G,G,G,G,G,
@@ -164,9 +164,87 @@ panel,C15,value,0,,G
 panel,C16,value,2,,G
 panel,C17,value,45,,G
 panel,C18,value,7388.0788999999995,,G
+panel,AE7,stat,39.1413865,57.331622,G
+panel,AF7,stat,8.359164422992272,57.331622,G
+panel,AE8,stat,1264592666.6666667,1815000000,A
+panel,AF8,stat,340128740.78750974,1815000000,A
+panel,AE9,stat,1296371666.6666665,1681133666.6666667,A
+panel,AF9,stat,289119723.6011578,1681133666.6666667,A
+panel,AE10,stat,0.9720561212083334,1.0527752358666667,A
+panel,AF10,stat,0.06835756110643962,1.0527752358666667,A
+panel,AE11,stat,0.6440264840166666,0.7712924347333333,R
+panel,AF11,stat,0.09298436241775779,0.7712924347333333,R
+panel,AE12,stat,0.09966447791,0.15383942383333335,R
+panel,AF12,stat,0.06732348949956435,0.15383942383333335,R
+panel,AE13,stat,-0.0030435918935333276,0.18586272663333334,G
+panel,AF13,stat,0.15144082553817798,0.18586272663333334,G
+panel,AE14,stat,0.18618214260133334,0.2587562116,G
+panel,AF14,stat,0.04193937348754788,0.2587562116,G
+panel,AE15,stat,0.653996726052381,0.7143508979666667,A
+panel,AF15,stat,0.03641156148785265,0.7143508979666667,A
+panel,AE16,stat,0.165417371773,0.2942501465,A
+panel,AF16,stat,0.1121109002314167,0.2942501465,A
+panel,AE17,stat,-0.08398267526812882,0.29939981532779314,A
+panel,AF17,stat,0.13620748625184223,0.29939981532779314,A
+panel,AE18,stat,0.196545846323766,0.2590027700831025,A
+panel,AF18,stat,0.04466248529665479,0.2590027700831025,A
+panel,AE19,stat,0.17210715085734937,0.24168975069252077,A
+panel,AF19,stat,0.05235077334709537,0.24168975069252077,A
+panel,AE20,stat,0.15682066968091424,0.28093259464450604,A
+panel,AF20,stat,0.0868788714933884,0.28093259464450604,A
+panel,AE21,stat,29.482171344617047,35.19463424065943,A
+panel,AF21,stat,6.569583605544724,35.19463424065943,A
+panel,AE22,stat,29.006647589743917,38.69684117025733,G
+panel,AF22,stat,9.581558301380435,38.69684117025733,G
+panel,AE23,stat,,,A
+panel,AF23,stat,0,0,A
+panel,AE24,stat,16.73408562554813,26.615407840073363,A
+panel,AF24,stat,7.900126118573081,26.615407840073363,A
+panel,AE25,stat,6.1973048316499995,11.13296573,G
+panel,AF25,stat,3.2086753368759577,11.13296573,G
+panel,AE26,stat,-8.59019362875,17.86448068,G
+panel,AF26,stat,5.914197150513912,17.86448068,G
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,0.021273109566666726,3.4885222246666667,G
+panel,AF32,stat,2.1769297194711146,3.4885222246666667,G
+panel,AE33,stat,5.012927075034163,10.094790252585327,G
+panel,AF33,stat,4.992493888071541,10.094790252585327,G
+panel,AE34,stat_per_adj,237433000,493548000,R
+panel,AF34,stat_per_adj,170679854.4800567,493548000,R
+panel,AE35,stat_per_adj,274568928.5714286,358809428.5714286,R
+panel,AF35,stat_per_adj,70041540.87313952,358809428.5714286,R
+panel,AE36,stat,0.2062500000000001,7.47,G
+panel,AF36,stat,3.6846280583759645,7.47,G
+panel,AE37,stat_per_adj,-125141566.66666667,432333333.3333333,R
+panel,AF37,stat_per_adj,204833834.7336207,432333333.3333333,R
+panel,AE38,stat_per_adj,-76405428.57142857,204429142.85714287,R
+panel,AF38,stat_per_adj,82894587.40150231,204429142.85714287,R
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,4.700941058193624,7.384231975254772,G
+panel,AF40,stat,2.033333563532434,7.384231975254772,G
+panel,AE41,stat_per_adj,251716666.66666666,374000000,R
+panel,AF41,stat_per_adj,106059440.78547838,374000000,R
+panel,AE42,stat_per_adj,253177380.95238093,337204571.4285714,R
+panel,AF42,stat_per_adj,65283663.42903595,337204571.4285714,R
+panel,AE43,stat,3.9191237925387887,6.503695970335165,G
+panel,AF43,stat,2.0858018903126148,6.503695970335165,G
+panel,AE44,stat_per_adj,224661833.33333334,349000000,R
+panel,AF44,stat_per_adj,109657116.64060886,349000000,R
+panel,AE45,stat_per_adj,226298809.52380952,312311571.4285714,R
+panel,AF45,stat_per_adj,67426505.57965311,312311571.4285714,R
+panel,AE46,stat,-0.9175716587718752,3.9455449550829504,G
+panel,AF46,stat,,,G
+panel,AE47,stat,2.9184441943138917,6.552739766984865,G
+panel,AF47,stat,2.9344570452871643,6.552739766984865,G
+panel,AE48,stat_per_adj,216701800,405666666.6666667,R
+panel,AF48,stat_per_adj,154626952.37616482,405666666.6666667,R
+panel,AE49,stat_per_adj,212399428.57142857,338599142.85714287,R
+panel,AF49,stat_per_adj,92569457.52438644,338599142.85714287,R
 family,IN-2,,434,4,1,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,9,0,A
+family,IN-3b,,0,5,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
@@ -332,10 +410,6 @@ finding,IN-3b,A,2011,da,252000000,,"accepted by exception EX4 (raw A): Amortizat
 finding,IN-3b,A,2012,da,419000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 350,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2012-01-01..2012-12-31 (10-K 0001556739-14-000004)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2013,da,765000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 703,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2013-01-01..2013-12-31 (10-K 0001556739-14-000004)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2014,da,643000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 587,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2014-01-01..2014-12-31 (10-K 0001556739-15-000005)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2018,da,266975000,267021000,"Depreciation 46,121,000 + AmortizationOfIntangibleAssets 220,900,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001628280-21-005660))"
-finding,IN-3b,A,2023,da,63251000,63296000,"Depreciation 37,796,000 + AmortizationOfIntangibleAssets 25,500,000 exceed the combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0001556739-24-000015))"
-finding,IN-3b,A,2024,da,52789000,52793000,"Depreciation 36,793,000 + AmortizationOfIntangibleAssets 16,000,000 exceed the combined D&A (DepreciationAndAmortization 2024-01-01..2024-12-31 (10-K 0001556739-25-000015))"
-finding,IN-3b,A,2025,da,39459000,39479000,"Depreciation 31,079,000 + AmortizationOfIntangibleAssets 8,400,000 exceed the combined D&A (DepreciationAndAmortization 2025-01-01..2025-12-31 (10-K 0001556739-26-000013))"
 finding,IN-3b,A,TTM,da,42101333.33,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 6,300,000 is reported beside a combined D&A (DepreciationAndAmortization YTD 2026-01-01..2026-09-30 x 4 / 3 (annualized from 3 new-basis quarters)); no Depreciation fact shows whether it is inside (D13)"
 finding,CT-1,R,2012,total_assets,2411000000,20000000,assets vs liabilities + equity (+ minority interest): 99.17% apart
 finding,CT-4,A,2018,cash,32131000,-136831000,CFO + CFI + CFF vs change in cash: 123.48% apart

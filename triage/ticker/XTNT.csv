@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,XTNT
+meta,layout_version,1
+meta,verify_counts,1231;36;4
+meta,verify_status,R
+meta,groups,19
+meta,red_groups,2
+meta,amber_groups,17
+meta,findings,40
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),2,2,0,95,153,
+group,2,46b467cabd,IN-2,debt,LongTermDebtCurrent,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<tags>),2,2,0,825,3,
+group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
+group,4,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,5,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
+group,6,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",3,0,3,25,509,0
+group,7,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",1,0,1,43,361,
+group,8,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,4,0,4,45,354,
+group,9,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,337,
+group,10,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
+group,11,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",3,0,3,48,325,
+group,12,4c71b501c8,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>; ruling X2: both counts are the filing's own facts as filed (<acc>),1,0,1,61,256,
+group,13,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
+group,14,57eae8ae6f,IN-2,long_term_debt,,"follows the published debt total, which is not the README selection (debt - short-term debt)",7,0,7,92,163,
+group,15,2e773af48a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",4,0,4,100,141,
+group,16,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,113,131,
+group,17,33d60deb15,IN-2,short_term_debt,LinesOfCreditCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,138,94,
+group,18,92dcac3f51,IN-3f,debt,ConvertibleDebtNoncurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,329,24,
+group,19,cf95e6be62,IN-2,long_term_debt,FinanceLeaseLiabilityCurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,374,20,
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

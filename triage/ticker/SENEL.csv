@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,SENEL
+meta,layout_version,1
+meta,verify_counts,1187;36;4
+meta,verify_status,R
+meta,groups,17
+meta,red_groups,1
+meta,amber_groups,16
+meta,findings,40
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),4,4,0,95,153,
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,4,0,4,1,3734,0
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
+group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2102,0
+group,5,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,6,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",5,0,5,7,1548,0
+group,7,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,870,1
+group,8,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,823,0
+group,9,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
+group,10,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
+group,11,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,27,485,
+group,12,92f7bcc714,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,"blank, while the filing reports zero (<fact>)",2,0,2,63,247,
+group,13,a6581953e2,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,68,227,
+group,14,4b41e5ca44,IN-3b,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,<tag> <n> is reported at this date but not in debt (<tags>),7,0,7,93,161,
+group,15,5260e5e18b,IN-3b,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,<tag> <n> is reported at this date but not in debt (<tag>),3,0,3,137,94,
+group,16,29c2bf52be,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,272,35,
+group,17,f07e013601,IN-2,gross_profit,GrossProfit,"equals revenue - cost of revenue, not the README selection; the README selection gives <n> (<fact>)",1,0,1,513,10,
+group,18
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

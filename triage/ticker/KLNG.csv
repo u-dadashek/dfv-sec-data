@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,KLNG
+meta,layout_version,1
+meta,verify_counts,1196;24;25
+meta,verify_status,R
+meta,groups,24
+meta,red_groups,12
+meta,amber_groups,12
+meta,findings,49
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,2,0,12,949,0
+group,2,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,3,1,2,13,889,0
+group,3,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,9,9,0,28,481,
+group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,40,374,
+group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,297,
+group,6,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,1,1,0,101,140,
+group,7,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (net income to common / weighted shares),2,2,0,182,66,
+group,8,89f4e9038f,IN-2,eps,,not the share-days count of the twelve months; the README selection gives <n> (net income to common / TTM weighted shares),1,1,0,361,20,
+group,9,458bb04dbd,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x <n> (unit repair) x split factor <n>),2,2,0,472,11,
+group,10,7cc32c521e,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,not the share-days count of the twelve months; the README selection gives <n> (<tag> share-days: YTD <date> + FY <date> - YTD <date>),1,1,0,536,9,
+group,11,42a50efb8c,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,not the share-days count of the twelve months; the README selection gives <n> (<tag> share-days: YTD <date> + FY <date> - YTD <date>),1,1,0,632,6,
+group,12,15bffab190,IN-2,debt,OtherShortTermBorrowings,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,678,5,
+group,13,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2808,0
+group,14,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,15,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
+group,16,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
+group,17,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,8,0,8,21,657,0.3333
+group,18,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,19,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,42,370,
+group,20,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,44,358,
+group,21,4dcb9454d6,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,126,108,
+group,22,36e3053401,IN-3d,debt,LoansPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,127,106,
+group,23,05f892f72f,IN-3d,debt,OtherLongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,292,30,
+group,24,64ba86a55a,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio),1,0,1,1707,1,
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

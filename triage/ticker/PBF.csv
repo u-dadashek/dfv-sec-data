@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,PBF
+meta,layout_version,1
+meta,verify_counts,1153;24;3
+meta,verify_status,R
+meta,groups,18
+meta,red_groups,2
+meta,amber_groups,16
+meta,findings,27
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,c8ade8e4ab,IN-2,gross_profit,Revenues,"blank, but the filing reports it: the README selection gives <n> (revenue - cost of revenue)",2,2,0,827,3,
+group,2,757e99a897,IN-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"equals <tag>, the smaller of the README pair (it takes the larger complete total); the README selection gives <n> (<fact>)",1,1,0,1227,1,
+group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,5,0,5,1,3734,0
+group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
+group,5,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,6,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
+group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,8,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
+group,9,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
+group,10,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,75,217,
+group,11,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
+group,12,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
+group,13,ef942db45f,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis; ruling X2: both counts are the filing's own facts as filed (<acc>),1,0,1,140,92,
+group,14,91ece5ddef,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,185,65,
+group,15,10c639fd27,IN-2,gross_profit,Revenues,"equals revenue - cost of revenue, not the README selection; the README selection gives <n> (revenue - cost of revenue)",1,0,1,430,14,
+group,16,934a12b970,IN-2,short_term_debt,LongTermDebtAndCapitalLeaseObligationsCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,460,12,
+group,17,f444d3dcc7,IN-2,revenue,Revenues,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),2,0,2,495,11,
+group,18,57628226a6,SU-3,shares_outstanding,SharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>; ruling X2: both counts are the filing's own facts as filed (<acc>),2,0,2,702,5,
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

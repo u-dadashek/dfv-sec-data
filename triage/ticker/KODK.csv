@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,KODK
+meta,layout_version,1
+meta,verify_counts,1244;81;21
+meta,verify_status,R
+meta,groups,53
+meta,red_groups,16
+meta,amber_groups,37
+meta,findings,102
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,2,0,14,870,1
+group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,4,4,0,28,481,
+group,3,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",1,1,0,91,170,
+group,4,f2b87c55f2,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"blank, but the filing reports it: the README selection gives <n> (<fact>)",2,2,0,122,112,
+group,5,4b38201d5f,IN-2,total_assets,Assets,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,133,100,
+group,6,6d0b09a929,IN-2,equity,StockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,141,90,
+group,7,3811b0d9c2,IN-2,current_liabilities,LiabilitiesCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,158,77,
+group,8,919414a163,IN-2,current_assets,AssetsCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,166,73,
+group,9,fab2052a5c,IN-2,total_liabilities,Liabilities,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,167,73,
+group,10,63f125eb30,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,241,42,
+group,11,3957441f51,IN-2,goodwill_intangibles,Goodwill,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,283,31,
+group,12,1ce7990f7b,IN-2,inventory,InventoryNet,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,305,27,
+group,13,ab46579587,IN-2,minority_interest,MinorityInterest,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,350,21,
+group,14,1a7d6e9c2c,CT-5,eps,EarningsPerShareDiluted,EPS has the opposite sign to net income to common,1,1,0,405,16,
+group,15,f094a90495,IN-2,receivables,ReceivablesNetCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,505,10,
+group,16,b082d9786e,IN-2,goodwill_intangibles,Goodwill,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<tags>),1,1,0,750,4,
+group,17,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,11,0,11,1,3734,0
+group,18,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,10,0,10,2,2808,0
+group,19,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2005,0
+group,20,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,21,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
+group,22,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
+group,23,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",6,0,6,15,856,0
+group,24,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,18,770,0
+group,25,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),2,0,2,20,671,0
+group,26,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
+group,27,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",5,0,5,24,543,0.3333
+group,28,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",3,0,3,26,501,
+group,29,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,39,380,
+group,30,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",1,0,1,43,361,
+group,31,5796da405e,CT-5,eps,EarningsPerShareBasic,"EPS vs net income to common / weighted shares: <n>% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (<acc>); two-class or participating-security allocations are not income to common / shares",3,0,3,58,271,
+group,32,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
+group,33,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,71,221,
+group,34,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
+group,35,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",2,0,2,81,189,
+group,36,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
+group,37,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,2,0,2,90,172,
+group,38,dc51f45dfb,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,98,145,
+group,39,123c11dc60,IN-2,short_term_investments,,"blank, while the filing reports zero (zero by rule)",1,0,1,103,140,
+group,40,f31e5dfd58,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,131,103,

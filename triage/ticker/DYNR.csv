@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,DYNR
+meta,layout_version,1
+meta,verify_counts,1130;71;2
+meta,verify_status,R
+meta,groups,25
+meta,red_groups,1
+meta,amber_groups,24
+meta,findings,73
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,2,2,0,38,429,
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,12,0,12,1,3734,0
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,10,0,10,2,2808,0
+group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2102,0
+group,5,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",7,0,7,6,1584,0
+group,6,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1548,0
+group,7,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
+group,8,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,823,0
+group,9,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",10,0,10,24,543,0.3333
+group,10,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,11,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),4,0,4,29,478,
+group,12,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,37,431,
+group,13,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,311,
+group,14,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,56,289,
+group,15,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,64,246,
+group,16,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,75,217,
+group,17,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
+group,18,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,107,139,
+group,19,eee0e82bb1,IN-2,equity,StockholdersEquity,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,147,85,
+group,20,5111b94a42,IN-2,total_assets,Assets,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,173,70,
+group,21,0e035f3ed9,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,186,64,
+group,22,303b726f14,IN-2,total_liabilities,Liabilities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,190,63,
+group,23,1c94a58b76,IN-2,current_liabilities,LiabilitiesCurrent,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,198,59,
+group,24,56829b2996,IN-3c,debt,ConvertibleNotesPayableCurrent,<tag> and <tag> carry the same <n> and both are counted,2,0,2,251,39,
+group,25,cf38848199,IN-2,minority_interest,MinorityInterest,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,1492,1,
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

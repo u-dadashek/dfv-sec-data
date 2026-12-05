@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,BOH
+meta,layout_version,1
+meta,verify_counts,1170;40;4
+meta,verify_status,R
+meta,groups,20
+meta,red_groups,4
+meta,amber_groups,16
+meta,findings,44
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,77b9a6473d,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,four quarters vs the year: <n>% apart,1,1,0,112,132,
+group,2,f2b87c55f2,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,122,112,
+group,3,fab2052a5c,IN-2,total_liabilities,Liabilities,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,167,73,
+group,4,9d918b8a57,IN-2,goodwill_intangibles,Goodwill,"zero, but goodwill or intangibles are reported; the README selection gives <n> (<tag>)",1,1,0,285,31,
+group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3734,0
+group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
+group,7,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",6,0,6,4,2005,0
+group,8,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",6,0,6,5,1939,0
+group,9,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
+group,10,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
+group,11,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,12,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,32,463,
+group,13,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,34,460,
+group,14,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,372,
+group,15,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
+group,16,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
+group,17,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
+group,18,13e62402f4,CP-4,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,235,44,
+group,19,bac90a947f,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals cover page <date> (<filing>), not the README selection; the README selection gives <n> (<fact>)",1,0,1,499,11,
+group,20,ea46bea752,CP-3,debt,LongTermDebtAndCapitalLeaseObligations,debt moved <n>x from the prior year,2,0,2,578,8,
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

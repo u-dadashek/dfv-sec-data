@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,MIR
+meta,layout_version,1
+meta,verify_counts,680;49;18
+meta,verify_status,R
+meta,groups,40
+meta,red_groups,16
+meta,amber_groups,24
+meta,findings,67
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",2,2,0,91,170,
+group,2,f2b87c55f2,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,122,112,
+group,3,4b38201d5f,IN-2,total_assets,Assets,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,133,100,
+group,4,6d0b09a929,IN-2,equity,StockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<fact>)",2,2,0,141,90,
+group,5,3811b0d9c2,IN-2,current_liabilities,LiabilitiesCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,158,77,
+group,6,919414a163,IN-2,current_assets,AssetsCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,166,73,
+group,7,fab2052a5c,IN-2,total_liabilities,Liabilities,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,167,73,
+group,8,3957441f51,IN-2,goodwill_intangibles,Goodwill,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,283,31,
+group,9,d8991033b0,IN-2,receivables,AccountsReceivableNetCurrent,"blank, but the filing reports it: the README selection gives <n> (<tag>)",1,1,0,295,29,
+group,10,1ce7990f7b,IN-2,inventory,InventoryNet,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,305,27,
+group,11,ab46579587,IN-2,minority_interest,MinorityInterest,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,350,21,
+group,12,9f4e452784,IN-2,goodwill_intangibles,Goodwill,"blank, but the filing reports it: the README selection gives <n> (<tag>)",1,1,0,377,19,
+group,13,c49987b63b,IN-2,operating_lease_current,OperatingLeaseLiabilityCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,535,9,
+group,14,93ce6828a9,IN-2,operating_lease_noncurrent,OperatingLeaseLiabilityNoncurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,558,8,
+group,15,c7e8397fc9,IN-2,debt,LongTermDebt,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,836,3,
+group,16,c25c2c08cd,IN-2,shares_outstanding,CommonStockSharesOutstanding,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,843,3,
+group,17,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
+group,18,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,6,0,6,2,2808,0
+group,19,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,5,0,5,3,2102,0
+group,20,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,21,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1584,0
+group,22,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
+group,23,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,24,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,4,0,4,13,889,0
+group,25,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,823,0
+group,26,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.3333
+group,27,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,28,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",1,0,1,48,325,
+group,29,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),3,0,3,50,313,
+group,30,4c71b501c8,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>; ruling X2: both counts are the filing's own facts as filed (<acc>),1,0,1,61,256,
+group,31,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,81,189,
+group,32,2e773af48a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",3,0,3,100,141,
+group,33,81dec43b74,CP-4,interest_expense,InterestExpenseNonoperating,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,177,69,
+group,34,3cf51a96cd,IN-3e,interest_expense,InterestExpenseRelatedParty,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),4,0,4,196,60,
+group,35,5d0c6b40c4,IN-3d,debt,OtherShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,213,52,
+group,36,1ecb3ab95c,DV-1,bm_eps,,<n>% off,1,0,1,310,27,
+group,37,92dcac3f51,IN-3f,debt,ConvertibleDebtNoncurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,2,0,2,329,24,
+group,38,6b4db239ee,IN-2,operating_lease_current,OperatingLeaseLiabilityCurrent,"blank, while the filing reports zero (<fact>)",1,0,1,529,10,
+group,39,34309e8156,IN-2,short_term_debt,LesseeOperatingLeaseLiabilityPaymentsDueYearFour,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,1123,2,
+group,40,d4cb5f9bf0,IN-2,short_term_debt,AccumulatedOtherComprehensiveIncomeLossDefinedBenefitPensionAndOtherPostretirementPlansNetOfTax,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,1559,1,

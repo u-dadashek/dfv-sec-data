@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,FMBM
+meta,layout_version,1
+meta,verify_counts,1180;55;0
+meta,verify_status,A
+meta,groups,27
+meta,red_groups,0
+meta,amber_groups,27
+meta,findings,55
+meta,dqc_status,checked
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,2
+meta,dqc_errors,109
+meta,dqc_warnings,0
+dqc,1,DQC.US.0220,"The filing has used the StatementTable in the notes in the role 000063 - Disclosure - LOANS AND CREDIT QUALITY (Details 10). The StatementTable is not intended to be used in the notes, it is intended…",0001654954-24-003726,65,65,0,DocumentType;StatementTable,
+dqc,2,DQC.US.0145,The company has reported the concept us-gaap:InterestPaidNet as a descendant of the presentation concept NetCashProvidedByUsedInFinancingActivitiesAbstract. This concept is not a component of financi…,0001654954-24-003726,11,11,0,InterestPaidNet;NetCashProvidedByUsedInFinancingActivitiesAbstract;EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents;IncomeTaxesPaid;NetCashProvidedByUsedInInvestingActivitiesAbstract;ProceedsFromIssuanceOrSaleOfEquity,
+dqc,3,DQC.US.0171,"The element us-gaap:AllowanceForLoanAndLeaseLossesPeriodIncreaseDecrease with a value of 777,000 777,000 has been used in the filing. This element was transitioned as part of ASU201613. Replace this…",0001654954-24-003726,8,8,0,AllowanceForLoanAndLeaseLossesPeriodIncreaseDecrease;DocumentType;ProvisionForLoanAndLeaseLosses;ImpairmentOfInvestments;ScheduleOfUnrealizedLossOnInvestmentsTableTextBlock;ScheduleOfTemporaryImpairmentLossesInvestmentsTableTextBlock,
+dqc,4,DQC.US.0126,"The statement 000007 - Statement - Consolidated Statements of Cash Flows includes an inconsistent calculation. The value of the concept us-gaap:NetCashProvidedByUsedInOperatingActivities of 2,397,000…",0001654954-24-003726,6,6,0,AllocatedShareBasedCompensationExpense;AmortizationOfFinancingCostsAndDiscounts;AmortizationOfIntangibleAssets;AmortizationOfLimitedPartnershipInvestments;AmortizationOfSecurities;DepreciationAndAmortization,0f07380bf1;8dfbd76f10;ac5f5862dc;d276205f55;f14c3ff1b3;f80bc823e5
+dqc,5,DQC.US.0228,"The value of the PropertyPlantAndEquipmentNet with a value of 19,587,000 should be greater than the concept PropertyPlantAndEquipmentOtherNet with a value of 19,587,000. Other items should role up in…",0001654954-24-003726,4,4,0,DocumentType;PropertyPlantAndEquipmentNet;PropertyPlantAndEquipmentOtherNet,
+dqc,6,DQC.US.0215,The filer has created an extension element fmbm:MultiFamilyMember with a local name that matches a us-gaap element when matched using lower-case. Replace the extension element with the base us-gaap e…,0001654954-24-003726,3,3,0,DocumentType;MultiFamilyMember;AvailableForSaleSecuritiesGrossRealizedgains,
+dqc,7,DQC.US.0159,The concept StatementOfCashFlowsAbstract does not appear in the financial statements of the filer. This element needs to be included as a component of the financial statements. Please add the element…,0001654954-24-003726,2,2,0,DocumentType;StatementOfCashFlowsAbstract;IncomeStatementAbstract,
+dqc,8,DQC.US.0168,"The concept us-gaap:IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate is used in the filing with a value of 425,000. This element is reported but is not included in a calc…",0001654954-24-003726,2,2,0,IncomeTaxExpenseBenefit;IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate;TaxReconciliationNotRequired,
+dqc,9,DQC.US.0170,"The filing does not include a value of true for one of the following elements ecd:Rule10b51ArrAdoptedFlag, ecd:NonRule10b51ArrAdoptedFlag, ecd:Rule10b51ArrTrmntdFlag, ecd:NonRule10b51ArrTrmntdFlag or…",0001654954-24-003726,2,2,0,DocumentType;NoInsiderTradingFlag;NonRule10b51ArrAdoptedFlag;NonRule10b51ArrTrmntdFlag;Rule10b51ArrAdoptedFlag;Rule10b51ArrTrmntdFlag,
+dqc,10,DQC.US.0230,The calculation network 000004 - Statement - Consolidated Statements of Income has used the 'other' concept InterestAndFeeIncomeOtherLoansHeldForSale. The calculation relationship has a calculation c…,0001654954-24-003726,2,2,0,DocumentType;InterestAndDividendIncomeOperating;InterestAndFeeIncomeOtherLoansHeldForSale;OtherInterestAndDividendIncome,
+dqc,11,DQC.US.0238,"The filer has used the table text block ScheduleOfSegmentReportingInformationBySegmentTextBlock in the filing, but has not reported any facts with the StatementBusinessSegmentsAxis. A segment member…",0001654954-24-003726,2,2,0,DocumentType;ScheduleOfSegmentReportingInformationBySegmentTextBlock;SingleReportableSegmentMember;StatementBusinessSegmentsAxis,
+dqc,12,DQC.US.0043,The company has reported the concept ProfitLoss as part of the cash flow statement. This income item is being deducted from the value of operating cash flows in the calculation defined by the filer.…,0001654954-24-003726,1,1,0,NetCashProvidedByUsedInOperatingActivities;NetCashProvidedByUsedInOperatingActivitiesContinuingOperations;ProfitLoss,
+dqc,13,DQC.US.0081,"The line item concept us-gaap:ProceedsFromSaleOfOtherRealEstate with a value of 55,000 is represented as a child of us-gaap:NetCashProvidedByUsedInOperatingActivities with a value of 2,397,000 in the…",0001654954-24-003726,1,1,0,NetCashProvidedByUsedInOperatingActivities;ProceedsFromSaleOfOtherRealEstate,
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,8,0,8,1,3734,0
+group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
+group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2102,0
+group,4,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2005,0
+group,5,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,1939,0
+group,6,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1584,0
+group,7,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",5,0,5,7,1548,0
+group,8,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,8,1468,0
+group,9,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),6,0,6,9,1150,0
+group,10,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,889,0
+group,11,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,870,1
+group,12,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
+group,13,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,25,509,0
+group,14,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
+group,15,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,33,462,
+group,16,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
+group,17,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),4,0,4,52,305,
+group,18,5796da405e,CT-5,eps,EarningsPerShareBasic,"EPS vs net income to common / weighted shares: <n>% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (<acc>); two-class or participating-security allocations are not income to common / shares",1,0,1,58,271,
+group,19,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,69,226,
+group,20,f471ccb2df,CP-3,debt,ShortTermBorrowings,debt moved <n>x from the prior year,1,0,1,77,210,
+group,21,cd77cb7601,CP-4,da,Depreciation,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,128,104,
+group,22,7afe706f50,CT-6,revenue,InterestIncomeExpenseNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,154,79,
+group,23,783734de72,CT-6,revenue,InterestIncomeExpenseNet,four quarters vs the year: <n>% apart,1,0,1,206,54,
+group,24,63671e2e18,IN-3c,debt,LongTermDebtCurrent,<tag> and <tag> carry the same <n> and both are counted,2,0,2,222,47,
+group,25,1780bc1b69,IN-3f,debt,LongTermDebtNoncurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,228,46,
+group,26,608cd1d0e0,IN-3f,debt,LongTermDebtNoncurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,517,10,
+group,27,dd6970bca0,IN-3b,debt,LinesOfCreditCurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,1137,2,
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

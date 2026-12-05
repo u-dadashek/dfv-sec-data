@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,HXL
+meta,layout_version,1
+meta,verify_counts,1375;35;5
+meta,verify_status,R
+meta,groups,22
+meta,red_groups,1
+meta,amber_groups,21
+meta,findings,40
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,77b67e93d2,IN-2,assets_avg,,not the average of the start and end total assets,5,5,0,824,3,
+group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2808,0
+group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,4,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
+group,5,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
+group,6,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),2,0,2,9,1150,0
+group,7,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),3,0,3,20,671,0
+group,8,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,569,
+group,9,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,33,462,
+group,10,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,39,380,
+group,11,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
+group,12,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",3,0,3,48,325,
+group,13,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,66,234,
+group,14,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,69,226,
+group,15,ba9ab48d35,IN-2,buybacks,PaymentsForRepurchaseOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,73,220,
+group,16,57eae8ae6f,IN-2,long_term_debt,,"follows the published debt total, which is not the README selection (debt - short-term debt)",1,0,1,92,163,
+group,17,dc51f45dfb,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),3,0,3,98,145,
+group,18,2e773af48a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,100,141,
+group,19,8dc94f916a,CP-4,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,109,136,
+group,20,6024cb64dc,IN-2,dividends_paid,PaymentsOfDividendsCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,333,24,
+group,21,b7d3361799,IN-3c,debt,FinanceLeaseLiability,<tag> and <tag> carry the same <n> and both are counted,1,0,1,493,11,
+group,22,2d77aea71e,IN-2,long_term_debt,DebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,507,10,
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

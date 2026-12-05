@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,FOXO
+meta,layout_version,1
+meta,verify_counts,341;38;3
+meta,verify_status,R
+meta,groups,30
+meta,red_groups,2
+meta,amber_groups,28
+meta,findings,41
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,2,0,28,481,
+group,2,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,220,47,
+group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,4,0,4,1,3734,0
+group,4,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
+group,5,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
+group,6,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,7,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,3,0,3,10,1063,0
+group,8,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,856,0
+group,9,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
+group,10,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,569,
+group,11,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),2,0,2,29,478,
+group,12,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,33,462,
+group,13,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,37,431,
+group,14,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
+group,15,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,56,289,
+group,16,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,64,246,
+group,17,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,69,226,
+group,18,cd754e0ef7,SU-1,issuance,ProceedsFromIssuanceOfCommonStock,issuance is negative,1,0,1,87,180,
+group,19,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,99,145,
+group,20,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,111,135,
+group,21,6e5ee35f12,CT-2,gross_profit,GrossProfit,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",1,0,1,121,118,
+group,22,436857b7a8,IN-2,long_term_debt,ConvertibleNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,132,102,
+group,23,3f13c6ca9c,CP-3,debt,NotesPayable,debt moved <n>x from the prior year,1,0,1,162,76,
+group,24,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,172,70,
+group,25,91ec99b778,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,215,51,
+group,26,d5545203f6,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,225,47,
+group,27,56f9034f21,IN-3b,debt,NotesPayableCurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,334,24,
+group,28,d7089690d7,IN-2,operating_income,OperatingIncomeLoss,"equals pretax income + interest expense, not the README selection; the README selection gives <n> (<fact>)",1,0,1,521,10,
+group,29,8b9c2b6497,IN-2,interest_expense,InterestExpenseDebt,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,898,3,
+group,30,4bef66d141,IN-2,pretax_income,DistributedEarnings,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",2,0,2,1006,2,
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

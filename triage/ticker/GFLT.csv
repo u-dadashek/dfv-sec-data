@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,GFLT
+meta,layout_version,1
+meta,verify_counts,554;30;1
+meta,verify_status,R
+meta,groups,16
+meta,red_groups,1
+meta,amber_groups,15
+meta,findings,31
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,1a7d6e9c2c,CT-5,eps,EarningsPerShareDiluted,EPS has the opposite sign to net income to common,1,1,0,405,16,
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
+group,3,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1548,0
+group,4,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1150,0
+group,5,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,6,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
+group,7,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",2,0,2,25,509,0
+group,8,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),2,0,2,29,478,
+group,9,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,37,431,
+group,10,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),4,0,4,50,313,
+group,11,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),4,0,4,53,304,
+group,12,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),2,0,2,70,223,
+group,13,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,78,205,
+group,14,8bbf392bf0,CP-3,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,cash moved <n>x from the prior year,1,0,1,136,95,
+group,15,4316de975e,IN-3f,debt,NotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,180,67,
+group,16,a97aa1f935,IN-2,eps,EarningsPerShareDiluted,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),2,0,2,444,13,
+group,17
+group,18
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

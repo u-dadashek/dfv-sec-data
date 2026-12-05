@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,AXP
+meta,layout_version,1
+meta,verify_counts,1280;44;4
+meta,verify_status,R
+meta,groups,17
+meta,red_groups,2
+meta,amber_groups,15
+meta,findings,48
+meta,dqc_status,checked
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,2
+meta,dqc_errors,13
+meta,dqc_warnings,0
+dqc,1,DQC.US.0227,"The value of EarningsPerShareBasic of 11.23 is calculated by dividing NetIncomeLossAvailableToCommonStockholdersBasic with a value of 8,316,000,000 by WeightedAverageNumberOfSharesOutstandingBasic wi…",0000004962-25-000016,6,6,0,EarningsPerShareBasic;NetIncomeLossAvailableToCommonStockholdersBasic;WeightedAverageNumberOfSharesOutstandingBasic,5796da405e;9cafc83213;bf3d222a39
+dqc,2,DQC.US.0211,The filer has reported an extensible enumeration fact value of LaborAndRelatedExpense using the concept us-gaap:RestructuringIncurredCostStatementOfIncomeOrComprehensiveIncomeExtensibleEnumeration th…,0000004962-25-000016,3,3,0,DocumentType;LaborAndRelatedExpense;RestructuringCharges;RestructuringIncurredCostStatementOfIncomeOrComprehensiveIncomeExtensibleEnumeration,
+dqc,3,DQC.US.0249,"The filing has reported a value for the element us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount with a value of 346,000,000 using the axis UnrecordedUnconditionalPurchaseObligatio…",0000004962-25-000016,2,2,0,OperatingLeaseLeaseNotYetCommencedMember;UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount;UnrecordedUnconditionalPurchaseObligationByCategoryOfItemPurchasedAxis;UnrecordedUnconditionalPurchaseObligationCategoryExtensibleEnumeration;UnrecordedUnconditionalPurchaseObligationTable,
+dqc,4,DQC.US.0204,The concept us-gaap:PropertyPlantAndEquipmentUsefulLife with a value of P5Y has been used with the axis PropertyPlantAndEquipmentByTypeAxis and the member us-gaap:ComputerSoftwareIntangibleAssetMembe…,0000004962-25-000016,1,1,0,ComputerSoftwareIntangibleAssetMember;DocumentType;FiniteLivedIntangibleAssetsByMajorClassAxis;IndefiniteLivedIntangibleAssetsByMajorClassAxis;P5Y;PropertyPlantAndEquipmentByTypeAxis,
+dqc,5,DQC.US.0234,"The filing is missing a value for the concept TaxJurisdictionOfDomicileExtensibleEnumeration. When reporting a tax reconcilation, with a value reported for the concept IncomeTaxReconciliationIncomeTa…",0000004962-26-000080,1,1,0,IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate;TaxJurisdictionOfDomicileExtensibleEnumeration,
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),2,2,0,95,153,
+group,2,bf3d222a39,IN-2,eps,EarningsPerShareBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,143,89,
+group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,17,0,17,1,3734,0
+group,4,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2808,0
+group,5,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2102,0
+group,6,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
+group,7,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,10,0,10,14,870,1
+group,8,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
+group,9,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,34,460,
+group,10,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),2,0,2,41,372,
+group,11,5796da405e,CT-5,eps,EarningsPerShareBasic,"EPS vs net income to common / weighted shares: <n>% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (<acc>); two-class or participating-security allocations are not income to common / shares",1,0,1,58,271,
+group,12,21ef1fa578,CT-4,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,79,195,
+group,13,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,148,84,
+group,14,88b61fbfcf,CP-4,revenue,InterestIncomeExpenseNet,revenue changes definition from a revenue total tag to bank interest + noninterest income,1,0,1,224,47,
+group,15,435d1b2728,CP-4,revenue,Revenues,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,231,46,
+group,16,47d3ccab46,CP-4,revenue,RevenuesNetOfInterestExpense,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,236,44,
+group,17,dbb7e83bb3,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,356,21,
+group,18
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

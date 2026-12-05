@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,CELC
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
 meta,fingerprint,,7671474088.8212814
 meta,fingerprint_rows,,23749086478.514442
@@ -9,10 +9,10 @@ meta,fingerprint_cols,,320306876946.90973
 meta,sha256,,2ac3d52b789f83ced399ddafd4b56441e28f5d6a80b18641daf972ca8a7563e8
 meta,rows,,11
 meta,status,,A
-meta,counts,,648;31;0
+meta,counts,,648;29;0
 meta,insider_as_of,,
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,,,,,,,,,,,5.2051360454167455,8.665179128793168,6.0621004133875
 grid,24,value,,,,,,,,,,,,,,,0,0,0,0,0,
 grid,25,value,,,,,,,,,,,,,,,5.134332515,8.676012189,5.902552304,2.930819113,2.150555296,-1.507228821
 grid,26,value,,,,,,,,,,,,,,,5.134332515,8.676012189,5.902552304,2.930819113,2.150555296,-2.525090233
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,,,,-0.24446861147377597,-0.5021308342921023,
+grid,28,value,,,,,,,,,,,,,,,,,,,,
+grid,29,value,,,,,,,,,,,,,,,,,,-0.24446861147377597,-0.5021308342921023,
+grid,30,value,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,,,,,,,,,,,,,-0.7345044673333333,-2.1751522977333333,-2.4699270417333334
 grid,33,value,,,,,,,,,,,,,,,-2.096212882549391,-2.541107353658514,-2.7909219850848026,-2.8679022767219764,-3.6790738875450457,-4.945361097634061
@@ -85,9 +85,9 @@ gstat,23,,,,,,,,,,,,,,,,A,A,A,A,A,
 gstat,24,,,,,,,,,,,,,,,,A,A,A,A,A,
 gstat,25,,,,,,,,,,,,,,,,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,27,,,,,,,,,,,,,,,,,,,,,
+gstat,27,,,,,,,,,,,,,,,,,,,G,G,
 gstat,28,,,,,,,,,,,,,,,,,,,,,
-gstat,29,,,,,,,,,,,,,,,,,,,,,
+gstat,29,,,,,,,,,,,,,,,,,,,G,G,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,,G,G,G
@@ -164,11 +164,89 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
+panel,AE7,stat,27.737530400000004,46.757691,G
+panel,AF7,stat,14.775189503901052,46.757691,G
+panel,AE8,stat,,,G
+panel,AF8,stat,,,G
+panel,AE9,stat,,,G
+panel,AF9,stat,,,G
+panel,AE10,stat,,,G
+panel,AF10,stat,,,G
+panel,AE11,stat,,,G
+panel,AF11,stat,,,G
+panel,AE12,stat,-5.168267568422222,6.968533267133334,G
+panel,AF12,stat,1.7772101664296016,6.968533267133334,G
+panel,AE13,stat,-0.45171990689444447,0.5366157739333334,A
+panel,AF13,stat,0.0897119293020639,0.5366157739333334,A
+panel,AE14,stat,-0.35827317491111116,0.44270126959999995,A
+panel,AF14,stat,0.0710168224334082,0.44270126959999995,A
+panel,AE15,stat,,,G
+panel,AF15,stat,,,G
+panel,AE16,stat,,,G
+panel,AF16,stat,,,G
+panel,AE17,stat,,,G
+panel,AF17,stat,,,G
+panel,AE18,stat,,,G
+panel,AF18,stat,,,G
+panel,AE19,stat,,,G
+panel,AF19,stat,,,G
+panel,AE20,stat,,,G
+panel,AF20,stat,,,G
+panel,AE21,stat,,,G
+panel,AF21,stat,,,G
+panel,AE22,stat,8.416319761956068,11.395181568063856,G
+panel,AF22,stat,2.2510837605455905,11.395181568063856,G
+panel,AE23,stat,5.194723740060154,8.665179128793168,A
+panel,AF23,stat,2.380995149059048,8.665179128793168,A
+panel,AE24,stat,0,0,A
+panel,AF24,stat,0,0,A
+panel,AE25,stat,4.9588542834,8.676012189,G
+panel,AF25,stat,2.5854444160543086,8.676012189,G
+panel,AE26,stat,4.9588542834,8.676012189,G
+panel,AF26,stat,2.5854444160543086,8.676012189,G
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,-1.4548283825333332,2.1751522977333333,G
+panel,AF32,stat,1.0186918501775273,2.1751522977333333,G
+panel,AE33,stat,-2.795043677111946,3.6790738875450457,G
+panel,AF33,stat,0.5787233606479589,3.6790738875450457,G
+panel,AE34,stat_per_adj,-36927134.583333336,117083187.66666667,A
+panel,AF34,stat_per_adj,39805706.41708813,117083187.66666667,A
+panel,AE35,stat_per_adj,-34647177.178571425,62159899.14285714,A
+panel,AF35,stat_per_adj,20906989.622324906,62159899.14285714,A
+panel,AE36,stat,-2.832,3.79,A
+panel,AF36,stat,0.5834552253600956,3.79,A
+panel,AE37,stat_per_adj,-37109183.583333336,117533407,A
+panel,AF37,stat_per_adj,39738607.83703082,117533407,A
+panel,AE38,stat_per_adj,-34908187.53571428,62772723.71428572,A
+panel,AF38,stat_per_adj,21002533.9620383,62772723.71428572,A
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,-2.30393423928465,3.278177273552708,G
+panel,AF40,stat,0.6333523144808365,3.278177273552708,G
+panel,AE41,stat_per_adj,-30044034.875,96852998.66666667,A
+panel,AF41,stat_per_adj,32754921.66578794,96852998.66666667,A
+panel,AE42,stat_per_adj,-28232905.285714287,51431929.571428575,A
+panel,AF42,stat_per_adj,17235203.12526568,51431929.571428575,A
+panel,AE43,stat,-2.3103742412889714,3.2835026006737587,G
+panel,AF43,stat,0.6331117063199709,3.2835026006737587,G
+panel,AE44,stat_per_adj,-30276610.916666668,97051839.33333333,A
+panel,AF44,stat_per_adj,32701620.309809294,97051839.33333333,A
+panel,AE45,stat_per_adj,-28457621.82142857,51618609.571428575,A
+panel,AF45,stat_per_adj,17214075.51147961,51618609.571428575,A
+panel,AE46,stat,,,G
+panel,AF46,stat,,,G
+panel,AE47,stat,-4.80960274606118,11.67684683306328,G
+panel,AF47,stat,4.018345674283027,11.67684683306328,G
+panel,AE48,stat_per_adj,-55584750.375,140906828.66666666,A
+panel,AF48,stat_per_adj,58650251.9084818,140906828.66666666,A
+panel,AE49,stat_per_adj,-54970403,89693965.85714285,A
+panel,AF49,stat_per_adj,25221035.58442061,89693965.85714285,A
 family,IN-2,,308,12,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
-family,IN-3d,,0,7,0,A
+family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
 family,IN-3f,,0,1,0,A
 family,CT-1,,11,0,0,G
@@ -337,9 +415,7 @@ finding,IN-2,A,2025,long_term_debt,,137547000,"blank, but the filing reports it:
 finding,IN-2,A,2025,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2025,debt,137547000,195324000,"ConvertibleDebtNoncurrent 195,324,000 is reported at this date, more than the whole debt total (LongTermDebt)"
 finding,IN-3d,A,2020,debt,53000,,"FinanceLeaseLiability at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-23), whose comparative balance sheet re-reports 41 other balances at that date"
-finding,IN-3d,A,2021,debt,15983300,,"FinanceLeaseLiability at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-23), whose comparative balance sheet re-reports 45 other balances at that date"
 finding,IN-3d,A,2021,debt,15983300,,"LongTermDebt at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-23), whose comparative balance sheet re-reports 45 other balances at that date"
-finding,IN-3d,A,2022,debt,35757524,,"FinanceLeaseLiability at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-27), whose comparative balance sheet re-reports 50 other balances at that date"
 finding,IN-3d,A,2022,debt,35757524,,"LongTermDebt at 2022-12-31 is not reported again by the next 10-K (filed 2024-03-27), whose comparative balance sheet re-reports 50 other balances at that date"
 finding,IN-3d,A,2023,debt,37565660,,"LongTermDebt at 2023-12-31 is not reported again by the next 10-K (filed 2025-03-31), whose comparative balance sheet re-reports 49 other balances at that date"
 finding,IN-3d,A,2024,debt,105093288,,"LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-26), whose comparative balance sheet re-reports 54 other balances at that date"

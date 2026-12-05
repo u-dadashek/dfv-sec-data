@@ -1,40 +1,40 @@
 {
   "sec": {
-    "at": "2026-12-04T21:39:48.290Z",
+    "at": "2026-12-05T14:26:46.839Z",
     "rows": 6932,
     "ok": true
   },
   "history": {
-    "at": "2026-12-04T21:39:48.290Z",
+    "at": "2026-12-05T14:26:46.840Z",
     "files": 5228,
     "expected": 5228,
     "ok": true,
     "error": null
   },
   "dq": {
-    "at": "2026-12-04T21:39:48.291Z",
+    "at": "2026-12-05T14:26:46.840Z",
     "week": "2026-W49",
     "companies": 5228,
-    "flagged": 5001,
+    "flagged": 5002,
     "counts": {
       "gap": 964,
-      "avg_gap": 2112,
+      "avg_gap": 2115,
       "bs_missing": 2938,
-      "rev_restated": 1247,
+      "rev_restated": 1253,
       "basis_break": 1518,
       "interest_cash_basis": 1489,
       "restated": 55,
-      "roe_over_100": 369,
-      "debt_conflict": 546,
-      "missing": 1370,
-      "share_jump": 772,
-      "bs_gap": 1525,
+      "roe_over_100": 368,
+      "debt_conflict": 560,
+      "missing": 1369,
+      "share_jump": 769,
+      "bs_gap": 1510,
       "zero_absent": 566,
-      "annualized": 98
+      "annualized": 99
     }
   },
   "history_q": {
-    "at": "2026-12-04T21:39:48.290Z",
+    "at": "2026-12-05T14:26:46.840Z",
     "files": 5225,
     "expected": 5225,
     "ok": true,
@@ -61,18 +61,30 @@
     "newest_filing": "2026-12-03 21:20:17"
   },
   "verify": {
-    "at": "2026-12-04T21:42:47.022Z",
+    "at": "2026-12-05T14:29:43.499Z",
     "ok": true,
-    "complete": true,
+    "complete": false,
     "tickers": 5228,
-    "pass": 65,
-    "warn": 2447,
-    "fail": 2716,
-    "not_checked": 0,
+    "pass": 66,
+    "warn": 2514,
+    "fail": 2647,
+    "not_checked": 1,
     "rn3": "G",
     "bt1": "G",
     "bt2": "G",
-    "verifier_commit": "b25e5103658f",
-    "seconds": 176
+    "verifier_commit": "1f6a3854c627",
+    "seconds": 174
+  },
+  "triage": {
+    "at": "2026-12-05T14:41:04.191Z",
+    "ok": true,
+    "date": "2026-12-05",
+    "groups": 1709,
+    "findings": 163381,
+    "new_groups": 0,
+    "gone_groups": 0,
+    "previous": null,
+    "dqc": "rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ticker: 193 filings in scope, 107 checked, 61 on a us-gaap taxonomy older than the DQC rule sets (40 run tonight, max 40 a night); 6 failed for good after 3 attempts or with no XBRL instance, 1 failed and will be retried; 24 group(s) tagged. Share = sampled tickers whose cited filing carries a DQC error on the group's element.",
+    "seconds": 681
   }
 }

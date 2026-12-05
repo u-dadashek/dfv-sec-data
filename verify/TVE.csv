@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,TVE
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
 meta,fingerprint,,5351131398348.2266
 meta,fingerprint_rows,,53889363392927.195
@@ -9,10 +9,10 @@ meta,fingerprint_cols,,193788963718690.94
 meta,sha256,,dc01706c8d092181a37d392cfe65856ccc8a232433aabb23c54c112dbae1758c
 meta,rows,,19
 meta,status,,A
-meta,counts,,902;40;0
+meta,counts,,902;35;0
 meta,insider_as_of,,
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,,,,,,,,,,,,,,,,
 grid,24,value,,,,,,,,,,,,,,,,,,,,
 grid,25,value,,,,,,,,,,,,,,,,,,,,
 grid,26,value,,,,,,,,,,,,,,,,,,,,
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,,,,,,
+grid,28,value,,,,,,,,,,,,,,,,,,,,
+grid,29,value,,,,,,,,,,,,,,,,,,,,
+grid,30,value,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,,,,,,,,,,,,,,,
 grid,33,value,,,,,,,,,,,,,,,,,,,,
@@ -110,7 +110,7 @@ gstat,48,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,50,,,,G,G,G,G,G,G,G,G,G,G,G,,,,,,,
 gstat,51,,,,,,,,,,,,,,,,,,,,,
-gstat,52,,,,G,G,A,A,A,A,A,A,A,A,A,,,,,,,
+gstat,52,,,,G,G,G,G,G,A,A,A,A,A,A,,,,,,,
 panel,C11,mcap_plus,19690000000,,A
 panel,C22,over_ev,4892000000,,A
 panel,C26,over_price,,,G
@@ -164,11 +164,89 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
+panel,AE7,stat,,,G
+panel,AF7,stat,,,G
+panel,AE8,stat,11169200000,12540000000,G
+panel,AF8,stat,603109940.2264897,12540000000,G
+panel,AE9,stat,11091846153.846153,11699000000,G
+panel,AF9,stat,273569295.6897019,11699000000,G
+panel,AE10,stat,0.2254474673242424,0.2465254192,G
+panel,AF10,stat,0.011558802075613002,0.2465254192,G
+panel,AE11,stat,,,G
+panel,AF11,stat,,,G
+panel,AE12,stat,,,G
+panel,AF12,stat,,,G
+panel,AE13,stat,,,G
+panel,AF13,stat,,,G
+panel,AE14,stat,,,G
+panel,AF14,stat,,,G
+panel,AE15,stat,,,G
+panel,AF15,stat,,,G
+panel,AE16,stat,0.33578450834242424,0.4107335915666666,G
+panel,AF16,stat,0.047486125966656294,0.4107335915666666,G
+panel,AE17,stat,0.07725841358652856,0.1358659430638865,G
+panel,AF17,stat,0.03780482663429438,0.1358659430638865,G
+panel,AE18,stat,0.2708645295827353,0.3678732884509058,G
+panel,AF18,stat,0.05062623066746379,0.3678732884509058,G
+panel,AE19,stat,0.07700855378398123,0.20193840049435718,G
+panel,AF19,stat,0.0608771677096629,0.20193840049435718,G
+panel,AE20,stat,0.03576353214128117,0.15559241552021336,G
+panel,AF20,stat,0.06212445842216098,0.15559241552021336,G
+panel,AE21,stat,,,G
+panel,AF21,stat,,,G
+panel,AE22,stat,,,G
+panel,AF22,stat,,,G
+panel,AE23,stat,,,G
+panel,AF23,stat,,,G
+panel,AE24,stat,,,G
+panel,AF24,stat,,,G
+panel,AE25,stat,,,G
+panel,AF25,stat,,,G
+panel,AE26,stat,,,G
+panel,AF26,stat,,,G
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,,,G
+panel,AF32,stat,,,G
+panel,AE33,stat,,,G
+panel,AF33,stat,,,G
+panel,AE34,stat_per_adj,3794690476.190476,4463000000,A
+panel,AF34,stat_per_adj,484738143.50179607,4463000000,A
+panel,AE35,stat_per_adj,3850871428.571429,4250000000,A
+panel,AF35,stat_per_adj,341155588.8852833,4250000000,A
+panel,AE36,stat,,,G
+panel,AF36,stat,,,G
+panel,AE37,stat_per_adj,914854166.6666666,1538666666.6666667,A
+panel,AF37,stat_per_adj,404738158.9556572,1538666666.6666667,A
+panel,AE38,stat_per_adj,962404761.9047619,1298285714.2857144,A
+panel,AF38,stat_per_adj,282576489.6092756,1298285714.2857144,A
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,,,G
+panel,AF40,stat,,,G
+panel,AE41,stat_per_adj,3028520833.3333335,3770333333.3333335,A
+panel,AF41,stat_per_adj,432791438.4165504,3770333333.3333335,A
+panel,AE42,stat_per_adj,3121773809.5238094,3380000000,A
+panel,AF42,stat_per_adj,280936549.6493481,3380000000,A
+panel,AE43,stat,,,G
+panel,AF43,stat,,,G
+panel,AE44,stat_per_adj,648354166.6666666,2069666666.6666667,A
+panel,AF44,stat_per_adj,736745762.1564956,2069666666.6666667,A
+panel,AE45,stat_per_adj,835845238.0952382,1288285714.2857144,A
+panel,AF45,stat_per_adj,399303937.3130968,1288285714.2857144,A
+panel,AE46,stat,,,G
+panel,AF46,stat,,,G
+panel,AE47,stat,,,G
+panel,AF47,stat,,,G
+panel,AE48,stat_per_adj,219875000,1594666666.6666667,A
+panel,AF48,stat_per_adj,715235261.7353466,1594666666.6666667,A
+panel,AE49,stat_per_adj,398630952.38095236,873714285.7142857,A
+panel,AF49,stat_per_adj,402493989.66845846,873714285.7142857,A
 family,IN-2,,420,10,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,10,0,A
 family,IN-3c,,,,,N
-family,IN-3d,,0,20,0,A
+family,IN-3d,,0,15,0,A
 family,IN-3e,,,,,N
 family,IN-3f,,,,,N
 family,CT-1,,,,,N
@@ -343,15 +421,11 @@ finding,IN-3b,A,2026,debt,21344000000,22440000000,"DebtCurrent 1,096,000,000 is 
 finding,IN-3b,A,2026,debt,21344000000,22978000000,"LongTermDebtNoncurrent 22,978,000,000 is reported at this date, more than the whole debt total (ShortTermBorrowings + LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,TTM,debt,21344000000,22440000000,"DebtCurrent 1,096,000,000 is reported at this date but not in debt (ShortTermBorrowings + LongTermDebt + FinanceLeaseLiability)"
 finding,IN-3b,A,TTM,debt,21344000000,22978000000,"LongTermDebtNoncurrent 22,978,000,000 is reported at this date, more than the whole debt total (ShortTermBorrowings + LongTermDebt + FinanceLeaseLiability)"
-finding,IN-3d,A,2012,debt,25098000000,,"LongTermDebt at 2012-09-30 is not reported again by the next 10-K (filed 2013-11-18), whose comparative balance sheet re-reports 90 other balances at that date"
-finding,IN-3d,A,2013,debt,26162000000,,"LongTermDebt at 2013-09-30 is not reported again by the next 10-K (filed 2014-11-17), whose comparative balance sheet re-reports 96 other balances at that date"
-finding,IN-3d,A,2014,debt,24932000000,,"LongTermDebt at 2014-09-30 is not reported again by the next 10-K (filed 2015-11-20), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,IN-3d,A,2015,debt,25158000000,,"LongTermDebt at 2015-09-30 is not reported again by the next 10-K (filed 2016-11-15), whose comparative balance sheet re-reports 93 other balances at that date"
 finding,IN-3d,A,2016,debt,25496000000,,"LongTermDebt at 2016-09-30 is not reported again by the next 10-K (filed 2017-11-15), whose comparative balance sheet re-reports 86 other balances at that date"
 finding,IN-3d,A,2017,debt,25541000000,,"LongTermDebt at 2017-09-30 is not reported again by the next 10-K (filed 2018-11-15), whose comparative balance sheet re-reports 83 other balances at that date"
 finding,IN-3d,A,2018,debt,24020000000,,"LongTermDebt at 2018-09-30 is not reported again by the next 10-K (filed 2019-11-15), whose comparative balance sheet re-reports 84 other balances at that date"
 finding,IN-3d,A,2019,debt,22709000000,,"LongTermDebt at 2019-09-30 is not reported again by the next 10-K (filed 2020-11-17), whose comparative balance sheet re-reports 96 other balances at that date"
-finding,IN-3d,A,2020,debt,21697000000,,"FinanceLeaseLiability at 2020-09-30 is not reported again by the next 10-K (filed 2021-11-15), whose comparative balance sheet re-reports 81 other balances at that date"
 finding,IN-3d,A,2020,debt,21697000000,,"LongTermDebt at 2020-09-30 is not reported again by the next 10-K (filed 2021-11-15), whose comparative balance sheet re-reports 81 other balances at that date"
 finding,IN-3d,A,2021,debt,20185000000,,"FinanceLeaseLiability at 2021-09-30 is not reported again by the next 10-K (filed 2022-11-15), whose comparative balance sheet re-reports 80 other balances at that date"
 finding,IN-3d,A,2021,debt,20185000000,,"LongTermDebt at 2021-09-30 is not reported again by the next 10-K (filed 2022-11-15), whose comparative balance sheet re-reports 80 other balances at that date"
@@ -362,4 +436,3 @@ finding,IN-3d,A,2023,debt,20165000000,,"LongTermDebt at 2023-09-30 is not report
 finding,IN-3d,A,2024,debt,21026000000,,"FinanceLeaseLiability at 2024-09-30 is not reported again by the next 10-K (filed 2025-11-13), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,IN-3d,A,2024,debt,21026000000,,"LongTermDebt at 2024-09-30 is not reported again by the next 10-K (filed 2025-11-13), whose comparative balance sheet re-reports 91 other balances at that date"
 finding,IN-3d,A,2025,debt,22783000000,,"FinanceLeaseLiability at 2025-09-30 is not reported again by the next 10-K (filed 2026-11-13), whose comparative balance sheet re-reports 102 other balances at that date"
-finding,IN-3d,A,2025,debt,22783000000,,"LongTermDebt at 2025-09-30 is not reported again by the next 10-K (filed 2026-11-13), whose comparative balance sheet re-reports 102 other balances at that date"

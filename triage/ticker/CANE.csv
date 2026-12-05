@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,CANE
+meta,layout_version,1
+meta,verify_counts,223;7;3
+meta,verify_status,R
+meta,groups,8
+meta,red_groups,3
+meta,amber_groups,5
+meta,findings,10
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,5bc4720db1,IN-3a,period_end,,"a 10-Q reports the quarter ending <date>, but the history has no TTM row ending there (its TTM ends <date>)",1,1,0,564,8,
+group,2,582d3885c3,SU-4,period_end,,the TTM row is older than the newest fiscal year,1,1,0,596,7,
+group,3,50cf779d29,SU-1,revenue,RevenuesNetOfInterestExpense,revenue is not positive,1,1,0,633,6,
+group,4,8095de6d22,SU-1,revenue,RevenuesNetOfInterestExpense,revenue is not positive; ruling Z1: the filing reports <n> (<acc>),3,0,3,565,8,
+group,5,a748f641c3,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<tag> four quarters to <date>)",1,0,1,590,8,
+group,6,2bd37f18ee,IN-2,interest_expense,InterestIncomeExpenseNet,"equals <fact> [net interest, sign-flipped], not the README selection; the README selection gives <n> (<tag> four quarters to <date> [net interest, sign-flipped])",1,0,1,665,6,
+group,7,4809e92c77,IN-2,net_income,NetIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<tag> four quarters to <date>)",1,0,1,668,6,
+group,8,429083e100,IN-2,revenue,RevenuesNetOfInterestExpense,"equals <fact>, not the README selection; the README selection gives <n> (<tag> four quarters to <date>)",1,0,1,670,6,
+group,9
+group,10
+group,11
+group,12
+group,13
+group,14
+group,15
+group,16
+group,17
+group,18
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

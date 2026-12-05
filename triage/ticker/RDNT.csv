@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,RDNT
+meta,layout_version,1
+meta,verify_counts,1256;60;3
+meta,verify_status,R
+meta,groups,29
+meta,red_groups,2
+meta,amber_groups,27
+meta,findings,63
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",1,1,0,91,170,
+group,2,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),2,2,0,95,153,
+group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
+group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,5,0,5,3,2102,0
+group,5,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",5,0,5,7,1548,0
+group,6,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
+group,7,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),3,0,3,9,1150,0
+group,8,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
+group,9,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,770,0
+group,10,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),5,0,5,20,671,0
+group,11,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,27,485,
+group,12,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
+group,13,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,0,1,38,429,
+group,14,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",5,0,5,39,380,
+group,15,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,52,305,
+group,16,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,56,289,
+group,17,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
+group,18,9cc55ccd4c,IN-3d,debt,DebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,96,153,
+group,19,dc51f45dfb,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,98,145,
+group,20,6ff31f1d08,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,105,139,
+group,21,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,113,131,
+group,22,f31e5dfd58,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",4,0,4,131,103,
+group,23,ebbc75221a,IN-2,goodwill_intangibles,,"blank, while the filing reports zero (zero by rule: no goodwill or intangibles reported beside equity)",1,0,1,134,100,
+group,24,9876fe992f,IN-3d,debt,LongTermDebtAndCapitalLeaseObligations,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,146,87,
+group,25,4d66487a64,IN-2,equity,StockholdersEquity,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,164,75,
+group,26,49d61c35f6,IN-2,long_term_debt,LongTermDebt,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,171,70,
+group,27,032402cf0c,IN-3b,debt,LongTermDebtAndCapitalLeaseObligations,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",4,0,4,270,35,
+group,28,e2a1c0fa2d,IN-2,short_term_debt,NotesPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,287,31,
+group,29,9eca163b83,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,586,8,
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

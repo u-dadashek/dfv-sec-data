@@ -1,18 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,SRXH
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
 meta,fingerprint,,569963984.23817098
 meta,fingerprint_rows,,-962129174.93781698
 meta,fingerprint_cols,,36652677008.121651
-meta,sha256,,1a93e77a546ae6eb31d6a5065186cf60f1eb03039a59cef80a98fa981150a59c
+meta,sha256,,6a9e75f88a99947dc9d22842ca6ba35de92fc547f08cd23ad4581beebbaca071
 meta,rows,,28
 meta,status,,R
-meta,counts,,1378;133;38
+meta,counts,,1381;129;38
 meta,insider_as_of,,
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-08-13
 grid,5,value,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2018,2019,2020,2021,2022,2023,2024,2024,2025,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,0,0,0,0,0,,,,0,1453.9378142098094,0,0,0,11.225717076178976,0,2
 grid,24,value,,,,,35700.11820604937,17.872779410979426,32.49016527981566,115.57692482163972,224.65555079018688,,,,56366.1964712431,0,807.8928379914071,60.828293301992616,100.93186443763213,0,9.092179127647642,0
 grid,25,value,,,-21080.24718913967,-29394.514285714286,-42371.99344403424,-37.667669704490145,-48.617655151736194,-258.21324416878565,-480.9303856814569,,,,-54412.70634,7667.162736,1936.223033,253.3803186,-149.7876588,321.1910712,1.15340547,7.326143016
 grid,26,value,,,-21080.24718913967,-29394.514285714286,-42371.99344403424,-37.667669704490145,-48.617655151736194,-258.21324416878565,-480.9303856814569,,,,-115848.2184,3666.327926,1031.519043,253.3803186,-168.8131019,306.1491674,1.15340547,3.22825965
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,,,,-0.5927097246014759,-0.9325309547679311,
+grid,28,value,,,,,,,,,,,,,,,,,,,-0.987734827440133,-0.9384879777272057
+grid,29,value,,,,,,,,,,,,,,,,,,-0.45521151890408207,-0.9325309547679311,
+grid,30,value,,,,,,,,,,,,,,,,,,,-0.982263196691782,-0.9440570190853025
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,7014.19317314506,9781.96554352085,14037.926733288485,-147.75423865898892,,,,,,,18222.02888733333,,,,
 grid,33,value,,,-18489.806279670192,-4749.368770764119,-9381.849245898384,-26.331208012741772,-18.936228961050748,-205.68651003227467,-213.06225130634314,,,,-49517.84756072712,-2068.6435615034047,-3336.135310446337,-1659.224175687011,,-216.78911686900474,-32.23584083263991,-0.5913796495959014
@@ -85,14 +85,14 @@ gstat,23,,,,,,R,R,R,R,R,,,,R,A,A,A,A,A,A,R
 gstat,24,,,,,,R,R,R,R,R,,,,R,A,A,A,A,A,A,R
 gstat,25,,,,R,R,R,R,R,R,R,,,,R,A,A,A,G,A,G,R
 gstat,26,,,,R,R,R,R,R,R,R,,,,R,A,A,A,A,A,G,R
-gstat,27,,,,,,,,,,,,,,,,,,,,,
-gstat,28,,,,,,,,,,,,,,,,,,,,,
-gstat,29,,,,,,,,,,,,,,,,,,,,,
-gstat,30,,,,,,,,,,,,,,,,,,,,,
+gstat,27,,,,,,,,,,,,,,,,,,,A,A,
+gstat,28,,,,,,,,,,,,,,,,,,,,A,R
+gstat,29,,,,,,,,,,,,,,,,,,,A,A,
+gstat,30,,,,,,,,,,,,,,,,,,,,A,R
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,R,R,R,R,,,,,,,A,,,,
 gstat,33,,,,R,R,R,R,R,R,R,,,,R,A,A,A,,A,G,R
-gstat,34,,,,,,G,G,G,G,G,,,,A,A,A,A,,,,
+gstat,34,,,,,,G,G,G,G,G,,,,A,A,G,G,,,,
 gstat,35,,,,,,,,,,G,,,,,,,,,,,
 gstat,36,,,,R,R,R,R,R,R,R,,,,A,R,A,A,G,A,G,
 gstat,37,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,,,,
@@ -164,16 +164,94 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,575,61,27,R
+panel,AE7,stat,0.05610448128296075,0.3679809167,R
+panel,AF7,stat,0.12917340539472572,0.3679809167,R
+panel,AE8,stat,15857578.5625,54660000,A
+panel,AF8,stat,20184641.640582297,54660000,A
+panel,AE9,stat,14022021.416666666,47752000,G
+panel,AF9,stat,19067921.298407946,47752000,G
+panel,AE10,stat,0.3288936827894675,1.0294034084,G
+panel,AF10,stat,0.4425413403099384,1.0294034084,G
+panel,AE11,stat,0.6316351632085775,1.3431338324850728,A
+panel,AF11,stat,0.5567329945329583,1.3431338324850728,A
+panel,AE12,stat,5.563983319180681,29.56430969691866,A
+panel,AF12,stat,10.471834084909652,29.56430969691866,A
+panel,AE13,stat,-2.0566381116,2.4935474950666667,A
+panel,AF13,stat,0.6547464526655645,2.8261152635753013,A
+panel,AE14,stat,-0.6258196226807778,0.8344491048333333,A
+panel,AF14,stat,0.4850323272303477,1.4498305538280345,A
+panel,AE15,stat,0.46605632856168755,0.7530015277524839,G
+panel,AF15,stat,0.16476426524638182,0.7530015277524839,G
+panel,AE16,stat,-0.806017060615094,1.089813349727043,G
+panel,AF16,stat,0.3263214626906338,1.089813349727043,G
+panel,AE17,stat,-1296.4305732387868,7185.1875,G
+panel,AF17,stat,2558.626185007294,7185.1875,G
+panel,AE18,stat,-262.733168864426,1570.1319444444443,G
+panel,AF18,stat,548.0079041816717,1570.1319444444443,G
+panel,AE19,stat,-19.184718593352876,94.81603229527104,G
+panel,AF19,stat,42.27919350788016,94.81603229527104,G
+panel,AE20,stat,-480.5510301516909,3306.243055555555,G
+panel,AF20,stat,1101.7373906582761,3306.243055555555,G
+panel,AE21,stat,7544.453005169116,82465.20402015203,R
+panel,AF21,stat,22609.639958002954,82465.20402015203,R
+panel,AE22,stat,9639.688872468085,99239.00215179271,R
+panel,AF22,stat,26026.26865598706,99239.00215179271,R
+panel,AE23,stat,732.5817656429942,1453.9378142098094,R
+panel,AF23,stat,419.433510806508,1453.9378142098094,R
+panel,AE24,stat,7786.304606037814,56366.1964712431,R
+panel,AF24,stat,18401.729008590635,56366.1964712431,R
+panel,AE25,stat,-9861.111950580333,54412.70634,R
+panel,AF25,stat,19147.5791286611,54412.70634,R
+panel,AE26,stat,-14602.191822501762,115848.2184,R
+panel,AF26,stat,32290.112695996642,115848.2184,R
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,9781.672019725747,18222.02888733333,R
+panel,AF32,stat,6992.992444447935,18222.02888733333,R
+panel,AE33,stat,-6916.608927746971,49517.84756072712,R
+panel,AF33,stat,13846.935387283193,49517.84756072712,R
+panel,AE34,stat_per_adj,-10977422.814814813,26094000,R
+panel,AF34,stat_per_adj,12929706.503803847,26094000,R
+panel,AE35,stat_per_adj,-155575.57142857142,155575.57142857142,R
+panel,AF35,stat_per_adj,,,R
+panel,AE36,stat,-14319.880842292858,114998.5211,R
+panel,AF36,stat,32039.790310891272,114998.5211,R
+panel,AE37,stat_per_adj,-20438710.761904765,83274333.33333333,R
+panel,AF37,stat_per_adj,31712884.69256896,83274333.33333333,R
+panel,AE38,stat_per_adj,-18969012,44496117,R
+panel,AF38,stat_per_adj,19781293.645619627,44496117,R
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,-3308.744657644719,14531.612025621998,R
+panel,AF40,stat,5009.896344549738,14531.612025621998,R
+panel,AE41,stat_per_adj,-5170675.527777778,13444000,R
+panel,AF41,stat_per_adj,5958261.442059151,13444000,R
+panel,AE42,stat_per_adj,-4650630.410714285,9810028.714285715,R
+panel,AF42,stat_per_adj,4005113.135104141,9810028.714285715,R
+panel,AE43,stat,-2077.5331276612433,14823.986897823055,R
+panel,AF43,stat,4835.678461644268,14823.986897823055,R
+panel,AE44,stat_per_adj,-10040615.533333333,13648666.666666666,R
+panel,AF44,stat_per_adj,5636146.131648407,13648666.666666666,R
+panel,AE45,stat_per_adj,,,R
+panel,AF45,stat_per_adj,,,R
+panel,AE46,stat,,,G
+panel,AF46,stat,,,G
+panel,AE47,stat,-3347.3693985014293,14823.986897823055,R
+panel,AF47,stat,5050.14170855,14823.986897823055,R
+panel,AE48,stat_per_adj,-6931508.861111112,20347666.666666668,R
+panel,AF48,stat_per_adj,8310817.2429367285,20347666.666666668,R
+panel,AE49,stat_per_adj,-6522023.267857143,12801457.285714285,R
+panel,AF49,stat_per_adj,5384458.340427437,12801457.285714285,R
+family,IN-2,,577,59,27,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,3,0,A
+family,IN-3b,,0,1,0,A
 family,IN-3c,,0,1,0,A
 family,IN-3d,,0,2,0,A
 family,IN-3e,,,,,N
 family,IN-3f,,,,,N
 family,CT-1,,17,1,0,A
 family,CT-2,,13,0,0,G
-family,CT-3,,50,0,0,G
+family,CT-3,,51,0,0,G
 family,CT-4,,10,7,0,A
 family,CT-5,,7,2,5,R
 family,CT-6,,38,7,0,A
@@ -285,10 +363,10 @@ inexp,total_liabilities,,,,56941,68659,89361,37401,59865,590963,1199198,2858351,
 instat,total_liabilities,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,Liabilities|0001140361-20-010520,Liabilities|0001140361-20-010520,Liabilities|0001471727-21-000029,Liabilities|0001471727-22-000027,Liabilities|0001628280-23-009336,Liabilities|0001493152-24-014436,Liabilities|0001493152-25-026452,Liabilities|0001641172-25-001558,Liabilities|0001493152-25-026452,Liabilities|0001493152-26-037793
 inexp,short_term_debt,,,,,,68068,15668,38543,267265,553977,1027202,0,36941000,8016000,855000,165000,4784000,35290000,0,0,0
-instat,short_term_debt,,,,,,G,G,G,G,G,G,G,A,G,G,G,G,G,A,A,A
+instat,short_term_debt,,,,,,G,G,G,G,G,G,G,A,G,G,G,G,G,A,A,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,0,0,0,0,0,0,6200000,16370000,24595000,9415000,11444000,669000,696000,2414000,0,0
-instat,long_term_debt,,,,,,G,G,G,G,G,G,G,A,G,G,G,G,G,G,A,A
+instat,long_term_debt,,,,,,G,G,G,G,G,G,G,A,G,G,G,G,G,G,A,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,68068,15668,38543,267265,553977,1027202,6200000,53311000,32611000,10270000,11609000,5453000,35986000,2414000,0,0
 instat,debt,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,A,A,G
@@ -406,14 +484,10 @@ finding,IN-2,A,TTM,cff,82631000,93426666.66666667,"equals NetCashProvidedByUsedI
 finding,IN-2,A,TTM,cost_of_revenue,8771000,8540000,"equals CostOfGoodsAndServicesSold YTD 2026-06-30 + FY 2025-09-30 - YTD 2025-06-30, not the README selection; the README selection gives 8.54e+06 (CostOfGoodsAndServicesSold YTD 2025-10-01..2026-06-30 x 4 / 3 (annualized from 3 new-basis quarters))"
 finding,IN-2,A,TTM,ebitda,-11542333.33,-11678666.666666668,"equals operating income + D&A, not the README selection; the README selection gives -1.16787e+07 (operating income + D&A)"
 finding,IN-2,A,TTM,gross_profit,4728000,4310666.666666667,"equals GrossProfit YTD 2026-06-30 + FY 2025-09-30 - YTD 2025-06-30, not the README selection; the README selection gives 4.31067e+06 (GrossProfit YTD 2025-10-01..2026-06-30 x 4 / 3 (annualized from 3 new-basis quarters))"
-finding,IN-2,A,TTM,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
 finding,IN-2,A,TTM,operating_income,-11609000,-11745333.333333334,"equals OperatingIncomeLoss YTD 2026-06-30 + FY 2025-09-30 - YTD 2025-06-30, not the README selection; the README selection gives -1.17453e+07 (OperatingIncomeLoss YTD 2025-10-01..2026-06-30 x 4 / 3 (annualized from 3 new-basis quarters))"
 finding,IN-2,A,TTM,pretax_income,-20917000,-25505333.333333332,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest YTD 2026-06-30 + FY 2025-09-30 - YTD 2025-06-30, not the README selection; the README selection gives -2.55053e+07 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest YTD 2025-10-01..2026-06-30 x 4 / 3 (annualized from 3 new-basis quarters))"
 finding,IN-2,A,TTM,revenue,13499000,12850666.666666666,"equals RevenueFromContractWithCustomerExcludingAssessedTax YTD 2026-06-30 + FY 2025-09-30 - YTD 2025-06-30, not the README selection; the README selection gives 1.28507e+07 (RevenueFromContractWithCustomerExcludingAssessedTax YTD 2025-10-01..2026-06-30 x 4 / 3 (annualized from 3 new-basis quarters))"
-finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2019,da,171000,200000,"Depreciation 100,000 + AmortizationOfIntangibleAssets 100,000 exceed the combined D&A (DepreciationAndAmortization 2019-01-01..2019-12-31 (10-K 0001140361-20-010520))"
-finding,IN-3b,A,2022,da,1690000,1700000,"Depreciation 200,000 + AmortizationOfIntangibleAssets 1,500,000 exceed the combined D&A (DepreciationAndAmortization 2022-01-01..2022-12-31 (10-K 0001628280-23-009336))"
-finding,IN-3b,A,2023,da,1678000,1700000,"Depreciation 200,000 + AmortizationOfIntangibleAssets 1,500,000 exceed the combined D&A (DepreciationAndAmortization 2023-01-01..2023-12-31 (10-K 0001493152-24-014436))"
 finding,IN-3c,A,2024,debt,4828000,2414000,"LongTermDebt and LongTermDebtNoncurrent carry the same 2,414,000 and both are counted"
 finding,IN-3d,A,2019,debt,53311000,,"LongTermDebt at 2019-12-31 is not reported again by the next 10-K (filed 2021-03-30), whose comparative balance sheet re-reports 88 other balances at that date"
 finding,IN-3d,A,2020,debt,32611000,,"DebtCurrent at 2020-12-31 is not reported again by the next 10-K (filed 2022-03-29), whose comparative balance sheet re-reports 79 other balances at that date"

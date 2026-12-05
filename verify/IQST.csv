@@ -1,7 +1,7 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IQST
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
 meta,fingerprint,,7074686930.2811069
 meta,fingerprint_rows,,59380661439.566986
@@ -9,10 +9,10 @@ meta,fingerprint_cols,,119717965445.49428
 meta,sha256,,29f9f2408a0fd9a50e4ab6897d13d7fc023e98f3493051215f885de976503f7a
 meta,rows,,17
 meta,status,,R
-meta,counts,,997;86;15
+meta,counts,,1000;83;15
 meta,insider_as_of,,
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,2012,2013,2014,2015,2016,2017,2017,2018,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,,,,,,,,,,0,,0,,,,0
 grid,24,value,,,,,,,,,,,,,,1.6634726703258367,,0.02830064090444052,,,,0.5428467576091837
 grid,25,value,,,,-6.554333333e-05,-4.908074188e-05,,,,,,,,,-1.415255853,,3.561289754,,,,1.579477908
 grid,26,value,,,,-6.554333333e-05,-4.908074188e-05,,,,,,,,,-2.336852475,,0.7839585919,,,,0.4720789927
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,,,,,,
+grid,28,value,,,,,,,,,,,,,,,,,,,,
+grid,29,value,,,,,,,,,,,,,,,,,,,,
+grid,30,value,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,,,,,,,,,,,,,,,
 grid,33,value,,,,,,,,,,,,,,-1.8574809093689248,,-1.6181934853053455,,,,-0.41130315199485323
@@ -66,8 +66,8 @@ grid,52,value,,,,,,,,,171.89242723393414,0,0,0,,0,0.19660421681121615,0,0,0,0,0
 gstat,5,,,,,A,A,A,A,A,A,G,A,G,G,G,G,G,G,G,G,G
 gstat,6,,,,,A,A,A,A,A,A,G,A,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,R,R,,,,,,,,,G,,G,,,,G
-gstat,8,,,,,,G,G,G,G,A,A,A,G,G,A,A,G,G,G,G,G
-gstat,9,,,,,,,,G,G,A,A,A,A,A,A,A,,,,G,G
+gstat,8,,,,,,G,G,G,G,G,A,A,G,G,A,A,G,G,G,G,G
+gstat,9,,,,,,,,G,G,G,A,A,A,A,A,A,,,,G,G
 gstat,10,,,,,,,,G,,,,,,A,A,A,,,,G,G
 gstat,11,,,,,,,,,,,,,G,A,A,A,,,,R,R
 gstat,12,,,,,,,,,,,,,,A,A,,,,,,R
@@ -75,7 +75,7 @@ gstat,13,,,,,,,,,,,,A,,,,,,,,A,A
 gstat,14,,,,,,,,,,,,,,,,,,,,A,A
 gstat,15,,,,,,,,,,,,,A,A,A,A,,,,G,G
 gstat,16,,,,,,,,,,,,,A,A,A,A,,,,G,G
-gstat,17,,,,,,,A,,,,A,A,A,A,A,A,,,,A,A
+gstat,17,,,,,,,A,,,,A,A,A,A,A,A,,,,G,G
 gstat,18,,,,,,,,,,,A,A,A,A,A,A,,,,G,G
 gstat,19,,,,,,,,,,,,,,,A,A,,,,G,G
 gstat,20,,,,,,,,,,,,,,,A,A,,,,G,G
@@ -95,7 +95,7 @@ gstat,33,,,,,,,,,,,,,,,G,,G,,,,A
 gstat,34,,,,,,,,,,,,G,G,G,G,G,,,,A,A
 gstat,35,,,,,,,,,,,,,,,,G,,,,,
 gstat,36,,,,,A,A,,,,,,,,,R,,A,A,A,A,
-gstat,37,,,,,,,A,A,A,A,A,A,A,A,G,G,,,,A,A
+gstat,37,,,,,,,A,A,A,A,A,A,A,A,A,A,,,,G,G
 gstat,38,,,,,,,,,,,A,A,A,A,A,A,,,,,
 gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,,R,,,,,,,,,G,,G,,,,G
@@ -164,6 +164,84 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
+panel,AE7,stat,173.70582745475,391.23288,R
+panel,AF7,stat,201.96928413553982,391.23288,R
+panel,AE8,stat,66426005.86666667,316899498,A
+panel,AF8,stat,103815742.9205641,316899498,A
+panel,AE9,stat,34866327.56666667,248207430.33333334,A
+panel,AF9,stat,76194450.6646829,248207430.33333334,A
+panel,AE10,stat,8.279320233124666,16.864547652623333,A
+panel,AF10,stat,4.860652129677117,16.864547652623333,A
+panel,AE11,stat,0.28165252304295346,0.4206043638814339,R
+panel,AF11,stat,0.10026160108396429,0.4206043638814339,R
+panel,AE12,stat,0.137803528965,0.18208392433666667,A
+panel,AF12,stat,0.06262193568185381,0.18208392433666667,A
+panel,AE13,stat,-0.07614053621666667,0.07614053621666667,A
+panel,AF13,stat,0.16531332470560417,0.157647809622986,A
+panel,AE14,stat,-0.16806492163333334,0.16806492163333334,A
+panel,AF14,stat,,,A
+panel,AE15,stat,0.05405607147298368,0.08644257126491839,A
+panel,AF15,stat,0.025492216766877653,0.08644257126491839,A
+panel,AE16,stat,-0.019109301892231343,0.04982264259,A
+panel,AF16,stat,0.02227453981389715,0.04982264259,A
+panel,AE17,stat,-0.2016264933926045,1.1285844037887636,A
+panel,AF17,stat,0.37690619027033273,1.1285844037887636,A
+panel,AE18,stat,-0.024802048254322563,0.03579311844625505,A
+panel,AF18,stat,0.008951267620899614,0.03579311844625505,A
+panel,AE19,stat,-0.02422109053629154,0.03496935752452111,A
+panel,AF19,stat,0.013407601474318723,0.03496935752452111,A
+panel,AE20,stat,-0.02520858446541291,0.035871482916241246,A
+panel,AF20,stat,0.011747128045091516,0.035871482916241246,A
+panel,AE21,stat,25.21355599782336,49.102795659982064,R
+panel,AF21,stat,24.578168700700424,49.102795659982064,R
+panel,AE22,stat,2.5321690137842685,6.611495672612647,R
+panel,AF22,stat,3.1850401961953256,6.611495672612647,R
+panel,AE23,stat,,,A
+panel,AF23,stat,0,0,A
+panel,AE24,stat,0.8458866556151386,1.6634726703258367,A
+panel,AF24,stat,1.1562412304104381,1.6634726703258367,A
+panel,AE25,stat,0.5364798192311976,3.561289754,R
+panel,AF25,stat,2.1240285200793667,3.561289754,R
+panel,AE26,stat,-0.38825212679380255,2.336852475,R
+panel,AF26,stat,1.350618588473773,2.336852475,R
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,,,G
+panel,AF32,stat,,,G
+panel,AE33,stat,-1.7378371973371352,1.8574809093689248,G
+panel,AF33,stat,0.16920176020801803,1.8574809093689248,G
+panel,AE34,stat_per_adj,-810649.3888888889,2220939,R
+panel,AF34,stat_per_adj,952966.6735766301,2220939,R
+panel,AE35,stat_per_adj,-887439.8571428572,887439.8571428572,R
+panel,AF35,stat_per_adj,,,R
+panel,AE36,stat,-1.7800024924525242,3.199999448,R
+panel,AF36,stat,1.4651921729758293,3.199999448,R
+panel,AE37,stat_per_adj,-1774553.7575757576,5289844.333333333,R
+panel,AF37,stat_per_adj,2221501.168762351,5289844.333333333,R
+panel,AE38,stat_per_adj,-1151531.6666666667,2697858,R
+panel,AF38,stat_per_adj,1088944.6309009797,2697858,R
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,-0.7267981903961273,1.2504729114191724,R
+panel,AF40,stat,0.64949135217248,1.2504729114191724,R
+panel,AE41,stat_per_adj,-769582.3,2752993,R
+panel,AF41,stat_per_adj,972499.5097640512,2752993,R
+panel,AE42,stat_per_adj,-476495.28571428574,1077477.4285714286,R
+panel,AF42,stat_per_adj,392644.55076717044,1077477.4285714286,R
+panel,AE43,stat,-1.146353297797401,1.3037684593404293,G
+panel,AF43,stat,0.22261865637730238,1.3037684593404293,G
+panel,AE44,stat_per_adj,-2152311.6666666665,2914554.6666666665,R
+panel,AF44,stat_per_adj,822941.4462107522,2914554.6666666665,R
+panel,AE45,stat_per_adj,,,R
+panel,AF45,stat_per_adj,,,R
+panel,AE46,stat,-0.03785872964302759,0.16889517018597913,A
+panel,AF46,stat,0.010001355358323303,0.021413588665199136,A
+panel,AE47,stat,-1.096251267067038,1.9843552778432902,R
+panel,AF47,stat,1.0084017073801628,1.9843552778432902,R
+panel,AE48,stat_per_adj,-2512593.6666666665,3998050.3333333335,R
+panel,AF48,stat_per_adj,1399513.6740569323,3998050.3333333335,R
+panel,AE49,stat_per_adj,,,R
+panel,AF49,stat_per_adj,,,R
 family,IN-2,,515,22,2,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,3,0,A
@@ -176,7 +254,7 @@ family,CT-2,,15,0,1,R
 family,CT-3,,44,0,0,G
 family,CT-4,,10,1,0,A
 family,CT-5,,2,4,1,R
-family,CT-6,,27,19,0,A
+family,CT-6,,30,16,0,A
 family,CT-7,,6,7,0,A
 family,SU-1,,0,3,0,A
 family,SU-2,,18,0,8,R
@@ -375,20 +453,17 @@ finding,CT-6,A,2015,cfo,-35233,-58873,"four quarters vs the year: 40.15% apart (
 finding,CT-6,A,2015,net_income,-32871,-56860,"four quarters vs the year: 42.19% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2016,cfo,-145476,-235458,"four quarters vs the year: 38.22% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2016,net_income,-245047,-416937,"four quarters vs the year: 41.23% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,cfo,-267827,-182922,"four quarters vs the year: 31.70% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,cfo,-69944,-179627,"four quarters vs the year: 61.06% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,net_income,-355706,235548,"four quarters vs the year: 166.22% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,net_income,-263691,217997,"four quarters vs the year: 182.67% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,revenue,0,7319029,"four quarters vs the year: 100.00% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2017,revenue,7514855,9218939,"four quarters vs the year: 18.48% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2017,cfo,-267827,-73239,"four quarters vs the year: 72.65% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2017,net_income,-355706,-246140,"four quarters vs the year: 30.80% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2017,revenue,7514855,1899910,"four quarters vs the year: 74.72% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,cfo,-335638,-401880,"four quarters vs the year: 16.48% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,cfo,-356551,-589167,"four quarters vs the year: 39.48% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,net_income,-291915,26022,"four quarters vs the year: 108.91% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2018,revenue,9621015,7780745,"four quarters vs the year: 19.13% apart (an older year: quarters may be as first filed, the year restated)"
+finding,CT-6,A,2020,net_income,-6573891,-10247802,"four quarters vs the year: 35.85% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,revenue,44910006,74349202,"four quarters vs the year: 39.60% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2021,revenue,64702018,111544735,"four quarters vs the year: 41.99% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2022,net_income,-5967474,-6057898,four quarters vs the year: 1.49% apart
-finding,CT-6,A,2024,net_income,-5991567,-5180036,"four quarters vs the year: 13.54% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2015,retained_earnings,-96389,-32871,retained earnings change vs net income - dividends: 65.90% apart
 finding,CT-7,A,2017,retained_earnings,10141,-355706,retained earnings change vs net income - dividends: 102.85% apart
 finding,CT-7,A,2018,retained_earnings,70875,-291915,retained earnings change vs net income - dividends: 124.28% apart

@@ -1,18 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,AEYE
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
 meta,fingerprint,,1297021989.826911
 meta,fingerprint_rows,,4157881598.155077
-meta,fingerprint_cols,,33586127271.031887
-meta,sha256,,294df9b6525323497f2c2dec875527c8788c36ff0763734d81ab98f55229bb92
+meta,fingerprint_cols,,33586097671.031887
+meta,sha256,,5bd4e3888e6d12943de858f8b1255370629d080d6e335401551e93bba82ff87c
 meta,rows,,16
 meta,status,,R
-meta,counts,,1016;48;1
-meta,insider_as_of,,2026-12-04
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,counts,,1027;36;1
+meta,insider_as_of,,2026-12-05
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-26
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,,,,,,,,,,0.8046010952432084,1.6912110507246376,0.3984377450553
 grid,24,value,,,,,,,,,,,,,,0,0,0,0,0.2727128196500673,0.7286654317010309,0.5955553802461344
 grid,25,value,,,,,,,,,,,,,,0.8197143778,1.593931159,0.9226278644,0.5700322964,0.7937415882,0.3869201031,0.4004417797
 grid,26,value,,,,,,,,,,,,,,0.5149790615,1.292934783,0.04766053847,-0.2615162332,-0.6309724092,-1.159230026,-0.9807510256
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,,,-0.16609139597223566,-0.2943249094581146,-0.3524141300149386,-0.16185345269399198
+grid,28,value,,,,,,,,,,,,,,,,,,,-0.312964194869197,-0.49877247635151833
+grid,29,value,,,,,,,,,,,,,,,,,,,,
+grid,30,value,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,,,,,,,,,,,,-0.08322736043333334,-0.2667298571,-0.1785692538,-0.05653017224999999
 grid,33,value,,,,,,,,,,,,,,-0.6625147643079566,-1.2854166666666667,-0.7247538555371613,-0.3142104368519463,-0.07242597577388964,0.13990012886597938,
@@ -85,8 +85,8 @@ gstat,23,,,,,,,,,,,,,,,G,A,A,A,A,G,G
 gstat,24,,,,,,,,,,,,,,,G,A,A,A,A,G,G
 gstat,25,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,27,,,,,,,,,,,,,,,,,,,,,
-gstat,28,,,,,,,,,,,,,,,,,,,,,
+gstat,27,,,,,,,,,,,,,,,,,,G,G,G,G
+gstat,28,,,,,,,,,,,,,,,,,,,,G,G
 gstat,29,,,,,,,,,,,,,,,,,,,,,
 gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
@@ -109,7 +109,7 @@ gstat,47,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,48,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,50,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,51,,,,,,G,G,A,G,G,G,G,A,G,G,G,A,A,A,A,G
+gstat,51,,,,,,G,G,A,G,G,G,G,A,G,G,G,G,G,G,G,G
 gstat,52,,,,,,A,A,A,A,A,A,,G,G,G,A,A,A,A,G,G
 panel,C11,mcap_plus,6903000,,G
 panel,C22,over_ev,,,G
@@ -120,9 +120,9 @@ panel,C30,over_price,0.7357999368886083,,G
 panel,C31,over_price,-1.0156989586620384,,G
 panel,C34,over_ev,-940333.3333333334,,A
 panel,C35,over_price,-0.36999999999999994,,G
-panel,C36,over_price,0.20516461554643944,,A
-panel,C37,over_price,0.04880614284211633,,A
-panel,C38,over_price,-0.15157252550752076,,A
+panel,C36,over_price,0.20516461554643944,,G
+panel,C37,over_price,0.04880614284211633,,G
+panel,C38,over_price,-0.15157252550752076,,G
 panel,C19,scale,,,G
 panel,Z9,affine_mcap,-6.750095496345202,3.63926244281159e-08,G
 panel,AA9,tier_hi5,,,G
@@ -164,20 +164,98 @@ panel,C15,value,1,,G
 panel,C16,value,1,,G
 panel,C17,value,290.1102,,G
 panel,C18,value,609.25255,,G
-family,IN-2,,500,19,1,R
+panel,AE7,stat,11.316666666666668,12.416,G
+panel,AF7,stat,1.0820154650774019,12.416,G
+panel,AE8,stat,13647079.8,40311000,A
+panel,AF8,stat,14940073.800437024,40311000,A
+panel,AE9,stat,16367096.166666666,35609333.333333336,G
+panel,AF9,stat,13381750.32356912,35609333.333333336,G
+panel,AE10,stat,0.8995141475113334,1.2763338260000001,G
+panel,AF10,stat,0.4373877420470315,1.2763338260000001,G
+panel,AE11,stat,0.9269702479806666,1.5520827910000001,G
+panel,AF11,stat,0.6259314126840196,1.5520827910000001,G
+panel,AE12,stat,,,G
+panel,AF12,stat,,,G
+panel,AE13,stat,-1.0822569387333332,2.1180964723333333,A
+panel,AF13,stat,1.984639609318227,5.952015127666667,A
+panel,AE14,stat,-0.6256712363377778,1.4299994986666666,A
+panel,AF14,stat,0.6371209030389302,1.4299994986666666,A
+panel,AE15,stat,0.3002842096033333,1.3788542285333334,G
+panel,AF15,stat,0.7576961734853647,1.3788542285333334,G
+panel,AE16,stat,-2.7279706031353337,13.889145898666667,G
+panel,AF16,stat,4.666458912904056,13.889145898666667,G
+panel,AE17,stat,-1.5086842401258995,8.89722156567917,G
+panel,AF17,stat,2.7102685558383413,8.89722156567917,G
+panel,AE18,stat,-0.6827030105430623,4.564958369582891,G
+panel,AF18,stat,1.4049585143621883,4.564958369582891,G
+panel,AE19,stat,-0.1877081716860506,0.4022904985789941,G
+panel,AF19,stat,0.13204051939109002,0.4022904985789941,G
+panel,AE20,stat,-0.780960591591258,4.835152264905902,G
+panel,AF20,stat,1.4629144041430158,4.835152264905902,G
+panel,AE21,stat,2.648945939027423,3.2466978092783507,G
+panel,AF21,stat,0.41085372464774367,3.2466978092783507,G
+panel,AE22,stat,2.3350333037193183,2.655163043478261,G
+panel,AF22,stat,0.2865637005242998,2.655163043478261,G
+panel,AE23,stat,0.7677754593272706,1.6912110507246376,A
+panel,AF23,stat,0.6520218665498454,1.6912110507246376,A
+panel,AE24,stat,0.16689637522518305,0.7286654317010309,A
+panel,AF24,stat,0.296040265159221,0.7286654317010309,A
+panel,AE25,stat,0.8478278981499999,1.593931159,G
+panel,AF25,stat,0.4136634384719005,1.593931159,G
+panel,AE26,stat,-0.03269071423833333,1.292934783,G
+panel,AF26,stat,0.8652253338404029,1.292934783,G
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,-0.17617549044444444,0.2667298571,G
+panel,AF32,stat,0.09177466506600176,0.2667298571,G
+panel,AE33,stat,-0.48657026171194023,1.2854166666666667,G
+panel,AF33,stat,0.5137182146161658,1.2854166666666667,G
+panel,AE34,stat_per_adj,-5898911.733333333,9559666.666666666,A
+panel,AF34,stat_per_adj,2693206.5542283356,9559666.666666666,A
+panel,AE35,stat_per_adj,-6321143.69047619,6812087.571428572,A
+panel,AF35,stat_per_adj,522441.3172763816,6812087.571428572,A
+panel,AE36,stat,-0.68,1.29,G
+panel,AF36,stat,0.3880206180088888,1.29,G
+panel,AE37,stat_per_adj,-7757964.833333333,10600000,G
+panel,AF37,stat_per_adj,1999693.3464470985,10600000,G
+panel,AE38,stat_per_adj,-7906222.5,8541373.42857143,G
+panel,AF38,stat_per_adj,399983.49749706144,8541373.42857143,G
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,-0.0752911519094565,0.45108695652173914,G
+panel,AF40,stat,0.34673380982238966,0.45108695652173914,G
+panel,AE41,stat_per_adj,-2496819.7666666666,4538778.333333333,G
+panel,AF41,stat_per_adj,2117832.1231566025,4538778.333333333,G
+panel,AE42,stat_per_adj,-2793798.642857143,3486392.714285714,G
+panel,AF42,stat_per_adj,813855.3098948428,3486392.714285714,G
+panel,AE43,stat,-0.21915688519137966,0.587590579710145,G
+panel,AF43,stat,0.32862796889724477,0.587590579710145,G
+panel,AE44,stat_per_adj,-3315505.5416666665,5260333.333333333,G
+panel,AF44,stat_per_adj,1969048.442122565,5260333.333333333,G
+panel,AE45,stat_per_adj,-3619004.2857142854,4084485,G
+panel,AF45,stat_per_adj,570073.1266432906,4084485,G
+panel,AE46,stat,,,G
+panel,AF46,stat,,,G
+panel,AE47,stat,-0.39429425005115065,0.9350875664372222,G
+panel,AF47,stat,0.34245941743698577,0.9350875664372222,G
+panel,AE48,stat_per_adj,-4359054.366666666,6846666.666666667,G
+panel,AF48,stat_per_adj,1703875.5459494554,6846666.666666667,G
+panel,AE49,stat_per_adj,-4486846.523809523,4987089.142857143,G
+panel,AF49,stat_per_adj,412527.17333651806,4987089.142857143,G
+family,IN-2,,504,16,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,2,0,A
+family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
 family,IN-3f,,,,,N
 family,CT-1,,16,0,0,G
 family,CT-2,,15,1,0,A
-family,CT-3,,36,0,0,G
+family,CT-3,,37,0,0,G
 family,CT-4,,14,0,0,G
 family,CT-5,,7,0,0,G
-family,CT-6,,42,3,0,A
-family,CT-7,,8,6,0,A
+family,CT-6,,44,1,0,A
+family,CT-7,,12,2,0,A
 family,SU-1,,,,,N
 family,SU-2,,36,0,0,G
 family,SU-3,,19,0,0,G
@@ -185,8 +263,8 @@ family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,0,1,0,A
 family,CP-3,,0,8,0,A
-family,CP-4,,0,4,0,A
-family,CP-5,,0,1,0,A
+family,CP-4,,0,2,0,A
+family,CP-5,,0,1,1,R
 family,DV-1,,320,0,0,G
 family,RN-3,,1,0,0,G
 family,BT-1,,1,0,0,G
@@ -285,10 +363,10 @@ inexp,total_liabilities,,,,,,2171895,1827320,947600,1208582,2814744,4181363,4338
 instat,total_liabilities,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,Liabilities|0001387131-13-001302,Liabilities|0001387131-13-001302,Liabilities|0001104659-14-024488,Liabilities|0001104659-15-050689,Liabilities|0001144204-16-091312,Liabilities|0001144204-17-017567,Liabilities|0001144204-18-018523,Liabilities|0001144204-19-016348,Liabilities|0001104659-20-040172,Liabilities|0001104659-21-035092,Liabilities|0001410578-22-000353,Liabilities|0001410578-23-000236,Liabilities|0001410578-24-000150,Liabilities|0001558370-25-002819,Liabilities|0001104659-26-027159,Liabilities|0001104659-26-118855
 inexp,short_term_debt,,,,,,0,0,0,0,0,0,,,0,219000,0,0,0,0,922000,850000
-instat,short_term_debt,,,,,,A,A,A,A,A,A,,,G,G,G,A,A,A,G,G
+instat,short_term_debt,,,,,,A,A,A,A,A,G,,,G,G,G,A,A,A,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,121800,97800,79800,51800,1923499,0,,,104013,1144000,102000,1997000,6734000,6820000,12479000,15380000
-instat,long_term_debt,,,,,,A,A,A,A,A,A,,,G,G,G,A,A,A,G,G
+instat,long_term_debt,,,,,,A,A,A,A,A,G,,,G,G,G,A,A,A,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,121800,97800,79800,51800,1923499,0,,,104013,1363000,102000,1997000,6734000,6820000,13401000,16230000
 instat,debt,,,,,,G,G,G,G,G,G,,G,G,G,G,G,G,G,G,G
@@ -303,10 +381,10 @@ inexp,equity,,,,,,-2079008,-1573349,5329271,5863955,2531626,307237,696011,587490
 instat,equity,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,equity,,,,,,StockholdersEquity|0001387131-13-001302,StockholdersEquity|0001387131-13-001302,StockholdersEquity|0001104659-14-024488,StockholdersEquity|0001104659-15-050689,StockholdersEquity|0001144204-16-091312,StockholdersEquity|0001144204-17-017567,StockholdersEquity|0001144204-18-018523,StockholdersEquity|0001144204-19-016348,StockholdersEquity|0001104659-20-040172,StockholdersEquity|0001104659-21-035092,StockholdersEquity|0001410578-22-000353,StockholdersEquity|0001410578-23-000236,StockholdersEquity|0001410578-24-000150,StockholdersEquity|0001558370-25-002819,StockholdersEquity|0001104659-26-027159,StockholdersEquity|0001104659-26-118855
 inexp,goodwill_intangibles,,,,,,147908,4148749,3774473,3797821,3541384,3013777,2864991,2761932,2415745,2838000,3323000,10042000,9784000,16937000,19197000,17508000
-instat,goodwill_intangibles,,,,,,G,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+instat,goodwill_intangibles,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,goodwill_intangibles,,,,,,FiniteLivedIntangibleAssetsNet|0001387131-13-001302,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001387131-13-001791,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001104659-14-024488,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001104659-15-050689,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001144204-16-091312,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001144204-17-017567,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001144204-18-018523,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001144204-19-016348,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001104659-20-040172,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001104659-21-035092,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001410578-22-000353,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001410578-23-000236,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001410578-24-000150,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001558370-25-002819,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001104659-26-027159,Goodwill+IntangibleAssetsNetExcludingGoodwill|0001104659-26-118855
 inexp,tangible_equity,,,,,,-2226916,-5722098,1554798,2066134,-1009758,-2706540,-2168980,3112970,-851064,4796000,14274000,547000,-3077000,-7501000,-14393000,-12432000
-instat,tangible_equity,,,,,,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+instat,tangible_equity,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,tangible_equity,,,,,,,,,,,,,,,,,,,,,
 inexp,retained_earnings,,,,,,-3197991,-4091030,-7279473,-17030286,-24239431,-33818061,-39425900,-42143101,-49926372,-57084000,-71293000,-82482000,-89476000,-95746000,-103398000,-105862000
 instat,retained_earnings,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
@@ -325,39 +403,28 @@ instat,assets_avg,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2011,long_term_debt,,121800,"blank, but the filing reports it: the README selection gives 121,800 (debt - short-term debt)"
 finding,IN-2,A,2011,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,R,2012,goodwill_intangibles,4119149,4148749,no reported fact or documented sum of facts equals this value; the README selection gives 4.14875e+06 (Goodwill + IntangibleAssetsNetExcludingGoodwill)
 finding,IN-2,A,2012,long_term_debt,,97800,"blank, but the filing reports it: the README selection gives 97,800 (debt - short-term debt)"
 finding,IN-2,A,2012,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,2012,tangible_equity,-5692498,-5722098,"equals equity - goodwill and intangibles, not the README selection; the README selection gives -5.7221e+06 (equity - goodwill and intangibles)"
 finding,IN-2,A,2013,long_term_debt,,79800,"blank, but the filing reports it: the README selection gives 79,800 (debt - short-term debt)"
 finding,IN-2,A,2013,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2014,long_term_debt,,51800,"blank, but the filing reports it: the README selection gives 51,800 (debt - short-term debt)"
 finding,IN-2,A,2014,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2015,long_term_debt,,1923499,"blank, but the filing reports it: the README selection gives 1.9235e+06 (debt - short-term debt)"
 finding,IN-2,A,2015,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-2,A,2016,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
-finding,IN-2,A,2016,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2022,long_term_debt,,1997000,"blank, but the filing reports it: the README selection gives 1.997e+06 (debt - short-term debt)"
 finding,IN-2,A,2022,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2023,long_term_debt,,6734000,"blank, but the filing reports it: the README selection gives 6.734e+06 (debt - short-term debt)"
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,6820000,"blank, but the filing reports it: the README selection gives 6.82e+06 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2014,da,416009,416010,"Depreciation 3,196 + AmortizationOfIntangibleAssets 412,814 exceed the combined D&A (DepreciationAndAmortization 2014-01-01..2014-12-31 (10-K 0001104659-15-050689))"
 finding,IN-3b,A,2016,da,570247,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 600,301 is reported beside a combined D&A (DepreciationAndAmortization 2016-01-01..2016-12-31 (10-K 0001144204-17-017567)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2016,debt,0,,"LongTermDebt at 2016-12-31 is not reported again by the next 10-K (filed 2018-04-02), whose comparative balance sheet re-reports 46 other balances at that date"
 finding,IN-3d,A,2021,debt,102000,,"LongTermDebtCurrent at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-09), whose comparative balance sheet re-reports 54 other balances at that date"
 finding,IN-3d,A,2024,debt,6820000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-12), whose comparative balance sheet re-reports 51 other balances at that date"
 finding,CT-2,A,2011,gross_profit,-503103,-515603,"gross profit vs revenue - cost: 2.42% apart; ruling X3: the filer reports this gross profit itself (0001387131-13-001302), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap"
-finding,CT-6,A,2012,cfo,-250951,-303218,"four quarters vs the year: 17.24% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2012,net_income,-893039,-1166289,"four quarters vs the year: 23.43% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2012,revenue,282062,279062,four quarters vs the year: 1.06% apart
 finding,CT-7,A,2013,retained_earnings,-3188443,-2882626,retained earnings change vs net income - dividends: 9.59% apart
 finding,CT-7,A,2018,retained_earnings,-2717201,-5019874,retained earnings change vs net income - dividends: 45.87% apart
-finding,CT-7,A,2022,retained_earnings,-11189000,-10433000,retained earnings change vs net income - dividends: 6.76% apart
-finding,CT-7,A,2023,retained_earnings,-6994000,-5872000,retained earnings change vs net income - dividends: 16.04% apart
-finding,CT-7,A,2024,retained_earnings,-6270000,-4254000,retained earnings change vs net income - dividends: 32.15% apart
-finding,CT-7,A,2025,retained_earnings,-7652000,-3077000,retained earnings change vs net income - dividends: 59.79% apart
 finding,CP-2,A,2012,net_income,-893039,,"restated: NetIncomeLoss first filed -893,039 (2013-04-15), latest -1,166,289 (2014-03-31)"
 finding,CP-3,A,2013,cash,1847004,11147,cash moved 166x from the prior year
 finding,CP-3,A,2013,total_assets,6276871,253971,total_assets moved 24.7x from the prior year
@@ -368,7 +435,6 @@ finding,CP-3,A,2020,debt,1363000,104013,debt moved 13.1x from the prior year
 finding,CP-3,A,2021,debt,102000,1363000,debt moved 0.0748x from the prior year
 finding,CP-3,A,2022,debt,1997000,102000,debt moved 19.6x from the prior year
 finding,CP-4,A,2012,da,,,da changes definition from depreciation + amortization (summed) to a combined D&A tag
-finding,CP-4,A,2015,cfo,,,cfo changes definition from total operating cash flow to continuing operations only
-finding,CP-4,A,2016,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
 finding,CP-4,A,2018,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)
+finding,CP-5,R,2012,basis,0,1,"quarter 2012-12-31: basis 0, the README gives 1 (2 break(s))"
 finding,CP-5,A,all,basis_break,,,"basis break(s): 2014-11-07 0001104659-14-078482 first period 2014-09-30 (recast, 2013-07-01..2013-09-30 344,414 > 381,539); 2015-05-18 0001104659-15-039059 first period 2014-09-30 (recast, 2014-01-01..2014-09-30 8,883,330 > 284,739)"

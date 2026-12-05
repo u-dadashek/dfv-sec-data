@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,NLST
+meta,layout_version,1
+meta,verify_counts,1152;46;0
+meta,verify_status,A
+meta,groups,23
+meta,red_groups,0
+meta,amber_groups,23
+meta,findings,46
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,6,0,6,2,2808,0
+group,2,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,3,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",5,0,5,7,1548,0
+group,4,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",5,0,5,8,1468,0
+group,5,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,372,
+group,6,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
+group,7,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",1,0,1,43,361,
+group,8,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
+group,9,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",4,0,4,48,325,
+group,10,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,52,305,
+group,11,a6581953e2,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,68,227,
+group,12,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,75,217,
+group,13,4b41e5ca44,IN-3b,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,93,161,
+group,14,2e773af48a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",2,0,2,100,141,
+group,15,050e37093c,IN-2,short_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (short-term debt),2,0,2,102,140,
+group,16,a4f8edfb37,CP-4,interest_expense,InterestPaid,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,116,127,
+group,17,f31e5dfd58,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,131,103,
+group,18,33d60deb15,IN-2,short_term_debt,LinesOfCreditCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,138,94,
+group,19,08aea4875e,CP-4,interest_expense,InterestIncomeExpenseNet,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,176,69,
+group,20,f90404a84d,IN-2,long_term_debt,FinanceLeaseLiability,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,197,60,
+group,21,73a6d1d21b,IN-2,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,300,28,
+group,22,a062aa57fe,IN-3b,debt,LongTermDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,477,11,
+group,23,682b8e2856,IN-3c,debt,LongTermDebtAndCapitalLeaseObligations,<tag> and <tag> carry the same <n> and both are counted,1,0,1,933,3,
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

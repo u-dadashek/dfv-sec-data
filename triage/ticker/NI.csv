@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,NI
+meta,layout_version,1
+meta,verify_counts,1324;98;8
+meta,verify_status,R
+meta,groups,32
+meta,red_groups,4
+meta,amber_groups,28
+meta,findings,106
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,1,1,28,481,
+group,2,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),4,4,0,95,153,
+group,3,77b9a6473d,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,four quarters vs the year: <n>% apart,4,2,2,112,132,
+group,4,e7d9a11562,IN-2,pretax_income,,no reported fact or documented sum of facts equals this value,1,1,0,279,32,
+group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,9,0,9,1,3734,0
+group,6,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
+group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1584,0
+group,8,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",5,0,5,8,1468,0
+group,9,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),3,0,3,9,1150,0
+group,10,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,823,0
+group,11,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,781,0
+group,12,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,770,0
+group,13,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
+group,14,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,15,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",5,0,5,34,460,
+group,16,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),8,0,8,46,337,
+group,17,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",18,0,18,82,188,
+group,18,cc6751c7f3,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,83,186,
+group,19,703ddd91bd,IN-2,long_term_debt,LongTermDebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",5,0,5,97,149,
+group,20,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",3,0,3,111,135,
+group,21,6e5ee35f12,CT-2,gross_profit,GrossProfit,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",3,0,3,121,118,
+group,22,31f249457d,IN-2,operating_income,OperatingIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,174,69,
+group,23,14435f4f71,IN-2,income_tax,IncomeTaxExpenseBenefit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,179,67,
+group,24,fb2de3585b,IN-2,net_income,NetIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,193,62,
+group,25,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",2,0,2,211,53,
+group,26,73b60cfe87,IN-2,da,DepreciationDepletionAndAmortization,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,293,30,
+group,27,093fd464a1,IN-2,capex,PaymentsToAcquirePropertyPlantAndEquipment,"equals <fact>, not the README selection; the README selection gives <n> (<tag>)",1,0,1,316,26,
+group,28,5754bd29f8,IN-3c,debt,FinanceLeaseLiabilityCurrent,<tag> and <tag> carry the same <n> and both are counted,2,0,2,387,18,
+group,29,5f4bc83380,IN-2,gross_profit,GrossProfit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,422,15,
+group,30,44606cd121,IN-2,revenue,SalesRevenueNet,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,570,8,
+group,31,c19b01c277,IN-2,long_term_debt,DebtInstrumentCarryingAmount,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,612,7,
+group,32,1f4e29483e,IN-2,cost_of_revenue,CostOfRevenue,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,799,4,
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

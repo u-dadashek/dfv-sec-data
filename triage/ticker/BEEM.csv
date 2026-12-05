@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,BEEM
+meta,layout_version,1
+meta,verify_counts,1160;28;2
+meta,verify_status,R
+meta,groups,21
+meta,red_groups,2
+meta,amber_groups,19
+meta,findings,30
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,89f4e9038f,IN-2,eps,,not the share-days count of the twelve months; the README selection gives <n> (net income to common / TTM weighted shares),1,1,0,361,20,
+group,2,7cc32c521e,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,not the share-days count of the twelve months; the README selection gives <n> (<tag> share-days: YTD <date> + FY <date> - YTD <date>),1,1,0,536,9,
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,5,0,5,2,2808,0
+group,4,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,5,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
+group,6,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,770,0
+group,7,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
+group,8,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",2,0,2,25,509,0
+group,9,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
+group,10,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
+group,11,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,49,321,
+group,12,997937a04c,CP-3,cash,Cash,cash moved <n>x from the prior year,3,0,3,74,217,
+group,13,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,78,205,
+group,14,0612bb670c,IN-3d,debt,LinesOfCreditCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,84,183,
+group,15,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,99,145,
+group,16,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,107,139,
+group,17,54a4d10037,IN-3c,debt,LinesOfCreditCurrent,<tag> <n> is counted beside <tag> <n> which may already hold it,2,0,2,161,76,
+group,18,63671e2e18,IN-3c,debt,LongTermDebtCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,222,47,
+group,19,1e1e9bfb41,IN-3c,debt,LinesOfCreditCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,249,40,
+group,20,56829b2996,IN-3c,debt,ConvertibleNotesPayableCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,251,39,
+group,21,1d947c7d7c,IN-3d,debt,OtherLongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,266,36,
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

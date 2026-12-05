@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,ASTH
+meta,layout_version,1
+meta,verify_counts,1202;102;4
+meta,verify_status,R
+meta,groups,36
+meta,red_groups,1
+meta,amber_groups,35
+meta,findings,106
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,4,4,0,38,429,
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,12,0,12,1,3734,0
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,5,0,5,2,2808,0
+group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,4,0,4,3,2102,0
+group,5,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2005,0
+group,6,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,1939,0
+group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",4,0,4,6,1584,0
+group,8,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1548,0
+group,9,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
+group,10,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),10,0,10,9,1150,0
+group,11,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,3,0,3,10,1063,0
+group,12,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,856,0
+group,13,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
+group,14,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,2,0,2,22,581,0
+group,15,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,569,
+group,16,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,17,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,27,485,
+group,18,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
+group,19,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",7,0,7,48,325,
+group,20,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),7,0,7,50,313,
+group,21,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
+group,22,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",4,0,4,67,231,
+group,23,0612bb670c,IN-3d,debt,LinesOfCreditCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,84,183,
+group,24,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,99,145,
+group,25,9b34506f06,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",7,0,7,123,112,
+group,26,030b1d516a,IN-3d,debt,LongTermNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,129,104,
+group,27,54a4d10037,IN-3c,debt,LinesOfCreditCurrent,<tag> <n> is counted beside <tag> <n> which may already hold it,1,0,1,161,76,
+group,28,3acf20d953,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,208,54,
+group,29,948900fd0f,IN-2,debt,LongTermDebtNoncurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",7,0,7,210,53,
+group,30,5fa7bc2468,IN-3f,debt,LineOfCredit,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,291,30,
+group,31,bfc774567d,IN-3b,debt,ShortTermBorrowings,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,296,29,
+group,32,bb6d54d500,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,299,28,
+group,33,54c1f2c624,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,372,20,
+group,34,e97e297ef1,CP-3,debt,NotesAndLoansPayable,debt moved <n>x from the prior year,1,0,1,410,16,
+group,35,38267d2860,IN-2,revenue,Revenues,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,646,6,
+group,36,e6181ad984,IN-3b,debt,ShortTermBorrowings,"<tag> <n> is reported at this date, more than the whole debt total (<tags>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,1142,2,
+group,37
+group,38
+group,39
+group,40

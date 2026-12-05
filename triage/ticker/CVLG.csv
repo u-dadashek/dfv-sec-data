@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,CVLG
+meta,layout_version,1
+meta,verify_counts,1216;39;1
+meta,verify_status,R
+meta,groups,15
+meta,red_groups,1
+meta,amber_groups,14
+meta,findings,40
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,d58a6ca054,SU-1,buybacks,PaymentsForRepurchaseOfCommonStock,buybacks is positive (<n>); outlays are negative,1,1,0,476,11,
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
+group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,5,0,5,3,2102,0
+group,4,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,5,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
+group,6,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,569,
+group,7,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",3,0,3,25,509,0
+group,8,92f7bcc714,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,"blank, while the filing reports zero (<fact>)",1,0,1,63,247,
+group,9,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,67,231,
+group,10,0612bb670c,IN-3d,debt,LinesOfCreditCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,84,183,
+group,11,4b41e5ca44,IN-3b,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,<tag> <n> is reported at this date but not in debt (<tags>),16,0,16,93,161,
+group,12,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,113,131,
+group,13,f3be1b0e58,CP-2,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,192,62,
+group,14,032402cf0c,IN-3b,debt,LongTermDebtAndCapitalLeaseObligations,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",3,0,3,270,35,
+group,15,d44340476e,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,four quarters vs the year: <n>% apart,1,0,1,326,24,
+group,16
+group,17
+group,18
+group,19
+group,20
+group,21
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

@@ -62,8 +62,8 @@ fundamentals,U7,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!AT6),
 fundamentals,V7,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!AT5),hist!AT5/1000000,""""),""""))"
 fundamentals,W7,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!AT4),hist!AT4/1000000,""""),""""))"
 fundamentals,X7,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!AT3),hist!AT3/1000000,""""),""""))"
-fundamentals,AE7,formula,,"=IFERROR(AVERAGE(E7:X7),"""")"
-fundamentals,AF7,formula,,"=IFERROR(STDEV(E7:X7),"""")"
+fundamentals,AE7,formula,,"=IFERROR(AVERAGE(E7:W7),"""")"
+fundamentals,AF7,formula,,"=IFERROR(STDEV(E7:W7),"""")"
 fundamentals,E8,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(ISNUMBER(hist!D22),hist!D22,""""),""""))"
 fundamentals,F8,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(ISNUMBER(hist!D21),hist!D21,""""),""""))"
 fundamentals,G8,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(ISNUMBER(hist!D20),hist!D20,""""),""""))"
@@ -84,8 +84,8 @@ fundamentals,U8,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!D6),h
 fundamentals,V8,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!D5),hist!D5,""""),""""))"
 fundamentals,W8,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!D4),hist!D4,""""),""""))"
 fundamentals,X8,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!D3),hist!D3,""""),""""))"
-fundamentals,AE8,formula,,"=IFERROR(AVERAGE(E8:X8),"""")"
-fundamentals,AF8,formula,,"=IFERROR(STDEV(E8:X8),"""")"
+fundamentals,AE8,formula,,"=IFERROR(AVERAGE(E8:W8),"""")"
+fundamentals,AF8,formula,,"=IFERROR(STDEV(E8:W8),"""")"
 fundamentals,AH8,label,,"Scale cut points (market cap, USD, lower bound)"
 fundamentals,E9,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(AND(COUNT(hist!D22:D24)=3,MAX(hist!BS22:BS24)=MIN(hist!BS22:BS24)),AVERAGE(hist!D22:D24),""""),""""))"
 fundamentals,F9,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(AND(COUNT(hist!D21:D23)=3,MAX(hist!BS21:BS23)=MIN(hist!BS21:BS23)),AVERAGE(hist!D21:D23),""""),""""))"
@@ -110,8 +110,8 @@ fundamentals,X9,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$4
 fundamentals,Z9,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(AND(ISNUMBER(C10),AND(ISNUMBER(hist!X3),ISNUMBER(hist!Z3),ISNUMBER(hist!Y3),ISNUMBER(hist!AJ3),ISNUMBER(hist!G3),ISNUMBER(hist!AA3))),3.25+6.56*((hist!X3-hist!Z3)/hist!Y3)+3.26*(hist!AJ3/hist!Y3)+6.72*(hist!G3/hist!Y3)+1.05*(C10/hist!AA3),""""),""""))"
 fundamentals,AA9,formula,,"=IFERROR(IF(ISNUMBER(Z9),IF(Z9>=$AA$19,5,IF(Z9>=$AB$19,4,IF(Z9>=$AC$19,3,IF(Z9>=$AD$19,2,1)))),""""),"""")"
 fundamentals,AB9,label,,"Z"" Score (market equity, RK)"
-fundamentals,AE9,formula,,"=IFERROR(AVERAGE(E9:X9),"""")"
-fundamentals,AF9,formula,,"=IFERROR(STDEV(E9:X9),"""")"
+fundamentals,AE9,formula,,"=IFERROR(AVERAGE(E9:W9),"""")"
+fundamentals,AF9,formula,,"=IFERROR(STDEV(E9:W9),"""")"
 fundamentals,AH9,label,,1 - Nano
 fundamentals,AI9,assumption,0,0
 fundamentals,E10,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(AND(COUNT(hist!AY22:AY24)=3,MAX(hist!BS22:BS24)=MIN(hist!BS22:BS24)),AVERAGE(hist!AY22:AY24),""""),""""))"
@@ -137,8 +137,8 @@ fundamentals,X10,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$
 fundamentals,Z10,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),"""")),IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AK4:AK6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AK4:AK6)/IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),""""),""""),IF(AND(COUNT(hist!AK3,hist!AK4:AK5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!AK3,hist!AK4:AK5)/IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),""""),"""")),""""),""""))"
 fundamentals,AA10,formula,,"=IFERROR(IF(AND(ISNUMBER(X24),X24<=0),4,IF(ISNUMBER(Z10),IF(Z10>=$AA$20,4,IF(Z10>=$AB$20,3,IF(Z10>=$AC$20,2,1))),"""")),"""")"
 fundamentals,AB10,label,,CFO Avg3 / Net Com Ov
-fundamentals,AE10,formula,,"=IFERROR(AVERAGE(E10:X10),"""")"
-fundamentals,AF10,formula,,"=IFERROR(STDEV(E10:X10),"""")"
+fundamentals,AE10,formula,,"=IFERROR(AVERAGE(E10:W10),"""")"
+fundamentals,AF10,formula,,"=IFERROR(STDEV(E10:W10),"""")"
 fundamentals,AH10,label,,2 - Micro
 fundamentals,AI10,assumption,50000000.0,50000000
 fundamentals,B11,label,,EV
@@ -166,8 +166,8 @@ fundamentals,X11,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$
 fundamentals,Z11,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(AND(ISNUMBER(IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),"""")),ISNUMBER(hist!Y3)),IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),"""")/hist!Y3,""""),""""))"
 fundamentals,AA11,formula,,"=IFERROR(IF(ISNUMBER(Z11),IF(Z11<=$AA$21,4,IF(Z11<=$AB$21,3,IF(Z11<=$AC$21,2,1))),""""),"""")"
 fundamentals,AB11,label,,Net Com Ov / Assets
-fundamentals,AE11,formula,,"=IFERROR(AVERAGE(E11:X11),"""")"
-fundamentals,AF11,formula,,"=IFERROR(STDEV(E11:X11),"""")"
+fundamentals,AE11,formula,,"=IFERROR(AVERAGE(E11:W11),"""")"
+fundamentals,AF11,formula,,"=IFERROR(STDEV(E11:W11),"""")"
 fundamentals,AH11,label,,3 - Small
 fundamentals,AI11,assumption,300000000.0,300000000
 fundamentals,B12,label,,<1w Ins
@@ -194,8 +194,8 @@ fundamentals,W12,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(AND(COUNT(hist!BC4
 fundamentals,X12,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!BC4:BC6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!BC4:BC6),""""),IF(AND(COUNT(hist!BC3,hist!BC4:BC5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!BC3,hist!BC4:BC5),"""")),""""))"
 fundamentals,Z12,formula,,"=IFERROR(C10/C11,"""")"
 fundamentals,AB12,label,,mktCap / EV
-fundamentals,AE12,formula,,"=IFERROR(AVERAGE(E12:X12),"""")"
-fundamentals,AF12,formula,,"=IFERROR(STDEV(E12:X12),"""")"
+fundamentals,AE12,formula,,"=IFERROR(AVERAGE(E12:W12),"""")"
+fundamentals,AF12,formula,,"=IFERROR(STDEV(E12:W12),"""")"
 fundamentals,AH12,label,,4 - Mid
 fundamentals,AI12,assumption,2000000000.0,2000000000
 fundamentals,B13,label,,1-2w Ins
@@ -223,8 +223,8 @@ fundamentals,X13,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$
 fundamentals,Z13,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!J3),IF(hist!J3<=0,""n/m: net interest income"",IF(ISNUMBER(hist!AK3),(hist!AK3+hist!J3)/hist!J3,"""")),""""),""""))"
 fundamentals,AA13,formula,,"=IFERROR(IF(Z13=""n/m: net interest income"",4,IF(ISNUMBER(Z13),IF(Z13>=$AA$23,4,IF(Z13>=$AB$23,3,IF(Z13>=$AC$23,2,1))),"""")),"""")"
 fundamentals,AB13,label,,Int Cov - CFO + Int
-fundamentals,AE13,formula,,"=IFERROR(AVERAGE(R13:X13),"""")"
-fundamentals,AF13,formula,,"=IFERROR(STDEV(E13:X13),"""")"
+fundamentals,AE13,formula,,"=IFERROR(AVERAGE(R13:W13),"""")"
+fundamentals,AF13,formula,,"=IFERROR(STDEV(E13:W13),"""")"
 fundamentals,AH13,label,,5 - Large
 fundamentals,AI13,assumption,10000000000.0,10000000000
 fundamentals,B14,label,,2-4w Ins
@@ -252,8 +252,8 @@ fundamentals,X14,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$
 fundamentals,Z14,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(AND(ISNUMBER(hist!AZ3),ISNUMBER(hist!AG3)),hist!AZ3/hist!AG3,""""),""""))"
 fundamentals,AA14,formula,,"=IFERROR(IF(ISNUMBER(Z14),IF(Z14<=$AA$24,4,IF(Z14<=$AB$24,3,IF(Z14<=$AC$24,2,1))),""""),"""")"
 fundamentals,AB14,label,,Leverage (OA/Bk)
-fundamentals,AE14,formula,,"=IFERROR(AVERAGE(R14:X14),"""")"
-fundamentals,AF14,formula,,"=IFERROR(STDEV(E14:X14),"""")"
+fundamentals,AE14,formula,,"=IFERROR(AVERAGE(R14:W14),"""")"
+fundamentals,AF14,formula,,"=IFERROR(STDEV(E14:W14),"""")"
 fundamentals,AH14,label,,6 - Mega
 fundamentals,AI14,assumption,200000000000.0,200000000000
 fundamentals,B15,label,,1m Ins
@@ -281,8 +281,8 @@ fundamentals,X15,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$
 fundamentals,Z15,formula,,"=IFERROR(X21/X24,"""")"
 fundamentals,AA15,formula,,"=IFERROR(IF(ISNUMBER(Z15),IF(Z15>=$AA$22,4,IF(Z15>=$AB$22,3,IF(Z15>=$AC$22,2,1))),""""),"""")"
 fundamentals,AB15,label,,Revs / Net Com Ov
-fundamentals,AE15,formula,,"=IFERROR(AVERAGE(E15:X15),"""")"
-fundamentals,AF15,formula,,"=IFERROR(STDEV(E15:X15),"""")"
+fundamentals,AE15,formula,,"=IFERROR(AVERAGE(E15:W15),"""")"
+fundamentals,AF15,formula,,"=IFERROR(STDEV(E15:W15),"""")"
 fundamentals,B16,label,,6m Ins
 fundamentals,C16,formula,,"=IFERROR(AI21,"""")"
 fundamentals,E16,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(AND(COUNT(hist!AX22:AX24)=3,MAX(hist!BS22:BS24)=MIN(hist!BS22:BS24)),AVERAGE(hist!AX22:AX24),""""),""""))"
@@ -306,8 +306,8 @@ fundamentals,V16,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(AND(COUNT(hist!AX5
 fundamentals,W16,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(AND(COUNT(hist!AX4:AX6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AX4:AX6),""""),""""))"
 fundamentals,X16,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AX4:AX6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AX4:AX6),""""),IF(AND(COUNT(hist!AX3,hist!AX4:AX5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!AX3,hist!AX4:AX5),"""")),""""))"
 fundamentals,Z16,formula,,"=IFERROR(IF(COUNT(AA9:AA11)<3,"""",IF(SUM(AA9:AA11)>=$AC$18,""Safe"",""Levered"")),"""")"
-fundamentals,AE16,formula,,"=IFERROR(AVERAGE(E16:X16),"""")"
-fundamentals,AF16,formula,,"=IFERROR(STDEV(E16:X16),"""")"
+fundamentals,AE16,formula,,"=IFERROR(AVERAGE(E16:W16),"""")"
+fundamentals,AF16,formula,,"=IFERROR(STDEV(E16:W16),"""")"
 fundamentals,AH16,label,,Insider buying (SEC Form 4)
 fundamentals,AI16,label,,Insiders
 fundamentals,AJ16,label,,Value ($k)
@@ -337,8 +337,8 @@ fundamentals,W17,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(AND(COUNT(hist!M4:
 fundamentals,X17,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!M4:M6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!M4:M6)/X$8,""""),IF(AND(COUNT(hist!M3,hist!M4:M5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!M3,hist!M4:M5)/X$8,"""")),""""))"
 fundamentals,Z17,formula,,"=IFERROR(IF(COUNT(AA9:AA11)<3,"""",SUM(AA9:AA11)),"""")"
 fundamentals,AB17,label,,RK Leverage (3-13)
-fundamentals,AE17,formula,,"=IFERROR(AVERAGE(E17:X17),"""")"
-fundamentals,AF17,formula,,"=IFERROR(STDEV(E17:X17),"""")"
+fundamentals,AE17,formula,,"=IFERROR(AVERAGE(E17:W17),"""")"
+fundamentals,AF17,formula,,"=IFERROR(STDEV(E17:W17),"""")"
 fundamentals,AH17,label,,<1w
 fundamentals,AI17,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",IF(SUMPRODUCT((insiders!$D$3:$D=insiders!$P$1)*(TRIM(insiders!$F$3:$F)<>"""")*(insiders!$C$3:$C<=TODAY()-$AK17)*(insiders!$C$3:$C>TODAY()-$AL17)*(insiders!$N$3:$N=""""))=0,0,ROWS(UNIQUE(FILTER(UPPER(TRIM(insiders!$F$3:$F)),insiders!$D$3:$D=insiders!$P$1,TRIM(insiders!$F$3:$F)<>"""",insiders!$C$3:$C<=TODAY()-$AK17,insiders!$C$3:$C>TODAY()-$AL17,insiders!$N$3:$N="""")))))"
 fundamentals,AJ17,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",SUMIFS(insiders!$M$3:$M,insiders!$D$3:$D,insiders!$P$1,insiders!$C$3:$C,""<=""&(TODAY()-$AK17),insiders!$C$3:$C,"">""&(TODAY()-$AL17),insiders!$N$3:$N,"""")/1000)"
@@ -369,8 +369,8 @@ fundamentals,X18,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(hist!$A$3=hist!$A$
 fundamentals,Z18,label,,RK tier cut points
 fundamentals,AB18,label,,Safe if RK >=
 fundamentals,AC18,assumption,10,10
-fundamentals,AE18,formula,,"=IFERROR(AVERAGE(E18:X18),"""")"
-fundamentals,AF18,formula,,"=IFERROR(STDEV(E18:X18),"""")"
+fundamentals,AE18,formula,,"=IFERROR(AVERAGE(E18:W18),"""")"
+fundamentals,AF18,formula,,"=IFERROR(STDEV(E18:W18),"""")"
 fundamentals,AH18,label,,1-2w
 fundamentals,AI18,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",IF(SUMPRODUCT((insiders!$D$3:$D=insiders!$P$1)*(TRIM(insiders!$F$3:$F)<>"""")*(insiders!$C$3:$C<=TODAY()-$AK18)*(insiders!$C$3:$C>TODAY()-$AL18)*(insiders!$N$3:$N=""""))=0,0,ROWS(UNIQUE(FILTER(UPPER(TRIM(insiders!$F$3:$F)),insiders!$D$3:$D=insiders!$P$1,TRIM(insiders!$F$3:$F)<>"""",insiders!$C$3:$C<=TODAY()-$AK18,insiders!$C$3:$C>TODAY()-$AL18,insiders!$N$3:$N="""")))))"
 fundamentals,AJ18,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",SUMIFS(insiders!$M$3:$M,insiders!$D$3:$D,insiders!$P$1,insiders!$C$3:$C,""<=""&(TODAY()-$AK18),insiders!$C$3:$C,"">""&(TODAY()-$AL18),insiders!$N$3:$N,"""")/1000)"
@@ -403,8 +403,8 @@ fundamentals,AA19,assumption,8,8
 fundamentals,AB19,assumption,5.9,5.9
 fundamentals,AC19,assumption,4,4
 fundamentals,AD19,assumption,3,3
-fundamentals,AE19,formula,,"=IFERROR(AVERAGE(E19:X19),"""")"
-fundamentals,AF19,formula,,"=IFERROR(STDEV(E19:X19),"""")"
+fundamentals,AE19,formula,,"=IFERROR(AVERAGE(E19:W19),"""")"
+fundamentals,AF19,formula,,"=IFERROR(STDEV(E19:W19),"""")"
 fundamentals,AH19,label,,2-4w
 fundamentals,AI19,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",IF(SUMPRODUCT((insiders!$D$3:$D=insiders!$P$1)*(TRIM(insiders!$F$3:$F)<>"""")*(insiders!$C$3:$C<=TODAY()-$AK19)*(insiders!$C$3:$C>TODAY()-$AL19)*(insiders!$N$3:$N=""""))=0,0,ROWS(UNIQUE(FILTER(UPPER(TRIM(insiders!$F$3:$F)),insiders!$D$3:$D=insiders!$P$1,TRIM(insiders!$F$3:$F)<>"""",insiders!$C$3:$C<=TODAY()-$AK19,insiders!$C$3:$C>TODAY()-$AL19,insiders!$N$3:$N="""")))))"
 fundamentals,AJ19,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",SUMIFS(insiders!$M$3:$M,insiders!$D$3:$D,insiders!$P$1,insiders!$C$3:$C,""<=""&(TODAY()-$AK19),insiders!$C$3:$C,"">""&(TODAY()-$AL19),insiders!$N$3:$N,"""")/1000)"
@@ -434,8 +434,8 @@ fundamentals,Z20,label,,CFO3/NCO >= (4/3/2)
 fundamentals,AA20,assumption,0.3,0.3
 fundamentals,AB20,assumption,0.25,0.25
 fundamentals,AC20,assumption,0.16,0.16
-fundamentals,AE20,formula,,"=IFERROR(AVERAGE(E20:X20),"""")"
-fundamentals,AF20,formula,,"=IFERROR(STDEV(E20:X20),"""")"
+fundamentals,AE20,formula,,"=IFERROR(AVERAGE(E20:W20),"""")"
+fundamentals,AF20,formula,,"=IFERROR(STDEV(E20:W20),"""")"
 fundamentals,AH20,label,,1m
 fundamentals,AI20,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",IF(SUMPRODUCT((insiders!$D$3:$D=insiders!$P$1)*(TRIM(insiders!$F$3:$F)<>"""")*(insiders!$C$3:$C<=TODAY()-$AK20)*(insiders!$C$3:$C>TODAY()-$AL20)*(insiders!$N$3:$N=""""))=0,0,ROWS(UNIQUE(FILTER(UPPER(TRIM(insiders!$F$3:$F)),insiders!$D$3:$D=insiders!$P$1,TRIM(insiders!$F$3:$F)<>"""",insiders!$C$3:$C<=TODAY()-$AK20,insiders!$C$3:$C>TODAY()-$AL20,insiders!$N$3:$N="""")))))"
 fundamentals,AJ20,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",SUMIFS(insiders!$M$3:$M,insiders!$D$3:$D,insiders!$P$1,insiders!$C$3:$C,""<=""&(TODAY()-$AK20),insiders!$C$3:$C,"">""&(TODAY()-$AL20),insiders!$N$3:$N,"""")/1000)"
@@ -465,8 +465,8 @@ fundamentals,Z21,label,,NCO/Assets <= (4/3/2)
 fundamentals,AA21,assumption,0.15,0.15
 fundamentals,AB21,assumption,0.49,0.49
 fundamentals,AC21,assumption,0.74,0.74
-fundamentals,AE21,formula,,"=IFERROR(AVERAGE(E21:X21),"""")"
-fundamentals,AF21,formula,,"=IFERROR(STDEV(E21:X21),"""")"
+fundamentals,AE21,formula,,"=IFERROR(AVERAGE(E21:W21),"""")"
+fundamentals,AF21,formula,,"=IFERROR(STDEV(E21:W21),"""")"
 fundamentals,AH21,label,,6m
 fundamentals,AI21,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",IF(SUMPRODUCT((insiders!$D$3:$D=insiders!$P$1)*(TRIM(insiders!$F$3:$F)<>"""")*(insiders!$C$3:$C<=TODAY()-$AK21)*(insiders!$C$3:$C>TODAY()-$AL21)*(insiders!$N$3:$N=""""))=0,0,ROWS(UNIQUE(FILTER(UPPER(TRIM(insiders!$F$3:$F)),insiders!$D$3:$D=insiders!$P$1,TRIM(insiders!$F$3:$F)<>"""",insiders!$C$3:$C<=TODAY()-$AK21,insiders!$C$3:$C>TODAY()-$AL21,insiders!$N$3:$N="""")))))"
 fundamentals,AJ21,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",SUMIFS(insiders!$M$3:$M,insiders!$D$3:$D,insiders!$P$1,insiders!$C$3:$C,""<=""&(TODAY()-$AK21),insiders!$C$3:$C,"">""&(TODAY()-$AL21),insiders!$N$3:$N,"""")/1000)"
@@ -497,8 +497,8 @@ fundamentals,Z22,label,,Revs/NCO >= (4/3/2)
 fundamentals,AA22,assumption,3,3
 fundamentals,AB22,assumption,2,2
 fundamentals,AC22,assumption,1.5,1.5
-fundamentals,AE22,formula,,"=IFERROR(AVERAGE(E22:X22),"""")"
-fundamentals,AF22,formula,,"=IFERROR(STDEV(E22:X22),"""")"
+fundamentals,AE22,formula,,"=IFERROR(AVERAGE(E22:W22),"""")"
+fundamentals,AF22,formula,,"=IFERROR(STDEV(E22:W22),"""")"
 fundamentals,AH22,label,,3m
 fundamentals,AI22,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",IF(SUMPRODUCT((insiders!$D$3:$D=insiders!$P$1)*(TRIM(insiders!$F$3:$F)<>"""")*(insiders!$C$3:$C<=TODAY()-$AK22)*(insiders!$C$3:$C>TODAY()-$AL22)*(insiders!$N$3:$N=""""))=0,0,ROWS(UNIQUE(FILTER(UPPER(TRIM(insiders!$F$3:$F)),insiders!$D$3:$D=insiders!$P$1,TRIM(insiders!$F$3:$F)<>"""",insiders!$C$3:$C<=TODAY()-$AK22,insiders!$C$3:$C>TODAY()-$AL22,insiders!$N$3:$N="""")))))"
 fundamentals,AJ22,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",SUMIFS(insiders!$M$3:$M,insiders!$D$3:$D,insiders!$P$1,insiders!$C$3:$C,""<=""&(TODAY()-$AK22),insiders!$C$3:$C,"">""&(TODAY()-$AL22),insiders!$N$3:$N,"""")/1000)"
@@ -528,8 +528,8 @@ fundamentals,Z23,label,,Int Cov >= (4/3/2)
 fundamentals,AA23,assumption,6,6
 fundamentals,AB23,assumption,4,4
 fundamentals,AC23,assumption,2,2
-fundamentals,AE23,formula,,"=IFERROR(AVERAGEIF(E23:X23,""<>0""),"""")"
-fundamentals,AF23,formula,,"=IFERROR(STDEV(E23:X23),"""")"
+fundamentals,AE23,formula,,"=IFERROR(AVERAGEIF(E23:W23,""<>0""),"""")"
+fundamentals,AF23,formula,,"=IFERROR(STDEV(E23:W23),"""")"
 fundamentals,AH23,label,,12m
 fundamentals,AI23,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",IF(SUMPRODUCT((insiders!$D$3:$D=insiders!$P$1)*(TRIM(insiders!$F$3:$F)<>"""")*(insiders!$C$3:$C<=TODAY()-$AK23)*(insiders!$C$3:$C>TODAY()-$AL23)*(insiders!$N$3:$N=""""))=0,0,ROWS(UNIQUE(FILTER(UPPER(TRIM(insiders!$F$3:$F)),insiders!$D$3:$D=insiders!$P$1,TRIM(insiders!$F$3:$F)<>"""",insiders!$C$3:$C<=TODAY()-$AK23,insiders!$C$3:$C>TODAY()-$AL23,insiders!$N$3:$N="""")))))"
 fundamentals,AJ23,formula,,"=IF(insiders!$D$2<>""Ticker"",""not loaded"",SUMIFS(insiders!$M$3:$M,insiders!$D$3:$D,insiders!$P$1,insiders!$C$3:$C,""<=""&(TODAY()-$AK23),insiders!$C$3:$C,"">""&(TODAY()-$AL23),insiders!$N$3:$N,"""")/1000)"
@@ -559,8 +559,8 @@ fundamentals,Z24,label,,Leverage <= (4/3/2)
 fundamentals,AA24,assumption,0.99,0.99
 fundamentals,AB24,assumption,1,1
 fundamentals,AC24,assumption,2,2
-fundamentals,AE24,formula,,"=IFERROR(AVERAGE(E24:X24),"""")"
-fundamentals,AF24,formula,,"=IFERROR(STDEV(E24:X24),"""")"
+fundamentals,AE24,formula,,"=IFERROR(AVERAGE(E24:W24),"""")"
+fundamentals,AF24,formula,,"=IFERROR(STDEV(E24:W24),"""")"
 fundamentals,E25,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(ISNUMBER(hist!BG22),hist!BG22,""""),""""))"
 fundamentals,F25,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(ISNUMBER(hist!BG21),hist!BG21,""""),""""))"
 fundamentals,G25,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(ISNUMBER(hist!BG20),hist!BG20,""""),""""))"
@@ -582,8 +582,8 @@ fundamentals,V25,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!BG5)
 fundamentals,W25,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!BG4),hist!BG4,""""),""""))"
 fundamentals,X25,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!BG3),hist!BG3,""""),""""))"
 fundamentals,AD25,label,,Issue discount
-fundamentals,AE25,formula,,"=IFERROR(AVERAGE(E25:X25),"""")"
-fundamentals,AF25,formula,,"=IFERROR(STDEV(E25:X25),"""")"
+fundamentals,AE25,formula,,"=IFERROR(AVERAGE(E25:W25),"""")"
+fundamentals,AF25,formula,,"=IFERROR(STDEV(E25:W25),"""")"
 fundamentals,AH25,label,,"Working cash (share of revenue), net excess cash"
 fundamentals,AI25,assumption,0.01,0.01
 fundamentals,C26,formula,,"=IFERROR(X40/C9,"""")"
@@ -609,13 +609,77 @@ fundamentals,W26,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!BH4)
 fundamentals,X26,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!BH3),hist!BH3,""""),""""))"
 fundamentals,AC26,assumption,2,2
 fundamentals,AD26,assumption,0.2,0.2
-fundamentals,AE26,formula,,"=IFERROR(AVERAGE(E26:X26),"""")"
-fundamentals,AF26,formula,,"=IFERROR(STDEV(E26:X26),"""")"
+fundamentals,AE26,formula,,"=IFERROR(AVERAGE(E26:W26),"""")"
+fundamentals,AF26,formula,,"=IFERROR(STDEV(E26:W26),"""")"
 fundamentals,C27,formula,,"=IFERROR(X43/C9,"""")"
+fundamentals,H27,formula,,"=IFERROR(IF(AND(ISNUMBER(E25),ISNUMBER(H25)),LET(xa,E25,xb,H25+N(H31),xm,N(F31)+N(G31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,I27,formula,,"=IFERROR(IF(AND(ISNUMBER(F25),ISNUMBER(I25)),LET(xa,F25,xb,I25+N(I31),xm,N(G31)+N(H31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,J27,formula,,"=IFERROR(IF(AND(ISNUMBER(G25),ISNUMBER(J25)),LET(xa,G25,xb,J25+N(J31),xm,N(H31)+N(I31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,K27,formula,,"=IFERROR(IF(AND(ISNUMBER(H25),ISNUMBER(K25)),LET(xa,H25,xb,K25+N(K31),xm,N(I31)+N(J31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,L27,formula,,"=IFERROR(IF(AND(ISNUMBER(I25),ISNUMBER(L25)),LET(xa,I25,xb,L25+N(L31),xm,N(J31)+N(K31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,M27,formula,,"=IFERROR(IF(AND(ISNUMBER(J25),ISNUMBER(M25)),LET(xa,J25,xb,M25+N(M31),xm,N(K31)+N(L31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,N27,formula,,"=IFERROR(IF(AND(ISNUMBER(K25),ISNUMBER(N25)),LET(xa,K25,xb,N25+N(N31),xm,N(L31)+N(M31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,O27,formula,,"=IFERROR(IF(AND(ISNUMBER(L25),ISNUMBER(O25)),LET(xa,L25,xb,O25+N(O31),xm,N(M31)+N(N31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,P27,formula,,"=IFERROR(IF(AND(ISNUMBER(M25),ISNUMBER(P25)),LET(xa,M25,xb,P25+N(P31),xm,N(N31)+N(O31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,Q27,formula,,"=IFERROR(IF(AND(ISNUMBER(N25),ISNUMBER(Q25)),LET(xa,N25,xb,Q25+N(Q31),xm,N(O31)+N(P31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,R27,formula,,"=IFERROR(IF(AND(ISNUMBER(O25),ISNUMBER(R25)),LET(xa,O25,xb,R25+N(R31),xm,N(P31)+N(Q31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,S27,formula,,"=IFERROR(IF(AND(ISNUMBER(P25),ISNUMBER(S25)),LET(xa,P25,xb,S25+N(S31),xm,N(Q31)+N(R31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,T27,formula,,"=IFERROR(IF(AND(ISNUMBER(Q25),ISNUMBER(T25)),LET(xa,Q25,xb,T25+N(T31),xm,N(R31)+N(S31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,U27,formula,,"=IFERROR(IF(AND(ISNUMBER(R25),ISNUMBER(U25)),LET(xa,R25,xb,U25+N(U31),xm,N(S31)+N(T31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,V27,formula,,"=IFERROR(IF(AND(ISNUMBER(S25),ISNUMBER(V25)),LET(xa,S25,xb,V25+N(V31),xm,N(T31)+N(U31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,W27,formula,,"=IFERROR(IF(AND(ISNUMBER(T25),ISNUMBER(W25)),LET(xa,T25,xb,W25+N(W31),xm,N(U31)+N(V31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,X27,formula,,"=IFERROR(IF(AND(ISNUMBER(U25),ISNUMBER(X25)),LET(xa,U25,xb,X25+N(X31),xm,N(V31)+N(W31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
 fundamentals,C28,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(AND(ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),(hist!T3+N(hist!U3)-hist!AD3)/($X$7*1000000)/C9,""""),""""))"
+fundamentals,J28,formula,,"=IFERROR(IF(AND(ISNUMBER(E25),ISNUMBER(J25)),LET(xa,E25,xb,J25+N(J31),xm,N(F31)+N(G31)+N(H31)+N(I31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,K28,formula,,"=IFERROR(IF(AND(ISNUMBER(F25),ISNUMBER(K25)),LET(xa,F25,xb,K25+N(K31),xm,N(G31)+N(H31)+N(I31)+N(J31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,L28,formula,,"=IFERROR(IF(AND(ISNUMBER(G25),ISNUMBER(L25)),LET(xa,G25,xb,L25+N(L31),xm,N(H31)+N(I31)+N(J31)+N(K31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,M28,formula,,"=IFERROR(IF(AND(ISNUMBER(H25),ISNUMBER(M25)),LET(xa,H25,xb,M25+N(M31),xm,N(I31)+N(J31)+N(K31)+N(L31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,N28,formula,,"=IFERROR(IF(AND(ISNUMBER(I25),ISNUMBER(N25)),LET(xa,I25,xb,N25+N(N31),xm,N(J31)+N(K31)+N(L31)+N(M31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,O28,formula,,"=IFERROR(IF(AND(ISNUMBER(J25),ISNUMBER(O25)),LET(xa,J25,xb,O25+N(O31),xm,N(K31)+N(L31)+N(M31)+N(N31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,P28,formula,,"=IFERROR(IF(AND(ISNUMBER(K25),ISNUMBER(P25)),LET(xa,K25,xb,P25+N(P31),xm,N(L31)+N(M31)+N(N31)+N(O31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,Q28,formula,,"=IFERROR(IF(AND(ISNUMBER(L25),ISNUMBER(Q25)),LET(xa,L25,xb,Q25+N(Q31),xm,N(M31)+N(N31)+N(O31)+N(P31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,R28,formula,,"=IFERROR(IF(AND(ISNUMBER(M25),ISNUMBER(R25)),LET(xa,M25,xb,R25+N(R31),xm,N(N31)+N(O31)+N(P31)+N(Q31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,S28,formula,,"=IFERROR(IF(AND(ISNUMBER(N25),ISNUMBER(S25)),LET(xa,N25,xb,S25+N(S31),xm,N(O31)+N(P31)+N(Q31)+N(R31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,T28,formula,,"=IFERROR(IF(AND(ISNUMBER(O25),ISNUMBER(T25)),LET(xa,O25,xb,T25+N(T31),xm,N(P31)+N(Q31)+N(R31)+N(S31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,U28,formula,,"=IFERROR(IF(AND(ISNUMBER(P25),ISNUMBER(U25)),LET(xa,P25,xb,U25+N(U31),xm,N(Q31)+N(R31)+N(S31)+N(T31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,V28,formula,,"=IFERROR(IF(AND(ISNUMBER(Q25),ISNUMBER(V25)),LET(xa,Q25,xb,V25+N(V31),xm,N(R31)+N(S31)+N(T31)+N(U31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,W28,formula,,"=IFERROR(IF(AND(ISNUMBER(R25),ISNUMBER(W25)),LET(xa,R25,xb,W25+N(W31),xm,N(S31)+N(T31)+N(U31)+N(V31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,X28,formula,,"=IFERROR(IF(AND(ISNUMBER(S25),ISNUMBER(X25)),LET(xa,S25,xb,X25+N(X31),xm,N(T31)+N(U31)+N(V31)+N(W31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
 fundamentals,AB28,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(AND(ISNUMBER(IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AK4:AK6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AK4:AK6)/$Z$28,""""),IF(AND(COUNT(hist!AK3,hist!AK4:AK5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!AK3,hist!AK4:AK5)/$Z$28,""""))),ISNUMBER(IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),""""))),$X$7+MAX(0,IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),"""")-IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AK4:AK6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AK4:AK6)/$Z$28,""""),IF(AND(COUNT(hist!AK3,hist!AK4:AK5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!AK3,hist!AK4:AK5)/$Z$28,"""")))/($C$9*(1-$AD$26))/1000000,""""),""""))"
+fundamentals,H29,formula,,"=IFERROR(IF(AND(ISNUMBER(E26),ISNUMBER(H26)),LET(xa,E26,xb,H26+N(H31),xm,N(F31)+N(G31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,I29,formula,,"=IFERROR(IF(AND(ISNUMBER(F26),ISNUMBER(I26)),LET(xa,F26,xb,I26+N(I31),xm,N(G31)+N(H31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,J29,formula,,"=IFERROR(IF(AND(ISNUMBER(G26),ISNUMBER(J26)),LET(xa,G26,xb,J26+N(J31),xm,N(H31)+N(I31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,K29,formula,,"=IFERROR(IF(AND(ISNUMBER(H26),ISNUMBER(K26)),LET(xa,H26,xb,K26+N(K31),xm,N(I31)+N(J31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,L29,formula,,"=IFERROR(IF(AND(ISNUMBER(I26),ISNUMBER(L26)),LET(xa,I26,xb,L26+N(L31),xm,N(J31)+N(K31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,M29,formula,,"=IFERROR(IF(AND(ISNUMBER(J26),ISNUMBER(M26)),LET(xa,J26,xb,M26+N(M31),xm,N(K31)+N(L31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,N29,formula,,"=IFERROR(IF(AND(ISNUMBER(K26),ISNUMBER(N26)),LET(xa,K26,xb,N26+N(N31),xm,N(L31)+N(M31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,O29,formula,,"=IFERROR(IF(AND(ISNUMBER(L26),ISNUMBER(O26)),LET(xa,L26,xb,O26+N(O31),xm,N(M31)+N(N31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,P29,formula,,"=IFERROR(IF(AND(ISNUMBER(M26),ISNUMBER(P26)),LET(xa,M26,xb,P26+N(P31),xm,N(N31)+N(O31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,Q29,formula,,"=IFERROR(IF(AND(ISNUMBER(N26),ISNUMBER(Q26)),LET(xa,N26,xb,Q26+N(Q31),xm,N(O31)+N(P31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,R29,formula,,"=IFERROR(IF(AND(ISNUMBER(O26),ISNUMBER(R26)),LET(xa,O26,xb,R26+N(R31),xm,N(P31)+N(Q31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,S29,formula,,"=IFERROR(IF(AND(ISNUMBER(P26),ISNUMBER(S26)),LET(xa,P26,xb,S26+N(S31),xm,N(Q31)+N(R31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,T29,formula,,"=IFERROR(IF(AND(ISNUMBER(Q26),ISNUMBER(T26)),LET(xa,Q26,xb,T26+N(T31),xm,N(R31)+N(S31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,U29,formula,,"=IFERROR(IF(AND(ISNUMBER(R26),ISNUMBER(U26)),LET(xa,R26,xb,U26+N(U31),xm,N(S31)+N(T31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,V29,formula,,"=IFERROR(IF(AND(ISNUMBER(S26),ISNUMBER(V26)),LET(xa,S26,xb,V26+N(V31),xm,N(T31)+N(U31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,W29,formula,,"=IFERROR(IF(AND(ISNUMBER(T26),ISNUMBER(W26)),LET(xa,T26,xb,W26+N(W31),xm,N(U31)+N(V31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,X29,formula,,"=IFERROR(IF(AND(ISNUMBER(U26),ISNUMBER(X26)),LET(xa,U26,xb,X26+N(X31),xm,N(V31)+N(W31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
 fundamentals,AB29,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),"""")),$X$7+MAX(0,IF(AND(ISNUMBER(hist!AA3),ISNUMBER(hist!Z3),ISNUMBER(hist!T3),ISNUMBER(hist!AD3)),MAX(0,(hist!AA3-hist!Z3-N(hist!BO3)+N(hist!AB3))-(hist!T3+N(hist!U3)-$AI$25*N(hist!D3))),"""")-$Z$29*hist!Y3)/($C$9*(1-$AD$26))/1000000,""""),""""))"
 fundamentals,C30,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(AND(ISNUMBER(hist!T3)),(hist!T3+N(hist!U3))/($X$7*1000000)/C9,""""),""""))"
+fundamentals,J30,formula,,"=IFERROR(IF(AND(ISNUMBER(E26),ISNUMBER(J26)),LET(xa,E26,xb,J26+N(J31),xm,N(F31)+N(G31)+N(H31)+N(I31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,K30,formula,,"=IFERROR(IF(AND(ISNUMBER(F26),ISNUMBER(K26)),LET(xa,F26,xb,K26+N(K31),xm,N(G31)+N(H31)+N(I31)+N(J31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,L30,formula,,"=IFERROR(IF(AND(ISNUMBER(G26),ISNUMBER(L26)),LET(xa,G26,xb,L26+N(L31),xm,N(H31)+N(I31)+N(J31)+N(K31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,M30,formula,,"=IFERROR(IF(AND(ISNUMBER(H26),ISNUMBER(M26)),LET(xa,H26,xb,M26+N(M31),xm,N(I31)+N(J31)+N(K31)+N(L31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,N30,formula,,"=IFERROR(IF(AND(ISNUMBER(I26),ISNUMBER(N26)),LET(xa,I26,xb,N26+N(N31),xm,N(J31)+N(K31)+N(L31)+N(M31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,O30,formula,,"=IFERROR(IF(AND(ISNUMBER(J26),ISNUMBER(O26)),LET(xa,J26,xb,O26+N(O31),xm,N(K31)+N(L31)+N(M31)+N(N31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,P30,formula,,"=IFERROR(IF(AND(ISNUMBER(K26),ISNUMBER(P26)),LET(xa,K26,xb,P26+N(P31),xm,N(L31)+N(M31)+N(N31)+N(O31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,Q30,formula,,"=IFERROR(IF(AND(ISNUMBER(L26),ISNUMBER(Q26)),LET(xa,L26,xb,Q26+N(Q31),xm,N(M31)+N(N31)+N(O31)+N(P31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,R30,formula,,"=IFERROR(IF(AND(ISNUMBER(M26),ISNUMBER(R26)),LET(xa,M26,xb,R26+N(R31),xm,N(N31)+N(O31)+N(P31)+N(Q31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,S30,formula,,"=IFERROR(IF(AND(ISNUMBER(N26),ISNUMBER(S26)),LET(xa,N26,xb,S26+N(S31),xm,N(O31)+N(P31)+N(Q31)+N(R31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,T30,formula,,"=IFERROR(IF(AND(ISNUMBER(O26),ISNUMBER(T26)),LET(xa,O26,xb,T26+N(T31),xm,N(P31)+N(Q31)+N(R31)+N(S31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,U30,formula,,"=IFERROR(IF(AND(ISNUMBER(P26),ISNUMBER(U26)),LET(xa,P26,xb,U26+N(U31),xm,N(Q31)+N(R31)+N(S31)+N(T31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,V30,formula,,"=IFERROR(IF(AND(ISNUMBER(Q26),ISNUMBER(V26)),LET(xa,Q26,xb,V26+N(V31),xm,N(R31)+N(S31)+N(T31)+N(U31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,W30,formula,,"=IFERROR(IF(AND(ISNUMBER(R26),ISNUMBER(W26)),LET(xa,R26,xb,W26+N(W31),xm,N(S31)+N(T31)+N(U31)+N(V31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
+fundamentals,X30,formula,,"=IFERROR(IF(AND(ISNUMBER(S26),ISNUMBER(X26)),LET(xa,S26,xb,X26+N(X31),xm,N(T31)+N(U31)+N(V31)+N(W31),IF(AND(xa>0,xb>0),2*xb/(SQRT(xm*xm+4*xa*xb)-xm)-1,"""")),""""),"""")"
 fundamentals,AB30,formula,,"=IFERROR(IF(AND($Z$16=""Levered"",ISNUMBER($AB$25)),$AB$25,$X$7),"""")"
 fundamentals,AC30,label,,Shares used by the Avg3/Avg7 rows (delevered when Levered)
 fundamentals,C31,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(AND(ISNUMBER(hist!X3),ISNUMBER(hist!AA3)),(hist!X3-hist!AA3)/($X$7*1000000)/C9,""""),""""))"
@@ -639,8 +703,8 @@ fundamentals,U31,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!BI6)
 fundamentals,V31,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!BI5),hist!BI5,""""),""""))"
 fundamentals,W31,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!BI4),hist!BI4,""""),""""))"
 fundamentals,X31,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!BI3),hist!BI3,""""),""""))"
-fundamentals,AE31,formula,,"=IFERROR(AVERAGEIF(E31:X31,""<>0""),"""")"
-fundamentals,AF31,formula,,"=IFERROR(ARRAYFORMULA(STDEV.P(IF(E31:X31>0,E31:X31))),"""")"
+fundamentals,AE31,formula,,"=IFERROR(AVERAGEIF(E31:W31,""<>0""),"""")"
+fundamentals,AF31,formula,,"=IFERROR(ARRAYFORMULA(STDEV.P(IF(E31:W31>0,E31:W31))),"""")"
 fundamentals,E32,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(E$6="""","""",IF(AND(COUNT(hist!BJ22:BJ24)=3,MAX(hist!BS22:BS24)=MIN(hist!BS22:BS24)),AVERAGE(hist!BJ22:BJ24),"""")),""""))"
 fundamentals,F32,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(F$6="""","""",IF(AND(COUNT(hist!BJ21:BJ23)=3,MAX(hist!BS21:BS23)=MIN(hist!BS21:BS23)),AVERAGE(hist!BJ21:BJ23),"""")),""""))"
 fundamentals,G32,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(G$6="""","""",IF(AND(COUNT(hist!BJ20:BJ22)=3,MAX(hist!BS20:BS22)=MIN(hist!BS20:BS22)),AVERAGE(hist!BJ20:BJ22),"""")),""""))"
@@ -661,8 +725,8 @@ fundamentals,U32,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V32,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!BJ5:BJ7)=3,MAX(hist!BS5:BS7)=MIN(hist!BS5:BS7)),AVERAGE(hist!BJ5:BJ7),"""")),""""))"
 fundamentals,W32,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!BJ4:BJ6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!BJ4:BJ6),"""")),""""))"
 fundamentals,X32,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!BJ4:BJ6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!BJ4:BJ6),""""),IF(AND(COUNT(hist!BJ3,hist!BJ4:BJ5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!BJ3,hist!BJ4:BJ5),""""))),""""))"
-fundamentals,AE32,formula,,"=IFERROR(AVERAGEIF(E32:X32,""<>0""),"""")"
-fundamentals,AF32,formula,,"=IFERROR(STDEV(E32:X32),"""")"
+fundamentals,AE32,formula,,"=IFERROR(AVERAGEIF(E32:W32,""<>0""),"""")"
+fundamentals,AF32,formula,,"=IFERROR(STDEV(E32:W32),"""")"
 fundamentals,E33,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(ISNUMBER(hist!I22),hist!I22/(E$7*1000000),""""),""""))"
 fundamentals,F33,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(ISNUMBER(hist!I21),hist!I21/(F$7*1000000),""""),""""))"
 fundamentals,G33,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(ISNUMBER(hist!I20),hist!I20/(G$7*1000000),""""),""""))"
@@ -683,8 +747,8 @@ fundamentals,U33,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!I6),
 fundamentals,V33,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!I5),hist!I5/(V$7*1000000),""""),""""))"
 fundamentals,W33,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!I4),hist!I4/(W$7*1000000),""""),""""))"
 fundamentals,X33,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!I3),hist!I3/($X$7*1000000),""""),""""))"
-fundamentals,AE33,formula,,"=IFERROR(AVERAGE(E33:X33),"""")"
-fundamentals,AF33,formula,,"=IFERROR(STDEV(E33:X33),"""")"
+fundamentals,AE33,formula,,"=IFERROR(AVERAGE(E33:W33),"""")"
+fundamentals,AF33,formula,,"=IFERROR(STDEV(E33:W33),"""")"
 fundamentals,B34,label,,ebitda/ev
 fundamentals,C34,formula,,"=IFERROR(IF(COUNT(hist!$CB$4:$CB$39)=0,"""",MAX(hist!$CB$4:$CB$39)/C11),"""")"
 fundamentals,G34,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(G$6="""","""",IF(AND(COUNT(hist!I20:I22)=3,MAX(hist!BS20:BS22)=MIN(hist!BS20:BS22)),AVERAGE(hist!I20:I22)/($AB$30*1000000),"""")),""""))"
@@ -705,8 +769,8 @@ fundamentals,U34,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V34,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!I5:I7)=3,MAX(hist!BS5:BS7)=MIN(hist!BS5:BS7)),AVERAGE(hist!I5:I7)/($AB$30*1000000),"""")),""""))"
 fundamentals,W34,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!I4:I6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!I4:I6)/($AB$30*1000000),"""")),""""))"
 fundamentals,X34,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!I4:I6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!I4:I6)/($AB$30*1000000),""""),IF(AND(COUNT(hist!I3,hist!I4:I5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!I3,hist!I4:I5)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE34,formula,,"=IFERROR(AVERAGE(E34:X34),"""")"
-fundamentals,AF34,formula,,"=IFERROR(STDEV(E34:X34),"""")"
+fundamentals,AE34,formula,,"=IFERROR(AVERAGE(E34:W34),"""")"
+fundamentals,AF34,formula,,"=IFERROR(STDEV(E34:W34),"""")"
 fundamentals,B35,label,,e/p
 fundamentals,C35,formula,,"=IFERROR(IF(COUNT(hist!$CC$4:$CC$39)=0,"""",MAX(hist!$CC$4:$CC$39)/C9),"""")"
 fundamentals,K35,formula,,"=IF(hist!$A$16="""","""",IFERROR(IF(K$6="""","""",IF(AND(COUNT(hist!I16:I22)=7,MAX(hist!BS16:BS22)=MIN(hist!BS16:BS22)),AVERAGE(hist!I16:I22)/($AB$30*1000000),"""")),""""))"
@@ -723,8 +787,8 @@ fundamentals,U35,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V35,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!I5:I11)=7,MAX(hist!BS5:BS11)=MIN(hist!BS5:BS11)),AVERAGE(hist!I5:I11)/($AB$30*1000000),"""")),""""))"
 fundamentals,W35,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!I4:I10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!I4:I10)/($AB$30*1000000),"""")),""""))"
 fundamentals,X35,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!I4:I10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!I4:I10)/($AB$30*1000000),""""),IF(AND(COUNT(hist!I3,hist!I4:I9)=7,MAX(hist!BS3,hist!BS4:BS9)=MIN(hist!BS3,hist!BS4:BS9)),AVERAGE(hist!I3,hist!I4:I9)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE35,formula,,"=IFERROR(AVERAGE(AE36:AE38),"""")"
-fundamentals,AF35,formula,,"=IFERROR(STDEV(E35:X35),"""")"
+fundamentals,AE35,formula,,"=IFERROR(AVERAGE(E35:W35),"""")"
+fundamentals,AF35,formula,,"=IFERROR(STDEV(E35:W35),"""")"
 fundamentals,B36,label,,cfo/p
 fundamentals,C36,formula,,"=IFERROR(IF(COUNT(hist!$CD$4:$CD$39)=0,"""",MAX(hist!$CD$4:$CD$39)/(($X$7*1000000)*C9)),"""")"
 fundamentals,E36,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(ISNUMBER(hist!P22),hist!P22,""""),""""))"
@@ -747,8 +811,8 @@ fundamentals,U36,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!P6),
 fundamentals,V36,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!P5),hist!P5,""""),""""))"
 fundamentals,W36,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!P4),hist!P4,""""),""""))"
 fundamentals,X36,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!P3),hist!P3,""""),""""))"
-fundamentals,AE36,formula,,"=IFERROR(AVERAGE(E36:X36),"""")"
-fundamentals,AF36,formula,,"=IFERROR(STDEV(E36:X36),"""")"
+fundamentals,AE36,formula,,"=IFERROR(AVERAGE(E36:W36),"""")"
+fundamentals,AF36,formula,,"=IFERROR(STDEV(E36:W36),"""")"
 fundamentals,B37,label,,sfcf/p
 fundamentals,C37,formula,,"=IFERROR(IF(COUNT(hist!$CE$4:$CE$39)=0,"""",MAX(hist!$CE$4:$CE$39)/(($X$7*1000000)*C9)),"""")"
 fundamentals,G37,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(G$6="""","""",IF(AND(COUNT(hist!M20:M22)=3,MAX(hist!BS20:BS22)=MIN(hist!BS20:BS22)),AVERAGE(hist!M20:M22)/($AB$30*1000000),"""")),""""))"
@@ -769,8 +833,8 @@ fundamentals,U37,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V37,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!M5:M7)=3,MAX(hist!BS5:BS7)=MIN(hist!BS5:BS7)),AVERAGE(hist!M5:M7)/($AB$30*1000000),"""")),""""))"
 fundamentals,W37,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!M4:M6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!M4:M6)/($AB$30*1000000),"""")),""""))"
 fundamentals,X37,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!M4:M6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!M4:M6)/($AB$30*1000000),""""),IF(AND(COUNT(hist!M3,hist!M4:M5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!M3,hist!M4:M5)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE37,formula,,"=IFERROR(AVERAGE(E37:X37),"""")"
-fundamentals,AF37,formula,,"=IFERROR(STDEV(E37:X37),"""")"
+fundamentals,AE37,formula,,"=IFERROR(AVERAGE(E37:W37),"""")"
+fundamentals,AF37,formula,,"=IFERROR(STDEV(E37:W37),"""")"
 fundamentals,B38,label,,ncf/p
 fundamentals,C38,formula,,"=IFERROR(IF(COUNT(hist!$CF$4:$CF$39)=0,"""",MAX(hist!$CF$4:$CF$39)/(($X$7*1000000)*C9)),"""")"
 fundamentals,K38,formula,,"=IF(hist!$A$16="""","""",IFERROR(IF(K$6="""","""",IF(AND(COUNT(hist!M16:M22)=7,MAX(hist!BS16:BS22)=MIN(hist!BS16:BS22)),AVERAGE(hist!M16:M22)/($AB$30*1000000),"""")),""""))"
@@ -787,11 +851,11 @@ fundamentals,U38,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V38,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!M5:M11)=7,MAX(hist!BS5:BS11)=MIN(hist!BS5:BS11)),AVERAGE(hist!M5:M11)/($AB$30*1000000),"""")),""""))"
 fundamentals,W38,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!M4:M10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!M4:M10)/($AB$30*1000000),"""")),""""))"
 fundamentals,X38,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!M4:M10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!M4:M10)/($AB$30*1000000),""""),IF(AND(COUNT(hist!M3,hist!M4:M9)=7,MAX(hist!BS3,hist!BS4:BS9)=MIN(hist!BS3,hist!BS4:BS9)),AVERAGE(hist!M3,hist!M4:M9)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE38,formula,,"=IFERROR(AVERAGE(E38:X38),"""")"
-fundamentals,AF38,formula,,"=IFERROR(STDEV(E38:X38),"""")"
+fundamentals,AE38,formula,,"=IFERROR(AVERAGE(E38:W38),"""")"
+fundamentals,AF38,formula,,"=IFERROR(STDEV(E38:W38),"""")"
 fundamentals,D39,label,,Discount EPS (no definition in the source sheet)
-fundamentals,AE39,formula,,"=IFERROR(AVERAGE(E39:X39),"""")"
-fundamentals,AF39,formula,,"=IFERROR(STDEV(E39:X39),"""")"
+fundamentals,AE39,formula,,"=IFERROR(AVERAGE(E39:W39),"""")"
+fundamentals,AF39,formula,,"=IFERROR(STDEV(E39:W39),"""")"
 fundamentals,E40,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(ISNUMBER(hist!AK22),hist!AK22/(E$7*1000000),""""),""""))"
 fundamentals,F40,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(ISNUMBER(hist!AK21),hist!AK21/(F$7*1000000),""""),""""))"
 fundamentals,G40,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(ISNUMBER(hist!AK20),hist!AK20/(G$7*1000000),""""),""""))"
@@ -812,8 +876,8 @@ fundamentals,U40,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!AK6)
 fundamentals,V40,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!AK5),hist!AK5/(V$7*1000000),""""),""""))"
 fundamentals,W40,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!AK4),hist!AK4/(W$7*1000000),""""),""""))"
 fundamentals,X40,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!AK3),hist!AK3/($X$7*1000000),""""),""""))"
-fundamentals,AE40,formula,,"=IFERROR(AVERAGEIF(E40:X40,""<>0""),"""")"
-fundamentals,AF40,formula,,"=IFERROR(STDEV(E40:X40),"""")"
+fundamentals,AE40,formula,,"=IFERROR(AVERAGEIF(E40:W40,""<>0""),"""")"
+fundamentals,AF40,formula,,"=IFERROR(STDEV(E40:W40),"""")"
 fundamentals,G41,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(G$6="""","""",IF(AND(COUNT(hist!AK20:AK22)=3,MAX(hist!BS20:BS22)=MIN(hist!BS20:BS22)),AVERAGE(hist!AK20:AK22)/($AB$30*1000000),"""")),""""))"
 fundamentals,H41,formula,,"=IF(hist!$A$19="""","""",IFERROR(IF(H$6="""","""",IF(AND(COUNT(hist!AK19:AK21)=3,MAX(hist!BS19:BS21)=MIN(hist!BS19:BS21)),AVERAGE(hist!AK19:AK21)/($AB$30*1000000),"""")),""""))"
 fundamentals,I41,formula,,"=IF(hist!$A$18="""","""",IFERROR(IF(I$6="""","""",IF(AND(COUNT(hist!AK18:AK20)=3,MAX(hist!BS18:BS20)=MIN(hist!BS18:BS20)),AVERAGE(hist!AK18:AK20)/($AB$30*1000000),"""")),""""))"
@@ -832,8 +896,8 @@ fundamentals,U41,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V41,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!AK5:AK7)=3,MAX(hist!BS5:BS7)=MIN(hist!BS5:BS7)),AVERAGE(hist!AK5:AK7)/($AB$30*1000000),"""")),""""))"
 fundamentals,W41,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!AK4:AK6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AK4:AK6)/($AB$30*1000000),"""")),""""))"
 fundamentals,X41,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AK4:AK6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AK4:AK6)/($AB$30*1000000),""""),IF(AND(COUNT(hist!AK3,hist!AK4:AK5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!AK3,hist!AK4:AK5)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE41,formula,,"=IFERROR(AVERAGE(E41:X41),"""")"
-fundamentals,AF41,formula,,"=IFERROR(STDEV(E41:X41),"""")"
+fundamentals,AE41,formula,,"=IFERROR(AVERAGE(E41:W41),"""")"
+fundamentals,AF41,formula,,"=IFERROR(STDEV(E41:W41),"""")"
 fundamentals,B42,formula,,"=IFERROR(HYPERLINK(""https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=4&owner=include&count=40&CIK=""&SUBSTITUTE(REGEXREPLACE(UPPER(TRIM($B$5)),""^[A-Z]+:"",""""),""."",""-""),""Form 4 filings (SEC)""),"""")"
 fundamentals,K42,formula,,"=IF(hist!$A$16="""","""",IFERROR(IF(K$6="""","""",IF(AND(COUNT(hist!AK16:AK22)=7,MAX(hist!BS16:BS22)=MIN(hist!BS16:BS22)),AVERAGE(hist!AK16:AK22)/($AB$30*1000000),"""")),""""))"
 fundamentals,L42,formula,,"=IF(hist!$A$15="""","""",IFERROR(IF(L$6="""","""",IF(AND(COUNT(hist!AK15:AK21)=7,MAX(hist!BS15:BS21)=MIN(hist!BS15:BS21)),AVERAGE(hist!AK15:AK21)/($AB$30*1000000),"""")),""""))"
@@ -849,8 +913,8 @@ fundamentals,U42,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V42,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!AK5:AK11)=7,MAX(hist!BS5:BS11)=MIN(hist!BS5:BS11)),AVERAGE(hist!AK5:AK11)/($AB$30*1000000),"""")),""""))"
 fundamentals,W42,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!AK4:AK10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!AK4:AK10)/($AB$30*1000000),"""")),""""))"
 fundamentals,X42,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AK4:AK10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!AK4:AK10)/($AB$30*1000000),""""),IF(AND(COUNT(hist!AK3,hist!AK4:AK9)=7,MAX(hist!BS3,hist!BS4:BS9)=MIN(hist!BS3,hist!BS4:BS9)),AVERAGE(hist!AK3,hist!AK4:AK9)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE42,formula,,"=IFERROR(AVERAGE(E42:X42),"""")"
-fundamentals,AF42,formula,,"=IFERROR(STDEV(E42:X42),"""")"
+fundamentals,AE42,formula,,"=IFERROR(AVERAGE(E42:W42),"""")"
+fundamentals,AF42,formula,,"=IFERROR(STDEV(E42:W42),"""")"
 fundamentals,E43,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(ISNUMBER(hist!AU22),hist!AU22/(E$7*1000000),""""),""""))"
 fundamentals,F43,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(ISNUMBER(hist!AU21),hist!AU21/(F$7*1000000),""""),""""))"
 fundamentals,G43,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(ISNUMBER(hist!AU20),hist!AU20/(G$7*1000000),""""),""""))"
@@ -871,8 +935,8 @@ fundamentals,U43,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!AU6)
 fundamentals,V43,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!AU5),hist!AU5/(V$7*1000000),""""),""""))"
 fundamentals,W43,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!AU4),hist!AU4/(W$7*1000000),""""),""""))"
 fundamentals,X43,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!AU3),hist!AU3/($X$7*1000000),""""),""""))"
-fundamentals,AE43,formula,,"=IFERROR(AVERAGE(E43:X43),"""")"
-fundamentals,AF43,formula,,"=IFERROR(STDEV(E43:X43),"""")"
+fundamentals,AE43,formula,,"=IFERROR(AVERAGE(E43:W43),"""")"
+fundamentals,AF43,formula,,"=IFERROR(STDEV(E43:W43),"""")"
 fundamentals,G44,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(G$6="""","""",IF(AND(COUNT(hist!AU20:AU22)=3,MAX(hist!BS20:BS22)=MIN(hist!BS20:BS22)),AVERAGEIF(hist!AU20:AU22,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,H44,formula,,"=IF(hist!$A$19="""","""",IFERROR(IF(H$6="""","""",IF(AND(COUNT(hist!AU19:AU21)=3,MAX(hist!BS19:BS21)=MIN(hist!BS19:BS21)),AVERAGEIF(hist!AU19:AU21,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,I44,formula,,"=IF(hist!$A$18="""","""",IFERROR(IF(I$6="""","""",IF(AND(COUNT(hist!AU18:AU20)=3,MAX(hist!BS18:BS20)=MIN(hist!BS18:BS20)),AVERAGEIF(hist!AU18:AU20,""<>0"")/($AB$30*1000000),"""")),""""))"
@@ -891,8 +955,8 @@ fundamentals,U44,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V44,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!AU5:AU7)=3,MAX(hist!BS5:BS7)=MIN(hist!BS5:BS7)),AVERAGEIF(hist!AU5:AU7,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,W44,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!AU4:AU6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGEIF(hist!AU4:AU6,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,X44,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AU4:AU6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AU4:AU6)/($AB$30*1000000),""""),IF(AND(COUNT(hist!AU3,hist!AU4:AU5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!AU3,hist!AU4:AU5)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE44,formula,,"=IFERROR(AVERAGE(E44:X44),"""")"
-fundamentals,AF44,formula,,"=IFERROR(STDEV(E44:X44),"""")"
+fundamentals,AE44,formula,,"=IFERROR(AVERAGE(E44:W44),"""")"
+fundamentals,AF44,formula,,"=IFERROR(STDEV(E44:W44),"""")"
 fundamentals,K45,formula,,"=IF(hist!$A$16="""","""",IFERROR(IF(K$6="""","""",IF(AND(COUNT(hist!AU16:AU22)=7,MAX(hist!BS16:BS22)=MIN(hist!BS16:BS22)),AVERAGEIF(hist!AU16:AU22,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,L45,formula,,"=IF(hist!$A$15="""","""",IFERROR(IF(L$6="""","""",IF(AND(COUNT(hist!AU15:AU21)=7,MAX(hist!BS15:BS21)=MIN(hist!BS15:BS21)),AVERAGEIF(hist!AU15:AU21,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,M45,formula,,"=IF(hist!$A$14="""","""",IFERROR(IF(M$6="""","""",IF(AND(COUNT(hist!AU14:AU20)=7,MAX(hist!BS14:BS20)=MIN(hist!BS14:BS20)),AVERAGEIF(hist!AU14:AU20,""<>0"")/($AB$30*1000000),"""")),""""))"
@@ -907,8 +971,8 @@ fundamentals,U45,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V45,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!AU5:AU11)=7,MAX(hist!BS5:BS11)=MIN(hist!BS5:BS11)),AVERAGEIF(hist!AU5:AU11,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,W45,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!AU4:AU10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGEIF(hist!AU4:AU10,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,X45,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AU4:AU10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!AU4:AU10)/($AB$30*1000000),""""),IF(AND(COUNT(hist!AU3,hist!AU4:AU9)=7,MAX(hist!BS3,hist!BS4:BS9)=MIN(hist!BS3,hist!BS4:BS9)),AVERAGE(hist!AU3,hist!AU4:AU9)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE45,formula,,"=IFERROR(AVERAGE(E45:X45),"""")"
-fundamentals,AF45,formula,,"=IFERROR(STDEV(E45:X45),"""")"
+fundamentals,AE45,formula,,"=IFERROR(AVERAGE(E45:W45),"""")"
+fundamentals,AF45,formula,,"=IFERROR(STDEV(E45:W45),"""")"
 fundamentals,E46,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(E$6="""","""",IF(ISNUMBER(hist!AO22),hist!AO22/($X$7*1000000),"""")),""""))"
 fundamentals,F46,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(F$6="""","""",IF(ISNUMBER(hist!AO21),hist!AO21/($X$7*1000000),"""")),""""))"
 fundamentals,G46,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(G$6="""","""",IF(ISNUMBER(hist!AO20),hist!AO20/($X$7*1000000),"""")),""""))"
@@ -929,8 +993,8 @@ fundamentals,U46,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(I
 fundamentals,V46,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(ISNUMBER(hist!AO5),hist!AO5/($X$7*1000000),"""")),""""))"
 fundamentals,W46,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(ISNUMBER(hist!AO4),hist!AO4/($X$7*1000000),"""")),""""))"
 fundamentals,X46,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(ISNUMBER(hist!AO3),hist!AO3/($X$7*1000000),"""")),""""))"
-fundamentals,AE46,formula,,"=IFERROR(AVERAGEIF(E46:X46,""<>0""),"""")"
-fundamentals,AF46,formula,,"=IFERROR(ARRAYFORMULA(STDEV.P(IF(E46:X46>0,E46:X46))),"""")"
+fundamentals,AE46,formula,,"=IFERROR(AVERAGEIF(E46:W46,""<>0""),"""")"
+fundamentals,AF46,formula,,"=IFERROR(ARRAYFORMULA(STDEV.P(IF(E46:W46>0,E46:W46))),"""")"
 fundamentals,E47,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(ISNUMBER(hist!AV22),hist!AV22/(E$7*1000000),""""),""""))"
 fundamentals,F47,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(ISNUMBER(hist!AV21),hist!AV21/(F$7*1000000),""""),""""))"
 fundamentals,G47,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(ISNUMBER(hist!AV20),hist!AV20/(G$7*1000000),""""),""""))"
@@ -951,8 +1015,8 @@ fundamentals,U47,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(ISNUMBER(hist!AV6)
 fundamentals,V47,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(ISNUMBER(hist!AV5),hist!AV5/(V$7*1000000),""""),""""))"
 fundamentals,W47,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(ISNUMBER(hist!AV4),hist!AV4/(W$7*1000000),""""),""""))"
 fundamentals,X47,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(ISNUMBER(hist!AV3),hist!AV3/($X$7*1000000),""""),""""))"
-fundamentals,AE47,formula,,"=IFERROR(AVERAGE(E47:X47),"""")"
-fundamentals,AF47,formula,,"=IFERROR(STDEV(E47:X47),"""")"
+fundamentals,AE47,formula,,"=IFERROR(AVERAGE(E47:W47),"""")"
+fundamentals,AF47,formula,,"=IFERROR(STDEV(E47:W47),"""")"
 fundamentals,G48,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(G$6="""","""",IF(AND(COUNT(hist!AV20:AV22)=3,MAX(hist!BS20:BS22)=MIN(hist!BS20:BS22)),AVERAGEIF(hist!AV20:AV22,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,H48,formula,,"=IF(hist!$A$19="""","""",IFERROR(IF(H$6="""","""",IF(AND(COUNT(hist!AV19:AV21)=3,MAX(hist!BS19:BS21)=MIN(hist!BS19:BS21)),AVERAGEIF(hist!AV19:AV21,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,I48,formula,,"=IF(hist!$A$18="""","""",IFERROR(IF(I$6="""","""",IF(AND(COUNT(hist!AV18:AV20)=3,MAX(hist!BS18:BS20)=MIN(hist!BS18:BS20)),AVERAGEIF(hist!AV18:AV20,""<>0"")/($AB$30*1000000),"""")),""""))"
@@ -971,8 +1035,8 @@ fundamentals,U48,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V48,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!AV5:AV7)=3,MAX(hist!BS5:BS7)=MIN(hist!BS5:BS7)),AVERAGEIF(hist!AV5:AV7,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,W48,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!AV4:AV6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGEIF(hist!AV4:AV6,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,X48,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AV4:AV6)=3,MAX(hist!BS4:BS6)=MIN(hist!BS4:BS6)),AVERAGE(hist!AV4:AV6)/($AB$30*1000000),""""),IF(AND(COUNT(hist!AV3,hist!AV4:AV5)=3,MAX(hist!BS3,hist!BS4:BS5)=MIN(hist!BS3,hist!BS4:BS5)),AVERAGE(hist!AV3,hist!AV4:AV5)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE48,formula,,"=IFERROR(AVERAGE(E48:X48),"""")"
-fundamentals,AF48,formula,,"=IFERROR(STDEV(E48:X48),"""")"
+fundamentals,AE48,formula,,"=IFERROR(AVERAGE(E48:W48),"""")"
+fundamentals,AF48,formula,,"=IFERROR(STDEV(E48:W48),"""")"
 fundamentals,K49,formula,,"=IF(hist!$A$16="""","""",IFERROR(IF(K$6="""","""",IF(AND(COUNT(hist!AV16:AV22)=7,MAX(hist!BS16:BS22)=MIN(hist!BS16:BS22)),AVERAGEIF(hist!AV16:AV22,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,L49,formula,,"=IF(hist!$A$15="""","""",IFERROR(IF(L$6="""","""",IF(AND(COUNT(hist!AV15:AV21)=7,MAX(hist!BS15:BS21)=MIN(hist!BS15:BS21)),AVERAGEIF(hist!AV15:AV21,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,M49,formula,,"=IF(hist!$A$14="""","""",IFERROR(IF(M$6="""","""",IF(AND(COUNT(hist!AV14:AV20)=7,MAX(hist!BS14:BS20)=MIN(hist!BS14:BS20)),AVERAGEIF(hist!AV14:AV20,""<>0"")/($AB$30*1000000),"""")),""""))"
@@ -987,8 +1051,8 @@ fundamentals,U49,formula,,"=IF(hist!$A$6="""","""",IFERROR(IF(U$6="""","""",IF(A
 fundamentals,V49,formula,,"=IF(hist!$A$5="""","""",IFERROR(IF(V$6="""","""",IF(AND(COUNT(hist!AV5:AV11)=7,MAX(hist!BS5:BS11)=MIN(hist!BS5:BS11)),AVERAGEIF(hist!AV5:AV11,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,W49,formula,,"=IF(hist!$A$4="""","""",IFERROR(IF(W$6="""","""",IF(AND(COUNT(hist!AV4:AV10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGEIF(hist!AV4:AV10,""<>0"")/($AB$30*1000000),"""")),""""))"
 fundamentals,X49,formula,,"=IF(hist!$A$3="""","""",IFERROR(IF(X$6="""","""",IF(hist!$A$3=hist!$A$4,IF(AND(COUNT(hist!AV4:AV10)=7,MAX(hist!BS4:BS10)=MIN(hist!BS4:BS10)),AVERAGE(hist!AV4:AV10)/($AB$30*1000000),""""),IF(AND(COUNT(hist!AV3,hist!AV4:AV9)=7,MAX(hist!BS3,hist!BS4:BS9)=MIN(hist!BS3,hist!BS4:BS9)),AVERAGE(hist!AV3,hist!AV4:AV9)/($AB$30*1000000),""""))),""""))"
-fundamentals,AE49,formula,,"=IFERROR(AVERAGE(E49:X49),"""")"
-fundamentals,AF49,formula,,"=IFERROR(STDEV(E49:X49),"""")"
+fundamentals,AE49,formula,,"=IFERROR(AVERAGE(E49:W49),"""")"
+fundamentals,AF49,formula,,"=IFERROR(STDEV(E49:W49),"""")"
 fundamentals,E50,formula,,"=IF(hist!$A$22="""","""",IFERROR(IF(AND(ISNUMBER(hist!AA22),ISNUMBER(hist!X22)),IF(hist!AA22>hist!X22,""LAF"",hist!X22/hist!AA22),""""),""""))"
 fundamentals,F50,formula,,"=IF(hist!$A$21="""","""",IFERROR(IF(AND(ISNUMBER(hist!AA21),ISNUMBER(hist!X21)),IF(hist!AA21>hist!X21,""LAF"",hist!X21/hist!AA21),""""),""""))"
 fundamentals,G50,formula,,"=IF(hist!$A$20="""","""",IFERROR(IF(AND(ISNUMBER(hist!AA20),ISNUMBER(hist!X20)),IF(hist!AA20>hist!X20,""LAF"",hist!X20/hist!AA20),""""),""""))"

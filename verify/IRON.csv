@@ -1,18 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,IRON
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
 meta,fingerprint,,12656351806.497305
 meta,fingerprint_rows,,33332212385.444992
 meta,fingerprint_cols,,513808615516.52368
-meta,sha256,,91ce6b1d36e205d5794bb6bd291eeac0dfaa154fbfad6deb33df8eeb777f2cba
+meta,sha256,,496c98bfa42e392db57a55baf04be620135e9078b0e9879716c9c147cd532adf
 meta,rows,,7
 meta,status,,R
-meta,counts,,423;32;9
+meta,counts,,428;28;9
 meta,insider_as_of,,
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,,,,,,,,,,,7223.931503278093,,16.14913005659603,16.719504171952
 grid,24,value,,,,,,,,,,,,,,,0,,0,0,0,0
 grid,25,value,,,,,,,,,,,,,,,6821.858204681885,169.89100424246504,15.46526717,16.0684868,20.9608189,15.64631706
 grid,26,value,,,,,,,,,,,,,,,6821.858204681885,169.89100424246504,15.46526717,16.0684868,20.9608189,15.64631706
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,,,,-0.9514671107859151,-0.6487478986222062,0.005836403768600729
+grid,28,value,,,,,,,,,,,,,,,,,,,,-0.9521089102707262
+grid,29,value,,,,,,,,,,,,,,,,,,-0.9514671107859151,-0.6487478986222062,0.005836403768600729
+grid,30,value,,,,,,,,,,,,,,,,,,,,-0.9521089102707262
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,,,,,,,,,,,,,-2268.5965726387067,-49.64339512523333,0.06034996076666658
 grid,33,value,,,,,,,,,,,,,,,-3768.8224251400547,-45.58581612136721,-4.078934473424459,-4.693323797249745,-6.679035891746813,-6.8714844013792895
@@ -81,36 +81,36 @@ gstat,19,,,,,,,,,,,,,,,,,,,,,
 gstat,20,,,,,,,,,,,,,,,,,,,,,
 gstat,21,,,,,,,,,,,,,,,,,,,,,
 gstat,22,,,,,,,,,,,,,,,,R,A,G,G,G,G
-gstat,23,,,,,,,,,,,,,,,,R,,A,A,A,A
-gstat,24,,,,,,,,,,,,,,,,R,,A,A,A,A
+gstat,23,,,,,,,,,,,,,,,,R,,G,A,A,A
+gstat,24,,,,,,,,,,,,,,,,R,,G,A,A,A
 gstat,25,,,,,,,,,,,,,,,,R,A,G,G,G,G
 gstat,26,,,,,,,,,,,,,,,,R,A,G,G,G,G
-gstat,27,,,,,,,,,,,,,,,,,,,,,
-gstat,28,,,,,,,,,,,,,,,,,,,,,
-gstat,29,,,,,,,,,,,,,,,,,,,,,
-gstat,30,,,,,,,,,,,,,,,,,,,,,
+gstat,27,,,,,,,,,,,,,,,,,,,R,A,G
+gstat,28,,,,,,,,,,,,,,,,,,,,,R
+gstat,29,,,,,,,,,,,,,,,,,,,R,A,G
+gstat,30,,,,,,,,,,,,,,,,,,,,,R
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,33,,,,,,,,,,,,,,,,R,A,G,G,G,G
 gstat,34,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,G
 gstat,36,,,,,,,,,,,,,,,,R,G,G,G,G,G
-gstat,37,,,,,,,,,,,,,,,,,A,A,G,G,G
+gstat,37,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,,,,,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,,,,,,,,,,,,R,A,G,G,G,G
-gstat,41,,,,,,,,,,,,,,,,,A,A,G,G,G
+gstat,41,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,42,,,,,,,,,,,,,,,,,,,,,A
 gstat,43,,,,,,,,,,,,,,,,R,A,G,G,G,G
-gstat,44,,,,,,,,,,,,,,,,,A,A,G,G,G
+gstat,44,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,45,,,,,,,,,,,,,,,,,,,,,A
 gstat,46,,,,,,,,,,,,,,,,,,,,,
 gstat,47,,,,,,,,,,,,,,,,R,A,G,G,G,G
-gstat,48,,,,,,,,,,,,,,,,,A,A,G,G,G
+gstat,48,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,49,,,,,,,,,,,,,,,,,,,,,A
 gstat,50,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 gstat,51,,,,,,,,,,,,,,,A,G,A,G,G,G,G
-gstat,52,,,,,,,,,,,,,,,A,A,,A,A,A,A
+gstat,52,,,,,,,,,,,,,,,A,A,,G,A,A,A
 panel,C11,mcap_plus,-623071000,,G
 panel,C22,over_ev,-265372000,,G
 panel,C26,over_price,-4.918238833462388,,G
@@ -164,7 +164,85 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,197,19,5,R
+panel,AE7,stat,17.255070429166665,35.295663,R
+panel,AF7,stat,15.955157789341271,35.295663,R
+panel,AE8,stat,,,G
+panel,AF8,stat,,,G
+panel,AE9,stat,,,G
+panel,AF9,stat,,,G
+panel,AE10,stat,,,G
+panel,AF10,stat,,,G
+panel,AE11,stat,,,G
+panel,AF11,stat,,,G
+panel,AE12,stat,-11.466881034000002,11.466881034000002,G
+panel,AF12,stat,,,G
+panel,AE13,stat,-0.2819493328,0.2819493328,G
+panel,AF13,stat,,,G
+panel,AE14,stat,-0.2163399847666667,0.2163399847666667,G
+panel,AF14,stat,,,G
+panel,AE15,stat,,,G
+panel,AF15,stat,,,G
+panel,AE16,stat,,,G
+panel,AF16,stat,,,G
+panel,AE17,stat,,,G
+panel,AF17,stat,,,G
+panel,AE18,stat,,,G
+panel,AF18,stat,,,G
+panel,AE19,stat,,,G
+panel,AF19,stat,,,G
+panel,AE20,stat,,,G
+panel,AF20,stat,,,G
+panel,AE21,stat,,,G
+panel,AF21,stat,,,G
+panel,AE22,stat,1584.8074188028334,7674.091850360938,R
+panel,AF22,stat,3404.843086963477,7674.091850360938,R
+panel,AE23,stat,1819.5972484763076,7223.931503278093,R
+panel,AF23,stat,3602.890330107455,7223.931503278093,R
+panel,AE24,stat,0,0,R
+panel,AF24,stat,0,0,R
+panel,AE25,stat,1408.84875635887,6821.858204681885,R
+panel,AF25,stat,3026.68444644152,6821.858204681885,R
+panel,AE26,stat,1408.84875635887,6821.858204681885,R
+panel,AF26,stat,3026.68444644152,6821.858204681885,R
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,-1159.11998388197,2268.5965726387067,A
+panel,AF32,stat,1569.0368389552139,2268.5965726387067,A
+panel,AE33,stat,-765.9719070847685,3768.8224251400547,R
+panel,AF33,stat,1678.7360573635283,3768.8224251400547,R
+panel,AE34,stat_per_adj,-90146666.66666667,152110000,A
+panel,AF34,stat_per_adj,44316028.26918897,152110000,A
+panel,AE35,stat_per_adj,,,A
+panel,AF35,stat_per_adj,,,A
+panel,AE36,stat,-404.80800000000005,1965.6000000000001,R
+panel,AF36,stat,872.6867674429355,1965.6000000000001,R
+panel,AE37,stat_per_adj,-82103416.66666667,132656666.66666667,A
+panel,AF37,stat_per_adj,35139149.509485856,132656666.66666667,A
+panel,AE38,stat_per_adj,,,A
+panel,AF38,stat_per_adj,,,A
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,-662.9442283275446,3262.2690848319744,R
+panel,AF40,stat,1453.1539004553933,3262.2690848319744,R
+panel,AE41,stat_per_adj,-72291250,115927000,A
+panel,AF41,stat_per_adj,30832310.373871446,115927000,A
+panel,AE42,stat_per_adj,,,A
+panel,AF42,stat_per_adj,,,A
+panel,AE43,stat,-663.758974165585,3266.1488353348736,R
+panel,AF43,stat,1454.86780231779,3266.1488353348736,R
+panel,AE44,stat_per_adj,-72526833.33333333,116436000,A
+panel,AF44,stat_per_adj,31026390.206116825,116436000,A
+panel,AE45,stat_per_adj,,,A
+panel,AF45,stat_per_adj,,,A
+panel,AE46,stat,,,G
+panel,AF46,stat,,,G
+panel,AE47,stat,-663.5666946935462,3243.4714204235624,R
+panel,AF47,stat,1442.275875569282,3243.4714204235624,R
+panel,AE48,stat_per_adj,-153876000,344833666.6666667,A
+panel,AF48,stat_per_adj,138621314.38242504,344833666.6666667,A
+panel,AE49,stat_per_adj,,,A
+panel,AF49,stat_per_adj,,,A
+family,IN-2,,199,17,5,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
@@ -173,10 +251,10 @@ family,IN-3e,,,,,N
 family,IN-3f,,,,,N
 family,CT-1,,7,0,0,G
 family,CT-2,,,,,N
-family,CT-3,,16,0,0,G
+family,CT-3,,17,0,0,G
 family,CT-4,,4,1,0,A
 family,CT-5,,6,0,0,G
-family,CT-6,,10,4,0,A
+family,CT-6,,12,2,0,A
 family,CT-7,,4,1,0,A
 family,SU-1,,,,,N
 family,SU-2,,22,0,3,R
@@ -285,10 +363,10 @@ inexp,total_liabilities,,,,,,,,,,,,,,,4823815,15596000,23605000,22875000,5318600
 instat,total_liabilities,,,,,,,,,,,,,,,A,G,G,G,G,G,G
 insrc,total_liabilities,,,,,,,,,,,,,,,Liabilities|0001213900-21-018272,Liabilities|0000950170-22-003288,Liabilities|0000950170-23-011139,Liabilities|0000950170-24-034432,Liabilities|0000950170-25-028390,Liabilities|0001193125-26-073602,Liabilities|0001193125-26-448729
 inexp,short_term_debt,,,,,,,,,,,,,,,11689000,5000000,,0,0,0,0
-instat,short_term_debt,,,,,,,,,,,,,,,A,G,,A,A,A,A
+instat,short_term_debt,,,,,,,,,,,,,,,A,G,,G,A,A,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,,,,2311000,0,,0,28322000,29159000,59745000
-instat,long_term_debt,,,,,,,,,,,,,,,A,G,,A,A,A,A
+instat,long_term_debt,,,,,,,,,,,,,,,A,G,,G,A,A,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,,,,14000000,5000000,,0,28322000,29159000,59745000
 instat,debt,,,,,,,,,,,,,,,A,G,,G,G,G,G
@@ -339,8 +417,6 @@ finding,IN-2,R,2021,eps,-2047.5,-1965.6000000000001,"no reported fact or documen
 finding,IN-2,R,2021,shares_basic,17568.14,18300.145833333332,"no reported fact or documented sum of facts equals this value; the README selection gives 18,300.1 (WeightedAverageNumberOfSharesOutstandingBasic 2021-01-01..2021-12-31 (10-K 0000950170-23-011139) x split factor 0.0208333)"
 finding,IN-2,R,2021,shares_diluted,17568.14,18300.145833333332,"no reported fact or documented sum of facts equals this value; the README selection gives 18,300.1 (WeightedAverageNumberOfDilutedSharesOutstanding 2021-01-01..2021-12-31 (10-K 0000950170-23-011139) x split factor 0.0208333)"
 finding,IN-2,R,2021,shares_outstanding,864163.18,900169.9791666666,"no reported fact or documented sum of facts equals this value; the README selection gives 900,170 (CommonStockSharesOutstanding 2021-12-31 (10-K 0000950170-22-003288) x split factor 0.0208333)"
-finding,IN-2,A,2023,long_term_debt,,0,"blank, while the filing reports zero (debt - short-term debt)"
-finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,28322000,"blank, but the filing reports it: the README selection gives 2.8322e+07 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2025,long_term_debt,,29159000,"blank, but the filing reports it: the README selection gives 2.9159e+07 (debt - short-term debt)"
@@ -353,8 +429,6 @@ finding,IN-3d,A,2021,debt,5000000,,"LoansPayableCurrent at 2021-12-31 is not rep
 finding,CT-4,A,2022,cash,106575000,57984000,CFO + CFI + CFF vs change in cash: 45.59% apart
 finding,CT-6,A,2020,cfo,-32708000,-17330411,"four quarters vs the year: 47.01% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-6,A,2020,net_income,-40837000,-26833584,"four quarters vs the year: 34.29% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2021,cfo,-59700000,-27534000,"four quarters vs the year: 53.88% apart (an older year: quarters may be as first filed, the year restated)"
-finding,CT-6,A,2021,net_income,-71869000,-35969000,"four quarters vs the year: 49.95% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2022,retained_earnings,72474000,-46827000,retained earnings change vs net income - dividends: 164.61% apart
 finding,SU-2,R,2021,shares,17568.14,,"shares 17,568 is more than 100x away from the company median 24,360,233"
 finding,SU-2,R,2021,shares_basic,17568.14,,"shares_basic 17,568 is more than 100x away from the company median 24,360,233"

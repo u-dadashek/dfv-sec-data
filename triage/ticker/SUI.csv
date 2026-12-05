@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,SUI
+meta,layout_version,1
+meta,verify_counts,1020;109;69
+meta,verify_status,R
+meta,groups,42
+meta,red_groups,16
+meta,amber_groups,26
+meta,findings,178
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,9,1,8,14,870,1
+group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,4,4,0,35,453,
+group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,9,9,0,40,374,
+group,4,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,9,9,0,54,297,
+group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,9,9,0,55,290,
+group,6,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,124,110,
+group,7,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),6,6,0,149,82,
+group,8,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),6,6,0,152,80,
+group,9,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),8,8,0,160,76,
+group,10,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (net income to common / weighted shares),1,1,0,182,66,
+group,11,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,3,3,0,220,47,
+group,12,b9c0a181d2,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing>)),2,2,0,304,27,
+group,13,4f8065067a,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x <n> (unit repair)),2,2,0,559,8,
+group,14,2d07045e86,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing/A>)),1,1,0,985,2,
+group,15,f3fd5ea3eb,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact/A>),3,3,0,1153,1,
+group,16,a18bf628a0,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact/A>),3,3,0,1154,1,
+group,17,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,5,0,5,3,2102,0
+group,18,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",12,0,12,4,2005,0
+group,19,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",12,0,12,5,1939,0
+group,20,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",8,0,8,6,1584,0
+group,21,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
+group,22,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",9,0,9,8,1468,0
+group,23,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),14,0,14,9,1150,0
+group,24,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,2,0,2,13,889,0
+group,25,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,823,0
+group,26,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,17,781,0
+group,27,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,770,0
+group,28,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.3333
+group,29,b4e045ed82,IN-2,short_term_debt,LineOfCredit,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,60,260,
+group,30,9b34506f06,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",10,0,10,123,112,
+group,31,101cd48207,IN-2,long_term_debt,SecuredDebt,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,191,62,
+group,32,44e12cbb2e,CT-6,net_income,ProfitLoss,four quarters vs the year: <n>% apart,1,0,1,212,52,
+group,33,6154daaa78,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",2,0,2,274,34,
+group,34,1be36b57b3,IN-3b,debt,SecuredDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,362,20,
+group,35,e73037452b,IN-3f,debt,SecuredDebt,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,399,17,
+group,36,288ae34e9c,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,415,16,
+group,37,e1426c7077,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)); no <tag> fact shows whether it is inside (D13),1,0,1,426,15,
+group,38,ed1083f115,IN-3f,debt,LineOfCredit,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,2,0,2,461,12,
+group,39,910361d7c8,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,balances with <tag> <n> but only a filing that does not report these balances carries it (ambiguous vintage),2,0,2,642,6,
+group,40,4720e19d87,IN-2,interest_expense,InterestExpense,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,710,5,

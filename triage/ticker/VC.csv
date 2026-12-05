@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,VC
+meta,layout_version,1
+meta,verify_counts,1216;42;13
+meta,verify_status,R
+meta,groups,29
+meta,red_groups,13
+meta,amber_groups,16
+meta,findings,55
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,4,1,3,13,889,0
+group,2,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",1,1,0,91,170,
+group,3,f2b87c55f2,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,122,112,
+group,4,4b38201d5f,IN-2,total_assets,Assets,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,133,100,
+group,5,6d0b09a929,IN-2,equity,StockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,141,90,
+group,6,3811b0d9c2,IN-2,current_liabilities,LiabilitiesCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,158,77,
+group,7,919414a163,IN-2,current_assets,AssetsCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,166,73,
+group,8,3957441f51,IN-2,goodwill_intangibles,Goodwill,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,283,31,
+group,9,d8991033b0,IN-2,receivables,AccountsReceivableNetCurrent,"blank, but the filing reports it: the README selection gives <n> (<tag>)",1,1,0,295,29,
+group,10,1ce7990f7b,IN-2,inventory,InventoryNet,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,305,27,
+group,11,ab46579587,IN-2,minority_interest,MinorityInterest,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,350,21,
+group,12,d05ba9dddf,IN-2,debt,DebtCurrent,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,376,19,
+group,13,6b91753ec4,IN-2,total_liabilities,LiabilitiesAndStockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<tag> - equity - <tag>)",1,1,0,691,5,
+group,14,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
+group,15,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,11,0,11,2,2808,0
+group,16,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,17,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",10,0,10,6,1584,0
+group,18,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,7,1548,0
+group,19,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
+group,20,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,26,501,
+group,21,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,0,2,28,481,
+group,22,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
+group,23,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,81,189,
+group,24,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,106,139,
+group,25,165bc010ba,IN-2,preferred_stock,PreferredStockValue,"blank, while the filing reports zero (<fact>)",1,0,1,175,69,
+group,26,cca1ff325d,CP-4,revenue,SalesRevenueGoodsNet,revenue changes definition from a revenue total tag to goods and services revenue lines,1,0,1,234,45,
+group,27,58b26fef13,CT-6,revenue,SalesRevenueGoodsNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,248,40,
+group,28,fd85cb7cf9,IN-3b,debt,LongTermDebtNoncurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,277,33,
+group,29,bac90a947f,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals cover page <date> (<filing>), not the README selection; the README selection gives <n> (<fact>)",1,0,1,499,11,
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

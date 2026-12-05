@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,EPD
+meta,layout_version,1
+meta,verify_counts,1225;28;1
+meta,verify_status,R
+meta,groups,24
+meta,red_groups,1
+meta,amber_groups,23
+meta,findings,29
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,870,1
+group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2808,0
+group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2102,0
+group,4,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,5,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
+group,6,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
+group,7,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
+group,8,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,9,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,27,485,
+group,10,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,39,380,
+group,11,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
+group,12,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
+group,13,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,66,234,
+group,14,9cc55ccd4c,IN-3d,debt,DebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,96,153,
+group,15,dc51f45dfb,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,98,145,
+group,16,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,111,135,
+group,17,31f249457d,IN-2,operating_income,OperatingIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,174,69,
+group,18,fb2de3585b,IN-2,net_income,NetIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,193,62,
+group,19,6cd4c3259a,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,201,56,
+group,20,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",1,0,1,211,53,
+group,21,6e6dcb5632,IN-2,interest_expense,InterestExpense,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,240,43,
+group,22,2652d577e2,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,262,36,
+group,23,fab551de81,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,276,34,
+group,24,94fa0e614c,SU-3,shares_outstanding,EntityCommonStockSharesOutstanding,"accepted by exception EX2 (raw R): shares outstanding <n> is <n>x the weighted count <n> (a cover-page count, dated after the period end)",2,0,2,574,8,
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

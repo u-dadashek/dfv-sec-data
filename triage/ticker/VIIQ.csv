@@ -1,0 +1,74 @@
+section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+meta,ticker,VIIQ
+meta,layout_version,1
+meta,verify_counts,428;21;3
+meta,verify_status,R
+meta,groups,21
+meta,red_groups,3
+meta,amber_groups,18
+meta,findings,24
+meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_ruleset,dqc-us-V31
+meta,dqc_filings,0
+meta,dqc_errors,0
+meta,dqc_warnings,0
+dqc,1
+dqc,2
+dqc,3
+dqc,4
+dqc,5
+dqc,6
+dqc,7
+dqc,8
+dqc,9
+dqc,10
+dqc,11
+dqc,12
+dqc,13
+dqc,14
+dqc,15
+dqc,16
+dqc,17
+dqc,18
+dqc,19
+dqc,20
+group,1,7f51bae229,IN-2,cff,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),1,1,0,835,3,
+group,2,ed9e566093,IN-2,cfi,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),1,1,0,1175,1,
+group,3,b2de35b8c8,IN-2,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),1,1,0,1177,1,
+group,4,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
+group,5,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
+group,6,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,7,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
+group,8,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,9,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,10,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),2,0,2,50,313,
+group,11,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
+group,12,997937a04c,CP-3,cash,Cash,cash moved <n>x from the prior year,1,0,1,74,217,
+group,13,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,78,205,
+group,14,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
+group,15,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,106,139,
+group,16,5111b94a42,IN-2,total_assets,Assets,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,173,70,
+group,17,303b726f14,IN-2,total_liabilities,Liabilities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,190,63,
+group,18,1c94a58b76,IN-2,current_liabilities,LiabilitiesCurrent,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,198,59,
+group,19,1772e98e11,CP-3,debt,ConvertibleNotesPayableCurrent,debt moved <n>x from the prior year,1,0,1,264,36,
+group,20,1d947c7d7c,IN-3d,debt,OtherLongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,266,36,
+group,21,2f99673e7f,IN-2,goodwill_intangibles,FiniteLivedIntangibleAssetsNet,"equals <tag>, which the README does not list for goodwill_intangibles (undocumented tag); the README selection gives <n> (<tag>)",1,0,1,1075,2,
+group,22
+group,23
+group,24
+group,25
+group,26
+group,27
+group,28
+group,29
+group,30
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

@@ -1,18 +1,18 @@
 section,key,form,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
 meta,ticker,,LOTT
-meta,layout_version,,4
-meta,verifier_commit,,b25e5103658f
+meta,layout_version,,5
+meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,25268062989.28355
-meta,fingerprint_rows,,88717452288.262878
-meta,fingerprint_cols,,596467561535.75549
-meta,sha256,,2b5aaf55297cef6b65ce00a30ea5f7946d60e6760210610107bae462c40e7920
+meta,fingerprint,,25268290908.28355
+meta,fingerprint_rows,,88719503559.262878
+meta,fingerprint_cols,,596475842592.75549
+meta,sha256,,e85962361ca490787748475b5e6115bf07587ed8cf19e3c65317309d5ae429ef
 meta,rows,,12
 meta,status,,R
-meta,counts,,715;29;1
+meta,counts,,717;24;1
 meta,insider_as_of,,
-meta,checked_at,,2026-12-04
-meta,run_id,,2026-12-04-b25e5103658f
+meta,checked_at,,2026-12-05
+meta,run_id,,2026-12-05-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-23
 grid,5,value,,,,,,,,,2014,2015,2016,2017,2018,2019,2021,2022,2023,2024,2025,TTM
@@ -37,10 +37,10 @@ grid,23,value,,,,,,,,,,,,,,,0,0,,0,0,0
 grid,24,value,,,,,,,,,,,,,,,0.0027008301998654735,0.00288266380650555,,0.006272937584077016,0.0009812194532044587,0.0001922547146074045
 grid,25,value,,,,,,,,,,,,,,,-0.02032774381,-0.01160807274,-0.009870803314,-0.00905000414,0.02201741648,0.001757670245
 grid,26,value,,,,,,,,,,,,,,,-0.02157298639,-0.01217276517,-0.01062112432,-0.009600282977,-0.01395620932,-0.002434919944
-grid,27,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,28,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,29,unconfirmed,,,,,,,,,,,,,,,,,,,,
-grid,30,unconfirmed,,,,,,,,,,,,,,,,,,,,
+grid,27,value,,,,,,,,,,,,,,,,,,,,
+grid,28,value,,,,,,,,,,,,,,,,,,,,
+grid,29,value,,,,,,,,,,,,,,,,,,,,
+grid,30,value,,,,,,,,,,,,,,,,,,,,
 grid,31,value,,,,,,,,,,,,,,,,,,,,
 grid,32,value,,,,,,,,,,,,,,,,,,0.003759246556233333,0.011208496405566667,0.003876157854566667
 grid,33,value,,,,,,,,,,,,,,,-0.0059064884744721565,-0.009736390550250974,-0.0062708175445998484,-0.003946222735667699,-0.028973417000422774,-0.003982090758280642
@@ -110,7 +110,7 @@ gstat,48,,,,,,,,,,,,,,,,,,,,,
 gstat,49,,,,,,,,,,,,,,,,,,,,,
 gstat,50,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,51,,,,,,,,,,G,G,G,G,G,G,A,G,G,G,G,G
-gstat,52,,,,,,,,,,,G,,A,A,A,A,A,,A,A,G
+gstat,52,,,,,,,,,,,G,,G,A,A,A,A,,A,A,G
 panel,C11,mcap_plus,880000,,G
 panel,C22,over_ev,-18539000,,G
 panel,C26,over_price,-0.0002710717156777696,,R
@@ -164,9 +164,87 @@ panel,C15,value,0,,G
 panel,C16,value,0,,G
 panel,C17,value,0,,G
 panel,C18,value,0,,G
-family,IN-2,,332,6,0,A
+panel,AE7,stat,327.9843696,588.125315,A
+panel,AF7,stat,190.12378792122385,588.125315,A
+panel,AE8,stat,7547.75,29000,G
+panel,AF8,stat,9107.618471054095,29000,G
+panel,AE9,stat,3818.083333333333,5931,G
+panel,AF9,stat,1663.5191473811487,5931,G
+panel,AE10,stat,0.02162697613766667,0.026853714060000002,G
+panel,AF10,stat,0.009326000954971792,0.026853714060000002,G
+panel,AE11,stat,0.05936969436200001,0.05936969436200001,G
+panel,AF11,stat,,,G
+panel,AE12,stat,-2.7722052299999995,2.7722052299999995,G
+panel,AF12,stat,,,G
+panel,AE13,stat,,,G
+panel,AF13,stat,,,G
+panel,AE14,stat,,,G
+panel,AF14,stat,,,G
+panel,AE15,stat,0.9172870140666666,0.9172870140666666,G
+panel,AF15,stat,,,G
+panel,AE16,stat,-302.14856058058336,366.655286,G
+panel,AF16,stat,85.39786514974219,366.655286,G
+panel,AE17,stat,-1135.7169301985361,3632.2599033816427,G
+panel,AF17,stat,1334.7738238748068,3632.2599033816427,G
+panel,AE18,stat,-132.1776942792483,491.3091787439613,G
+panel,AF18,stat,182.60473055040174,491.3091787439613,G
+panel,AE19,stat,,,G
+panel,AF19,stat,,,G
+panel,AE20,stat,,,G
+panel,AF20,stat,,,G
+panel,AE21,stat,3.859028807811094e-05,6.357803296353513e-05,G
+panel,AF21,stat,3.533800771008583e-05,6.357803296353513e-05,G
+panel,AE22,stat,0.008966153385982317,0.03695300890083264,A
+panel,AF22,stat,0.015705654793587688,0.03695300890083264,A
+panel,AE23,stat,,,A
+panel,AF23,stat,0,0,A
+panel,AE24,stat,0.0032094127609131246,0.006272937584077016,A
+panel,AF24,stat,0.0022147573877114445,0.006272937584077016,A
+panel,AE25,stat,-0.0057678415048000005,0.02201741648,A
+panel,AF25,stat,0.016168847396081786,0.02201741648,A
+panel,AE26,stat,-0.013584673635399998,0.02157298639,A
+panel,AF26,stat,0.0047592714360618635,0.02157298639,A
+panel,AE31,stat,,,G
+panel,AF31,stat,,,G
+panel,AE32,stat,0.0074838714809,0.011208496405566667,G
+panel,AF32,stat,0.005267415083216468,0.011208496405566667,G
+panel,AE33,stat,-0.010966667261082691,0.028973417000422774,A
+panel,AF33,stat,0.010279830643146848,0.028973417000422774,A
+panel,AE34,stat_per_adj,-1678479.6296296297,6817666.666666667,R
+panel,AF34,stat_per_adj,1977128.6756088042,6817666.666666667,R
+panel,AE35,stat_per_adj,-1453631.6857142856,3435711.714285714,R
+panel,AF35,stat_per_adj,1120099.649969228,3435711.714285714,R
+panel,AE36,stat,-0.014599999999999998,0.026,G
+panel,AF36,stat,0.010502380682492898,0.026,G
+panel,AE37,stat_per_adj,-2381794.185185185,6982000,R
+panel,AF37,stat_per_adj,1763610.3165030386,6982000,R
+panel,AE38,stat_per_adj,-2251111.371428571,4069723.714285714,R
+panel,AF38,stat_per_adj,1029329.7138381255,4069723.714285714,R
+panel,AE39,stat,,,G
+panel,AF39,stat,,,G
+panel,AE40,stat,-0.0018390913772489293,0.002709612898690051,A
+panel,AF40,stat,0.0006780561004347639,0.002709612898690051,A
+panel,AE41,stat_per_adj,-305698.77777777775,662666.6666666666,R
+panel,AF41,stat_per_adj,229451.09867682046,662666.6666666666,R
+panel,AE42,stat_per_adj,-283748.54285714286,426975.28571428574,R
+panel,AF42,stat_per_adj,122197.1103496732,426975.28571428574,R
+panel,AE43,stat,-0.0014387600130124484,0.0014387600130124484,A
+panel,AF43,stat,,,A
+panel,AE44,stat_per_adj,,,R
+panel,AF44,stat_per_adj,,,R
+panel,AE45,stat_per_adj,,,R
+panel,AF45,stat_per_adj,,,R
+panel,AE46,stat,,,G
+panel,AF46,stat,,,G
+panel,AE47,stat,-0.0015290959520741678,0.0026824947958920616,A
+panel,AF47,stat,0.0013743544165129718,0.0026824947958920616,A
+panel,AE48,stat_per_adj,,,R
+panel,AF48,stat_per_adj,,,R
+panel,AE49,stat_per_adj,,,R
+panel,AF49,stat_per_adj,,,R
+family,IN-2,,334,4,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,5,0,A
+family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,1,0,A
 family,IN-3e,,,,,N
@@ -185,7 +263,7 @@ family,SU-4,,0,6,0,A
 family,CP-1,,0,1,0,A
 family,CP-2,,,,,N
 family,CP-3,,0,5,0,A
-family,CP-4,,0,1,0,A
+family,CP-4,,,,,N
 family,CP-5,,,,,N
 family,DV-1,,240,0,0,G
 family,RN-3,,1,0,0,G
@@ -288,10 +366,10 @@ inexp,short_term_debt,,,,,,,,,,,89000,,0,0,0,112000,693000,,79000,84000,48000
 instat,short_term_debt,,,,,,,,,,,G,,G,A,A,G,G,,G,G,G
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,0,,250877,299156,315232,415000,36000,,2861000,901000,949000
-instat,long_term_debt,,,,,,,,,,,G,,A,A,A,G,G,,G,G,G
+instat,long_term_debt,,,,,,,,,,,G,,G,A,A,G,G,,G,G,G
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,89000,,250877,299156,315232,527000,729000,,2940000,985000,997000
-instat,debt,,,,,,,,,,,G,,A,G,G,G,G,,G,G,G
+instat,debt,,,,,,,,,,,G,,G,G,G,G,G,,G,G,G
 insrc,debt,,,,,,,,,,,NotesPayableCurrent|0001640334-16-000778,,NotesPayable+ConvertibleNotesPayable|0001640334-18-000360;0001640334-17-002388,NotesPayable+ConvertibleNotesPayable|0001640334-18-001936,ConvertibleNotesPayable|0001640334-19-002076,ShortTermBorrowings+ConvertibleDebtNoncurrent|0001493152-23-009907,ShortTermBorrowings+ConvertibleNotesPayable|0001493152-23-009907;0001493152-24-012283,,ShortTermBorrowings+ConvertibleDebtNoncurrent|0001641172-25-004834,ShortTermBorrowings+ConvertibleDebtNoncurrent|0001493152-26-016968,ShortTermBorrowings+ConvertibleDebtNoncurrent|0001493152-26-053734
 inexp,preferred_stock,,,,,,,,,,500,500,500,500,500,975,,,,,,
 instat,preferred_stock,,,,,,,,,,G,G,G,G,G,G,,,,,,
@@ -323,14 +401,10 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,119637.5,826219,838553.5,91529.5,68053.5,54526,,355500,339500,429500,11059000,10150000
 instat,assets_avg,,,,,,,,,,G,G,G,G,G,G,,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2017,debt,174904,250877,"a sum of reported debt balances (ConvertibleNotesPayableCurrent), not the README composition; the README selection gives 250,877 (NotesPayable + ConvertibleNotesPayable)"
-finding,IN-2,A,2017,long_term_debt,174904,250877,"equals ConvertibleDebt, which the README does not list for long_term_debt (undocumented tag); the README selection gives 250,877 (debt - short-term debt)"
 finding,IN-2,A,2018,long_term_debt,290823,299156,"equals ConvertibleDebtCurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 299,156 (debt - short-term debt)"
 finding,IN-2,A,2018,short_term_debt,8333,0,"equals NotesPayable, which the README does not list for short_term_debt (undocumented tag); the README selection gives 0 (short-term debt)"
 finding,IN-2,A,2019,long_term_debt,,315232,"blank, but the filing reports it: the README selection gives 315,232 (debt - short-term debt)"
 finding,IN-2,A,2019,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2017,debt,174904,425781,"NotesPayableCurrent 250,877 is reported at this date but not in debt (ConvertibleNotesPayableCurrent)"
-finding,IN-3b,A,2017,debt,174904,250877,"NotesPayableCurrent 250,877 is reported at this date, more than the whole debt total (ConvertibleNotesPayableCurrent)"
 finding,IN-3b,A,2022,debt,729000,869000,"NotesPayableCurrent 140,000 is reported at this date but not in debt (ShortTermBorrowings + ConvertibleNotesPayable)"
 finding,IN-3b,A,2024,debt,2940000,2999000,"NotesPayableCurrent 59,000 is reported at this date but not in debt (ShortTermBorrowings + ConvertibleDebtNoncurrent)"
 finding,IN-3b,A,2025,debt,985000,1037000,"NotesPayableCurrent 52,000 is reported at this date but not in debt (ShortTermBorrowings + ConvertibleDebtNoncurrent)"
@@ -352,4 +426,3 @@ finding,CP-3,A,2015,total_assets,1575659,76779,total_assets moved 20.5x from the
 finding,CP-3,A,2016,equity,62899,1338971,equity moved 0.047x from the prior year
 finding,CP-3,A,2016,total_assets,101448,1575659,total_assets moved 0.0644x from the prior year
 finding,CP-3,A,2025,total_assets,21733000,385000,total_assets moved 56.4x from the prior year
-finding,CP-4,A,2017,cfo,,,cfo changes definition from continuing operations only to total operating cash flow
