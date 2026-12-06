@@ -37,13 +37,13 @@ group,2,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the R
 group,3,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
 group,4,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
 group,5,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
-group,6,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),2,0,2,9,1150,0
-group,7,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,870,1
+group,6,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),2,0,2,9,1135,0
+group,7,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,869,1
 group,8,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
-group,9,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,25,509,0
-group,10,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,33,462,
+group,9,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,26,494,
+group,10,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,34,457,
 group,11,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),2,0,2,41,372,
-group,12,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,67,231,
+group,12,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,68,231,
 group,13,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",2,0,2,82,188,
 group,14,7afe706f50,CT-6,revenue,InterestIncomeExpenseNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,154,79,
 group,15,b8ce858635,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,280,32,

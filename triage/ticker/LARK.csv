@@ -43,12 +43,12 @@ group,8,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutst
 group,9,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),6,6,0,124,110,
 group,10,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),6,6,0,149,82,
 group,11,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),6,6,0,152,80,
-group,12,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),6,6,0,160,76,
+group,12,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),6,6,0,164,75,
 group,13,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,4,4,0,220,47,
 group,14,7eae129dbd,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / <n> (unit repair: EPS <n>) x split factor <n>),1,1,0,503,10,
 group,15,dadb1286ac,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / <n> (unit repair: EPS <n>) x split factor <n>),1,1,0,534,9,
-group,16,6231972ea2,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>), so the split adjustment breaks between the two years",1,1,0,560,8,
-group,17,9c96532ecc,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x <n> (unit repair) x <n> (unit repair: follows shares_basic) x split factor <n>),1,1,0,1246,1,
+group,16,6231972ea2,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>), so the split adjustment breaks between the two years",1,1,0,561,8,
+group,17,9c96532ecc,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x <n> (unit repair) x <n> (unit repair: follows shares_basic) x split factor <n>),1,1,0,1247,1,
 group,18,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,15,0,15,1,3734,0
 group,19,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2102,0
 group,20,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",4,0,4,4,2005,0
@@ -56,9 +56,9 @@ group,21,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero 
 group,22,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
 group,23,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
 group,24,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,372,
-group,25,984add126d,IN-3d,debt,SecuredDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,188,63,
+group,25,984add126d,IN-3d,debt,SecuredDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,190,63,
 group,26,1ecb3ab95c,DV-1,bm_eps,,<n>% off,4,0,4,310,27,
-group,27,9b6bb1c13e,IN-2,debt,LineOfCredit,blank; only a filing after the year's own 10-K reports <n> (<tag>) (D11),2,0,2,781,4,
+group,27,9b6bb1c13e,IN-2,debt,LineOfCredit,blank; only a filing after the year's own 10-K reports <n> (<tag>) (D11),2,0,2,782,4,
 group,28
 group,29
 group,30

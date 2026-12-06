@@ -37,24 +37,24 @@ group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + C
 group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",14,0,14,4,2005,0
 group,4,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",14,0,14,5,1939,0
 group,5,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
-group,6,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),14,0,14,9,1150,0
+group,6,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),14,0,14,9,1135,0
 group,7,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,781,0
 group,8,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
 group,9,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,6,0,6,21,657,0.3333
-group,10,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.3333
-group,11,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,10,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
+group,11,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,501,0
 group,12,b63ce8e7ea,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,31,464,
 group,13,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,2,0,2,38,429,
-group,14,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,2,0,2,51,311,
+group,14,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,2,0,2,51,312,
 group,15,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,56,289,
 group,16,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
-group,17,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,66,234,
-group,18,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",2,0,2,111,135,
+group,17,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,67,234,
+group,18,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",2,0,2,111,133,
 group,19,183cb6478e,CT-1,total_assets,RedeemableNoncontrollingInterestEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,311,27,
 group,20,4720e19d87,IN-2,interest_expense,InterestExpense,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,710,5,
-group,21,eb31e7e301,IN-2,operating_income,OperatingIncomeLoss,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,997,2,
-group,22,aa16609c55,IN-2,da,DepreciationDepletionAndAmortization,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,1015,2,
-group,23,3dec5db242,IN-2,revenue,Revenues,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,1300,1,
+group,21,eb31e7e301,IN-2,operating_income,OperatingIncomeLoss,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,1000,2,
+group,22,aa16609c55,IN-2,da,DepreciationDepletionAndAmortization,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,1018,2,
+group,23,3dec5db242,IN-2,revenue,Revenues,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,1301,1,
 group,24
 group,25
 group,26

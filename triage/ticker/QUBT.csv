@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,QUBT
 meta,layout_version,1
-meta,verify_counts,590;30;13
+meta,verify_counts,590;31;13
 meta,verify_status,R
-meta,groups,29
+meta,groups,30
 meta,red_groups,13
-meta,amber_groups,16
-meta,findings,43
+meta,amber_groups,17
+meta,findings,44
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,7 +32,7 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,870,1
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,869,1
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,35,453,
 group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,1,1,0,40,374,
 group,4,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,1,1,0,54,297,
@@ -50,18 +50,18 @@ group,15,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <
 group,16,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1548,0
 group,17,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,4,0,4,10,1063,0
 group,18,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
-group,19,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,25,509,0
-group,20,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
-group,21,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
-group,22,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),5,0,5,53,304,
-group,23,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,65,237,
-group,24,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,70,223,
-group,25,bb08b3e6f7,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),1,0,1,72,220,
-group,26,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,99,145,
+group,19,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
+group,20,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
+group,21,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),5,0,5,53,304,
+group,22,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,65,237,
+group,23,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,70,223,
+group,24,bb08b3e6f7,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),1,0,1,72,220,
+group,25,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,99,145,
+group,26,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,120,120,
 group,27,aa55a7fc87,CP-3,debt,LoansPayableCurrent,debt moved <n>x from the prior year,1,0,1,230,46,
 group,28,6dd7a18b71,IN-3c,debt,LoansPayableCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,281,32,
-group,29,ba049428f6,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact/A>) (D11),1,0,1,810,4,
-group,30
+group,29,e5c870d28d,CP-4,da,DepreciationAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,495,11,
+group,30,ba049428f6,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact/A>) (D11),1,0,1,811,4,
 group,31
 group,32
 group,33

@@ -3,9 +3,9 @@ meta,ticker,INSW
 meta,layout_version,1
 meta,verify_counts,894;15;0
 meta,verify_status,A
-meta,groups,7
+meta,groups,8
 meta,red_groups,0
-meta,amber_groups,7
+meta,amber_groups,8
 meta,findings,15
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
@@ -34,12 +34,12 @@ dqc,19
 dqc,20
 group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,4,0,4,1,3734,0
 group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,5,0,5,2,2808,0
-group,3,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),2,0,2,9,1150,0
-group,4,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
-group,5,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,34,460,
-group,6,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
+group,3,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
+group,4,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,33,460,
+group,5,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
+group,6,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,66,236,
 group,7,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,113,131,
-group,8
+group,8,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,156,78,
 group,9
 group,10
 group,11

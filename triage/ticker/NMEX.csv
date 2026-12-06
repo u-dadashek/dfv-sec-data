@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,NMEX
 meta,layout_version,1
-meta,verify_counts,1055;17;7
+meta,verify_counts,1056;16;7
 meta,verify_status,R
-meta,groups,23
+meta,groups,22
 meta,red_groups,7
-meta,amber_groups,16
-meta,findings,24
+meta,amber_groups,15
+meta,findings,23
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -36,25 +36,25 @@ group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares o
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,35,453,
 group,3,779a7b1765,IN-2,total_liabilities,LiabilitiesAndStockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<tag> - equity)",1,1,0,322,24,
 group,4,a9beff864f,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>, ...), so the split adjustment breaks between the two years",1,1,0,504,10,
-group,5,bf1a4c1c9f,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact>),1,1,0,948,2,
-group,6,40e7ce5c01,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact>),1,1,0,952,2,
-group,7,379fddad3b,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact>),1,1,0,983,2,
-group,8,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,5,bf1a4c1c9f,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact>),1,1,0,950,2,
+group,6,40e7ce5c01,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact>),1,1,0,954,2,
+group,7,379fddad3b,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact>),1,1,0,986,2,
+group,8,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1587,0
 group,9,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
 group,10,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,781,0
-group,11,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,11,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,501,0
 group,12,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,29,478,
 group,13,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
 group,14,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
 group,15,9cc55ccd4c,IN-3d,debt,DebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,96,153,
 group,16,36e3053401,IN-3d,debt,LoansPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,127,106,
-group,17,14480faa7d,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,169,72,
-group,18,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,172,70,
-group,19,8fe1056b59,IN-3d,debt,ConvertibleDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,195,61,
-group,20,b966a120b4,IN-2,current_assets,AssetsCurrent,"blank, while the filing reports zero (<fact>)",1,0,1,391,18,
-group,21,134e12ed23,IN-2,revenue,Revenues,"blank, while the filing reports zero (<fact>)",1,0,1,441,14,
-group,22,5873ea4e37,IN-2,total_assets,Assets,"blank, while the filing reports zero (<fact>)",1,0,1,500,11,
-group,23,78eaa301cf,IN-2,da,Depreciation,"blank, while the filing reports zero (<tag>)",1,0,1,588,8,
+group,17,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,173,70,
+group,18,8fe1056b59,IN-3d,debt,ConvertibleDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,195,61,
+group,19,b966a120b4,IN-2,current_assets,AssetsCurrent,"blank, while the filing reports zero (<fact>)",1,0,1,391,18,
+group,20,134e12ed23,IN-2,revenue,Revenues,"blank, while the filing reports zero (<fact>)",1,0,1,441,14,
+group,21,5873ea4e37,IN-2,total_assets,Assets,"blank, while the filing reports zero (<fact>)",1,0,1,500,11,
+group,22,78eaa301cf,IN-2,da,Depreciation,"blank, while the filing reports zero (<tag>)",1,0,1,588,8,
+group,23
 group,24
 group,25
 group,26

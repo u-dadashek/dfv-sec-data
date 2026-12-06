@@ -3,16 +3,16 @@ meta,ticker,,LUCY
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,57619067.406042054
-meta,fingerprint_rows,,78210989.144643486
-meta,fingerprint_cols,,827262260.50022733
-meta,sha256,,2cabe5349216cdeda243ea3f56b74b56304963fc69c705f14c05f026a1890c44
+meta,fingerprint,,57636712.406042054
+meta,fingerprint_rows,,78306393.144643486
+meta,fingerprint_cols,,827368130.50022733
+meta,sha256,,3c01ab47db4706f40d6577e91274b36e75e00b8848704628a4d548ea030931ff
 meta,rows,,6
 meta,status,,R
-meta,counts,,350;8;10
-meta,insider_as_of,,2026-12-05
-meta,checked_at,,2026-12-05
-meta,run_id,,2026-12-05-1f6a3854c627
+meta,counts,,350;5;10
+meta,insider_as_of,,2026-12-06
+meta,checked_at,,2026-12-06
+meta,run_id,,2026-12-06-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,,,,,,,,,,,2021,2022,2023,2024,2025,TTM
@@ -118,7 +118,7 @@ panel,C27,over_price,,,G
 panel,C28,over_price,,,G
 panel,C30,over_price,0.366961029528149,,G
 panel,C31,over_price,0.7721822676840678,,G
-panel,C34,over_ev,,,A
+panel,C34,over_ev,,,G
 panel,C35,over_price,-5.933333333333334,,R
 panel,C36,over_price,-0.3904412665228311,,G
 panel,C37,over_price,-0.3988893585971865,,G
@@ -244,7 +244,7 @@ panel,AE49,stat_per_adj,,,G
 panel,AF49,stat_per_adj,,,G
 family,IN-2,,152,1,7,R
 family,IN-3a,,,,,N
-family,IN-3b,,0,2,0,A
+family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,,,,N
 family,IN-3e,,,,,N
@@ -263,7 +263,7 @@ family,SU-4,,,,,N
 family,CP-1,,,,,N
 family,CP-2,,,,,N
 family,CP-3,,0,3,0,A
-family,CP-4,,0,1,0,A
+family,CP-4,,,,,N
 family,CP-5,,,,,N
 family,DV-1,,120,0,0,G
 family,RN-3,,1,0,0,G
@@ -281,7 +281,7 @@ insrc,gross_profit,,,,,,,,,,,,,,,,GrossProfit|0001829126-23-002253,GrossProfit|0
 inexp,operating_income,,,,,,,,,,,,,,,,,,,,,
 instat,operating_income,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_income,,,,,,,,,,,,,,,,,,,,,
-inexp,da,,,,,,,,,,,,,,,,498,22101,85257,149386,135342,113574
+inexp,da,,,,,,,,,,,,,,,,7677,32567,85257,149386,135342,113574
 instat,da,,,,,,,,,,,,,,,,G,G,G,G,G,G
 insrc,da,,,,,,,,,,,,,,,,DepreciationDepletionAndAmortization|0001829126-23-002253,DepreciationDepletionAndAmortization|0001829126-23-002253,DepreciationDepletionAndAmortization|0001829126-24-001847,DepreciationDepletionAndAmortization|0001829126-25-002025,DepreciationDepletionAndAmortization|0001829126-26-002695,DepreciationDepletionAndAmortization|
 inexp,interest_expense,,,,,,,,,,,,,,,,39433,105171,3036,,,
@@ -409,8 +409,6 @@ finding,IN-2,R,2023,eps,-10.88799353,-10.71,no reported fact or documented sum o
 finding,IN-2,R,2023,shares_basic,35469.34511,36058.82352941176,"no reported fact or documented sum of facts equals this value; the README selection gives 36,058.8 (WeightedAverageNumberOfSharesOutstandingBasic 2023-01-01..2023-12-31 (10-K 0001829126-25-002025) x split factor 0.0588235)"
 finding,IN-2,R,2023,shares_diluted,608475.4582,618587.9411764706,"no reported fact or documented sum of facts equals this value; the README selection gives 618,588 (WeightedAverageNumberOfDilutedSharesOutstanding 2023-01-01..2023-12-31 (10-K 0001829126-24-001847) x split factor 0.0588235)"
 finding,IN-2,A,2023,shares_outstanding,747416,759837.5882352941,"equals CommonStockSharesOutstanding 2023-12-31 (10-Q 0001829126-24-005415), not the README selection; the README selection gives 759,838 (CommonStockSharesOutstanding 2023-12-31 (10-K 0001829126-24-001847) x split factor 0.0588235)"
-finding,IN-3b,A,2021,da,498,7679,"Depreciation 500 + AmortizationOfIntangibleAssets 7,179 exceed the combined D&A (DepreciationDepletionAndAmortization 2021-01-01..2021-12-31 (10-K 0001829126-23-002253))"
-finding,IN-3b,A,2022,da,22101,32566,"Depreciation 22,100 + AmortizationOfIntangibleAssets 10,466 exceed the combined D&A (DepreciationDepletionAndAmortization 2022-01-01..2022-12-31 (10-K 0001829126-23-002253))"
 finding,CT-5,A,2022,eps,-15.03580058,,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 finding,CT-5,R,2023,eps,-10.88799353,-187.86442149791358,EPS vs net income to common / weighted shares: 94.20% apart
 finding,SU-3,R,2023,shares_diluted,608475.4582,,"diluted 608,475 vs basic 35,469: not the same split basis"
@@ -418,4 +416,3 @@ finding,SU-3,R,2023,shares_outstanding,747416,35469.34511,"shares outstanding 74
 finding,CP-3,A,2022,cash,3591109,79727,cash moved 45x from the prior year
 finding,CP-3,A,2022,equity,4024429,207516,equity moved 19.4x from the prior year
 finding,CP-3,A,2022,total_assets,4689884,824317,total_assets moved 5.69x from the prior year
-finding,CP-4,A,2023,da,,,da changes definition from a combined D&A tag to depreciation + amortization (summed)

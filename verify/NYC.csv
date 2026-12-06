@@ -3,16 +3,16 @@ meta,ticker,,NYC
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,46760826809.184143
-meta,fingerprint_rows,,358936909320.00952
-meta,fingerprint_cols,,1779974121104.1562
-meta,sha256,,5562b22134210bd998c0465a4e0db8e555911b1864698408a1dc517a5fd7101e
+meta,fingerprint,,46754346809.184143
+meta,fingerprint_rows,,358852669320.00952
+meta,fingerprint_cols,,1779701961104.1562
+meta,sha256,,1abe4cfeacf8a8a53dab0b17b409f5bb89757555c028349212f59b4667179fe0
 meta,rows,,13
 meta,status,,R
-meta,counts,,775;42;9
-meta,insider_as_of,,2026-12-05
-meta,checked_at,,2026-12-05
-meta,run_id,,2026-12-05-1f6a3854c627
+meta,counts,,776;41;9
+meta,insider_as_of,,2026-12-06
+meta,checked_at,,2026-12-06
+meta,run_id,,2026-12-06-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,,,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-38357433.33333333,176597333.33333334,G
 panel,AF48,stat_per_adj,57128788.06978337,176597333.33333334,G
 panel,AE49,stat_per_adj,-33956285.71428572,89253571.42857143,G
 panel,AF49,stat_per_adj,32174555.739920087,89253571.42857143,G
-family,IN-2,,357,19,9,R
+family,IN-2,,358,18,9,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -330,7 +330,7 @@ inexp,buybacks,,,,,,,,,0,-2760000,-12488000,-7337000,-10269000,0,0,-183000,0,0,-
 instat,buybacks,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,
 insrc,buybacks,,,,,,,,,PaymentsForRepurchaseOfCommonStock|0001595527-16-000026,PaymentsForRepurchaseOfCommonStock|0001595527-16-000026,PaymentsForRepurchaseOfCommonStock|0001595527-17-000004,PaymentsForRepurchaseOfCommonStock|0001595527-18-000004,PaymentsForRepurchaseOfCommonStock|0001595527-19-000005,PaymentsForRepurchaseOfCommonStock|0001595527-20-000004,PaymentsForRepurchaseOfCommonStock|0001595527-21-000007,PaymentsForRepurchaseOfCommonStock|0001595527-22-000007,PaymentsForRepurchaseOfCommonStock|0001595527-23-000013,PaymentsForRepurchaseOfCommonStock|0001595527-24-000006,PaymentsForRepurchaseOfCommonStock|0001628280-25-013880,PaymentsForRepurchaseOfCommonStock|0001628280-26-025292,
 inexp,issuance,,,,,,,,,503420000,230600000,0,0,,0,0,5269000,0,0,,,
-instat,issuance,,,,,,,,,A,G,G,G,,A,G,G,G,G,,,
+instat,issuance,,,,,,,,,G,G,G,G,,A,G,G,G,G,,,
 insrc,issuance,,,,,,,,,ProceedsFromIssuanceOfCommonStock|0001595527-15-000008,ProceedsFromIssuanceOfCommonStock|0001595527-16-000026,ProceedsFromIssuanceOfCommonStock|0001595527-17-000004,ProceedsFromIssuanceOfCommonStock|0001595527-18-000004,,ProceedsFromIssuanceOfCommonStock|0001595527-22-000007,ProceedsFromIssuanceOfCommonStock|0001595527-22-000007,ProceedsFromIssuanceOfCommonStock|0001595527-22-000007,ProceedsFromIssuanceOfCommonStock|0001595527-23-000013,ProceedsFromIssuanceOfCommonStock|0001595527-24-000006,,,
 inexp,ebitda,,,,,,,,,-4520000,4346000,12881000,17427000,18428000,25581000,9138000,10671000,1721000,-60570000,-102807000,17215000,6075000
 instat,ebitda,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
@@ -401,7 +401,6 @@ insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,229300000,593902000,750009500,767027000,767096000,837549000,881601000,842448500,806753000,742313500,600619000,476113000,448229000
 instat,assets_avg,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2014,issuance,509900000,503420000,"equals ProceedsFromIssuanceOfCommonStock 2013-12-19..2014-12-31 (10-K 0001595527-15-000008), not the README selection; the README selection gives 5.0342e+08 (ProceedsFromIssuanceOfCommonStock 2014-01-01..2014-12-31 (10-K 0001595527-15-000008))"
 finding,IN-2,R,2014,shares_outstanding,1028450.6,2571126.5,no reported fact or documented sum of facts equals this value; the README selection gives 2.57113e+06 (CommonStockSharesOutstanding 2014-12-31 (10-K 0001595527-15-000008) x split factor 0.125)
 finding,IN-2,A,2015,long_term_debt,,96000000,"blank, but the filing reports it: the README selection gives 9.6e+07 (debt - short-term debt)"
 finding,IN-2,R,2015,shares_outstanding,1520523.35,3801308.375,no reported fact or documented sum of facts equals this value; the README selection gives 3.80131e+06 (CommonStockSharesOutstanding 2015-12-31 (10-K 0001595527-16-000026) x split factor 0.125)

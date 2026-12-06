@@ -3,9 +3,9 @@ meta,ticker,BANC
 meta,layout_version,1
 meta,verify_counts,1121;81;7
 meta,verify_status,R
-meta,groups,35
+meta,groups,36
 meta,red_groups,7
-meta,amber_groups,28
+meta,amber_groups,29
 meta,findings,88
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
@@ -33,12 +33,12 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,1,1,12,949,0
-group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,3,1,2,14,870,1
+group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,3,1,2,14,869,1
 group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,1,1,0,40,374,
 group,4,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,1,1,0,54,297,
 group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,1,1,0,55,290,
 group,6,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",1,1,0,91,170,
-group,7,d58a6ca054,SU-1,buybacks,PaymentsForRepurchaseOfCommonStock,buybacks is positive (<n>); outlays are negative,1,1,0,476,11,
+group,7,d58a6ca054,SU-1,buybacks,PaymentsForRepurchaseOfCommonStock,buybacks is positive (<n>); outlays are negative,1,1,0,475,11,
 group,8,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,15,0,15,1,3734,0
 group,9,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",10,0,10,4,2005,0
 group,10,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",10,0,10,5,1939,0
@@ -48,26 +48,26 @@ group,13,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart
 group,14,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
 group,15,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
 group,16,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,3,0,3,22,581,0
-group,17,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",2,0,2,25,509,0
+group,17,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",2,0,2,26,494,
 group,18,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,27,485,
 group,19,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),2,0,2,29,478,
-group,20,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,33,462,
-group,21,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",4,0,4,34,460,
+group,20,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",4,0,4,33,460,
+group,21,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,34,457,
 group,22,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,37,431,
 group,23,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),2,0,2,41,372,
 group,24,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
-group,25,5796da405e,CT-5,eps,EarningsPerShareBasic,"EPS vs net income to common / weighted shares: <n>% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (<acc>); two-class or participating-security allocations are not income to common / shares",3,0,3,58,271,
-group,26,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,69,226,
+group,25,5796da405e,CT-5,eps,EarningsPerShareBasic,"EPS vs net income to common / weighted shares: <n>% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (<acc>); two-class or participating-security allocations are not income to common / shares",3,0,3,58,272,
+group,26,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,66,236,
 group,27,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
 group,28,21ef1fa578,CT-4,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,79,195,
 group,29,ebbc75221a,IN-2,goodwill_intangibles,,"blank, while the filing reports zero (zero by rule: no goodwill or intangibles reported beside equity)",1,0,1,134,100,
 group,30,8bbf392bf0,CP-3,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,cash moved <n>x from the prior year,1,0,1,136,95,
-group,31,4d66487a64,IN-2,equity,StockholdersEquity,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,164,75,
-group,32,13e62402f4,CP-4,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,235,44,
-group,33,05f892f72f,IN-3d,debt,OtherLongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,292,30,
-group,34,dba5e11f3c,IN-3c,debt,NotesPayable,<tag> and <tag> carry the same <n> and both are counted,2,0,2,488,11,
-group,35,d9f7e9179f,IN-2,dividends_paid,PaymentsOfDividendsCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),2,0,2,709,5,
-group,36
+group,31,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,156,78,
+group,32,4d66487a64,IN-2,equity,StockholdersEquity,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,165,75,
+group,33,13e62402f4,CP-4,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,235,44,
+group,34,05f892f72f,IN-3d,debt,OtherLongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,292,30,
+group,35,dba5e11f3c,IN-3c,debt,NotesPayable,<tag> and <tag> carry the same <n> and both are counted,2,0,2,487,11,
+group,36,d9f7e9179f,IN-2,dividends_paid,PaymentsOfDividendsCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),2,0,2,709,5,
 group,37
 group,38
 group,39

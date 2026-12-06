@@ -37,35 +37,35 @@ group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + C
 group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2102,0
 group,4,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",5,0,5,4,2005,0
 group,5,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",5,0,5,5,1939,0
-group,6,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1584,0
+group,6,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1587,0
 group,7,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
 group,8,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
-group,9,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,889,0
-group,10,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,823,0
+group,9,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,890,0
+group,10,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,825,0
 group,11,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
-group,12,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,25,509,0
-group,13,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,26,501,
+group,12,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,501,0
+group,13,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,26,494,
 group,14,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
-group,15,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,33,462,
-group,16,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,34,460,
+group,15,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,33,460,
+group,16,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,34,457,
 group,17,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,36,448,
 group,18,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,37,431,
 group,19,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,4,0,4,45,354,
 group,20,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,2,0,2,49,321,
 group,21,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
-group,22,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,69,226,
+group,22,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,66,236,
 group,23,9cc55ccd4c,IN-3d,debt,DebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,96,153,
 group,24,4158bc4e33,CP-4,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,cfo changes definition from total operating cash flow to continuing operations only,1,0,1,114,130,
 group,25,41ec26e25d,CP-4,cfo,NetCashProvidedByUsedInOperatingActivities,cfo changes definition from continuing operations only to total operating cash flow,1,0,1,117,125,
-group,26,101cd48207,IN-2,long_term_debt,SecuredDebt,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",3,0,3,191,62,
+group,26,101cd48207,IN-2,long_term_debt,SecuredDebt,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",3,0,3,192,62,
 group,27,12ebf9c1e8,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,219,49,
 group,28,dff7208e17,IN-2,revenue,RealEstateRevenueNet,"equals <tag>, which the README does not list for revenue (undocumented tag)",6,0,6,221,47,
 group,29,b0afa6b29c,CT-6,revenue,,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,315,26,
-group,30,a521b7b605,CT-6,revenue,,four quarters vs the year: <n>% apart,1,0,1,464,12,
+group,30,a521b7b605,CT-6,revenue,,four quarters vs the year: <n>% apart,1,0,1,462,12,
 group,31,ad58def6be,IN-2,debt,NotesPayable,"leaves out <tag> <n>, ... that the README total includes; the README selection gives <n> (<tags>)",1,0,1,606,7,
 group,32,514aef2b74,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,645,6,
 group,33,d383f6b3f4,IN-2,minority_interest,MinorityInterest,"blank, while the filing reports zero (<fact/A>)",1,0,1,903,3,
-group,34,afed237c4b,IN-2,revenue,DisposalGroupIncludingDiscontinuedOperationGrossProfitLoss,"equals <tag>, which the README does not list for revenue (undocumented tag)",1,0,1,1527,1,
+group,34,afed237c4b,IN-2,revenue,DisposalGroupIncludingDiscontinuedOperationGrossProfitLoss,"equals <tag>, which the README does not list for revenue (undocumented tag)",1,0,1,1529,1,
 group,35
 group,36
 group,37

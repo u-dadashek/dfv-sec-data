@@ -33,7 +33,7 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,3,2,1,12,949,0
-group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,4,1,3,14,870,1
+group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,4,1,3,14,869,1
 group,3,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,3,3,0,35,453,
 group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,40,374,
 group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,1,1,0,54,297,
@@ -45,25 +45,25 @@ group,10,c00a8432fb,IN-2,eps,EarningsPerShareBasic,no reported fact or documente
 group,11,f171c76522,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),1,1,0,115,129,
 group,12,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),9,9,0,118,124,
 group,13,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),1,1,0,119,123,
-group,14,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (net income to common / weighted shares),6,6,0,182,66,
-group,15,8a08b728ac,IN-2,revenue,Revenues,"equals <tag>, the smaller of the README pair (it takes the larger complete total); the README selection gives <n> (<fact>)",1,1,0,456,12,
+group,14,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (net income to common / weighted shares),6,6,0,183,66,
+group,15,8a08b728ac,IN-2,revenue,Revenues,"equals <tag>, the smaller of the README pair (it takes the larger complete total); the README selection gives <n> (<fact>)",1,1,0,454,12,
 group,16,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
 group,17,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
 group,18,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
-group,19,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,19,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1587,0
 group,20,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
 group,21,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,856,0
-group,22,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",2,0,2,25,509,0
+group,22,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",2,0,2,26,494,
 group,23,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),5,0,5,29,478,
 group,24,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,30,473,
-group,25,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,33,462,
-group,26,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,34,460,
+group,25,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,33,460,
+group,26,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,34,457,
 group,27,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,36,448,
 group,28,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,37,431,
 group,29,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
 group,30,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,56,289,
 group,31,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,64,246,
-group,32,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,69,226,
+group,32,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,66,236,
 group,33,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,75,217,
 group,34,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
 group,35,050e37093c,IN-2,short_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (short-term debt),2,0,2,102,140,
@@ -71,4 +71,4 @@ group,36,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> i
 group,37,030b1d516a,IN-3d,debt,LongTermNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,129,104,
 group,38,bf1596bfb3,CP-4,interest_expense,InterestExpenseDebt,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,163,76,
 group,39,694fa3814c,IN-3c,debt,LongTermDebt,<tag> and <tag> carry the same <n> and both are counted,1,0,1,170,71,
-group,40,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,172,70,
+group,40,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,173,70,

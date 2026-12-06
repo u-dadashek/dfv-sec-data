@@ -7,26 +7,26 @@ meta,groups,15
 meta,red_groups,0
 meta,amber_groups,15
 meta,findings,44
-meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
+meta,dqc_status,checked
 meta,dqc_ruleset,dqc-us-V31
-meta,dqc_filings,0
-meta,dqc_errors,0
+meta,dqc_filings,2
+meta,dqc_errors,34
 meta,dqc_warnings,0
-dqc,1
-dqc,2
-dqc,3
-dqc,4
-dqc,5
-dqc,6
-dqc,7
-dqc,8
-dqc,9
-dqc,10
-dqc,11
-dqc,12
-dqc,13
-dqc,14
-dqc,15
+dqc,1,DQC.US.0121,"The element us-gaap:OperatingLeasesFutureMinimumPaymentsDueInTwoYears with a value of 1,212,000 has been used in the filing. This element is a transition element and is intended to be used in periods…",0001371285-26-000018,6,6,0,OperatingLeasesFutureMinimumPaymentsDueInTwoYears;OperatingLeasesFutureMinimumPaymentsDueInThreeYears;OperatingLeasesFutureMinimumPaymentsDueInFourYears;OperatingLeasesFutureMinimumPaymentsDueInFiveYears;OperatingLeasesFutureMinimumPaymentsDueThereafter;OperatingLeasesFutureMinimumPaymentsDue,
+dqc,2,DQC.US.0171,"The element us-gaap:HeldToMaturitySecuritiesAmortizedCostBeforeOtherThanTemporaryImpairment with a value of 2,032,000 2,032,000 has been used in the filing. This element was transitioned as part of A…",0001371285-26-000018,6,6,0,CertificatesOfDepositMember;DocumentType;FinancialInstrumentAxis;HeldToMaturitySecuritiesAmortizedCostBeforeOtherThanTemporaryImpairment;InvestmentDurationAxis;ShortTermInvestmentsMember,
+dqc,3,DQC.US.0079,"trup:UnitedStatesMember is an extension member on the axis StatementGeographicalAxis that was reported in the extension taxonomy, but duplicates a concept that exists in the SEC Non-GAAP taxonomies.…",0001371285-26-000018,5,5,0,DocumentType;StatementGeographicalAxis;UnitedStatesMember;CanadaMember;IncomeTaxAuthorityAxis;OregonMember,
+dqc,4,DQC.US.0043,The concept IncreaseDecreaseInAccountsReceivable is included in the calculation of NetCashProvidedByUsedInOperatingActivities. This is in the role 9952156 - Statement - Consolidated Statement of Cash…,0001371285-26-000018,4,4,0,DocumentType;IncreaseDecreaseInAccountsReceivable;NetCashProvidedByUsedInOperatingActivities;IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets;NonmonetaryTransactionGainLossRecognizedOnTransfer;OtherOperatingIncomeExpenseNet,
+dqc,5,DQC.US.0085,"The element us-gaap:DeferredIncomeTaxLiabilitiesNet with a value 1,324,000 does not appear in a calculation defined in the filing. This concept is a balance sheet item and should appear on the balanc…",0001371285-26-000018,2,2,0,DeferredIncomeTaxLiabilitiesNet;DeferredTaxLiabilities,
+dqc,6,DQC.US.0120,The extensible list item OperatingLeaseRightOfUseAssetStatementOfFinancialPositionExtensibleList has a value of OtherAssets. This item refers to the location of this item in the financial statements.…,0001371285-26-000018,2,2,0,DocumentType;OperatingLeaseRightOfUseAssetStatementOfFinancialPositionExtensibleList;OtherAssets;PropertyPlantAndEquipmentNet,
+dqc,7,DQC.US.0099,The following elements are in the presentation linkbase of 9952156 - Statement - Consolidated Statement of Cash Flows but are not included in any calculation relationship in the filing. us-gaap:NetIn…,0001371285-26-000018,1,1,0,AdditionalCashFlowElementsAndSupplementalCashFlowInformationAbstract;CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract;DocumentType;IncomeTaxPaidByIndividualJurisdictionAbstract;IncomeTaxPaidFederalAfterRefundReceivedAbstract;IncomeTaxPaidForeignAfterRefundReceivedAbstract,
+dqc,8,DQC.US.0126,"The statement 9952156 - Statement - Consolidated Statement of Cash Flows includes an inconsistent calculation. The value of the concept us-gaap:NetCashProvidedByUsedInOperatingActivities of 89,488,00…",0001371285-26-000018,1,1,0,DepreciationDepletionAndAmortization;GoodwillImpairmentLoss;IncreaseDecreaseInAccountsPayable;IncreaseDecreaseInAccountsReceivable;IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets;IncreaseDecreaseInUnearnedPremiums,
+dqc,9,DQC.US.0168,The calculation weight between the concept us-gaap:EffectiveIncomeTaxRateContinuingOperations and us-gaap:EffectiveIncomeTaxRateReconciliationTaxCredits is 1 in the extension taxonomy. This weight do…,0001371285-26-000018,1,1,0,EffectiveIncomeTaxRateContinuingOperations;EffectiveIncomeTaxRateReconciliationTaxCredits,
+dqc,10,DQC.US.0170,The filing has not used the element TrdArrAdoptionDate. But has reported a value of true for one of the elements Rule10b51ArrAdoptedFlag or NonRule10b51ArrAdoptedFlag. Please update the filing to inc…,0001371285-26-000018,1,1,0,DocumentType;NonRule10b51ArrAdoptedFlag;Rule10b51ArrAdoptedFlag;TrdArrAdoptionDate,
+dqc,11,DQC.US.0202,The filing has not made any cyber security disclosures. At least one element related to cyber security should be used to report the cyber security disclosures in the filing. Please add cyber security…,0001371285-26-000018,1,1,0,DocumentType,
+dqc,12,DQC.US.0220,The filing has used the StatementTable in the notes in the role 9955575 - Disclosure - Parent-Only Condensed Consolidated Balance Sheet (Details). The StatementTable is not intended to be used in the…,0001371285-26-000018,1,1,0,DocumentType;StatementTable,
+dqc,13,DQC.US.0221,"The filing has reported values for segment facts, but has not reported a value for NumberOfReportableSegments. The filer should report a value for NumberOfReportableSegments even if it only has one s…",0001371285-26-000018,1,1,0,DocumentType;NumberOfReportableSegments;NumberOfReportableSegmentsDisclosedByDefinitionFlag;NumberOfReportableSegmentsNotDisclosedFlag,
+dqc,14,DQC.US.0234,"The filing is missing a value for the concept TaxJurisdictionOfDomicileExtensibleEnumeration. When reporting a tax reconcilation, with a value reported for the concept IncomeTaxReconciliationIncomeTa…",0001371285-26-000018,1,1,0,IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate;TaxJurisdictionOfDomicileExtensibleEnumeration,
+dqc,15,DQC.US.0250,The filer has reported a member us-gaap:PreferredStockMember that is used across different incompatible dimensions. The incompatible dimensions this member is used on are FinancialInstrumentAxis (Fin…,0001371285-26-000018,1,1,0,EquityComponents;FinancialInstrument;FinancialInstrumentAxis;PreferredStockMember;StatementEquityComponentsAxis,
 dqc,16
 dqc,17
 dqc,18
@@ -34,18 +34,18 @@ dqc,19
 dqc,20
 group,1,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,8,0,8,2,2808,0
 group,2,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,856,0
-group,3,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",12,0,12,26,501,
+group,3,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",12,0,12,25,501,0
 group,4,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
 group,5,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
 group,6,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
 group,7,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",1,0,1,48,325,
 group,8,b4e045ed82,IN-2,short_term_debt,LineOfCredit,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,60,260,
-group,9,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),4,0,4,66,234,
-group,10,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,67,231,
+group,9,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),4,0,4,67,234,
+group,10,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,68,231,
 group,11,0612bb670c,IN-3d,debt,LinesOfCreditCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,84,183,
-group,12,948900fd0f,IN-2,debt,LongTermDebtNoncurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,210,53,
+group,12,948900fd0f,IN-2,debt,LongTermDebtNoncurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,211,53,
 group,13,e8503bda6d,IN-2,eps,EarningsPerShareBasic,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,239,43,
-group,14,1bf2f8d7e2,IN-2,debt,LongTermDebtNoncurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",3,0,3,273,34,
+group,14,1bf2f8d7e2,IN-2,debt,LongTermDebtNoncurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",3,0,3,274,34,
 group,15,b8ce858635,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",4,0,4,280,32,
 group,16
 group,17
