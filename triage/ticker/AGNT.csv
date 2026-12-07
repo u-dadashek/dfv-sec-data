@@ -38,19 +38,19 @@ group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,ret
 group,4,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,11,0,11,2,2808,0
 group,5,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",3,0,3,4,2005,0
 group,6,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",3,0,3,5,1939,0
-group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1587,0
+group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1588,0
 group,8,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
 group,9,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
 group,10,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,825,0
 group,11,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,781,0
 group,12,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,770,0
-group,13,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,26,494,
-group,14,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,34,457,
+group,13,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,28,479,
+group,14,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,36,438,
 group,15,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
 group,16,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),5,0,5,50,313,
-group,17,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,312,
+group,17,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,311,
 group,18,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,53,304,
-group,19,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,66,236,
+group,19,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,65,246,
 group,20,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,68,231,
 group,21,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,75,217,
 group,22,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
@@ -58,14 +58,14 @@ group,23,123c11dc60,IN-2,short_term_investments,,"blank, while the filing report
 group,24,a4f8edfb37,CP-4,interest_expense,InterestPaid,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,116,127,
 group,25,0dc1b5e7a8,IN-3c,debt,LineOfCredit,<tag> <n> is counted beside <tag> <n> which may already hold it,1,0,1,144,88,
 group,26,cc19042378,CP-3,debt,LongTermDebtNoncurrent,debt moved <n>x from the prior year,1,0,1,200,57,
-group,27,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",1,0,1,205,55,
-group,28,37c17787bf,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,"blank, while the filing reports zero (<fact>)",1,0,1,293,30,
-group,29,cd03efd55e,IN-3e,interest_expense,InterestExpense,cash interest paid is used while <tag> <n> is reported for the period,1,0,1,338,23,
-group,30,192adf2c3a,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),2,0,2,364,20,
-group,31,c48d095664,IN-2,net_income,ProfitLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,370,20,
-group,32,ed5b1f1398,CP-4,interest_expense,InterestPaid,interest_expense changes definition from cash interest paid to income-statement interest,2,0,2,490,11,
+group,27,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",1,0,1,206,55,
+group,28,37c17787bf,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,"blank, while the filing reports zero (<fact>)",1,0,1,294,30,
+group,29,cd03efd55e,IN-3e,interest_expense,InterestExpense,cash interest paid is used while <tag> <n> is reported for the period,1,0,1,339,23,
+group,30,192adf2c3a,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),2,0,2,365,20,
+group,31,c48d095664,IN-2,net_income,ProfitLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,371,20,
+group,32,ed5b1f1398,CP-4,interest_expense,InterestPaid,interest_expense changes definition from cash interest paid to income-statement interest,2,0,2,491,11,
 group,33,9319e1bc6a,IN-2,operating_income,OperatingIncomeLoss,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (pretax income + interest expense)",1,0,1,506,10,
-group,34,f705df6865,IN-2,interest_expense,InterestExpense,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact> [cash paid])",1,0,1,542,9,
+group,34,f705df6865,IN-2,interest_expense,InterestExpense,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact> [cash paid])",1,0,1,540,9,
 group,35,6be1388b34,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,706,5,
 group,36
 group,37

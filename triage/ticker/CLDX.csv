@@ -3,9 +3,9 @@ meta,ticker,CLDX
 meta,layout_version,1
 meta,verify_counts,1046;28;0
 meta,verify_status,A
-meta,groups,7
+meta,groups,9
 meta,red_groups,0
-meta,amber_groups,7
+meta,amber_groups,9
 meta,findings,28
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
@@ -35,12 +35,12 @@ dqc,20
 group,1,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
 group,2,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
 group,3,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
-group,4,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),10,0,10,9,1135,0
-group,5,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",12,0,12,25,501,0
-group,6,5e3c5f3161,IN-2,income_tax,IncomeTaxExpenseBenefit,"blank, while the filing reports zero (<fact>)",1,0,1,145,88,
-group,7,984add126d,IN-3d,debt,SecuredDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,190,63,
-group,8
-group,9
+group,4,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),8,0,8,9,1119,0
+group,5,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",12,0,12,25,500,0
+group,6,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,65,246,
+group,7,5e3c5f3161,IN-2,income_tax,IncomeTaxExpenseBenefit,"blank, while the filing reports zero (<fact>)",1,0,1,145,88,
+group,8,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,146,88,
+group,9,984add126d,IN-3d,debt,SecuredDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,190,63,
 group,10
 group,11
 group,12

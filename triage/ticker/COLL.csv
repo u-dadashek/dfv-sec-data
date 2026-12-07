@@ -3,9 +3,9 @@ meta,ticker,COLL
 meta,layout_version,1
 meta,verify_counts,924;31;0
 meta,verify_status,A
-meta,groups,21
+meta,groups,22
 meta,red_groups,0
-meta,amber_groups,21
+meta,amber_groups,22
 meta,findings,31
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
@@ -41,19 +41,19 @@ group,6,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense change
 group,7,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
 group,8,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
 group,9,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,30,473,
-group,10,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,34,457,
+group,10,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,36,438,
 group,11,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",3,0,3,43,361,
 group,12,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,49,321,
 group,13,92f7bcc714,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,"blank, while the filing reports zero (<fact>)",1,0,1,63,247,
 group,14,cd754e0ef7,SU-1,issuance,ProceedsFromIssuanceOfCommonStock,issuance is negative,1,0,1,87,180,
 group,15,57eae8ae6f,IN-2,long_term_debt,,"follows the published debt total, which is not the README selection (debt - short-term debt)",1,0,1,92,163,
-group,16,9cc55ccd4c,IN-3d,debt,DebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,96,153,
+group,16,9cc55ccd4c,IN-3d,debt,DebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,95,153,
 group,17,36e3053401,IN-3d,debt,LoansPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,127,106,
 group,18,cd77cb7601,CP-4,da,Depreciation,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,128,104,
-group,19,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,189,63,
-group,20,e8503bda6d,IN-2,eps,EarningsPerShareBasic,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),4,0,4,239,43,
-group,21,13a82fb35c,IN-2,debt,LoansPayableCurrent,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,484,11,
-group,22
+group,19,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,146,88,
+group,20,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,189,63,
+group,21,e8503bda6d,IN-2,eps,EarningsPerShareBasic,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),4,0,4,239,43,
+group,22,13a82fb35c,IN-2,debt,LoansPayableCurrent,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,484,11,
 group,23
 group,24
 group,25

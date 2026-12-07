@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,TBCH
 meta,layout_version,1
-meta,verify_counts,1307;57;18
+meta,verify_counts,1307;54;18
 meta,verify_status,R
 meta,groups,37
 meta,red_groups,13
 meta,amber_groups,24
-meta,findings,75
+meta,findings,72
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,43 +32,43 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,2,0,28,481,
+group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,2,0,27,481,
 group,2,dfa49ceba1,IN-2,tangible_equity,,"blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles)",1,1,0,91,170,
-group,3,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),4,4,0,95,153,
+group,3,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),4,4,0,96,152,
 group,4,f2b87c55f2,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,122,112,
 group,5,4b38201d5f,IN-2,total_assets,Assets,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,133,100,
 group,6,6d0b09a929,IN-2,equity,StockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,141,90,
 group,7,3811b0d9c2,IN-2,current_liabilities,LiabilitiesCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,159,77,
 group,8,919414a163,IN-2,current_assets,AssetsCurrent,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,167,73,
-group,9,d8991033b0,IN-2,receivables,AccountsReceivableNetCurrent,"blank, but the filing reports it: the README selection gives <n> (<tag>)",1,1,0,294,29,
-group,10,1ce7990f7b,IN-2,inventory,InventoryNet,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,305,27,
-group,11,779a7b1765,IN-2,total_liabilities,LiabilitiesAndStockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<tag> - equity)",1,1,0,322,24,
+group,9,d8991033b0,IN-2,receivables,AccountsReceivableNetCurrent,"blank, but the filing reports it: the README selection gives <n> (<tag>)",1,1,0,295,29,
+group,10,1ce7990f7b,IN-2,inventory,InventoryNet,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,306,27,
+group,11,779a7b1765,IN-2,total_liabilities,LiabilitiesAndStockholdersEquity,"blank, but the filing reports it: the README selection gives <n> (<tag> - equity)",1,1,0,323,24,
 group,12,1e328340ec,CP-5,basis,,FY <date>: basis <n> the README gives <n> (<n> break(s)),2,2,0,359,20,
 group,13,f9c8f03933,IN-2,goodwill_intangibles,IntangibleAssetsNetExcludingGoodwill,"blank, but the filing reports it: the README selection gives <n> (<tag>)",1,1,0,688,5,
 group,14,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
 group,15,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,6,0,6,2,2808,0
 group,16,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
-group,17,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1587,0
+group,17,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1588,0
 group,18,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
-group,19,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),6,0,6,9,1135,0
+group,19,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),3,0,3,9,1119,0
 group,20,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1063,0
 group,21,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
 group,22,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,856,0
 group,23,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,825,0
 group,24,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,2,0,2,22,581,0
-group,25,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,501,0
+group,25,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,500,0
 group,26,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
 group,27,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",7,0,7,43,361,
-group,28,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,1,0,1,45,354,
+group,28,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,1,0,1,45,353,
 group,29,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
 group,30,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",7,0,7,48,325,
 group,31,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),4,0,4,50,313,
-group,32,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,156,78,
+group,32,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,146,88,
 group,33,1e1e9bfb41,IN-3c,debt,LinesOfCreditCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,249,40,
 group,34,38267d2860,IN-2,revenue,Revenues,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,646,6,
 group,35,2c1c50222d,CT-5,eps,,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,2,0,2,780,4,
-group,36,e33f4559bd,SU-3,shares_outstanding,CommonStockSharesOutstanding,"accepted by exception EX2 (raw A): shares outstanding <n> is <n>x the weighted count <n> (a cover-page count, dated after the period end)",1,0,1,1711,1,
-group,37,475d7e1f9a,SU-3,shares_outstanding,CommonStockSharesOutstanding,"accepted by exception EX2 (raw R): shares outstanding <n> is <n>x the weighted count <n> (a cover-page count, dated after the period end)",1,0,1,1712,1,
+group,36,e33f4559bd,SU-3,shares_outstanding,CommonStockSharesOutstanding,"accepted by exception EX2 (raw A): shares outstanding <n> is <n>x the weighted count <n> (a cover-page count, dated after the period end)",1,0,1,1708,1,
+group,37,475d7e1f9a,SU-3,shares_outstanding,CommonStockSharesOutstanding,"accepted by exception EX2 (raw R): shares outstanding <n> is <n>x the weighted count <n> (a cover-page count, dated after the period end)",1,0,1,1709,1,
 group,38
 group,39
 group,40

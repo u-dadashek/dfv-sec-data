@@ -32,8 +32,8 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,1,1,14,869,1
-group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,2,0,28,481,
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,1,1,14,870,1
+group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,2,0,27,481,
 group,3,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,1,0,57,285,
 group,4,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
 group,5,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2808,0
@@ -42,23 +42,23 @@ group,7,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the R
 group,8,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",3,0,3,5,1939,0
 group,9,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,7,1548,0
 group,10,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
-group,11,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,4,0,4,13,890,0
+group,11,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,4,0,4,13,889,0
 group,12,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,825,0
 group,13,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,781,0
 group,14,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
 group,15,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
 group,16,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,33,460,
-group,17,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,34,457,
-group,18,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,36,448,
+group,17,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,35,448,
+group,18,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,36,438,
 group,19,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,49,321,
 group,20,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),9,0,9,53,304,
-group,21,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),9,0,9,65,237,
+group,21,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),9,0,9,66,237,
 group,22,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),9,0,9,70,223,
 group,23,bb08b3e6f7,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),9,0,9,72,220,
 group,24,6154daaa78,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,275,34,
 group,25,805235758a,CP-3,debt,ConvertibleNotesPayable,debt moved <n>x from the prior year,1,0,1,347,22,
 group,26,b9661bd9dd,IN-3f,debt,OtherLongTermDebtNoncurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,509,10,
-group,27,2cfba73592,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,1040,2,
+group,27,2cfba73592,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,1036,2,
 group,28
 group,29
 group,30

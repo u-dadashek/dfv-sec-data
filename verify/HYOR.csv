@@ -3,16 +3,16 @@ meta,ticker,,HYOR
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,9354225094.1414661
-meta,fingerprint_rows,,20040125898.123825
-meta,fingerprint_cols,,217668282336.19897
-meta,sha256,,05e352b3c609951145b2b87f3ed33f804a78b8bea4ed58a11e281b0fe32a4918
+meta,fingerprint,,9356730201.5958843
+meta,fingerprint_rows,,20062671865.213596
+meta,fingerprint_cols,,217759301230.19202
+meta,sha256,,7a051fba14e87cc2ead09c44b81b108c7b879a8e7d1bdfaa3c0c6b02332c8cd6
 meta,rows,,15
 meta,status,,R
-meta,counts,,620;21;1
+meta,counts,,622;19;1
 meta,insider_as_of,,
-meta,checked_at,,2026-12-06
-meta,run_id,,2026-12-06-1f6a3854c627
+meta,checked_at,,2026-12-07
+meta,run_id,,2026-12-07-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-20
 grid,5,value,,,,,,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2024,2025,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,,,A
 panel,AF48,stat_per_adj,,,A
 panel,AE49,stat_per_adj,,,A
 panel,AF49,stat_per_adj,,,A
-family,IN-2,,236,8,1,R
+family,IN-2,,238,6,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,1,0,A
 family,IN-3c,,,,,N
@@ -366,10 +366,10 @@ inexp,short_term_debt,,,,,,,,,,,,59263,41791,,,,50310,59169,,0,0
 instat,short_term_debt,,,,,,,,,,,,G,G,,,,G,G,,G,A
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,,,,,,,,0,845036,,,,0,0,,0,370200
-instat,long_term_debt,,,,,,,,,,,,G,A,,,,G,G,,G,A
+instat,long_term_debt,,,,,,,,,,,,G,G,,,,G,G,,G,A
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,,,,,,,,59263,886827,,,,50310,59169,,0,370200
-instat,debt,,,,,,,,,,,,G,A,,,,G,G,,G,G
+instat,debt,,,,,,,,,,,,G,G,,,,G,G,,G,G
 insrc,debt,,,,,,,,,,,,ShortTermBankLoansAndNotesPayable|0001493152-13-001227,ShortTermBorrowings+NotesPayable|0001493152-14-002712;0001493152-14-002708,,,,LinesOfCreditCurrent|0001493152-17-011092,LinesOfCreditCurrent|0001493152-17-012724,,ConvertibleNotesPayable|0001493152-26-036296,ConvertibleNotesPayable|0001493152-26-053390
 inexp,preferred_stock,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_stock,,,,,,,,,,,,,,,,,,,,,
@@ -406,11 +406,9 @@ finding,IN-2,A,2010,cfi,,0,"blank, while the filing reports zero (NetCashProvide
 finding,IN-2,A,2010,da,,0,"blank, while the filing reports zero (Depreciation + AmortizationOfIntangibleAssets)"
 finding,IN-2,R,2010,ebitda,,-179259,"blank, but the filing reports it: the README selection gives -179,259 (operating income + D&A)"
 finding,IN-2,A,2010,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2010-01-01..2010-12-31 (10-Q 0001144204-11-065924))"
-finding,IN-2,A,2011,debt,51791,886827,"a sum of reported debt balances (ShortTermBorrowings + NotesPayable), not the README composition; the README selection gives 886,827 (ShortTermBorrowings + NotesPayable)"
-finding,IN-2,A,2011,long_term_debt,10000,845036,"equals NotesPayable, which the README does not list for long_term_debt (undocumented tag); the README selection gives 845,036 (debt - short-term debt)"
 finding,IN-2,A,TTM,long_term_debt,,370200,"blank, but the filing reports it: the README selection gives 370,200 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2011,debt,51791,54291,"NotesPayableCurrent 2,500 is reported at this date but not in debt (ShortTermBorrowings + NotesPayable)"
+finding,IN-3b,A,2011,debt,886827,889327,"NotesPayableCurrent 2,500 is reported at this date but not in debt (ShortTermBorrowings + NotesPayable)"
 finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:49945>22929:0001493152-14-002712
 finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:49340>2765:0001493152-15-000041; NotesPayableCurrent:12500>2765:0001493152-15-000041
 finding,IN-3f,A,2014,debt,,,same-filing debt composition unresolved; total and split withheld: LinesOfCreditCurrent:47488>0:0001493152-15-001051; NotesPayableCurrent:2500>0:0001493152-15-001051

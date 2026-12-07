@@ -35,30 +35,30 @@ dqc,20
 group,1,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,1,0,38,429,
 group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,5,0,5,1,3734,0
 group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
-group,4,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1587,0
+group,4,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1588,0
 group,5,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
 group,6,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,825,0
 group,7,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,781,0
 group,8,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,770,0
 group,9,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
-group,10,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,501,0
+group,10,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,500,0
 group,11,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),4,0,4,29,478,
-group,12,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,34,457,
+group,12,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,36,438,
 group,13,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,37,431,
 group,14,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,64,246,
 group,15,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,71,221,
 group,16,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
-group,17,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,120,120,
-group,18,f0860a9e2b,CT-6,revenue,SalesRevenueNet,four quarters vs the year: <n>% apart,1,0,1,204,55,
+group,17,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,117,125,
+group,18,f0860a9e2b,CT-6,revenue,SalesRevenueNet,four quarters vs the year: <n>% apart,1,0,1,205,55,
 group,19,91ec99b778,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,215,51,
-group,20,54841724ef,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,256,38,
+group,20,54841724ef,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,257,38,
 group,21,d255e3eb13,IN-2,total_assets,Assets,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,272,35,
 group,22,29c2bf52be,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,273,35,
-group,23,6c5447b6e3,IN-2,receivables,AccountsReceivableNetCurrent,blank; only a filing after the year's own 10-K reports <n> (<tag>) (D11),1,0,1,303,28,
-group,24,f939abb769,IN-2,current_assets,AssetsCurrent,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,313,27,
-group,25,7650b929db,IN-2,current_liabilities,LiabilitiesCurrent,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,331,24,
-group,26,9bcbc22faf,IN-2,total_liabilities,Liabilities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,332,24,
-group,27,f2dbd559f2,CP-4,interest_expense,InterestAndDebtExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,368,20,
+group,23,6c5447b6e3,IN-2,receivables,AccountsReceivableNetCurrent,blank; only a filing after the year's own 10-K reports <n> (<tag>) (D11),1,0,1,304,28,
+group,24,f939abb769,IN-2,current_assets,AssetsCurrent,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,314,27,
+group,25,7650b929db,IN-2,current_liabilities,LiabilitiesCurrent,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,332,24,
+group,26,9bcbc22faf,IN-2,total_liabilities,Liabilities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,333,24,
+group,27,f2dbd559f2,CP-4,interest_expense,InterestAndDebtExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,369,20,
 group,28,bff5c0803e,IN-2,preferred_stock,PreferredStockValue,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,591,8,
 group,29
 group,30

@@ -32,25 +32,25 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,1,1,28,481,
+group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,2,1,1,27,481,
 group,2,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),9,9,0,85,182,
 group,3,be6142d4ee,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),4,4,0,104,139,
-group,4,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),4,4,0,118,124,
-group,5,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,119,123,
+group,4,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),4,4,0,119,124,
+group,5,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,120,123,
 group,6,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,124,110,
-group,7,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,149,82,
-group,8,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,152,80,
+group,7,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,150,82,
+group,8,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,153,80,
 group,9,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (net income to common / weighted shares),1,1,0,183,66,
 group,10,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
 group,11,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",6,0,6,4,2005,0
 group,12,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",6,0,6,5,1939,0
-group,13,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1587,0
+group,13,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1588,0
 group,14,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
 group,15,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1063,0
 group,16,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,961,0
 group,17,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,12,949,0
-group,18,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,0,2,14,869,1
-group,19,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,26,494,
+group,18,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,0,2,14,870,1
+group,19,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,28,479,
 group,20,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,30,473,
 group,21,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,49,321,
 group,22,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
@@ -61,9 +61,9 @@ group,26,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart
 group,27,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,107,139,
 group,28,4158bc4e33,CP-4,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,cfo changes definition from total operating cash flow to continuing operations only,1,0,1,114,130,
 group,29,436857b7a8,IN-2,long_term_debt,ConvertibleNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,132,102,
-group,30,3f13c6ca9c,CP-3,debt,NotesPayable,debt moved <n>x from the prior year,1,0,1,162,76,
-group,31,44e12cbb2e,CT-6,net_income,ProfitLoss,four quarters vs the year: <n>% apart,1,0,1,212,52,
-group,32,8205fc7cf9,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,four quarters vs the year: <n>% apart,1,0,1,439,14,
+group,30,3f13c6ca9c,CP-3,debt,NotesPayable,debt moved <n>x from the prior year,1,0,1,163,76,
+group,31,44e12cbb2e,CT-6,net_income,ProfitLoss,four quarters vs the year: <n>% apart,1,0,1,213,51,
+group,32,8205fc7cf9,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,four quarters vs the year: <n>% apart,1,0,1,440,14,
 group,33,669a6f9b61,IN-2,short_term_debt,DebtInstrumentFaceAmount,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,698,5,
 group,34
 group,35

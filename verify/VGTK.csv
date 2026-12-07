@@ -3,16 +3,16 @@ meta,ticker,,VGTK
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,2201580020.6168952
-meta,fingerprint_rows,,9253932800.437048
-meta,fingerprint_cols,,92423414083.637543
-meta,sha256,,8b0674f724ede70dca07d177ef42373ff6a75999406a98c64f32a12859bc5b2c
+meta,fingerprint,,2213472124.6168952
+meta,fingerprint_rows,,9337177528.437048
+meta,fingerprint_cols,,92916936399.637543
+meta,sha256,,6ab6e298bd9bfec022fcc53a5c57a2ffe1b73ba835d3ced62397f615b8a634f3
 meta,rows,,17
 meta,status,,R
-meta,counts,,974;71;47
+meta,counts,,973;72;47
 meta,insider_as_of,,
-meta,checked_at,,2026-12-06
-meta,run_id,,2026-12-06-1f6a3854c627
+meta,checked_at,,2026-12-07
+meta,run_id,,2026-12-07-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2020,2021,2022,2023,2024,2025,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-6912904.047619048,9714899.666666666,G
 panel,AF48,stat_per_adj,1681481.3037470684,9714899.666666666,G
 panel,AE49,stat_per_adj,-6912904.047619048,7075656.285714285,G
 panel,AF49,stat_per_adj,193940.3365110178,7075656.285714285,G
-family,IN-2,,474,16,28,R
+family,IN-2,,473,17,28,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,7,0,A
 family,IN-3c,,0,1,0,A
@@ -372,7 +372,7 @@ inexp,debt,,,,,90841,22102383,1125000,7223511,,8095551,44427344,35938970,0,73397
 instat,debt,,,,,G,G,G,G,,G,G,G,G,G,A,G,G,G,G,G,G
 insrc,debt,,,,,NotesPayableCurrent+LongTermNotesPayable|0001432093-12-000511,LongTermDebtCurrent+LongTermNotesPayable+SecuredDebt|0001214782-13-000108;0001432093-12-000511;0001214782-13-000266,LongTermDebt|0001214782-13-000341,NotesPayableCurrent+LongTermNotesPayable|0001580695-14-000371,,LongTermDebt|0001580695-16-000854,LongTermDebt|0001580695-17-000318,LongTermDebt|0001580695-18-000342,ShortTermBorrowings+LongTermNotesPayable|0001580695-20-000079;0001477932-22-004224,LongTermDebtNoncurrent|0001580695-20-000260,LongTermDebt|0001477932-22-004242,LongTermDebt|0001477932-22-004240,LongTermDebtCurrent+LongTermDebtNoncurrent|0001477932-23-005899;0001477932-23-001554,LongTermDebt|0001477932-24-001445,LongTermDebt|0001477932-25-003509,LongTermDebt|0001477932-26-001710,LongTermDebt|0001477932-26-006785
 inexp,preferred_stock,,,,,0,8262354,3095600,3095600,773900,773900,,,28248946,39389202,0,,,,,,
-instat,preferred_stock,,,,,G,G,G,G,G,G,,,G,G,G,,,,,,
+instat,preferred_stock,,,,,G,G,G,G,G,G,,,G,G,A,,,,,,
 insrc,preferred_stock,,,,,PreferredStockValueOutstanding|0001432093-12-000075,PreferredStockValue|0001432093-12-000511,PreferredStockValue|0001214782-13-000266,PreferredStockValue|0001580695-14-000371,PreferredStockValue|0001214782-15-000065,PreferredStockValue|0001580695-16-000544,,,PreferredStockValue|0001477932-22-004224,PreferredStockValue|0001477932-22-004224,PreferredStockValue|0001477932-22-004235,,,,,,
 inexp,minority_interest,,,,,,,,,,,,,,,,,10176510,9804663,7686763,6405516,6253312
 instat,minority_interest,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -431,6 +431,7 @@ finding,IN-2,R,2020,eps,-2.2,-275,rescaled by 125 with no split or unit slip in 
 finding,IN-2,A,2020,income_tax,,0,"blank, while the filing reports zero (IncomeTaxExpenseBenefit 2019-04-01..2020-03-31 (10-K/A 0001477932-22-004224))"
 finding,IN-2,A,2020,long_term_debt,,7339719,"blank, but the filing reports it: the README selection gives 7.33972e+06 (debt - short-term debt)"
 finding,IN-2,A,2020,long_term_debt,0,18000000,"follows the published debt total, which is not the README selection (debt - short-term debt)"
+finding,IN-2,A,2020,preferred_stock,5946052,0,"equals PreferredStockValue 2020-12-31 (10-Q/A 0001477932-22-004232), not the README selection; the README selection gives 0 (PreferredStockValue 2020-12-31 (10-Q/A 0001477932-22-004235))"
 finding,IN-2,R,2020,shares_basic,5274055,42192.44,"rescaled by 125 with no split or unit slip in the SEC filings; the README selection gives 42,192.4 (WeightedAverageNumberOfSharesOutstandingBasic 2019-04-01..2020-03-31 (10-K 0001580695-20-000260) x split factor 0.02)"
 finding,IN-2,R,2020,shares_diluted,5274055,42192.44,"rescaled by 125 with no split or unit slip in the SEC filings; the README selection gives 42,192.4 (WeightedAverageNumberOfDilutedSharesOutstanding 2019-04-01..2020-03-31 (10-K 0001580695-20-000260) x split factor 0.02)"
 finding,IN-2,R,2020,shares_outstanding,1250000,500000,"no reported fact or documented sum of facts equals this value; the README selection gives 500,000 (CommonStockSharesOutstanding 2020-12-31 (10-K/A 0001477932-22-004240) x split factor 0.02)"

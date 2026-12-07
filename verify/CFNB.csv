@@ -3,16 +3,16 @@ meta,ticker,,CFNB
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,26200933666.12183
-meta,fingerprint_rows,,111781794540.92761
-meta,fingerprint_cols,,889561865015.05249
-meta,sha256,,28ce8b9aef39d58d504b7420d6c2df007be346c15dcb4cbb043f503d5fb4ee34
+meta,fingerprint,,26706226666.174438
+meta,fingerprint_rows,,115318845541.29587
+meta,fingerprint_cols,,911289464017.63025
+meta,sha256,,f8dace9a951a6e8186666ab612475f96440e1c0b862b87ee6d949d4d866dce7d
 meta,rows,,9
 meta,status,,A
-meta,counts,,542;12;0
+meta,counts,,543;11;0
 meta,insider_as_of,,
-meta,checked_at,,2026-12-06
-meta,run_id,,2026-12-06-1f6a3854c627
+meta,checked_at,,2026-12-07
+meta,run_id,,2026-12-07-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2017-09-27
 grid,5,value,,,,,,,,,,,,2010,2011,2012,2013,2014,2015,2016,2017,TTM
@@ -20,7 +20,7 @@ grid,6,value,,,,,,,,,,,,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30,06-30
 grid,7,value,,,,,,,,,,,,10.197178,10.303151,10.419961,10.446347,10.453107,10.459924,10.399393,10.279818,10.283807
 grid,8,value,,,,,,,,,,,,30010000,30048000,26582000,23570000,22268000,27769000,26377000,29458000,29458000
 grid,9,value,,,,,,,,,,,,,,28880000,26733333.333333332,24140000,24535666.666666668,25471333.333333332,27868000,27868000
-grid,10,value,,,,,,,,,,,,,,,,,0.04220061384666667,0.03802475613,0.03723022087333333,0.03723022087333333
+grid,10,value,,,,,,,,,,,,,,,,0.04561123592333333,0.04220061384666667,0.03802475613,0.03723022087333333,0.03723022087333333
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
 grid,13,value,,,,,,,,,,,,,,,,,,,0.06820299226666666,0.06820299226666666
@@ -68,7 +68,7 @@ gstat,6,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,8,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
 gstat,9,,,,,,,,,,,,,,,G,G,G,G,G,G,G
-gstat,10,,,,,,,,,,,,,,,,,,G,G,G,G
+gstat,10,,,,,,,,,,,,,,,,,G,G,G,G,G
 gstat,11,,,,,,,,,,,,,,,,,,,,,
 gstat,12,,,,,,,,,,,,,,,,,,,,,
 gstat,13,,,,,,,,,,,,,,,,,,,,G,G
@@ -170,8 +170,8 @@ panel,AE8,stat,27010250,30048000,G
 panel,AF8,stat,2920427.207007319,30048000,G
 panel,AE9,stat,26271388.88888889,28880000,G
 panel,AF9,stat,1884836.903249682,28880000,G
-panel,AE10,stat,0.039151863616666664,0.04220061384666667,G
-panel,AF10,stat,0.0026700149891368415,0.04220061384666667,G
+panel,AE10,stat,0.040766706693333335,0.04561123592333333,G
+panel,AF10,stat,0.003896604420583388,0.04561123592333333,G
 panel,AE11,stat,,,G
 panel,AF11,stat,,,G
 panel,AE12,stat,,,G
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-40278500,94038333.33333333,G
 panel,AF48,stat_per_adj,38567694.213191204,94038333.33333333,G
 panel,AE49,stat_per_adj,-35808857.14285714,41924571.428571425,G
 panel,AF49,stat_per_adj,8648926.086456025,41924571.428571425,G
-family,IN-2,,233,2,0,A
+family,IN-2,,234,1,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -399,10 +399,9 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,489008500,505293000,522537000,569226500,655312000,809625000,801880500,801880500
-instat,assets_avg,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
+instat,assets_avg,,,,,,,,,,,,,,A,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2011,assets_avg,,489008500,"blank, but the filing reports it: the README selection gives 4.89008e+08 ((Assets 2010-06-30 + Assets 2011-06-30) / 2)"
-finding,IN-2,A,2012,assets_avg,,505293000,"blank, but the filing reports it: the README selection gives 5.05293e+08 ((Assets 2011-06-30 + Assets 2012-06-30) / 2)"
 finding,IN-3e,A,2010,interest_expense,4976000,21922000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 21,922,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2011,interest_expense,3619000,22179000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 22,179,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2012,interest_expense,3063000,20724000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 20,724,000 is reported for the period (not an expense tag the README lists)"

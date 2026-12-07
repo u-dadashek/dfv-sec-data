@@ -33,19 +33,19 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,12,949,0
-group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,35,453,
+group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,34,453,
 group,3,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,85,182,
-group,4,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,1,1,0,101,140,
+group,4,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,1,1,0,100,141,
 group,5,be6142d4ee,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,104,139,
-group,6,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),3,3,0,118,124,
-group,7,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),2,2,0,119,123,
+group,6,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),3,3,0,119,124,
+group,7,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),2,2,0,120,123,
 group,8,19f45bf6a6,IN-2,goodwill_intangibles,Goodwill,"zero, but goodwill or intangibles are reported; the README selection gives <n> (<tags>)",1,1,0,595,7,
 group,9,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,4,0,4,1,3734,0
 group,10,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,5,0,5,2,2808,0
 group,11,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
 group,12,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
 group,13,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
-group,14,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1587,0
+group,14,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1588,0
 group,15,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,7,1548,0
 group,16,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
 group,17,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,3,0,3,10,1063,0
@@ -62,13 +62,13 @@ group,27,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share b
 group,28,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,56,289,
 group,29,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
 group,30,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,64,246,
-group,31,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,65,237,
+group,31,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,66,237,
 group,32,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,67,234,
 group,33,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,70,223,
 group,34,bb08b3e6f7,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),1,0,1,72,220,
 group,35,997937a04c,CP-3,cash,Cash,cash moved <n>x from the prior year,1,0,1,74,217,
 group,36,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
-group,37,b263967e63,CP-2,net_income,ProfitLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,208,54,
-group,38,48bdaeb064,IN-2,income_tax,IncomeTaxExpenseBenefit,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),2,0,2,342,23,
-group,39,1d88124553,IN-3b,debt,LongTermNotesPayable,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,408,16,
-group,40,ea31833ee1,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,524,10,
+group,37,b263967e63,CP-2,net_income,ProfitLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,209,54,
+group,38,48bdaeb064,IN-2,income_tax,IncomeTaxExpenseBenefit,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),2,0,2,343,23,
+group,39,1d88124553,IN-3b,debt,LongTermNotesPayable,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,410,16,
+group,40,ea31833ee1,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,523,10,

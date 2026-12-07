@@ -9,10 +9,10 @@ meta,fingerprint_cols,,38532070886741.125
 meta,sha256,,723ff7c1943eed239d004f1c364e865c13f7342867e9438fec4abacff074f619
 meta,rows,,16
 meta,status,,R
-meta,counts,,959;86;2
+meta,counts,,959;83;2
 meta,insider_as_of,,
-meta,checked_at,,2026-12-06
-meta,run_id,,2026-12-06-1f6a3854c627
+meta,checked_at,,2026-12-07
+meta,run_id,,2026-12-07-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-09
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,8 +92,8 @@ gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,,,,
 gstat,33,,,,,,,,,,,,,,,R,R,A,A,A,A,G
-gstat,34,,,,,,,,A,,,,,A,A,A,A,G,G,G,G,G
-gstat,35,,,,,,,,,,,,,,,,,A,A,A,A,G
+gstat,34,,,,,,,,A,,,,,A,G,G,G,G,G,G,G,G
+gstat,35,,,,,,,,,,,,,,,,,A,G,G,G,G
 gstat,36,,,,,,,,,,,,,,,A,A,A,A,A,G,
 gstat,37,,,,,,,,G,,,,,A,A,A,A,A,A,G,G,G
 gstat,38,,,,,,,,,,,,,,,,,A,A,A,A,A
@@ -244,7 +244,7 @@ panel,AE49,stat_per_adj,394142857.14285713,446428571.4285714,G
 panel,AF49,stat_per_adj,50704962.25497965,446428571.4285714,G
 family,IN-2,,527,10,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,18,0,A
+family,IN-3b,,0,15,0,A
 family,IN-3c,,,,,N
 family,IN-3d,,0,5,0,A
 family,IN-3e,,,,,N
@@ -424,9 +424,6 @@ finding,IN-3b,A,2014,debt,4069000000,4283000000,"LongTermDebtCurrent 214,000,000
 finding,IN-3b,A,2015,da,265000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 55,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2015-01-01..2015-12-31 (10-K 0001567683-16-000031)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3b,A,2015,debt,4863000000,5329000000,"LongTermDebtNoncurrent 5,329,000,000 is reported at this date, more than the whole debt total (LongTermDebt); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2016,da,297000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 70,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2016-01-01..2016-12-31 (10-K 0001567683-17-000010)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2017,da,334000000,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 71,000,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2017-01-01..2017-12-31 (10-K 0001567683-18-000008)); no Depreciation fact shows whether it is inside (D13)"
-finding,IN-3b,A,2018,da,331000000,401000000,"Depreciation 330,000,000 + AmortizationOfIntangibleAssets 71,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2018-01-01..2018-12-31 (10-K 0001567683-19-000014))"
-finding,IN-3b,A,2019,da,396000000,468000000,"Depreciation 395,000,000 + AmortizationOfIntangibleAssets 73,000,000 exceed the combined D&A (DepreciationDepletionAndAmortization 2019-01-01..2019-12-31 (10-K 0001567683-20-000008))"
 finding,IN-3b,A,2019,debt,6780000000,6858000000,"LongTermDebt 6,858,000,000 is reported at this date, more than the whole debt total (LongTermDebtCurrent + LongTermDebtNoncurrent); later-only evidence, incompatible with the selected debt vintage; completeness unresolved"
 finding,IN-3b,A,2023,debt,8099000000,9209000000,"DebtCurrent 1,110,000,000 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3d,A,2020,debt,7043000000,,"LongTermDebt at 2020-12-31 is not reported again by the next 10-K (filed 2022-02-28), whose comparative balance sheet re-reports 74 other balances at that date"

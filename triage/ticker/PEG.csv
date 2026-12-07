@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,PEG
 meta,layout_version,1
-meta,verify_counts,1327;20;0
+meta,verify_counts,1327;19;0
 meta,verify_status,A
-meta,groups,13
+meta,groups,14
 meta,red_groups,0
-meta,amber_groups,13
-meta,findings,20
+meta,amber_groups,14
+meta,findings,19
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -34,18 +34,18 @@ dqc,19
 dqc,20
 group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
 group,2,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2102,0
-group,3,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),5,0,5,9,1135,0
+group,3,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),3,0,3,9,1119,0
 group,4,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,781,0
 group,5,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
-group,6,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,501,0
+group,6,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,500,0
 group,7,b63ce8e7ea,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,31,464,
-group,8,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,111,133,
-group,9,31f249457d,IN-2,operating_income,OperatingIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,174,70,
-group,10,14435f4f71,IN-2,income_tax,IncomeTaxExpenseBenefit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,179,68,
-group,11,6e6dcb5632,IN-2,interest_expense,InterestExpense,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,240,43,
-group,12,c58675a735,IN-3b,debt,LongTermDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tags>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",2,0,2,247,40,
-group,13,6d72d63a12,IN-2,revenue,Revenues,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,308,27,
-group,14
+group,8,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,111,134,
+group,9,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,146,88,
+group,10,31f249457d,IN-2,operating_income,OperatingIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,175,69,
+group,11,14435f4f71,IN-2,income_tax,IncomeTaxExpenseBenefit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,180,67,
+group,12,6e6dcb5632,IN-2,interest_expense,InterestExpense,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,240,43,
+group,13,c58675a735,IN-3b,debt,LongTermDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tags>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",2,0,2,247,40,
+group,14,6d72d63a12,IN-2,revenue,Revenues,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,309,27,
 group,15
 group,16
 group,17
