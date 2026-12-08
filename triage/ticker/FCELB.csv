@@ -32,21 +32,21 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,1,1,12,949,0
+group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,1,1,12,950,0
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,2,2,0,34,453,
-group,3,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,2,2,0,38,429,
+group,3,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,2,2,0,37,429,
 group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,40,374,
 group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,297,
 group,6,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,2,2,0,55,290,
-group,7,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
+group,7,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3736,0
 group,8,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,10,0,10,2,2808,0
-group,9,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2102,0
+group,9,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2103,0
 group,10,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1588,0
-group,11,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,3,0,3,13,889,0
-group,12,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",10,0,10,15,856,0
+group,11,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,3,0,3,13,890,0
+group,12,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",10,0,10,15,858,0
 group,13,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),2,0,2,20,671,0
 group,14,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",5,0,5,24,543,0.2
-group,15,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,30,473,
+group,15,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,29,474,
 group,16,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,39,380,
 group,17,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,7,0,7,45,353,
 group,18,9798eb304c,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),2,0,2,67,234,
@@ -55,7 +55,7 @@ group,20,f31e5dfd58,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCu
 group,21,2f58a1af9b,IN-3b,debt,LongTermDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,246,40,
 group,22,9ba0599031,CP-3,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,debt moved <n>x from the prior year,2,0,2,252,39,
 group,23,c786086240,IN-3b,debt,LongTermDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,444,14,
-group,24,044b2d7df4,IN-2,preferred_dividends,DividendsPreferredStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,607,7,
+group,24,044b2d7df4,IN-2,preferred_dividends,DividendsPreferredStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,606,7,
 group,25
 group,26
 group,27

@@ -32,17 +32,17 @@ dqc,17,DQC.US.0187,"Property, Plant and Equipment, Gross with a value of 31,039,
 dqc,18,DQC.US.0189,The filing has reported a value for the element us-gaap:DebtInstrumentInterestRateStatedPercentage with a value of 0.0175 using the axis VariableRateAxis in the role 9955535 - Disclosure - Debt and O…,0001051470-25-000089,2,2,0,DebtInstrumentInterestRateStatedPercentage;DebtInstrumentTable;DebtInstrumentVariableInterestRateTypeExtensibleEnumeration;DocumentType;InvestmentVariableInterestRateTypeExtensibleEnumeration;MaximumMember,
 dqc,19,DQC.US.0221,"The filing has reported values for segment facts, but has not reported a value for NumberOfReportableSegments. The filer should report a value for NumberOfReportableSegments even if it only has one s…",0001051470-24-000062,2,2,0,DocumentType;NumberOfReportableSegments;NumberOfReportableSegmentsDisclosedByDefinitionFlag;NumberOfReportableSegmentsNotDisclosedFlag,
 dqc,20,DQC.US.0135,The element us-gaap:DiscontinuedOperationGainLossOnDisposalOfDiscontinuedOperationNetOfTax has been used in the filing but does not appear in the financial statements of the filing. This disclosure s…,0001051470-25-000089,1,1,0,DiscontinuedOperationGainLossOnDisposalOfDiscontinuedOperationNetOfTax;DiscontinuedOperationGainLossOnDisposalStatementOfIncomeOrComprehensiveIncomeExtensibleEnumeration;DiscontinuedOperationGainLossOnDisposalStatementOfIncomeOrComprehensiveIncomeExtensibleEnumerationNotDisclosedFlag;MaximumMember;RangeAxis;SubsequentEventMember,
-group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,6,0,6,1,3734,0
+group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,6,0,6,1,3736,0
 group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2808,0
-group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
+group,3,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2103,0
 group,4,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",14,0,14,8,1468,0
-group,5,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,856,0
+group,5,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,858,0
 group,6,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,17,781,0
 group,7,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
 group,8,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
-group,9,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,36,438,
+group,9,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,38,429,
 group,10,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",15,0,15,39,380,
-group,11,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,311,
+group,11,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,312,
 group,12,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
 group,13,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,71,221,
 group,14,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
@@ -50,9 +50,9 @@ group,15,cc6751c7f3,CP-5,basis_break,,"basis break(s): <date> <acc> first period
 group,16,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
 group,17,703ddd91bd,IN-2,long_term_debt,LongTermDebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",15,0,15,97,149,
 group,18,cd77cb7601,CP-4,da,Depreciation,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,128,104,
-group,19,09bb2696a9,CT-6,net_income,ProfitLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,182,67,
+group,19,09bb2696a9,CT-6,net_income,ProfitLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,183,66,
 group,20,0e7da08034,CT-1,total_assets,TemporaryEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",3,0,3,244,41,
-group,21,eb96b9eb6e,IN-2,net_income,NetIncomeLoss,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,291,30,
+group,21,eb96b9eb6e,IN-2,net_income,NetIncomeLoss,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,290,30,
 group,22
 group,23
 group,24

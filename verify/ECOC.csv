@@ -3,16 +3,16 @@ meta,ticker,,ECOC
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,35559723.246135361
-meta,fingerprint_rows,,-1336790869.0596261
-meta,fingerprint_cols,,5026478438.1900387
-meta,sha256,,c57f2c0ab67dbfe00cb6bb3ae02110bb47d040f8a920686f988853ee12b6946c
+meta,fingerprint,,35560518.246135361
+meta,fingerprint_rows,,-1336777354.0596261
+meta,fingerprint_cols,,5026495133.1900387
+meta,sha256,,c34f7f17ad0f18b4fe65e753cdad4a8a44dd07e4de7744dea34b335d130b4920
 meta,rows,,20
 meta,status,,R
-meta,counts,,1174;72;28
+meta,counts,,1175;71;28
 meta,insider_as_of,,
-meta,checked_at,,2026-12-07
-meta,run_id,,2026-12-07-1f6a3854c627
+meta,checked_at,,2026-12-08
+meta,run_id,,2026-12-08-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,2010,2011,2012,2013,2014,2014,2015,2015,2016,2017,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-3654396.8571428573,7437703.333333333,G
 panel,AF48,stat_per_adj,3075947.4505440257,7437703.333333333,G
 panel,AE49,stat_per_adj,,,G
 panel,AF49,stat_per_adj,,,G
-family,IN-2,,547,24,19,R
+family,IN-2,,548,23,19,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
@@ -348,7 +348,7 @@ inexp,receivables,,,,0,1238,,0,,,,,,,,159712,280692,98325,1530,,,
 instat,receivables,,,,G,G,,G,,,,,,,,G,G,G,G,,,
 insrc,receivables,,,,AccountsReceivableNetCurrent|0001557234-15-000092,AccountsReceivableNetCurrent|0001557234-15-000092,,AccountsReceivableNetCurrent|0001557234-15-000105,,,,,,,,AccountsReceivableNetCurrent|0001213900-21-025389,AccountsReceivableNetCurrent|0001213900-22-016726,AccountsReceivableNetCurrent|0001213900-23-025554,AccountsReceivableNetCurrent|0001213900-24-022235,,,
 inexp,inventory,,,,,795,,795,274,274,,,,1318,,,25975,,,,,
-instat,inventory,,,,,A,,G,G,G,,,,G,,,G,,,,,
+instat,inventory,,,,,G,,G,G,G,,,,G,,,G,,,,,
 insrc,inventory,,,,,InventoryNet|0001557234-15-000108,,InventoryNet|0001557234-15-000105,InventoryNet|0001014897-15-000397,InventoryNet|0001615774-16-004285,,,,InventoryNet|0001213900-19-009633,,,InventoryNet|0001213900-22-016726,,,,,
 inexp,current_assets,,33151,101921,48336,1856,,0,3634,311,173537,2754851,2643332,96273,878238,6172966,9625120,2987247,1656709,2179815,2501343,1404384
 instat,current_assets,,G,G,G,G,,A,G,R,G,G,G,G,G,G,G,G,G,G,G,G
@@ -410,7 +410,6 @@ finding,IN-2,R,2011,shares_basic,2434548.5,150913.532748538,"rescaled by 16 with
 finding,IN-2,R,2011,shares_outstanding,3539626.5,219415.44385964912,"rescaled by 16 with no split or unit slip in the SEC filings; the README selection gives 219,415 (CommonStockSharesOutstanding 2011-09-30 (10-K/A 0001173313-11-000071) x split factor 0.0154971)"
 finding,IN-2,A,2012,pretax_income,-1001942,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,R,2012,shares_outstanding,13648258,846032.367251462,"rescaled by 16 with no split or unit slip in the SEC filings; the README selection gives 846,032 (CommonStockSharesOutstanding 2012-09-30 (10-K 0001557234-15-000080) x split factor 0.0154971)"
-finding,IN-2,A,2013,inventory,0,795,"equals InventoryNet 2013-09-30 (10-K 0001557234-15-000105), not the README selection; the README selection gives 795 (InventoryNet 2013-09-30 (10-Q 0001557234-15-000108))"
 finding,IN-2,A,2013,pretax_income,-226352,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2013,shares_outstanding,54593032,846032.367251462,"share basis differs from the SEC split chain by 65; the README selection gives 846,032 (CommonStockSharesOutstanding 2013-09-30 (10-K 0001557234-15-000092) x split factor 0.0154971)"
 finding,IN-2,A,2014,assets_avg,,64594,"blank, but the filing reports it: the README selection gives 64,594 ((Assets 2013-09-30 + Assets 2014-09-30) / 2)"

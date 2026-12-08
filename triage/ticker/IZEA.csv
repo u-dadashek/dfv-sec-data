@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,IZEA
 meta,layout_version,1
-meta,verify_counts,1070;46;17
+meta,verify_counts,1070;45;17
 meta,verify_status,R
-meta,groups,35
+meta,groups,37
 meta,red_groups,11
-meta,amber_groups,24
-meta,findings,63
+meta,amber_groups,26
+meta,findings,62
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,43 +32,43 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,3,1,2,12,949,0
+group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,3,1,2,12,950,0
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,34,453,
 group,3,324ca198a2,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),3,3,0,88,177,
 group,4,8b2a6bde13,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,108,138,
 group,5,c00a8432fb,IN-2,eps,EarningsPerShareBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> / split factor <n>),2,2,0,110,135,
-group,6,f171c76522,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,115,129,
-group,7,b0a9943a87,IN-3b,debt,CapitalLeaseObligations,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",2,2,0,384,18,
+group,6,f171c76522,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,116,129,
+group,7,b0a9943a87,IN-3b,debt,CapitalLeaseObligations,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",2,2,0,385,18,
 group,8,de38cc52b7,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact/A> x split factor <n>),1,1,0,453,12,
-group,9,ef8a016aa4,IN-2,debt,LinesOfCreditCurrent,"zero, but supported positive debt is reported; the README selection gives <n> (<tags>)",1,1,0,963,2,
-group,10,d208188852,IN-3b,debt,LinesOfCreditCurrent,"<tag> <n> is reported at this date, more than the whole debt total (zero)",1,1,0,985,2,
-group,11,04b6a46229,IN-2,operating_lease_noncurrent,OperatingLeaseLiability,"blank, but the filing reports it: the README selection gives <n> (<tag> - current)",1,1,0,1224,1,
-group,12,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
+group,9,ef8a016aa4,IN-2,debt,LinesOfCreditCurrent,"zero, but supported positive debt is reported; the README selection gives <n> (<tags>)",1,1,0,964,2,
+group,10,d208188852,IN-3b,debt,LinesOfCreditCurrent,"<tag> <n> is reported at this date, more than the whole debt total (zero)",1,1,0,986,2,
+group,11,04b6a46229,IN-2,operating_lease_noncurrent,OperatingLeaseLiability,"blank, but the filing reports it: the README selection gives <n> (<tag> - current)",1,1,0,1218,1,
+group,12,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3736,0
 group,13,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2808,0
-group,14,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2102,0
+group,14,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2103,0
 group,15,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",3,0,3,4,2005,0
 group,16,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
 group,17,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
-group,18,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),7,0,7,9,1119,0
+group,18,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),4,0,4,9,1104,0
 group,19,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,0,2,14,870,1
 group,20,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),3,0,3,20,671,0
 group,21,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,2,0,2,22,581,0
-group,22,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,2,0,2,30,473,
+group,22,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,2,0,2,29,474,
 group,23,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,35,448,
 group,24,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,337,
 group,25,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
 group,26,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",1,0,1,48,325,
-group,27,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
-group,28,a6581953e2,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,69,227,
-group,29,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,75,217,
-group,30,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",3,0,3,81,189,
-group,31,030b1d516a,IN-3d,debt,LongTermNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,129,104,
-group,32,d6140f9e93,IN-3d,debt,FinanceLeaseLiabilityCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,142,90,
-group,33,6c5447b6e3,IN-2,receivables,AccountsReceivableNetCurrent,blank; only a filing after the year's own 10-K reports <n> (<tag>) (D11),1,0,1,304,28,
-group,34,eaff69b002,IN-2,short_term_debt,FinanceLeaseLiabilityCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,544,9,
-group,35,6660c6ee7a,IN-2,operating_lease_current,OperatingLeaseLiabilityCurrent,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,550,9,
-group,36
-group,37
+group,27,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,53,304,
+group,28,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,62,252,
+group,29,a6581953e2,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,69,227,
+group,30,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,75,217,
+group,31,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",3,0,3,81,190,
+group,32,030b1d516a,IN-3d,debt,LongTermNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,129,104,
+group,33,d6140f9e93,IN-3d,debt,FinanceLeaseLiabilityCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,143,90,
+group,34,e5c870d28d,CP-4,da,DepreciationAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,278,33,
+group,35,6c5447b6e3,IN-2,receivables,AccountsReceivableNetCurrent,blank; only a filing after the year's own 10-K reports <n> (<tag>) (D11),1,0,1,304,28,
+group,36,eaff69b002,IN-2,short_term_debt,FinanceLeaseLiabilityCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,544,9,
+group,37,6660c6ee7a,IN-2,operating_lease_current,OperatingLeaseLiabilityCurrent,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,550,9,
 group,38
 group,39
 group,40

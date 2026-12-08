@@ -3,16 +3,16 @@ meta,ticker,,RDAR
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,3279090785.811873
-meta,fingerprint_rows,,11893281427.311424
-meta,fingerprint_cols,,87423322198.791855
-meta,sha256,,afb4c5a4737887eaa255411e230b8a9de8452abd959ad155870b6e888e5d8db4
+meta,fingerprint,,3279090787.811873
+meta,fingerprint_rows,,11893281429.311424
+meta,fingerprint_cols,,87423322221.791855
+meta,sha256,,215da459cef604299402caa919a98f62245a804d1827535d8ebb87ba652442cc
 meta,rows,,10
 meta,status,,R
-meta,counts,,479;18;3
+meta,counts,,477;20;3
 meta,insider_as_of,,
-meta,checked_at,,2026-12-07
-meta,run_id,,2026-12-07-1f6a3854c627
+meta,checked_at,,2026-12-08
+meta,run_id,,2026-12-08-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2019-06-18
 grid,5,value,,,,,,,,,,,2007,2008,2009,2010,2011,2012,2013,2014,2015,TTM
@@ -47,8 +47,8 @@ grid,33,value,,,,,,,,,,,,,,,,-0.0011655103066867773,-0.03337883287634819,-0.0086
 grid,34,per_adj_share,,,,,,,,,,,,,,,,,,-1479752.3333333333,-3692924.6666666665,-2519493.6666666665
 grid,35,per_adj_share,,,,,,,,,,,,,,,,,,,,
 grid,36,value,,,,,,,,,,,,,,0,0,0,-0.03,-0.01914023004,-0.0833319732463415,
-grid,37,per_adj_share,,,,,,,,,,,,,-18490.333333333332,-16654,-12455,-52057.666666666664,-1204049.3333333333,-1857892.3333333333,-4875142.666666667,-4633633
-grid,38,per_adj_share,,,,,,,,,,,,,,,,,-525599.1428571428,-805680.2857142857,-2113038.285714286,-2503517.4285714286
+grid,37,per_adj_share,,,,,,,,,,,,,-18490.333333333332,-16654,-12455,-52057.666666666664,-1204049.3333333333,-1857892.3333333333,-4875142.666666667,-4633632.666666667
+grid,38,per_adj_share,,,,,,,,,,,,,,,,,-525599.1428571428,-805680.2857142857,-2113038.285714286,-2503517.285714286
 grid,39,value,,,,,,,,,,,,,,,,,,,,
 grid,40,value,,,,,,,,,,,,,,-0.00011145299145299146,-0.00015649069884364,-0.0015546706887883358,-0.017390055735291576,-0.006500693607012844,-0.003564568636715911,-0.000868809111081574
 grid,41,per_adj_share,,,,,,,,,,,,,,,,-60419.666666666664,-651530.3333333334,-870236,-949595,-531440
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,,,G
 panel,AF48,stat_per_adj,,,G
 panel,AE49,stat_per_adj,,,G
 panel,AF49,stat_per_adj,,,G
-family,IN-2,,193,11,2,R
+family,IN-2,,191,13,2,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,2,0,A
 family,IN-3c,,,,,N
@@ -294,10 +294,10 @@ inexp,income_tax,,,,,,,,,,,,,,,-50,-50,-50,-50,,,
 instat,income_tax,,,,,,,,,,,,,,,G,G,G,G,,,
 insrc,income_tax,,,,,,,,,,,,,,,IncomeTaxExpenseBenefit|0001393905-12-000138,IncomeTaxExpenseBenefit|0001393905-12-000138,IncomeTaxExpenseBenefit|0001393905-13-000133,IncomeTaxExpenseBenefit|0001393905-14-000197,,,
 inexp,net_income,,,,,,,,,,,,-17084,-28720,-9667,-11575,-16123,-128475,-3467550,-1977652,-9180227,-2743021
-instat,net_income,,,,,,,,,,,,G,G,G,G,G,G,G,G,A,G
+instat,net_income,,,,,,,,,,,,G,G,G,G,G,G,G,G,A,A
 insrc,net_income,,,,,,,,,,,,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-14-000197,NetIncomeLoss|0001393905-15-000477,NetIncomeLoss|0001393905-16-000853,NetIncomeLoss|
 inexp,net_income_common,,,,,,,,,,,,-17084,-28720,-9667,-11575,-16123,-128475,-3467550,-1977652,-9180227,-2743021
-instat,net_income_common,,,,,,,,,,,,G,G,G,G,G,G,G,G,A,G
+instat,net_income_common,,,,,,,,,,,,G,G,G,G,G,G,G,G,A,A
 insrc,net_income_common,,,,,,,,,,,,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-13-000133,NetIncomeLoss|0001393905-14-000197,NetIncomeLoss|0001393905-15-000477,NetIncomeLoss|0001393905-16-000853,NetIncomeLoss|
 inexp,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,,,,,,,,,,,,
@@ -414,6 +414,8 @@ finding,IN-2,A,2015,long_term_debt,0,1080815,"NotesPayable 1,080,815 counted on 
 finding,IN-2,A,2015,net_income,-9180226,-9180227,"equals NetIncomeLoss 2015-01-01..2015-12-31 (10-K 0001393905-16-000844), not the README selection; the README selection gives -9.18023e+06 (NetIncomeLoss 2015-01-01..2015-12-31 (10-K 0001393905-16-000853))"
 finding,IN-2,A,2015,net_income_common,-9180226,-9180227,"equals net income (no common figure), not the README selection; the README selection gives -9.18023e+06 (NetIncomeLoss 2015-01-01..2015-12-31 (10-K 0001393905-16-000853))"
 finding,IN-2,A,2015,short_term_debt,1161596,80781,"NotesPayable 1,080,815 counted on the other side; the README does not say which side it is on; the README selection gives 80,781 (short-term debt)"
+finding,IN-2,A,TTM,net_income,-2743020,-2743021,"equals NetIncomeLoss YTD 2016-09-30 + FY 2015-12-31 - YTD 2015-09-30, not the README selection; the README selection gives -2.74302e+06 (NetIncomeLoss YTD 2016-09-30 + FY 2015-12-31 - YTD 2015-09-30)"
+finding,IN-2,A,TTM,net_income_common,-2743020,-2743021,"equals net income (no common figure), not the README selection; the README selection gives -2.74302e+06 (NetIncomeLoss YTD 2016-09-30 + FY 2015-12-31 - YTD 2015-09-30)"
 finding,IN-3b,A,2013,debt,725867,1240408,"NotesPayableCurrent 514,541 is reported at this date but not in debt (NotesPayable)"
 finding,IN-3b,A,2015,debt,1161596,2161630,"NotesPayableCurrent 1,000,034 is reported at this date but not in debt (ConvertibleNotesPayableCurrent + NotesPayable)"
 finding,IN-3d,A,2012,debt,152369,,"NotesPayableCurrent at 2012-12-31 is not reported again by the next 10-K (filed 2014-04-14), whose comparative balance sheet re-reports 26 other balances at that date"

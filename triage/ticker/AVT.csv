@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,AVT
 meta,layout_version,1
-meta,verify_counts,1475;38;0
+meta,verify_counts,1475;39;0
 meta,verify_status,A
-meta,groups,12
+meta,groups,14
 meta,red_groups,0
-meta,amber_groups,12
-meta,findings,38
+meta,amber_groups,14
+meta,findings,39
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,20 +32,20 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,6,0,6,1,3734,0
+group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,6,0,6,1,3736,0
 group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,8,0,8,2,2808,0
 group,3,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,8,1468,0
-group,4,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),12,0,12,9,1119,0
-group,5,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,500,0
+group,4,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),11,0,11,9,1104,0
+group,5,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,502,0
 group,6,b63ce8e7ea,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,31,464,
 group,7,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
 group,8,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,39,380,
 group,9,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,71,221,
 group,10,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
-group,11,49d61c35f6,IN-2,long_term_debt,LongTermDebt,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,172,70,
-group,12,1c8917e7b1,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact/A>); no <tag> fact shows whether it is inside (D13),1,0,1,287,31,
-group,13
-group,14
+group,11,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,114,131,
+group,12,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,137,95,
+group,13,49d61c35f6,IN-2,long_term_debt,LongTermDebt,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,172,70,
+group,14,1c8917e7b1,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact/A>); no <tag> fact shows whether it is inside (D13),1,0,1,293,30,
 group,15
 group,16
 group,17

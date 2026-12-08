@@ -3,9 +3,9 @@ meta,ticker,UBCP
 meta,layout_version,1
 meta,verify_counts,1034;28;60
 meta,verify_status,R
-meta,groups,20
+meta,groups,22
 meta,red_groups,11
-meta,amber_groups,9
+meta,amber_groups,11
 meta,findings,88
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
@@ -43,17 +43,17 @@ group,8,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split 
 group,9,f2bc18968e,SU-3,shares_outstanding,EntityCommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,194,61,
 group,10,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,2,2,0,220,47,
 group,11,b9c0a181d2,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing>)),2,2,0,305,27,
-group,12,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
-group,13,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),12,0,12,9,1119,0
+group,12,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3736,0
+group,13,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),10,0,10,9,1104,0
 group,14,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,0,2,14,870,1
 group,15,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
 group,16,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,2,0,2,21,657,0.3333
-group,17,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,500,0
+group,17,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,502,0
 group,18,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,372,
-group,19,7afe706f50,CT-6,revenue,InterestIncomeExpenseNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,155,79,
-group,20,1bb373fdd1,CT-6,revenue,bank interest ,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,1012,2,
-group,21
-group,22
+group,19,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,114,131,
+group,20,7afe706f50,CT-6,revenue,InterestIncomeExpenseNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,155,79,
+group,21,e5c870d28d,CP-4,da,DepreciationAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,278,33,
+group,22,1bb373fdd1,CT-6,revenue,bank interest ,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,1013,2,
 group,23
 group,24
 group,25

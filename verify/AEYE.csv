@@ -9,10 +9,10 @@ meta,fingerprint_cols,,33586097671.031887
 meta,sha256,,5bd4e3888e6d12943de858f8b1255370629d080d6e335401551e93bba82ff87c
 meta,rows,,16
 meta,status,,R
-meta,counts,,1027;36;1
-meta,insider_as_of,,2026-12-07
-meta,checked_at,,2026-12-07
-meta,run_id,,2026-12-07-1f6a3854c627
+meta,counts,,1027;35;1
+meta,insider_as_of,,2026-12-08
+meta,checked_at,,2026-12-08
+meta,run_id,,2026-12-08-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-10-26
 grid,5,value,,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -92,8 +92,8 @@ gstat,30,,,,,,,,,,,,,,,,,,,,,
 gstat,31,,,,,,,,,,,,,,,,,,,,,
 gstat,32,,,,,,,,,,,,,,,,,,G,G,G,G
 gstat,33,,,,,,,,,,,,,,,G,G,G,G,G,G,
-gstat,34,,,,,,,,,,,A,A,A,G,G,G,G,G,G,G,
-gstat,35,,,,,,,,,,,,,,,A,A,A,G,G,G,
+gstat,34,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,
+gstat,35,,,,,,,,,,,,,,,G,G,G,G,G,G,
 gstat,36,,,,,,,,,,,,,,,G,G,G,G,G,G,G
 gstat,37,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,,G,G,G,G,G,G,G
@@ -118,7 +118,7 @@ panel,C27,over_price,0.3784316819185863,,G
 panel,C28,over_price,-0.5445724203218681,,G
 panel,C30,over_price,0.7357999368886083,,G
 panel,C31,over_price,-1.0156989586620384,,G
-panel,C34,over_ev,-940333.3333333334,,A
+panel,C34,over_ev,-940333.3333333334,,G
 panel,C35,over_price,-0.36999999999999994,,G
 panel,C36,over_price,0.20516461554643944,,G
 panel,C37,over_price,0.04880614284211633,,G
@@ -210,10 +210,10 @@ panel,AE32,stat,-0.17617549044444444,0.2667298571,G
 panel,AF32,stat,0.09177466506600176,0.2667298571,G
 panel,AE33,stat,-0.48657026171194023,1.2854166666666667,G
 panel,AF33,stat,0.5137182146161658,1.2854166666666667,G
-panel,AE34,stat_per_adj,-5898911.733333333,9559666.666666666,A
-panel,AF34,stat_per_adj,2693206.5542283356,9559666.666666666,A
-panel,AE35,stat_per_adj,-6321143.69047619,6812087.571428572,A
-panel,AF35,stat_per_adj,522441.3172763816,6812087.571428572,A
+panel,AE34,stat_per_adj,-5898911.733333333,9559666.666666666,G
+panel,AF34,stat_per_adj,2693206.5542283356,9559666.666666666,G
+panel,AE35,stat_per_adj,-6321143.69047619,6812087.571428572,G
+panel,AF35,stat_per_adj,522441.3172763816,6812087.571428572,G
 panel,AE36,stat,-0.68,1.29,G
 panel,AF36,stat,0.3880206180088888,1.29,G
 panel,AE37,stat_per_adj,-7757964.833333333,10600000,G
@@ -244,7 +244,7 @@ panel,AE49,stat_per_adj,-4486846.523809523,4987089.142857143,G
 panel,AF49,stat_per_adj,412527.17333651806,4987089.142857143,G
 family,IN-2,,504,16,0,A
 family,IN-3a,,,,,N
-family,IN-3b,,0,1,0,A
+family,IN-3b,,,,,N
 family,IN-3c,,,,,N
 family,IN-3d,,0,3,0,A
 family,IN-3e,,,,,N
@@ -417,7 +417,6 @@ finding,IN-2,A,2023,long_term_debt,,6734000,"blank, but the filing reports it: t
 finding,IN-2,A,2023,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2024,long_term_debt,,6820000,"blank, but the filing reports it: the README selection gives 6.82e+06 (debt - short-term debt)"
 finding,IN-2,A,2024,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
-finding,IN-3b,A,2016,da,570247,,"accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 600,301 is reported beside a combined D&A (DepreciationAndAmortization 2016-01-01..2016-12-31 (10-K 0001144204-17-017567)); no Depreciation fact shows whether it is inside (D13)"
 finding,IN-3d,A,2016,debt,0,,"LongTermDebt at 2016-12-31 is not reported again by the next 10-K (filed 2018-04-02), whose comparative balance sheet re-reports 46 other balances at that date"
 finding,IN-3d,A,2021,debt,102000,,"LongTermDebtCurrent at 2021-12-31 is not reported again by the next 10-K (filed 2023-03-09), whose comparative balance sheet re-reports 54 other balances at that date"
 finding,IN-3d,A,2024,debt,6820000,,"FinanceLeaseLiability at 2024-12-31 is not reported again by the next 10-K (filed 2026-03-12), whose comparative balance sheet re-reports 51 other balances at that date"

@@ -32,9 +32,9 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,2,0,12,949,0
+group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,2,0,12,950,0
 group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,870,1
-group,3,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,3,3,0,38,429,
+group,3,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,3,3,0,37,429,
 group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,1,1,0,40,374,
 group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,1,1,0,54,297,
 group,6,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,85,182,
@@ -45,30 +45,30 @@ group,10,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescale
 group,11,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),5,5,0,150,82,
 group,12,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,153,80,
 group,13,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),4,4,0,161,76,
-group,14,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (net income to common / weighted shares),1,1,0,183,66,
+group,14,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (net income to common / weighted shares),1,1,0,182,66,
 group,15,63f125eb30,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,"blank, but the filing reports it: the README selection gives <n> (<fact>)",1,1,0,241,42,
-group,16,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3734,0
+group,16,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3736,0
 group,17,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2808,0
 group,18,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
 group,19,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
-group,20,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1063,0
-group,21,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,889,0
+group,20,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
+group,21,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,890,0
 group,22,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
 group,23,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",5,0,5,24,543,0.2
-group,24,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,500,0
-group,25,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,28,479,
-group,26,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,36,438,
+group,24,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,502,0
+group,25,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,30,473,
+group,26,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,38,429,
 group,27,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
-group,28,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
-group,29,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,53,304,
+group,28,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,52,304,
+group,29,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,53,304,
 group,30,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,70,223,
 group,31,997937a04c,CP-3,cash,Cash,cash moved <n>x from the prior year,2,0,2,74,217,
 group,32,795b54e2ad,IN-3d,debt,NotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,75,217,
 group,33,123c11dc60,IN-2,short_term_investments,,"blank, while the filing reports zero (zero by rule)",1,0,1,103,140,
 group,34,54a4d10037,IN-3c,debt,LinesOfCreditCurrent,<tag> <n> is counted beside <tag> <n> which may already hold it,1,0,1,162,76,
 group,35,8fe1056b59,IN-3d,debt,ConvertibleDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,195,61,
-group,36,8ca5221164,CP-3,debt,LinesOfCreditCurrent,debt moved <n>x from the prior year,3,0,3,210,54,
+group,36,8ca5221164,CP-3,debt,LinesOfCreditCurrent,debt moved <n>x from the prior year,3,0,3,209,54,
 group,37,cc6104e9a1,IN-2,eps,,share basis differs from the SEC split chain by <n>; the README selection gives <n> (net income to common / weighted shares),1,0,1,217,49,
-group,38,65b29ea797,IN-3f,debt,LinesOfCreditCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,583,8,
+group,38,65b29ea797,IN-3f,debt,LinesOfCreditCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,582,8,
 group,39
 group,40

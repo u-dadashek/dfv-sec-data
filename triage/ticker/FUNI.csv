@@ -36,32 +36,32 @@ group,1,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_o
 group,2,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,40,374,
 group,3,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,297,
 group,4,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,2,2,0,220,47,
-group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
-group,6,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2102,0
+group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3736,0
+group,6,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2103,0
 group,7,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",3,0,3,4,2005,0
 group,8,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",3,0,3,5,1939,0
 group,9,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1588,0
-group,10,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1119,0
-group,11,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
-group,12,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",4,0,4,15,856,0
+group,10,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1104,0
+group,11,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
+group,12,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",4,0,4,15,858,0
 group,13,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,825,0
 group,14,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,781,0
 group,15,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
-group,16,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,29,478,
-group,17,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,37,431,
-group,18,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),4,0,4,52,305,
+group,16,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,478,
+group,17,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,36,431,
+group,18,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),4,0,4,53,304,
 group,19,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
 group,20,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
 group,21,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",2,0,2,82,188,
 group,22,57eae8ae6f,IN-2,long_term_debt,,"follows the published debt total, which is not the README selection (debt - short-term debt)",1,0,1,92,163,
 group,23,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
-group,24,a4f8edfb37,CP-4,interest_expense,InterestPaid,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,116,127,
+group,24,a4f8edfb37,CP-4,interest_expense,InterestPaid,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,117,127,
 group,25,436857b7a8,IN-2,long_term_debt,ConvertibleNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,132,102,
 group,26,bf1596bfb3,CP-4,interest_expense,InterestExpenseDebt,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,164,76,
-group,27,6cd4c3259a,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,203,55,
+group,27,6cd4c3259a,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,201,56,
 group,28,fab551de81,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,271,35,
 group,29,29c2bf52be,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,273,35,
-group,30,778ac0cae0,IN-2,long_term_debt,ConvertibleDebtCurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,464,12,
+group,30,778ac0cae0,IN-2,long_term_debt,ConvertibleDebtCurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,463,12,
 group,31,f0e7f56190,IN-2,debt,ShortTermBorrowings,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,488,11,
 group,32
 group,33

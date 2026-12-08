@@ -3,16 +3,16 @@ meta,ticker,,TONX
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,1895703019.5632966
-meta,fingerprint_rows,,-1189269233.5985467
-meta,fingerprint_cols,,109702097398.02916
-meta,sha256,,d5eaa6083be960d0d33a43075f401835392510c6b869ec553cdf477585d38355
+meta,fingerprint,,1895703969.5632966
+meta,fingerprint_rows,,-1189254983.5985467
+meta,fingerprint_cols,,109702137298.02916
+meta,sha256,,489eb22debc26cc813a4c116a6ee389cd8f214a184715cbec1d1077fdb26c2e6
 meta,rows,,15
 meta,status,,R
-meta,counts,,885;65;19
-meta,insider_as_of,,2026-12-07
-meta,checked_at,,2026-12-07
-meta,run_id,,2026-12-07-1f6a3854c627
+meta,counts,,884;66;19
+meta,insider_as_of,,2026-12-08
+meta,checked_at,,2026-12-08
+meta,run_id,,2026-12-08-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,,,2013,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-32537314.866666667,112836666.66666667,R
 panel,AF48,stat_per_adj,46030844.25011389,112836666.66666667,R
 panel,AE49,stat_per_adj,,,R
 panel,AF49,stat_per_adj,,,R
-family,IN-2,,428,26,8,R
+family,IN-2,,427,27,8,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,7,0,A
 family,IN-3c,,,,,N
@@ -330,7 +330,7 @@ inexp,buybacks,,,,,,,,,,,-166226,,-20000,,,,,,,-20579000,-11990000
 instat,buybacks,,,,,,,,,,,G,,G,,,,,,,G,G
 insrc,buybacks,,,,,,,,,,,PaymentsForRepurchaseOfCommonStock|0001493152-17-003155,,PaymentsForRepurchaseOfCommonStock|0001493152-19-001508,,,,,,,PaymentsForRepurchaseOfCommonStock|0001493152-26-013931,PaymentsForRepurchaseOfCommonStock|
 inexp,issuance,,,,,,,54750,,4500000,,1524030,796000,2979000,18525000,16781000,22066000,24056000,9215000,18596000,7228000,
-instat,issuance,,,,,,,G,,G,,G,G,G,G,G,G,G,G,G,G,
+instat,issuance,,,,,,,A,,G,,G,G,G,G,G,G,G,G,G,G,
 insrc,issuance,,,,,,,ProceedsFromIssuanceOfCommonStock|0001165527-14-000122,,ProceedsFromIssuanceOfCommonStock|0001557240-15-000213,,ProceedsFromIssuanceOfCommonStock|0001493152-17-003155,ProceedsFromIssuanceOfCommonStock|0001493152-18-004470,ProceedsFromIssuanceOfCommonStock|0001493152-19-001508,ProceedsFromIssuanceOfCommonStock|0001493152-20-008807,ProceedsFromIssuanceOfCommonStock|0001493152-21-007445,ProceedsFromIssuanceOfCommonStock|0001493152-22-008470,ProceedsFromIssuanceOfCommonStock|0001493152-23-012571,ProceedsFromIssuanceOfCommonStock|0001493152-24-012416,ProceedsFromIssuanceOfCommonStock|0001641172-25-000518,ProceedsFromIssuanceOfCommonStock|0001493152-26-013931,
 inexp,ebitda,,,,,,,,-4579899,-4850257,-6440626,-3109687,-4675323,-7772000,-14792000,-23227000,-32035000,-36263000,-11464000,-10567000,-35137000,1032000
 instat,ebitda,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
@@ -403,6 +403,7 @@ instat,assets_avg,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2013,cff,55700,54750,"equals NetCashProvidedByUsedInFinancingActivitiesContinuingOperations, which the README does not list for cff (undocumented tag); the README selection gives 54,750 (NetCashProvidedByUsedInFinancingActivitiesContinuingOperations 2012-12-01..2013-11-30 (10-K 0001165527-14-000122))"
 finding,IN-2,A,2013,cfo,-32729,-31779,"equals NetCashProvidedByUsedInOperatingActivitiesContinuingOperations 2012-11-28..2013-11-30 (10-K 0001165527-14-000122), not the README selection; the README selection gives -31,779 (NetCashProvidedByUsedInOperatingActivitiesContinuingOperations 2012-12-01..2013-11-30 (10-K 0001165527-14-000122))"
+finding,IN-2,A,2013,issuance,55700,54750,"equals ProceedsFromIssuanceOfCommonStock 2012-11-28..2013-11-30 (10-K 0001165527-14-000122), not the README selection; the README selection gives 54,750 (ProceedsFromIssuanceOfCommonStock 2012-12-01..2013-11-30 (10-K 0001165527-14-000122))"
 finding,IN-2,A,2013,net_income,-19194,-18244,"equals NetIncomeLoss 2012-11-28..2013-11-30 (10-K 0001165527-14-000122), not the README selection; the README selection gives -18,244 (NetIncomeLoss 2012-12-01..2013-11-30 (10-K 0001165527-14-000122))"
 finding,IN-2,A,2013,net_income_common,-19194,-18244,"equals net income (no common figure), not the README selection; the README selection gives -18,244 (NetIncomeLoss 2012-12-01..2013-11-30 (10-K 0001165527-14-000122))"
 finding,IN-2,R,2013,shares_basic,34431.05,34.43105,rescaled by 1000 with no split or unit slip in the SEC filings; the README selection gives 34.431 (WeightedAverageNumberOfSharesOutstandingBasic 2012-12-01..2013-11-30 (10-K 0001165527-14-000122) x split factor 8.33333e-06)

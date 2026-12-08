@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,HYOR
 meta,layout_version,1
-meta,verify_counts,622;19;1
+meta,verify_counts,618;21;1
 meta,verify_status,R
-meta,groups,14
+meta,groups,15
 meta,red_groups,1
-meta,amber_groups,13
-meta,findings,20
+meta,amber_groups,14
+meta,findings,22
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -33,20 +33,20 @@ dqc,18
 dqc,19
 dqc,20
 group,1,cb6f5664a2,IN-2,ebitda,,"blank, but the filing reports it: the README selection gives <n> (operating income + D&A)",1,1,0,258,37,
-group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,5,0,5,1,3734,0
-group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,5,0,5,1,3736,0
+group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2005,0
 group,4,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
-group,5,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1063,0
+group,5,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,6,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,825,0
-group,7,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
-group,8,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
-group,9,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
+group,7,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
+group,8,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
+group,9,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,81,190,
 group,10,eac47d5b4b,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,"blank, while the filing reports zero (<fact>)",1,0,1,243,42,
 group,11,a335cd50ce,IN-2,capex,PaymentsToAcquirePropertyPlantAndEquipment,"blank, while the filing reports zero (<tag>)",1,0,1,321,25,
 group,12,50e204856f,IN-3f,debt,LinesOfCreditCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,446,13,
-group,13,65b29ea797,IN-3f,debt,LinesOfCreditCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,2,0,2,583,8,
-group,14,5a55d1725d,IN-2,da,Depreciation,"blank, while the filing reports zero (<tags>)",1,0,1,1051,2,
-group,15
+group,13,65b29ea797,IN-3f,debt,LinesOfCreditCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,2,0,2,582,8,
+group,14,dae0db2efa,IN-2,debt,ShortTermBorrowings,blank; only a filing after the year's own 10-K reports <n> (<tags>) (D11),1,0,1,892,3,
+group,15,5a55d1725d,IN-2,da,Depreciation,"blank, while the filing reports zero (<tags>)",1,0,1,1052,2,
 group,16
 group,17
 group,18

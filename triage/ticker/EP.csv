@@ -32,18 +32,18 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,1,0,38,429,
-group,2,deddf6516d,IN-2,long_term_debt,,no reported fact or documented sum of facts equals this value; the README selection gives <n> (debt - short-term debt),1,1,0,336,23,
-group,3,05646f4c24,CT-3,short_term_debt,,short-term debt above total debt,1,1,0,383,18,
-group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2102,0
+group,1,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,1,0,37,429,
+group,2,deddf6516d,IN-2,long_term_debt,,no reported fact or documented sum of facts equals this value; the README selection gives <n> (debt - short-term debt),1,1,0,337,23,
+group,3,05646f4c24,CT-3,short_term_debt,,short-term debt above total debt,1,1,0,384,18,
+group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2103,0
 group,5,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
 group,6,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
 group,7,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
-group,8,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1063,0
+group,8,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
 group,9,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,781,0
 group,10,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
 group,11,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,3,0,3,21,657,0.3333
-group,12,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,500,0
+group,12,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,502,0
 group,13,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,39,380,
 group,14,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
 group,15,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,337,
@@ -51,18 +51,18 @@ group,16,a6581953e2,IN-3b,debt,LongTermDebtCurrent,<tag> <n> is reported at this
 group,17,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,1,0,1,90,172,
 group,18,6ff31f1d08,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,105,139,
 group,19,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,107,139,
-group,20,a4f8edfb37,CP-4,interest_expense,InterestPaid,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,116,127,
+group,20,a4f8edfb37,CP-4,interest_expense,InterestPaid,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,117,127,
 group,21,58b310abc4,CP-3,debt,NotesPayableCurrent,debt moved <n>x from the prior year,1,0,1,125,110,
-group,22,d6140f9e93,IN-3d,debt,FinanceLeaseLiabilityCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,142,90,
+group,22,d6140f9e93,IN-3d,debt,FinanceLeaseLiabilityCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,143,90,
 group,23,81dec43b74,CP-4,interest_expense,InterestExpenseNonoperating,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,178,69,
 group,24,56829b2996,IN-3c,debt,ConvertibleNotesPayableCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,251,39,
 group,25,973baa3151,IN-2,debt,NotesPayableCurrent,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,269,35,
 group,26,54c1f2c624,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,373,20,
 group,27,b2f7f26d43,IN-3f,debt,LongTermNotesPayable,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,432,14,
-group,28,e519ed997f,IN-2,long_term_debt,CapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,612,7,
+group,28,e519ed997f,IN-2,long_term_debt,CapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,611,7,
 group,29,6959b8d761,IN-2,eps,EarningsPerShareBasic,blank; only a filing after the year's own 10-K reports <n> (<fact> / split factor <n>) (D11),1,0,1,653,6,
-group,30,f84e301397,IN-3d,debt,CapitalLeaseObligations,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,677,6,
-group,31,aea088e494,IN-3b,debt,DebtCurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,815,4,
+group,30,f84e301397,IN-3d,debt,CapitalLeaseObligations,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,676,6,
+group,31,aea088e494,IN-3b,debt,DebtCurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,814,4,
 group,32
 group,33
 group,34
