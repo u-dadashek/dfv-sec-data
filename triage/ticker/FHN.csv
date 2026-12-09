@@ -33,38 +33,38 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,2,0,12,950,0
-group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,34,453,
-group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,3,3,0,40,374,
+group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,34,456,
+group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,3,3,0,40,378,
 group,4,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,3,3,0,54,297,
-group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,3,3,0,55,290,
-group,6,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,220,47,
-group,7,6231972ea2,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>), so the split adjustment breaks between the two years",1,1,0,560,8,
+group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,3,3,0,55,292,
+group,6,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,220,48,
+group,7,6231972ea2,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>), so the split adjustment breaks between the two years",1,1,0,561,8,
 group,8,c9ad14c6ba,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact> / split factor <n>),1,1,0,829,3,
 group,9,f99417c3b4,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact> x split factor <n>),1,1,0,831,3,
 group,10,14cbd36d08,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact> x split factor <n>),1,1,0,832,3,
-group,11,09983d944d,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact> x split factor <n>),1,1,0,982,2,
-group,12,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,13,0,13,1,3736,0
-group,13,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1588,0
-group,14,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,7,1548,0
-group,15,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
-group,16,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),16,0,16,9,1104,0
-group,17,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,9,0,9,13,890,0
-group,18,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,781,0
-group,19,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
-group,20,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
-group,21,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
-group,22,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,570,
-group,23,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,372,
+group,11,09983d944d,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>/<n> and the published counts jump by it against FY<y>: the split chain is broken at this year; the README selection gives <n> (<fact> x split factor <n>),1,1,0,983,2,
+group,12,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,13,0,13,1,3734,0
+group,13,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,14,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,7,1547,0
+group,15,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1467,0
+group,16,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),16,0,16,9,1100,0
+group,17,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,9,0,9,13,886,0
+group,18,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,784,0
+group,19,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,772,0
+group,20,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,712,0
+group,21,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,582,0
+group,22,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,571,
+group,23,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,371,
 group,24,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
-group,25,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
-group,26,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,2,0,2,51,312,
+group,25,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
+group,26,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,2,0,2,50,313,
 group,27,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
 group,28,7afe706f50,CT-6,revenue,InterestIncomeExpenseNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,155,79,
 group,29,88b61fbfcf,CP-4,revenue,InterestIncomeExpenseNet,revenue changes definition from a revenue total tag to bank interest + noninterest income,1,0,1,224,47,
 group,30,435d1b2728,CP-4,revenue,Revenues,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,231,46,
 group,31,67d61e11aa,IN-2,short_term_debt,OtherShortTermBorrowings,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,328,24,
-group,32,6024cb64dc,IN-2,dividends_paid,PaymentsOfDividendsCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,335,24,
-group,33,ed80e76474,IN-2,preferred_dividends,DividendsPreferredStock,"blank, while the filing reports zero (<fact>)",1,0,1,615,7,
+group,32,6024cb64dc,IN-2,dividends_paid,PaymentsOfDividendsCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,334,24,
+group,33,ed80e76474,IN-2,preferred_dividends,DividendsPreferredStock,"blank, while the filing reports zero (<fact>)",1,0,1,616,7,
 group,34
 group,35
 group,36

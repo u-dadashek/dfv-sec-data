@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,MEI
 meta,layout_version,1
-meta,verify_counts,1288;41;1
+meta,verify_counts,1287;42;1
 meta,verify_status,R
-meta,groups,15
+meta,groups,16
 meta,red_groups,1
-meta,amber_groups,14
-meta,findings,42
+meta,amber_groups,15
+meta,findings,43
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,22 +32,22 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,bf3d222a39,IN-2,eps,EarningsPerShareBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),1,1,0,144,89,
-group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3736,0
-group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,13,0,13,2,2808,0
-group,4,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",5,0,5,4,2005,0
-group,5,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",5,0,5,5,1939,0
-group,6,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,671,0
-group,7,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
-group,8,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,570,
-group,9,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,26,486,
-group,10,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,2,0,2,29,474,
-group,11,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,62,252,
-group,12,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,1,0,1,90,172,
-group,13,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,113,131,
-group,14,7f9e1698c6,IN-2,eps,EarningsPerShareBasic,derived EPS within the reported source rounding interval; compatible shares_basic; the README selection gives <n> (<fact>),1,0,1,151,82,
-group,15,5754bd29f8,IN-3c,debt,FinanceLeaseLiabilityCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,389,18,
-group,16
+group,1,bf3d222a39,IN-2,eps,EarningsPerShareBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),1,1,0,143,89,
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3734,0
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,13,0,13,2,2809,0
+group,4,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",5,0,5,4,2007,0
+group,5,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",5,0,5,5,1941,0
+group,6,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,670,0
+group,7,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,658,0.3333
+group,8,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,571,
+group,9,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,504,0
+group,10,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,26,486,
+group,11,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,2,0,2,29,475,
+group,12,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,62,254,
+group,13,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,1,0,1,90,172,
+group,14,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,115,130,
+group,15,7f9e1698c6,IN-2,eps,EarningsPerShareBasic,derived EPS within the reported source rounding interval; compatible shares_basic; the README selection gives <n> (<fact>),1,0,1,151,82,
+group,16,5754bd29f8,IN-3c,debt,FinanceLeaseLiabilityCurrent,<tag> and <tag> carry the same <n> and both are counted,1,0,1,388,18,
 group,17
 group,18
 group,19

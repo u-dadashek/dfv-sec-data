@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,FULT
 meta,layout_version,1
-meta,verify_counts,1254;30;1
+meta,verify_counts,1254;29;1
 meta,verify_status,R
 meta,groups,15
 meta,red_groups,1
 meta,amber_groups,14
-meta,findings,31
+meta,findings,30
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,21 +32,21 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,9d918b8a57,IN-2,goodwill_intangibles,Goodwill,"zero, but goodwill or intangibles are reported; the README selection gives <n> (<tag>)",1,1,0,286,31,
-group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,6,0,6,1,3736,0
-group,3,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),6,0,6,9,1104,0
-group,4,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
-group,5,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
-group,6,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,2,0,2,22,581,0
+group,1,9d918b8a57,IN-2,goodwill_intangibles,Goodwill,"zero, but goodwill or intangibles are reported; the README selection gives <n> (<tag>)",1,1,0,285,31,
+group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,6,0,6,1,3734,0
+group,3,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),5,0,5,9,1100,0
+group,4,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,712,0
+group,5,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,658,0.3333
+group,6,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,2,0,2,22,582,0
 group,7,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
-group,8,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,372,
-group,9,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,68,231,
-group,10,21ef1fa578,CT-4,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,79,195,
+group,8,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,371,
+group,9,5ea455dcc7,IN-3d,debt,LineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,68,232,
+group,10,21ef1fa578,CT-4,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,79,196,
 group,11,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
-group,12,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,114,131,
-group,13,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,149,84,
-group,14,559c0a521e,CP-4,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,267,36,
-group,15,e5c870d28d,CP-4,da,DepreciationAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,278,33,
+group,12,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,116,130,
+group,13,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,150,84,
+group,14,559c0a521e,CP-4,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,266,36,
+group,15,e5c870d28d,CP-4,da,DepreciationAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),2,0,2,277,34,
 group,16
 group,17
 group,18

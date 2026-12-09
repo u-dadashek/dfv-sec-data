@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,CDE
 meta,layout_version,1
-meta,verify_counts,1345;48;4
+meta,verify_counts,1343;50;4
 meta,verify_status,R
-meta,groups,30
+meta,groups,33
 meta,red_groups,4
-meta,amber_groups,26
-meta,findings,52
+meta,amber_groups,29
+meta,findings,54
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -33,38 +33,38 @@ dqc,18
 dqc,19
 dqc,20
 group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,870,1
-group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,1,0,27,481,
-group,3,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,161,76,
+group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,1,0,27,482,
+group,3,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),1,1,0,156,78,
 group,4,2371f447cb,CT-2,gross_profit,RevenueFromContractWithCustomerExcludingAssessedTax,gross profit vs revenue - cost: <n>% apart,1,1,0,326,24,
-group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3736,0
-group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2808,0
-group,7,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2103,0
-group,8,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1588,0
-group,9,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1548,0
-group,10,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
-group,11,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,825,0
-group,12,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,781,0
-group,13,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,770,0
-group,14,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),4,0,4,20,671,0
-group,15,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,4,0,4,22,581,0
-group,16,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,502,0
-group,17,b63ce8e7ea,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,31,464,
-group,18,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
-group,19,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,39,380,
-group,20,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,51,312,
-group,21,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
-group,22,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,106,139,
-group,23,6e5ee35f12,CT-2,gross_profit,GrossProfit,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",5,0,5,121,118,
-group,24,9876fe992f,IN-3d,debt,LongTermDebtAndCapitalLeaseObligations,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,147,87,
-group,25,ca5e5806f9,IN-2,gross_profit,GrossProfit,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (revenue - cost of revenue)",1,0,1,154,79,
-group,26,feba0d62fc,CP-3,debt,DebtCurrent,debt moved <n>x from the prior year,1,0,1,185,65,
-group,27,6cd4c3259a,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,201,56,
-group,28,14772194de,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,265,36,
-group,29,bc63921521,IN-3c,debt,DebtCurrent,<tag> and <tag> carry the same <n> and both are counted,2,0,2,433,14,
-group,30,f17690dda3,IN-2,revenue,SalesRevenueGoodsNet,"equals <fact>, not the README selection; the README selection gives <n> (<tags>)",1,0,1,913,3,
-group,31
-group,32
-group,33
+group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
+group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2809,0
+group,7,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2100,0
+group,8,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
+group,9,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1467,0
+group,10,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,828,0
+group,11,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,784,0
+group,12,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,772,0
+group,13,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),4,0,4,20,670,0
+group,14,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,4,0,4,22,582,0
+group,15,b63ce8e7ea,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,31,465,
+group,16,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
+group,17,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,39,380,
+group,18,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,50,313,
+group,19,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
+group,20,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,105,140,
+group,21,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,110,136,
+group,22,6e5ee35f12,CT-2,gross_profit,GrossProfit,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",5,0,5,121,118,
+group,23,9876fe992f,IN-3d,debt,LongTermDebtAndCapitalLeaseObligations,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,147,87,
+group,24,ca5e5806f9,IN-2,gross_profit,GrossProfit,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (revenue - cost of revenue)",1,0,1,154,79,
+group,25,feba0d62fc,CP-3,debt,DebtCurrent,debt moved <n>x from the prior year,1,0,1,185,65,
+group,26,fb2de3585b,IN-2,net_income,NetIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,194,62,
+group,27,6cd4c3259a,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,202,55,
+group,28,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",1,0,1,208,54,
+group,29,58b26fef13,CT-6,revenue,SalesRevenueGoodsNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,246,41,
+group,30,14772194de,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,264,36,
+group,31,73b60cfe87,IN-2,da,DepreciationDepletionAndAmortization,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,298,29,
+group,32,bc63921521,IN-3c,debt,DebtCurrent,<tag> and <tag> carry the same <n> and both are counted,2,0,2,435,14,
+group,33,9d61b1e207,IN-2,cost_of_revenue,CostOfGoodsSold,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,621,7,
 group,34
 group,35
 group,36

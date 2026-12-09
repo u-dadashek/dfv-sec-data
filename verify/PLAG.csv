@@ -3,16 +3,16 @@ meta,ticker,,PLAG
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,16758491021.482439
-meta,fingerprint_rows,,228735566254.93805
-meta,fingerprint_cols,,497806204629.67566
-meta,sha256,,c9c17caec496bc68c808e494bbc5e2796324d2ef1c52a3223d3180365532c015
+meta,fingerprint,,17035196794.760448
+meta,fingerprint_rows,,232609447080.8302
+meta,fingerprint_cols,,509704552885.29816
+meta,sha256,,381a5f68ffa2a883fc862e83fd117f5e3ae3c25d9572d37db7e8360f64325eb8
 meta,rows,,17
 meta,status,,R
-meta,counts,,1175;84;16
+meta,counts,,1176;83;16
 meta,insider_as_of,,
-meta,checked_at,,2026-12-08
-meta,run_id,,2026-12-08-1f6a3854c627
+meta,checked_at,,2026-12-09
+meta,run_id,,2026-12-09-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -20,7 +20,7 @@ grid,6,value,,,,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-31,12-3
 grid,7,value,,,,1.26028176,1.3778388799999999,1.38135268,1.3846685600000002,1.39232884,1.48434752,1.53059496,1.5309796,2.978233,6.89771,10.112648,2.4778588,59.502478,7.208193,7.282714,8.061755,14.232714
 grid,8,value,,,,184176567,213222106,239673463,215279785,217553660,215315437,79666740,5109998,6828887,4113077,3638801,37767964,44756826,27120236,6729937,3040616,12557243
 grid,9,value,,,,,,212357378.66666666,222725118,224168969.33333334,216049627.33333334,,,,5350654,,,28721197,36548342,,,
-grid,10,value,,,,,,,,,,,,,0.13244904112333333,,,0.48718776616666665,0.6114503793333333,,,
+grid,10,value,,,,,,,0.9610514676666666,0.8267419993999999,0.7082774406,,,,0.13244904112333333,,,0.48718776616666665,0.6114503793333333,,,
 grid,11,value,,,,,,0.24402742703333336,0.20612007533333335,0.17291690433333332,0.13645409923333332,,,,0.024985570901333336,,,0.06179271488000001,0.05031194768333334,,,
 grid,12,value,,,,,,0.10749980969666667,0.032480097205333326,0.04322882507533333,0.063909783492,,,,,,,,-0.10941136818000001,,,
 grid,13,value,,,,,,0.10907930032666667,0.08986311295999999,0.06441806704,0.03127131474666667,,,,-0.36118037703,,,,,,,
@@ -68,7 +68,7 @@ gstat,6,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,7,,,,,G,G,G,G,G,G,G,G,A,G,G,A,G,A,G,A,G
 gstat,8,,,,,G,G,G,G,G,G,G,A,A,A,A,G,G,A,A,A,G
 gstat,9,,,,,,,G,G,G,G,,,,A,,,A,A,,,
-gstat,10,,,,,,,,,,,,,,A,,,A,A,,,
+gstat,10,,,,,,,,G,G,G,,,,A,,,A,A,,,
 gstat,11,,,,,,,R,R,R,R,,,,R,,,A,A,,,
 gstat,12,,,,,,,R,R,R,R,,,,,,,,A,,,
 gstat,13,,,,,,,A,A,G,A,,,,A,,,,,,,
@@ -170,8 +170,8 @@ panel,AE8,stat,93999631.25,239673463,A
 panel,AF8,stat,98711094.03844833,239673463,A
 panel,AE9,stat,135131612.33333334,224168969.33333334,A
 panel,AF9,stat,104878304.19171436,224168969.33333334,A
-panel,AE10,stat,0.4103623955411111,0.6114503793333333,A
-panel,AF10,stat,0.24857025904270644,0.6114503793333333,A
+panel,AE10,stat,0.621193015715,0.9610514676666666,A
+panel,AF10,stat,0.2906065545318299,0.9610514676666666,A
 panel,AE11,stat,0.12808696277114287,0.24402742703333336,R
 panel,AF11,stat,0.08434538895060734,0.24402742703333336,R
 panel,AE12,stat,0.02754142945786666,0.10941136818000001,R
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-7978392.238095238,14054843.666666666,A
 panel,AF48,stat_per_adj,4078092.8986479724,14054843.666666666,A
 panel,AE49,stat_per_adj,,,A
 panel,AF49,stat_per_adj,,,A
-family,IN-2,,595,18,0,A
+family,IN-2,,596,17,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,0,3,0,A
 family,IN-3c,,,,,N
@@ -399,9 +399,8 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,27031
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0001213900-26-119663
 inexp,assets_avg,,,,,,196840726,234531783,276705772.5,319794015.5,323039624.5,227670910,108370745.5,42849251,21554279,23934226.5,53992968.5,73367984,51675191,34023487,17813428,9224331.5
-instat,assets_avg,,,,,,G,G,A,G,G,G,G,G,G,G,G,G,G,G,G,G
+instat,assets_avg,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,assets_avg,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
-finding,IN-2,A,2013,assets_avg,,276705772.5,"blank, but the filing reports it: the README selection gives 2.76706e+08 ((Assets 2012-12-31 + Assets 2013-12-31) / 2)"
 finding,IN-2,A,2014,net_income,4406122,3752524,"equals NetIncomeLoss 2014-01-01..2014-12-31 (10-K 0001062993-15-001971), not the README selection; the README selection gives 3.75252e+06 (NetIncomeLoss 2014-01-02..2014-12-31 (10-K 0001062993-15-001971))"
 finding,IN-2,A,2014,net_income_common,4406122,3752524,"equals net income (no common figure), not the README selection; the README selection gives 3.75252e+06 (NetIncomeLoss 2014-01-02..2014-12-31 (10-K 0001062993-15-001971))"
 finding,IN-2,A,2020,long_term_debt,,31364,"blank, but the filing reports it: the README selection gives 31,364 (debt - short-term debt)"

@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,DBI
 meta,layout_version,1
-meta,verify_counts,1204;30;8
+meta,verify_counts,1206;30;6
 meta,verify_status,R
-meta,groups,17
-meta,red_groups,4
+meta,groups,16
+meta,red_groups,3
 meta,amber_groups,13
-meta,findings,38
+meta,findings,36
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,23 +32,23 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,2,2,0,13,890,0
-group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,3,1,2,27,481,
-group,3,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,3,3,0,37,429,
-group,4,454bd01e27,IN-2,gross_profit,GrossProfit,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,532,9,
-group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3736,0
-group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2808,0
-group,7,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
-group,8,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
-group,9,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),9,0,9,9,1104,0
-group,10,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,12,950,0
-group,11,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,581,0
-group,12,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",3,0,3,24,543,0.2
-group,13,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
-group,14,b4e045ed82,IN-2,short_term_debt,LineOfCredit,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,60,260,
-group,15,a4ae1644a2,IN-2,long_term_debt,LineOfCredit,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,63,251,
-group,16,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,106,139,
-group,17,6bda112d4e,IN-2,dividends_paid,PaymentsOfDividends,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,807,4,
+group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,3,1,2,27,482,
+group,2,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,3,3,0,36,434,
+group,3,454bd01e27,IN-2,gross_profit,GrossProfit,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,533,9,
+group,4,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
+group,5,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2809,0
+group,6,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2007,0
+group,7,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1941,0
+group,8,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),9,0,9,9,1100,0
+group,9,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,12,950,0
+group,10,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,582,0
+group,11,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",3,0,3,24,543,0.2
+group,12,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
+group,13,b4e045ed82,IN-2,short_term_debt,LineOfCredit,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,60,261,
+group,14,a4ae1644a2,IN-2,long_term_debt,LineOfCredit,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,63,252,
+group,15,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,105,140,
+group,16,6bda112d4e,IN-2,dividends_paid,PaymentsOfDividends,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,807,4,
+group,17
 group,18
 group,19
 group,20

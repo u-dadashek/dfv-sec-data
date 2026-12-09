@@ -33,24 +33,24 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,15,5,10,12,950,0
-group,2,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),7,7,0,124,110,
-group,3,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),10,10,0,150,82,
+group,2,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),7,7,0,123,112,
+group,3,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),10,10,0,149,84,
 group,4,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),10,10,0,153,80,
-group,5,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),10,10,0,161,76,
-group,6,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,11,0,11,1,3736,0
-group,7,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2103,0
-group,8,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),3,0,3,9,1104,0
-group,9,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),4,0,4,20,671,0
+group,5,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),10,10,0,156,78,
+group,6,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,11,0,11,1,3734,0
+group,7,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2100,0
+group,8,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),3,0,3,9,1100,0
+group,9,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),4,0,4,20,670,0
 group,10,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",4,0,4,24,543,0.2
 group,11,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,39,380,
 group,12,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
 group,13,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
 group,14,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",8,0,8,48,325,
-group,15,9b34506f06,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",14,0,14,123,112,
+group,15,9b34506f06,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",14,0,14,122,114,
 group,16,feba0d62fc,CP-3,debt,DebtCurrent,debt moved <n>x from the prior year,1,0,1,185,65,
 group,17,f1dde7d3cf,CP-3,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,debt moved <n>x from the prior year,1,0,1,214,51,
 group,18,a1f5bbb374,IN-2,debt,LongTermDebtAndCapitalLeaseObligations,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",7,0,7,399,17,
-group,19,ffa35a86c9,IN-2,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,510,10,
+group,19,ffa35a86c9,IN-2,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,511,10,
 group,20
 group,21
 group,22

@@ -9,10 +9,10 @@ meta,fingerprint_cols,,-610899658579.92554
 meta,sha256,,c30339906fb16ddbe1958acfdcd1608c512a81f4a635a4914975dbdafab32a18
 meta,rows,,7
 meta,status,,A
-meta,counts,,367;21;0
+meta,counts,,366;22;0
 meta,insider_as_of,,
-meta,checked_at,,2026-12-08
-meta,run_id,,2026-12-08-1f6a3854c627
+meta,checked_at,,2026-12-09
+meta,run_id,,2026-12-09-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,,,,,,,,,,,,2020,2021,2022,2023,2024,2025,TTM
@@ -75,7 +75,7 @@ gstat,13,,,,,,,,,,,,,,,,,,,,,
 gstat,14,,,,,,,,,,,,,,,,,,,,,
 gstat,15,,,,,,,,,,,,,,,,,,,,,
 gstat,16,,,,,,,,,,,,,,,,,,,,,G
-gstat,17,,,,,,,,,,,,,,,,,,,G,G,G
+gstat,17,,,,,,,,,,,,,,,,,,,A,G,G
 gstat,18,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,19,,,,,,,,,,,,,,,,,,,G,G,G
 gstat,20,,,,,,,,,,,,,,,,,,,G,G,G
@@ -95,8 +95,8 @@ gstat,33,,,,,,,,,,,,,,,,,A,,,,
 gstat,34,,,,,,,,,,,,,,,,,A,A,A,G,G
 gstat,35,,,,,,,,,,,,,,,,,,,,,A
 gstat,36,,,,,,,,,,,,,,,,,A,,,,
-gstat,37,,,,,,,,,,,,,,,,,G,G,G,G,G
-gstat,38,,,,,,,,,,,,,,,,,,,,,G
+gstat,37,,,,,,,,,,,,,,,,,A,A,A,G,G
+gstat,38,,,,,,,,,,,,,,,,,,,,,A
 gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,,,,,,,,,,,,,G,,,,
 gstat,41,,,,,,,,,,,,,,,,,G,G,G,G,G
@@ -184,8 +184,8 @@ panel,AE15,stat,,,G
 panel,AF15,stat,,,G
 panel,AE16,stat,,,G
 panel,AF16,stat,,,G
-panel,AE17,stat,-567.732502799552,1073.6359649122805,G
-panel,AF17,stat,715.455537371324,1073.6359649122805,G
+panel,AE17,stat,-567.732502799552,1073.6359649122805,A
+panel,AF17,stat,715.455537371324,1073.6359649122805,A
 panel,AE18,stat,-706.4702780888391,1287.3201754385964,G
 panel,AF18,stat,821.4458025350469,1287.3201754385964,G
 panel,AE19,stat,-864.9506812243375,1574.828947368421,G
@@ -254,7 +254,7 @@ family,CT-2,,,,,N
 family,CT-3,,14,0,0,G
 family,CT-4,,5,0,0,G
 family,CT-5,,0,1,0,A
-family,CT-6,,13,0,0,G
+family,CT-6,,12,1,0,A
 family,CT-7,,3,1,0,A
 family,SU-1,,,,,N
 family,SU-2,,3,0,0,G
@@ -418,6 +418,7 @@ finding,CT-1,A,2024,total_assets,441073000,-955518000,"assets vs liabilities + e
 finding,CT-1,A,2025,total_assets,335574000,-976416000,"assets vs liabilities + equity (+ minority interest): 134.37% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-26-113881) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 1,311,990,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-1,A,TTM,total_assets,210279000,-873547000,"assets vs liabilities + equity (+ minority interest): 124.07% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001193125-26-458448) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 1,083,826,000 between them is redeemable or temporary equity the identity leaves out"
 finding,CT-5,A,2022,eps,-0.23,-2.407124536142869,"EPS vs net income to common / weighted shares: 90.45% apart; ruling X1: the filer's own EPS, income and weighted shares are facts of one filing (0000950170-23-010324); two-class or participating-security allocations are not income to common / shares"
+finding,CT-6,A,2022,net_income,-148135000,-144120000,"four quarters vs the year: 2.71% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2022,retained_earnings,-942606000,-148135000,retained earnings change vs net income - dividends: 84.28% apart
 finding,CP-3,A,2022,cash,490252000,20558000,cash moved 23.8x from the prior year
 finding,CP-3,A,2022,total_assets,517996000,40298000,total_assets moved 12.9x from the prior year

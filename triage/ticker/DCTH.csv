@@ -33,26 +33,26 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,4,3,1,12,950,0
-group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,15,15,0,34,453,
-group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,12,12,0,40,374,
+group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,15,15,0,34,456,
+group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,12,12,0,40,378,
 group,4,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,12,12,0,54,297,
-group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,12,12,0,55,290,
-group,6,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3736,0
-group,7,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2808,0
-group,8,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2005,0
-group,9,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1939,0
-group,10,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
-group,11,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,478,
-group,12,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,0,1,37,429,
-group,13,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,49,321,
+group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,12,12,0,55,292,
+group,6,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
+group,7,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2809,0
+group,8,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2007,0
+group,9,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1941,0
+group,10,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1467,0
+group,11,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,476,
+group,12,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,0,1,36,434,
+group,13,500f04685f,CP-4,interest_expense,InterestExpense,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,49,324,
 group,14,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
-group,15,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
-group,16,8dc94f916a,CP-4,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,109,136,
+group,15,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,160,
+group,16,8dc94f916a,CP-4,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,111,136,
 group,17,bd61bc3357,IN-3d,debt,NotesAndLoansPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,152,81,
-group,18,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,173,70,
-group,19,cca1ff325d,CP-4,revenue,SalesRevenueGoodsNet,revenue changes definition from a revenue total tag to goods and services revenue lines,1,0,1,234,45,
-group,20,742c7f83a9,IN-3b,debt,ConvertibleNotesPayableCurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,386,18,
-group,21,e97e297ef1,CP-3,debt,NotesAndLoansPayable,debt moved <n>x from the prior year,1,0,1,412,16,
+group,18,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,174,70,
+group,19,cca1ff325d,CP-4,revenue,SalesRevenueGoodsNet,revenue changes definition from a revenue total tag to goods and services revenue lines,1,0,1,233,46,
+group,20,742c7f83a9,IN-3b,debt,ConvertibleNotesPayableCurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,397,17,
+group,21,e97e297ef1,CP-3,debt,NotesAndLoansPayable,debt moved <n>x from the prior year,1,0,1,410,16,
 group,22
 group,23
 group,24

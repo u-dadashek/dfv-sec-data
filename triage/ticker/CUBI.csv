@@ -32,31 +32,31 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,2,2,0,34,453,
-group,2,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,40,374,
+group,1,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,2,2,0,34,456,
+group,2,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,40,378,
 group,3,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,297,
-group,4,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,2,2,0,55,290,
-group,5,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,124,110,
-group,6,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,150,82,
+group,4,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,2,2,0,55,292,
+group,5,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,123,112,
+group,6,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,149,84,
 group,7,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,153,80,
-group,8,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,161,76,
-group,9,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,11,0,11,1,3736,0
-group,10,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2808,0
-group,11,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2103,0
-group,12,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1468,0
-group,13,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,711,0
-group,14,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,657,0.3333
-group,15,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),2,0,2,41,372,
+group,8,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,156,78,
+group,9,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,11,0,11,1,3734,0
+group,10,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2809,0
+group,11,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,1,0,1,3,2100,0
+group,12,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1467,0
+group,13,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,712,0
+group,14,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,658,0.3333
+group,15,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),2,0,2,41,371,
 group,16,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,2,0,2,57,285,
 group,17,f471ccb2df,CP-3,debt,ShortTermBorrowings,debt moved <n>x from the prior year,1,0,1,77,210,
-group,18,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,159,
-group,19,4158bc4e33,CP-4,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,cfo changes definition from total operating cash flow to continuing operations only,1,0,1,115,130,
-group,20,41ec26e25d,CP-4,cfo,NetCashProvidedByUsedInOperatingActivities,cfo changes definition from continuing operations only to total operating cash flow,1,0,1,118,125,
-group,21,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,149,84,
+group,18,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,160,
+group,19,4158bc4e33,CP-4,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,cfo changes definition from total operating cash flow to continuing operations only,1,0,1,114,131,
+group,20,41ec26e25d,CP-4,cfo,NetCashProvidedByUsedInOperatingActivities,cfo changes definition from continuing operations only to total operating cash flow,1,0,1,120,124,
+group,21,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,150,84,
 group,22,7afe706f50,CT-6,revenue,InterestIncomeExpenseNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,155,79,
-group,23,783734de72,CT-6,revenue,InterestIncomeExpenseNet,four quarters vs the year: <n>% apart,1,0,1,207,54,
+group,23,783734de72,CT-6,revenue,InterestIncomeExpenseNet,four quarters vs the year: <n>% apart,1,0,1,209,53,
 group,24,88b61fbfcf,CP-4,revenue,InterestIncomeExpenseNet,revenue changes definition from a revenue total tag to bank interest + noninterest income,1,0,1,224,47,
-group,25,559c0a521e,CP-4,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,267,36,
+group,25,559c0a521e,CP-4,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,266,36,
 group,26
 group,27
 group,28

@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,AXGN
 meta,layout_version,1
-meta,verify_counts,1123;42;0
+meta,verify_counts,1123;41;0
 meta,verify_status,A
 meta,groups,23
 meta,red_groups,0
 meta,amber_groups,23
-meta,findings,42
+meta,findings,41
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,29 +32,29 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3736,0
-group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2808,0
-group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",4,0,4,4,2005,0
-group,4,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",3,0,3,5,1939,0
-group,5,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),2,0,2,9,1104,0
-group,6,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,962,0
-group,7,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,825,0
-group,8,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),4,0,4,20,671,0
-group,9,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,29,474,
+group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
+group,2,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2809,0
+group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",4,0,4,4,2007,0
+group,4,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",3,0,3,5,1941,0
+group,5,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1100,0
+group,6,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,966,0
+group,7,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,828,0
+group,8,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),4,0,4,20,670,0
+group,9,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,29,475,
 group,10,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
 group,11,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),4,0,4,46,337,
-group,12,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,328,
+group,12,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
 group,13,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",2,0,2,48,325,
-group,14,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,62,252,
+group,14,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,62,254,
 group,15,c8209f6828,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"blank, while the filing reports zero (<fact>)",1,0,1,76,216,
-group,16,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,81,190,
+group,16,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,82,188,
 group,17,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,1,0,1,90,172,
-group,18,f31e5dfd58,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,131,103,
-group,19,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,137,95,
-group,20,0e7da08034,CT-1,total_assets,TemporaryEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,244,41,
-group,21,c58675a735,IN-3b,debt,LongTermDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tags>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,247,40,
-group,22,9ba0599031,CP-3,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,debt moved <n>x from the prior year,1,0,1,252,39,
-group,23,73a6d1d21b,IN-2,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,300,28,
+group,18,f31e5dfd58,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,130,103,
+group,19,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,133,101,
+group,20,0e7da08034,CT-1,total_assets,TemporaryEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,244,42,
+group,21,c58675a735,IN-3b,debt,LongTermDebt,"<tag> <n> is reported at this date, more than the whole debt total (<tags>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,248,40,
+group,22,9ba0599031,CP-3,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,debt moved <n>x from the prior year,1,0,1,251,39,
+group,23,73a6d1d21b,IN-2,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,301,28,
 group,24
 group,25
 group,26
