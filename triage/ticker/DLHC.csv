@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,DLHC
 meta,layout_version,1
-meta,verify_counts,1177;25;0
+meta,verify_counts,1247;26;0
 meta,verify_status,A
 meta,groups,12
 meta,red_groups,0
 meta,amber_groups,12
-meta,findings,25
+meta,findings,26
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,16 +32,16 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
+group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
 group,2,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
 group,3,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",8,0,8,8,1467,0
-group,4,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1100,0
+group,4,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1099,0
 group,5,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,582,0
-group,6,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,504,0
+group,6,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,499,0
 group,7,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,2,0,2,29,475,
 group,8,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
 group,9,cd754e0ef7,SU-1,issuance,ProceedsFromIssuanceOfCommonStock,issuance is negative,2,0,2,86,181,
-group,10,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,189,63,
+group,10,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,190,63,
 group,11,8fe1056b59,IN-3d,debt,ConvertibleDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,196,61,
 group,12,44e12cbb2e,CT-6,net_income,ProfitLoss,four quarters vs the year: <n>% apart,1,0,1,213,51,
 group,13

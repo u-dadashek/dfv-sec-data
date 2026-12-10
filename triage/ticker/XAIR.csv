@@ -37,19 +37,19 @@ group,2,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the compa
 group,3,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,297,
 group,4,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),2,2,0,83,186,
 group,5,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),2,2,0,117,128,
-group,6,7eae129dbd,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / <n> (unit repair: EPS <n>) x split factor <n>),2,2,0,503,10,
+group,6,7eae129dbd,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / <n> (unit repair: EPS <n>) x split factor <n>),2,2,0,502,10,
 group,7,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
 group,8,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,6,0,6,2,2809,0
 group,9,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
-group,10,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1584,0
+group,10,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1585,0
 group,11,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
 group,12,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1467,0
-group,13,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1100,0
+group,13,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),1,0,1,9,1099,0
 group,14,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,15,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,2,0,2,13,886,0
-group,16,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,828,0
+group,16,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,827,0
 group,17,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",2,0,2,24,543,0.2
-group,18,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,504,0
+group,18,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,499,0
 group,19,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,29,475,
 group,20,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",3,0,3,30,467,
 group,21,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
@@ -60,15 +60,15 @@ group,25,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOuts
 group,26,bb08b3e6f7,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),5,0,5,73,218,
 group,27,57eae8ae6f,IN-2,long_term_debt,,"follows the published debt total, which is not the README selection (debt - short-term debt)",1,0,1,93,161,
 group,28,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,116,130,
-group,29,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,189,63,
+group,29,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,190,63,
 group,30,aa55a7fc87,CP-3,debt,LoansPayableCurrent,debt moved <n>x from the prior year,1,0,1,230,46,
 group,31,bae9840ab1,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<tag> YTD <date> + FY <date> - YTD <date>)",1,0,1,237,44,
 group,32,973baa3151,IN-2,debt,NotesPayableCurrent,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,268,35,
-group,33,e5c870d28d,CP-4,da,DepreciationAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,277,34,
-group,34,e5557255db,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,349,22,
-group,35,7547c5ac47,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,355,21,
-group,36,c146c7372c,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,356,21,
-group,37,ef75798904,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,387,18,
-group,38,8142e2f8e3,IN-2,short_term_debt,LoansPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,547,9,
+group,33,e5c870d28d,CP-4,da,DepreciationAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,276,34,
+group,34,e5557255db,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,347,22,
+group,35,7547c5ac47,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,354,21,
+group,36,c146c7372c,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,355,21,
+group,37,ef75798904,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact>),1,0,1,386,18,
+group,38,8142e2f8e3,IN-2,short_term_debt,LoansPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,546,9,
 group,39,5191fcc62a,IN-3f,debt,LoansPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,2,0,2,788,4,
 group,40

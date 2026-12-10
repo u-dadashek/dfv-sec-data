@@ -42,14 +42,14 @@ group,7,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + C
 group,8,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
 group,9,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2007,0
 group,10,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,1941,0
-group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1584,0
+group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1585,0
 group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,7,1547,0
 group,13,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,14,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,966,0
 group,15,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,12,950,0
-group,16,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,870,1
-group,17,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,828,0
-group,18,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,504,0
+group,16,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,869,1
+group,17,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,827,0
+group,18,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,499,0
 group,19,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),3,0,3,28,476,
 group,20,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
 group,21,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",1,0,1,43,361,
@@ -62,13 +62,13 @@ group,27,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeI
 group,28,050e37093c,IN-2,short_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (short-term debt),1,0,1,103,141,
 group,29,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,116,130,
 group,30,9876fe992f,IN-3d,debt,LongTermDebtAndCapitalLeaseObligations,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,147,87,
-group,31,92afb3f0b0,SU-1,total_assets,Assets,total_assets is not positive; ruling Z1: the filing reports <n> (<acc>),1,0,1,157,78,
-group,32,694fa3814c,IN-3c,debt,LongTermDebt,<tag> and <tag> carry the same <n> and both are counted,1,0,1,171,71,
+group,31,92afb3f0b0,SU-1,total_assets,Assets,total_assets is not positive; ruling Z1: the filing reports <n> (<acc>),1,0,1,156,78,
+group,32,694fa3814c,IN-3c,debt,LongTermDebt,<tag> and <tag> carry the same <n> and both are counted,1,0,1,170,71,
 group,33,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),2,0,2,174,70,
 group,34,b8ce858635,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tag>)",1,0,1,280,32,
 group,35,b0afa6b29c,CT-6,revenue,,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,316,26,
 group,36,5a8f1eccde,IN-2,pretax_income,GeneralAndAdministrativeExpense,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",5,0,5,420,15,
 group,37,943e8eeac5,IN-2,pretax_income,ComprehensiveIncomeNetOfTax,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",1,0,1,425,15,
-group,38,0d819f9d6f,CP-4,da,,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,1324,1,
+group,38,0d819f9d6f,CP-4,da,,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,1319,1,
 group,39
 group,40

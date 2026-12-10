@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,ZSQR
 meta,layout_version,1
-meta,verify_counts,476;35;29
+meta,verify_counts,485;27;26
 meta,verify_status,R
-meta,groups,42
-meta,red_groups,13
-meta,amber_groups,29
-meta,findings,64
+meta,groups,30
+meta,red_groups,10
+meta,amber_groups,20
+meta,findings,53
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -33,42 +33,42 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,1,1,12,950,0
-group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,2,0,14,870,1
+group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,2,2,0,14,869,1
 group,3,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),4,4,0,83,186,
-group,4,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),1,1,0,96,152,
-group,5,be6142d4ee,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),4,4,0,100,143,
-group,6,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),4,4,0,117,128,
-group,7,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,118,127,
-group,8,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,123,112,
-group,9,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,149,84,
-group,10,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,153,80,
-group,11,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,156,78,
-group,12,1e328340ec,CP-5,basis,,FY <date>: basis <n> the README gives <n> (<n> break(s)),1,1,0,348,22,
-group,13,9991fd275d,IN-2,assets_avg,Assets,not the average of the start and end total assets; the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>),1,1,0,958,2,
-group,14,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
-group,15,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2809,0
-group,16,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1547,0
-group,17,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
-group,18,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,966,0
-group,19,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,853,0
-group,20,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
-group,21,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
-group,22,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,53,301,
-group,23,997937a04c,CP-3,cash,Cash,cash moved <n>x from the prior year,1,0,1,74,217,
-group,24,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,78,205,
-group,25,cd754e0ef7,SU-1,issuance,ProceedsFromIssuanceOfCommonStock,issuance is negative,1,0,1,86,181,
-group,26,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,108,138,
-group,27,9b34506f06,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,122,114,
-group,28,91ec99b778,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,215,51,
-group,29,d5545203f6,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,225,47,
-group,30,1772e98e11,CP-3,debt,ConvertibleNotesPayableCurrent,debt moved <n>x from the prior year,1,0,1,270,35,
-group,31,6154daaa78,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",2,0,2,274,34,
-group,32,0a68fde082,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,344,23,
-group,33,ca9ee148cd,IN-2,operating_income,OperatingIncomeLoss,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,904,3,
-group,34,d0656943c2,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,909,3,
-group,35,9cbd48b637,IN-2,gross_profit,GrossProfit,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,1082,2,
-group,36,6091653d9e,IN-2,revenue,Revenues,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,1106,2,
-group,37,82b723d44e,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,1379,1,
-group,38,c31464feab,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,1383,1,
-group,39,c117871cfe,IN-2,interest_expense,InterestExpenseNonoperating,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,1463,1,
-group,40,1bb66dd53e,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters))",1,0,1,1473,1,
+group,4,be6142d4ee,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),4,4,0,100,143,
+group,5,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),4,4,0,117,128,
+group,6,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,118,127,
+group,7,0b5d67ddf1,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,123,112,
+group,8,15f0743b3d,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,149,84,
+group,9,a0c1de1f14,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,153,80,
+group,10,490d49c3c6,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact>),2,2,0,159,77,
+group,11,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
+group,12,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2809,0
+group,13,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1547,0
+group,14,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
+group,15,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,966,0
+group,16,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,15,853,0
+group,17,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
+group,18,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
+group,19,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,53,301,
+group,20,997937a04c,CP-3,cash,Cash,cash moved <n>x from the prior year,1,0,1,74,217,
+group,21,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,78,205,
+group,22,cd754e0ef7,SU-1,issuance,ProceedsFromIssuanceOfCommonStock,issuance is negative,1,0,1,86,181,
+group,23,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,108,138,
+group,24,9b34506f06,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,122,114,
+group,25,91ec99b778,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,215,51,
+group,26,d5545203f6,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,225,47,
+group,27,88182c2a03,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",2,0,2,259,37,
+group,28,1772e98e11,CP-3,debt,ConvertibleNotesPayableCurrent,debt moved <n>x from the prior year,1,0,1,270,35,
+group,29,6154daaa78,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",2,0,2,278,33,
+group,30,0a68fde082,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,349,22,
+group,31
+group,32
+group,33
+group,34
+group,35
+group,36
+group,37
+group,38
+group,39
+group,40

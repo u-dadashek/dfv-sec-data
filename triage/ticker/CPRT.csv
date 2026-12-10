@@ -1,7 +1,7 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,CPRT
 meta,layout_version,1
-meta,verify_counts,1276;120;5
+meta,verify_counts,1273;120;5
 meta,verify_status,R
 meta,groups,32
 meta,red_groups,2
@@ -43,27 +43,27 @@ group,8,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the
 group,9,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,26,486,
 group,10,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,29,475,
 group,11,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
-group,12,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),9,0,9,46,337,
+group,12,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),9,0,9,46,338,
 group,13,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),11,0,11,53,301,
 group,14,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),10,0,10,66,235,
 group,15,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),10,0,10,70,221,
 group,16,bb08b3e6f7,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),11,0,11,73,218,
 group,17,f471ccb2df,CP-3,debt,ShortTermBorrowings,debt moved <n>x from the prior year,1,0,1,77,210,
-group,18,703ddd91bd,IN-2,long_term_debt,LongTermDebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",7,0,7,97,149,
-group,19,5260e5e18b,IN-3b,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,<tag> <n> is reported at this date but not in debt (<tag>),7,0,7,138,94,
+group,18,703ddd91bd,IN-2,long_term_debt,LongTermDebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",7,0,7,96,150,
+group,19,5260e5e18b,IN-3b,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,<tag> <n> is reported at this date but not in debt (<tag>),7,0,7,138,95,
 group,20,9876fe992f,IN-3d,debt,LongTermDebtAndCapitalLeaseObligations,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,147,87,
 group,21,ca5e5806f9,IN-2,gross_profit,GrossProfit,"equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (revenue - cost of revenue)",7,0,7,154,79,
-group,22,cc19042378,CP-3,debt,LongTermDebtNoncurrent,debt moved <n>x from the prior year,1,0,1,200,57,
+group,22,cc19042378,CP-3,debt,LongTermDebtNoncurrent,debt moved <n>x from the prior year,1,0,1,201,57,
 group,23,14772194de,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,264,36,
-group,24,192adf2c3a,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),2,0,2,382,19,
+group,24,192adf2c3a,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),2,0,2,381,19,
 group,25,53f747290c,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),3,0,3,422,15,
 group,26,241fa7dc86,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> / split factor <n>),3,0,3,424,15,
-group,27,b493b0fb91,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),3,0,3,481,11,
-group,28,637e884ae4,CT-2,gross_profit,Revenues,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",1,0,1,484,11,
+group,27,b493b0fb91,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),3,0,3,479,11,
+group,28,637e884ae4,CT-2,gross_profit,Revenues,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",1,0,1,482,11,
 group,29,60666db17b,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x <n> (unit repair) x split factor <n>),1,0,1,571,8,
 group,30,cb22937745,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x <n> (unit repair) x split factor <n>),1,0,1,572,8,
-group,31,14faf49601,CT-2,gross_profit,RevenueFromContractWithCustomerIncludingAssessedTax,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",1,0,1,1014,2,
-group,32,7ab25d2946,IN-2,long_term_debt,CommonStockSharesAuthorized,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,1478,1,
+group,31,14faf49601,CT-2,gross_profit,RevenueFromContractWithCustomerIncludingAssessedTax,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",1,0,1,1011,2,
+group,32,7ab25d2946,IN-2,long_term_debt,CommonStockSharesAuthorized,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,1470,1,
 group,33
 group,34
 group,35

@@ -34,27 +34,27 @@ dqc,19
 dqc,20
 group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
 group,2,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1547,0
-group,3,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,870,1
+group,3,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,0,1,14,869,1
 group,4,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,784,0
 group,5,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,712,0
-group,6,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,504,0
+group,6,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,499,0
 group,7,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,371,
 group,8,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",4,0,4,43,361,
-group,9,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),2,0,2,46,337,
+group,9,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),2,0,2,46,338,
 group,10,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",3,0,3,48,325,
 group,11,21ef1fa578,CT-4,cash,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,79,196,
 group,12,0612bb670c,IN-3d,debt,LinesOfCreditCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,85,183,
-group,13,703ddd91bd,IN-2,long_term_debt,LongTermDebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",5,0,5,97,149,
+group,13,703ddd91bd,IN-2,long_term_debt,LongTermDebtAndCapitalLeaseObligations,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",5,0,5,96,150,
 group,14,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,110,136,
-group,15,6cd4c3259a,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,202,55,
+group,15,6cd4c3259a,IN-2,cfo,NetCashProvidedByUsedInOperatingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,203,55,
 group,16,0d45022d99,IN-3d,debt,CommercialPaper,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,216,50,
-group,17,fab551de81,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,276,34,
+group,17,fab551de81,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,275,34,
 group,18,73a6d1d21b,IN-2,debt,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",12,0,12,301,28,
 group,19,67d61e11aa,IN-2,short_term_debt,OtherShortTermBorrowings,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",13,0,13,328,24,
-group,20,5643be689c,IN-2,da,Depreciation,"equals <tags>, not the README selection; the README selection gives <n> (<tags>)",1,0,1,604,7,
-group,21,ed80e76474,IN-2,preferred_dividends,DividendsPreferredStock,"blank, while the filing reports zero (<fact>)",1,0,1,616,7,
+group,20,5643be689c,IN-2,da,Depreciation,"equals <tags>, not the README selection; the README selection gives <n> (<tags>)",1,0,1,605,7,
+group,21,ed80e76474,IN-2,preferred_dividends,DividendsPreferredStock,"blank, while the filing reports zero (<fact>)",1,0,1,617,7,
 group,22,f6b4c3233f,IN-2,preferred_dividends,DividendsPreferredStock,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,710,5,
-group,23,1abf2c00ab,IN-3f,debt,OtherShortTermBorrowings,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,1153,2,
+group,23,1abf2c00ab,IN-3f,debt,OtherShortTermBorrowings,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,1150,2,
 group,24
 group,25
 group,26
