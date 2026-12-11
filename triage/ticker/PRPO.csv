@@ -32,28 +32,28 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,10,8,2,27,481,
+group,1,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,10,8,2,27,482,
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,7,7,0,34,456,
 group,3,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,8,0,8,1,3734,0
-group,4,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2809,0
-group,5,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1585,0
-group,6,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
+group,4,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2810,0
+group,5,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1586,0
+group,6,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1546,0
 group,7,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",5,0,5,8,1467,0
 group,8,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
-group,9,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,827,0
+group,9,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,829,0
 group,10,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,18,772,0
-group,11,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,670,0
+group,11,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,669,0
 group,12,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
 group,13,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,33,459,
-group,14,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,2,0,2,45,356,
+group,14,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,2,0,2,45,355,
 group,15,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,71,221,
 group,16,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,80,193,
-group,17,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,115,130,
+group,17,f29fbd1680,IN-2,short_term_debt,LongTermDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,116,129,
 group,18,5e3c5f3161,IN-2,income_tax,IncomeTaxExpenseBenefit,"blank, while the filing reports zero (<fact>)",1,0,1,146,88,
 group,19,8261533dd4,CP-4,interest_expense,InterestIncomeExpenseNonoperatingNet,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,232,46,
 group,20,0e7da08034,CT-1,total_assets,TemporaryEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,244,42,
 group,21,16394dfa86,IN-2,preferred_dividends,PreferredStockDividendsIncomeStatementImpact,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,490,11,
-group,22,0f77c87bc2,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,1338,1,
+group,22,0f77c87bc2,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,1345,1,
 group,23
 group,24
 group,25

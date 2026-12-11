@@ -35,17 +35,17 @@ dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,3,2,1,12,950,0
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,2,2,0,34,456,
 group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,1,1,0,40,378,
-group,4,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,2,2,0,101,142,
+group,4,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,2,2,0,101,143,
 group,5,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
-group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2809,0
+group,6,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2810,0
 group,7,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
 group,8,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2007,0
 group,9,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,1941,0
-group,10,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1585,0
+group,10,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1586,0
 group,11,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,8,1467,0
 group,12,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
 group,13,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,966,0
-group,14,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,827,0
+group,14,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,829,0
 group,15,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,784,0
 group,16,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,476,
 group,17,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,33,459,
@@ -53,7 +53,7 @@ group,18,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssesse
 group,19,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,37,428,
 group,20,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,38,424,
 group,21,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
-group,22,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,8,0,8,45,356,
+group,22,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,8,0,8,45,355,
 group,23,ba7d1105ba,CT-6,revenue,Revenues,four quarters vs the year: <n>% apart,1,0,1,50,313,
 group,24,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,56,289,
 group,25,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,65,246,
@@ -65,10 +65,10 @@ group,30,0561498d2b,CP-5,basis_break,,"basis break(s): <date> <acc> first period
 group,31,3f13c6ca9c,CP-3,debt,NotesPayable,debt moved <n>x from the prior year,1,0,1,163,76,
 group,32,165bc010ba,IN-2,preferred_stock,PreferredStockValue,"blank, while the filing reports zero (<fact>)",1,0,1,176,69,
 group,33,7421d7dc49,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,179,68,
-group,34,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,190,63,
+group,34,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,189,63,
 group,35,e2a1c0fa2d,IN-2,short_term_debt,NotesPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,285,31,
 group,36,8571fcba78,IN-3d,debt,ShortTermBankLoansAndNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,286,31,
 group,37,eb8987c3f2,IN-3c,debt,ConvertibleNotesPayable,<tag> and <tag> carry the same <n> and both are counted,1,0,1,342,23,
-group,38,799c6ba62d,IN-2,receivables,AccountsReceivableNetCurrent,"equals <tag>, not the README selection; the README selection gives <n> (<tags>)",1,0,1,624,7,
+group,38,799c6ba62d,IN-2,receivables,AccountsReceivableNetCurrent,"equals <tag>, not the README selection; the README selection gives <n> (<tags>)",1,0,1,625,7,
 group,39
 group,40

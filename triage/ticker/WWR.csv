@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,WWR
 meta,layout_version,1
-meta,verify_counts,923;77;6
+meta,verify_counts,924;76;6
 meta,verify_status,R
-meta,groups,43
+meta,groups,42
 meta,red_groups,2
-meta,amber_groups,41
-meta,findings,83
+meta,amber_groups,40
+meta,findings,82
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,16 +32,16 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,869,1
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,870,1
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,5,5,0,34,456,
-group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2809,0
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2810,0
 group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,5,0,5,3,2100,0
 group,5,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2007,0
 group,6,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,1941,0
-group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1585,0
+group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1586,0
 group,8,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,12,950,0
-group,9,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,712,0
-group,10,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,499,0
+group,9,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,713,0
+group,10,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,503,0
 group,11,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,26,486,
 group,12,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
 group,13,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",1,0,1,48,325,
@@ -50,25 +50,25 @@ group,15,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangib
 group,16,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",4,0,4,110,136,
 group,17,eee0e82bb1,IN-2,equity,StockholdersEquity,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,148,85,
 group,18,5111b94a42,IN-2,total_assets,Assets,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,175,70,
-group,19,91ece5ddef,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,187,65,
-group,20,0e035f3ed9,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,189,64,
+group,19,91ece5ddef,IN-3d,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,186,65,
+group,20,0e035f3ed9,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,188,64,
 group,21,303b726f14,IN-2,total_liabilities,Liabilities,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,191,63,
 group,22,1c94a58b76,IN-2,current_liabilities,LiabilitiesCurrent,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,198,59,
-group,23,ac0a19291b,IN-2,current_assets,AssetsCurrent,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,200,58,
+group,23,ac0a19291b,IN-2,current_assets,AssetsCurrent,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,199,58,
 group,24,948900fd0f,IN-2,debt,LongTermDebtNoncurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,210,53,
-group,25,3acf20d953,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,212,52,
+group,25,3acf20d953,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,211,53,
 group,26,f1dde7d3cf,CP-3,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,debt moved <n>x from the prior year,1,0,1,214,51,
 group,27,8d04bae364,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",2,0,2,223,47,
 group,28,6e6dcb5632,IN-2,interest_expense,InterestExpense,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,240,43,
 group,29,73b60cfe87,IN-2,da,DepreciationDepletionAndAmortization,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,298,29,
-group,30,c53e16778c,IN-2,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,410,16,
+group,30,c53e16778c,IN-2,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,401,17,
 group,31,8205fc7cf9,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,four quarters vs the year: <n>% apart,1,0,1,442,14,
-group,32,a721b944fa,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,451,13,
+group,32,a721b944fa,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,469,12,
 group,33,553bdc5268,IN-2,cfi,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations,"equals <tag>, which the README does not list for cfi (undocumented tag); the README selection gives <n> (<fact>)",4,0,4,483,11,
-group,34,52f80eecd3,IN-2,cff,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations,"equals <tag>, which the README does not list for cff (undocumented tag); the README selection gives <n> (<fact>)",1,0,1,610,7,
-group,35,61ea82513f,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,776,4,
-group,36,eb31e7e301,IN-2,operating_income,OperatingIncomeLoss,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,996,2,
-group,37,6ca726f027,IN-2,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1280,1,
-group,38,860b3c3461,IN-2,cost_of_revenue,CostOfRevenue,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1281,1,
-group,39,0c75e6e122,IN-2,net_income_common,NetIncomeLossAvailableToCommonStockholdersBasic,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1282,1,
-group,40,9664126062,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1283,1,
+group,34,52f80eecd3,IN-2,cff,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations,"equals <tag>, which the README does not list for cff (undocumented tag); the README selection gives <n> (<fact>)",1,0,1,609,7,
+group,35,61ea82513f,IN-2,retained_earnings,RetainedEarningsAccumulatedDeficit,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,777,4,
+group,36,eb31e7e301,IN-2,operating_income,OperatingIncomeLoss,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1000,2,
+group,37,6ca726f027,IN-2,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1287,1,
+group,38,860b3c3461,IN-2,cost_of_revenue,CostOfRevenue,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1288,1,
+group,39,0c75e6e122,IN-2,net_income_common,NetIncomeLossAvailableToCommonStockholdersBasic,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1289,1,
+group,40,9664126062,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",3,0,3,1290,1,

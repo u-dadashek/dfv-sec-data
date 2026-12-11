@@ -33,7 +33,7 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,12,950,0
-group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,3,3,0,27,481,
+group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,3,3,0,27,482,
 group,3,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,3,3,0,34,456,
 group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,4,4,0,40,378,
 group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,297,
@@ -41,12 +41,12 @@ group,6,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutst
 group,7,0e3a03b3f5,CT-5,eps,EarningsPerShareBasic,EPS has the opposite sign to net income to common,2,2,0,88,179,
 group,8,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),4,4,0,97,149,
 group,9,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,5,0,5,1,3734,0
-group,10,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2809,0
+group,10,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2810,0
 group,11,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
-group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
+group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1546,0
 group,13,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,2,0,2,11,966,0
-group,14,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,6,0,6,14,869,1
-group,15,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,827,0
+group,14,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,6,0,6,14,870,1
+group,15,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,829,0
 group,16,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,1,0,1,21,658,0.3333
 group,17,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
 group,18,4c71b501c8,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>; ruling X2: both counts are the filing's own facts as filed (<acc>),1,0,1,61,257,
@@ -58,9 +58,9 @@ group,23,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssesse
 group,24,165bc010ba,IN-2,preferred_stock,PreferredStockValue,"blank, while the filing reports zero (<fact>)",2,0,2,176,69,
 group,25,3cf51a96cd,IN-3e,interest_expense,InterestExpenseRelatedParty,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),1,0,1,193,62,
 group,26,f3be1b0e58,CP-2,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,194,62,
-group,27,88182c2a03,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,259,37,
+group,27,88182c2a03,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,261,36,
 group,28,52a826960a,IN-2,preferred_dividends,PreferredStockDividendsIncomeStatementImpact,"blank, while the filing reports zero (<fact>)",1,0,1,416,16,
-group,29,5d3ac9ab45,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,1037,2,
+group,29,5d3ac9ab45,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,1041,2,
 group,30
 group,31
 group,32

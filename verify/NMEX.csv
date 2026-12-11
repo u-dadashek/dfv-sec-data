@@ -3,16 +3,16 @@ meta,ticker,,NMEX
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,2578065560.0333533
-meta,fingerprint_rows,,16670887099.722986
-meta,fingerprint_cols,,63548486696.221504
-meta,sha256,,773aea6b25985ab1dbb9e5db736f2debc5b50762d0ed6d8b0f435a5d64e8ca86
+meta,fingerprint,,2577620718.0333533
+meta,fingerprint_rows,,16663769627.722986
+meta,fingerprint_cols,,63540924382.221504
+meta,sha256,,23429cdaa93e2e3d0bfbacde08d58c82b24efadc9fc7c6b435127373d5012be3
 meta,rows,,20
 meta,status,,R
-meta,counts,,1056;16;7
+meta,counts,,1055;17;7
 meta,insider_as_of,,
-meta,checked_at,,2026-12-10
-meta,run_id,,2026-12-10-1f6a3854c627
+meta,checked_at,,2026-12-11
+meta,run_id,,2026-12-11-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-197590.71794871797,374837.6666666667,G
 panel,AF48,stat_per_adj,86576.63471936574,374837.6666666667,G
 panel,AE49,stat_per_adj,-201661.77142857143,241782.85714285713,G
 panel,AF49,stat_per_adj,22664.494751546015,241782.85714285713,G
-family,IN-2,,463,8,4,R
+family,IN-2,,462,9,4,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -390,7 +390,7 @@ inexp,retained_earnings,,,,-118693,-232662,-107323,-414115,-510407,-817335,-1002
 instat,retained_earnings,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,retained_earnings,,,,RetainedEarningsAccumulatedDeficit|0001398080-11-000026,RetainedEarningsAccumulatedDeficit|0001398080-11-000026,RetainedEarningsAccumulatedDeficit|0001398080-12-000057,RetainedEarningsAccumulatedDeficit|0001398080-13-000037,RetainedEarningsAccumulatedDeficit|0001213900-14-008080,RetainedEarningsAccumulatedDeficit|0001213900-15-008778,RetainedEarningsAccumulatedDeficit|0001213900-16-019063,RetainedEarningsAccumulatedDeficit|0001213900-18-004286,RetainedEarningsAccumulatedDeficit|0001213900-18-015529,RetainedEarningsAccumulatedDeficit|0001654954-20-006296,RetainedEarningsAccumulatedDeficit|0001654954-20-011604,RetainedEarningsAccumulatedDeficit|0001654954-21-011514,RetainedEarningsAccumulatedDeficit|0001654954-22-014390,RetainedEarningsAccumulatedDeficit|0001437749-23-029421,RetainedEarningsAccumulatedDeficit|0001437749-24-032441,RetainedEarningsAccumulatedDeficit|0001437749-25-035266,RetainedEarningsAccumulatedDeficit|0001437749-26-034681,RetainedEarningsAccumulatedDeficit|0001437749-26-034681
 inexp,shares_outstanding,,,,,50000000,50444842,5044484,13344484,16144484,25827818,26797818,48286818,55836819,63078479,77818338,82509357,89059357,105801032,107238932,120029425,120029425
-instat,shares_outstanding,,,,,G,G,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+instat,shares_outstanding,,,,,G,A,R,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,shares_outstanding,,,,,EntityCommonStockSharesOutstanding|0001398080-11-000026,CommonStockSharesOutstanding|0001213900-14-004103,CommonStockSharesOutstanding|0001213900-13-007345,CommonStockSharesOutstanding|0001213900-14-008080,CommonStockSharesOutstanding|0001213900-15-008778,CommonStockSharesOutstanding|0001213900-16-019063,CommonStockSharesOutstanding|0001213900-18-004286,CommonStockSharesOutstanding|0001213900-18-015529,CommonStockSharesOutstanding|0001654954-20-006296,CommonStockSharesOutstanding|0001654954-20-011604,CommonStockSharesOutstanding|0001654954-21-011514,CommonStockSharesOutstanding|0001654954-22-014390,CommonStockSharesOutstanding|0001437749-23-029421,EntityCommonStockSharesOutstanding|0001437749-24-032441,CommonStockSharesOutstanding|0001437749-25-035266,CommonStockSharesOutstanding|0001437749-26-034681,CommonStockSharesOutstanding|0001437749-26-034681
 inexp,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_current,,,,,,,,,,,,,,,,,,,,,
@@ -406,6 +406,7 @@ finding,IN-2,A,2012,current_assets,,0,"blank, while the filing reports zero (Ass
 finding,IN-2,A,2012,da,,0,"blank, while the filing reports zero (Depreciation)"
 finding,IN-2,A,2012,issuance,,0,"blank, while the filing reports zero (ProceedsFromIssuanceOfCommonStock 2011-08-01..2012-07-31 (10-K 0001398080-13-000037))"
 finding,IN-2,A,2012,revenue,,0,"blank, while the filing reports zero (Revenues 2011-08-01..2012-07-31 (10-K 0001398080-13-000037))"
+finding,IN-2,A,2012,shares_outstanding,50000000,50444842,"equals CommonStockSharesOutstanding 2012-07-31 (10-Q 0001213900-14-004105), not the README selection; the README selection gives 5.04448e+07 (CommonStockSharesOutstanding 2012-07-31 (10-K 0001213900-14-004103))"
 finding,IN-2,A,2012,total_assets,,0,"blank, while the filing reports zero (Assets 2012-07-31 (10-K 0001398080-13-000037))"
 finding,IN-2,R,2012,total_liabilities,,79323,"blank, but the filing reports it: the README selection gives 79,323 (LiabilitiesAndStockholdersEquity - equity)"
 finding,IN-2,R,2013,eps,-0.061,-0.0061,"share basis differs from the SEC split chain by 1/10, and the published counts jump by it against FY2012: the split chain is broken at this year; the README selection gives -0.0061 (EarningsPerShareBasic 2012-08-01..2013-07-31 (10-K 0001398080-13-000037))"

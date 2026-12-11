@@ -34,21 +34,21 @@ dqc,19
 dqc,20
 group,1,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,1,0,36,434,
 group,2,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
-group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2809,0
+group,3,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,4,0,4,2,2810,0
 group,4,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
 group,5,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2007,0
 group,6,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1941,0
-group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1585,0
-group,8,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,7,1547,0
+group,7,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1586,0
+group,8,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,7,1546,0
 group,9,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",3,0,3,8,1467,0
 group,10,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,784,0
 group,11,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,772,0
-group,12,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,0,1,27,481,
+group,12,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,0,1,27,482,
 group,13,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),2,0,2,28,476,
 group,14,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
 group,15,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
 group,16,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,44,358,
-group,17,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,5,0,5,45,356,
+group,17,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,5,0,5,45,355,
 group,18,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
 group,19,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",1,0,1,48,325,
 group,20,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),3,0,3,52,306,
@@ -58,13 +58,13 @@ group,23,050e37093c,IN-2,short_term_debt,NotesPayable,<tag> <n> counted on the o
 group,24,0600edae08,IN-3d,debt,ConvertibleNotesPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,108,138,
 group,25,36e3053401,IN-3d,debt,LoansPayableCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,127,106,
 group,26,7421d7dc49,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,179,68,
-group,27,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,190,63,
+group,27,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,189,63,
 group,28,b93a1fb300,IN-2,long_term_debt,ConvertibleDebtNoncurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,297,29,
-group,29,1211180215,IN-2,receivables,ReceivablesNetCurrent,"blank, while the filing reports zero (<fact>)",1,0,1,908,3,
-group,30,7aeb1b4d07,IN-2,debt,ConvertibleNotesPayableCurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,1055,2,
-group,31,e58f1d2467,IN-2,gross_profit,GrossProfit,blank; only a filing after the year's own 10-K reports <n> (<fact/A>) (D11),1,0,1,1078,2,
-group,32,19ee8f32f9,IN-2,revenue,Revenues,blank; only a filing after the year's own 10-K reports <n> (<fact/A>) (D11),1,0,1,1535,1,
-group,33,9f396cc899,IN-3f,debt,LoansPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,1691,1,
+group,29,1211180215,IN-2,receivables,ReceivablesNetCurrent,"blank, while the filing reports zero (<fact>)",1,0,1,910,3,
+group,30,7aeb1b4d07,IN-2,debt,ConvertibleNotesPayableCurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,1059,2,
+group,31,e58f1d2467,IN-2,gross_profit,GrossProfit,blank; only a filing after the year's own 10-K reports <n> (<fact/A>) (D11),1,0,1,1082,2,
+group,32,19ee8f32f9,IN-2,revenue,Revenues,blank; only a filing after the year's own 10-K reports <n> (<fact/A>) (D11),1,0,1,1543,1,
+group,33,9f396cc899,IN-3f,debt,LoansPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,1698,1,
 group,34
 group,35
 group,36

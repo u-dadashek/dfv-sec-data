@@ -33,24 +33,24 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,1,1,12,950,0
-group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,869,1
+group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,14,870,1
 group,3,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,5,5,0,34,456,
 group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,3,3,0,40,378,
 group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,3,3,0,54,297,
-group,6,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,1,1,0,101,142,
+group,6,ec7637aa93,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,diluted <n> vs basic <n>: not the same split basis,1,1,0,101,143,
 group,7,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
-group,8,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,6,0,6,2,2809,0
+group,8,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,6,0,6,2,2810,0
 group,9,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,4,0,4,3,2100,0
 group,10,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2007,0
 group,11,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1941,0
 group,12,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1467,0
 group,13,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,14,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,966,0
-group,15,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,2,0,2,13,886,0
-group,16,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),3,0,3,20,670,0
+group,15,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,2,0,2,13,885,0
+group,16,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),3,0,3,20,669,0
 group,17,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),2,0,2,28,476,
 group,18,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",7,0,7,30,467,
-group,19,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,1,0,1,45,356,
+group,19,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,1,0,1,45,355,
 group,20,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,338,
 group,21,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,306,
 group,22,b4e045ed82,IN-2,short_term_debt,LineOfCredit,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,60,261,
@@ -66,9 +66,9 @@ group,31,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes defi
 group,32,badb20d501,IN-2,debt,LineOfCredit,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),2,0,2,136,97,
 group,33,33d60deb15,IN-2,short_term_debt,LinesOfCreditCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,139,94,
 group,34,bd61bc3357,IN-3d,debt,NotesAndLoansPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,152,81,
-group,35,a65719f25c,IN-3d,debt,LongTermLineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,204,55,
+group,35,a65719f25c,IN-3d,debt,LongTermLineOfCredit,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,203,55,
 group,36,8ca5221164,CP-3,debt,LinesOfCreditCurrent,debt moved <n>x from the prior year,2,0,2,208,54,
 group,37,bae9840ab1,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<tag> YTD <date> + FY <date> - YTD <date>)",1,0,1,237,44,
-group,38,b30844d74e,IN-2,short_term_debt,LongTermNotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,261,36,
+group,38,b30844d74e,IN-2,short_term_debt,LongTermNotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,260,36,
 group,39,bb6d54d500,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,300,28,
-group,40,9435387f19,IN-3b,debt,SeniorLongTermNotes,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,1009,2,
+group,40,9435387f19,IN-3b,debt,SeniorLongTermNotes,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,1013,2,

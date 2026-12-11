@@ -32,7 +32,7 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,3,2,1,14,869,1
+group,1,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,3,2,1,14,870,1
 group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,4,4,0,34,456,
 group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,4,4,0,40,378,
 group,4,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,4,4,0,54,297,
@@ -40,16 +40,16 @@ group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutst
 group,6,4b1003d21a,IN-2,eps,,no reported fact or documented sum of facts equals this value; the README selection gives <n> (net income to common / weighted shares),1,1,0,166,74,
 group,7,3e91920fe1,IN-3b,debt,CapitalLeaseObligationsNoncurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,1,0,353,21,
 group,8,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
-group,9,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2809,0
+group,9,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,3,0,3,2,2810,0
 group,10,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
 group,11,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",6,0,6,4,2007,0
 group,12,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",6,0,6,5,1941,0
-group,13,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1585,0
-group,14,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
+group,13,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1586,0
+group,14,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1546,0
 group,15,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",4,0,4,8,1467,0
 group,16,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
-group,17,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,827,0
-group,18,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,499,0
+group,17,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,829,0
+group,18,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,503,0
 group,19,d4f89a77b9,IN-3d,debt,LongTermDebtCurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,42,370,
 group,20,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",2,0,2,43,361,
 group,21,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
@@ -67,7 +67,7 @@ group,32,41ec26e25d,CP-4,cfo,NetCashProvidedByUsedInOperatingActivities,cfo chan
 group,33,33d60deb15,IN-2,short_term_debt,LinesOfCreditCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,139,94,
 group,34,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,150,84,
 group,35,8fe1056b59,IN-3d,debt,ConvertibleDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,196,61,
-group,36,cc19042378,CP-3,debt,LongTermDebtNoncurrent,debt moved <n>x from the prior year,1,0,1,201,57,
+group,36,cc19042378,CP-3,debt,LongTermDebtNoncurrent,debt moved <n>x from the prior year,1,0,1,200,57,
 group,37,8ca5221164,CP-3,debt,LinesOfCreditCurrent,debt moved <n>x from the prior year,1,0,1,208,54,
 group,38,948900fd0f,IN-2,debt,LongTermDebtNoncurrent,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tags>)",1,0,1,210,53,
 group,39,2a48abd785,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>, ...); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)",1,0,1,238,44,

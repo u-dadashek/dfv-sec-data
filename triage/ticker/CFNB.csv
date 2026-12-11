@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,CFNB
 meta,layout_version,1
-meta,verify_counts,544;10;0
+meta,verify_counts,543;11;0
 meta,verify_status,A
-meta,groups,2
+meta,groups,3
 meta,red_groups,0
-meta,amber_groups,2
-meta,findings,10
+meta,amber_groups,3
+meta,findings,11
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -33,8 +33,8 @@ dqc,18
 dqc,19
 dqc,20
 group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3734,0
-group,2,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),9,0,9,41,371,
-group,3
+group,2,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,503,0
+group,3,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),9,0,9,41,371,
 group,4
 group,5
 group,6

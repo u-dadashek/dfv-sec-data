@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,NWPX
 meta,layout_version,1
-meta,verify_counts,1275;42;0
+meta,verify_counts,1276;41;0
 meta,verify_status,A
-meta,groups,23
+meta,groups,22
 meta,red_groups,0
-meta,amber_groups,23
-meta,findings,42
+meta,amber_groups,22
+meta,findings,41
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -36,25 +36,25 @@ group,1,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,ret
 group,2,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2100,0
 group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2007,0
 group,4,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1941,0
-group,5,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),6,0,6,9,1099,0
-group,6,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,499,0
-group,7,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,26,486,
-group,8,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",3,0,3,30,467,
-group,9,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
-group,10,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,38,424,
-group,11,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
-group,12,92f7bcc714,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,"blank, while the filing reports zero (<fact>)",1,0,1,64,248,
-group,13,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,71,221,
-group,14,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,80,193,
-group,15,cc6751c7f3,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,84,186,
-group,16,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,3,0,3,90,172,
-group,17,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,110,136,
-group,18,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,116,130,
-group,19,7f9e1698c6,IN-2,eps,EarningsPerShareBasic,derived EPS within the reported source rounding interval; compatible shares_basic; the README selection gives <n> (<fact>),1,0,1,151,82,
-group,20,d568411db2,IN-3f,debt,LongTermLineOfCredit,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,5,0,5,329,24,
-group,21,1915e5648b,IN-3b,debt,LongTermLineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,676,6,
-group,22,57c9056a1b,IN-3f,debt,LongTermLineOfCredit,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,821,4,
-group,23,d5b4e2b604,IN-2,da,DepreciationAndAmortization,"equals <fact>, not the README selection; the README selection gives <n> (<tags> (combined <tag> equals <tag>))",1,0,1,1393,1,
+group,5,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),6,0,6,9,1100,0
+group,6,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,26,486,
+group,7,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",3,0,3,30,467,
+group,8,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,463,
+group,9,ac5f5862dc,CP-4,da,Depreciation,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,38,424,
+group,10,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,44,358,
+group,11,92f7bcc714,IN-2,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,"blank, while the filing reports zero (<fact>)",1,0,1,64,248,
+group,12,2e9d473a66,CP-2,revenue,SalesRevenueNet,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",4,0,4,71,221,
+group,13,142feed0bc,CT-6,revenue,SalesRevenueNet,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,80,193,
+group,14,cc6751c7f3,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>); <date> <acc> first period <date> (discontinued_operations, <period> <n> > <n>)",1,0,1,84,186,
+group,15,1fa82910db,CP-3,debt,LongTermDebtCurrent,debt moved <n>x from the prior year,3,0,3,90,172,
+group,16,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",1,0,1,110,136,
+group,17,d51f272968,CP-4,da,DepreciationAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,115,130,
+group,18,7f9e1698c6,IN-2,eps,EarningsPerShareBasic,derived EPS within the reported source rounding interval; compatible shares_basic; the README selection gives <n> (<fact>),1,0,1,151,82,
+group,19,d568411db2,IN-3f,debt,LongTermLineOfCredit,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,5,0,5,328,24,
+group,20,1915e5648b,IN-3b,debt,LongTermLineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,676,6,
+group,21,57c9056a1b,IN-3f,debt,LongTermLineOfCredit,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>; <tag>:<n>><n>:<acc>,1,0,1,821,4,
+group,22,d5b4e2b604,IN-2,da,DepreciationAndAmortization,"equals <fact>, not the README selection; the README selection gives <n> (<tags> (combined <tag> equals <tag>))",1,0,1,1402,1,
+group,23
 group,24
 group,25
 group,26

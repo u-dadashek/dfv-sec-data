@@ -3,16 +3,16 @@ meta,ticker,,EML
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,33591856143.8787
-meta,fingerprint_rows,,308349733512.59601
-meta,fingerprint_cols,,951080005429.09534
-meta,sha256,,6bde1ce6e774248be6d6ef61a7d013bd4a4b1f7aab15ddf43a1ef6e3f8697ca3
+meta,fingerprint,,33817848826.480377
+meta,fingerprint_rows,,308801718877.79938
+meta,fingerprint_cols,,960797690787.57751
+meta,sha256,,064b47e7d4a0593bf0786db69dca0130fb5258018a0a5c06edf715fc892dec02
 meta,rows,,20
 meta,status,,R
-meta,counts,,1353;42;4
-meta,insider_as_of,,2026-12-10
-meta,checked_at,,2026-12-10
-meta,run_id,,2026-12-10-1f6a3854c627
+meta,counts,,1354;41;4
+meta,insider_as_of,,2026-12-11
+meta,checked_at,,2026-12-11
+meta,run_id,,2026-12-11-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-10
 grid,5,value,2010,2011,2011,2012,2013,2015,2016,2016,2017,2018,2019,2021,2021,2022,2022,2023,2023,2024,2026,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-1541050.2121212124,30653416.666666668,A
 panel,AF48,stat_per_adj,12474850.030233176,30653416.666666668,A
 panel,AE49,stat_per_adj,-1420862.9285714284,9897367.714285715,A
 panel,AF49,stat_per_adj,6641758.661781477,9897367.714285715,A
-family,IN-2,,674,12,2,R
+family,IN-2,,675,11,2,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,4,0,A
 family,IN-3c,,,,,N
@@ -399,7 +399,7 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,0,12342475,9883168,,8639339,9195205,1
 instat,operating_lease_noncurrent,,,,,,,,,,,G,G,G,,G,G,G,,G,G,G
 insrc,operating_lease_noncurrent,,,,,,,,,,,OperatingLeaseLiabilityNoncurrent|0000031107-19-000021,OperatingLeaseLiabilityNoncurrent|0000031107-20-000008,OperatingLeaseLiabilityNoncurrent|0001654954-21-002839,,OperatingLeaseLiabilityNoncurrent|0001654954-22-003375,OperatingLeaseLiabilityNoncurrent|0001654954-23-013877,OperatingLeaseLiabilityNoncurrent|0001654954-24-003010,,OperatingLeaseLiabilityNoncurrent|0001654954-25-002610,OperatingLeaseLiabilityNoncurrent|0001654954-26-001850,OperatingLeaseLiabilityNoncurrent|0001654954-26-009665
 inexp,assets_avg,,,,104526727,111277062,114856279.5,117564482.5,121504557.5,122968477.5,150328396.5,178852982,230955271.5,278095665,,270928644.5,263925984,256781117,,243673974,225992681.5,233571753.5
-instat,assets_avg,,,,G,G,G,G,G,G,G,G,G,G,,G,G,G,,G,A,G
+instat,assets_avg,,,,G,G,G,G,G,G,G,G,G,G,,G,G,G,,G,G,G
 insrc,assets_avg,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|
 finding,IN-2,A,2019,long_term_debt,96543116,93577544,another split of the debt total than the README export rule; the README selection gives 9.35775e+07 (debt - short-term debt)
 finding,IN-2,A,2019,short_term_debt,5187689,8153261,"equals LongTermDebtCurrent, which the README does not list for short_term_debt (undocumented tag); the README selection gives 8.15326e+06 (short-term debt)"
@@ -412,7 +412,6 @@ finding,IN-2,A,2022,cff,-11775857,-11904325,"equals NetCashProvidedByUsedInFinan
 finding,IN-2,A,2022,cfo,7328346,7456814,"equals NetCashProvidedByUsedInOperatingActivities 2022-01-02..2022-12-31 (10-K 0001654954-23-002848), not the README selection; the README selection gives 7.45681e+06 (NetCashProvidedByUsedInOperatingActivities 2022-01-01..2022-12-31 (10-K 0001654954-24-003010))"
 finding,IN-2,A,2022,income_tax,2103752,-2103752,"equals IncomeTaxExpenseBenefit 2021-01-03..2022-01-01 (10-K 0001654954-22-003375), not the README selection; the README selection gives -2.10375e+06 (IncomeTaxExpenseBenefit 2021-01-02..2022-01-01 (10-K 0001654954-23-002848))"
 finding,IN-2,A,2022,income_tax,414855,-3352456,"equals IncomeTaxExpenseBenefit 2022-01-02..2022-12-31 (10-K 0001654954-23-002848), not the README selection; the README selection gives -3.35246e+06 (IncomeTaxExpenseBenefit 2022-01-01..2022-12-31 (10-K 0001654954-24-003010))"
-finding,IN-2,A,2026,assets_avg,,225992681.5,"blank, but the filing reports it: the README selection gives 2.25993e+08 ((Assets 2024-12-28 + Assets 2026-01-03) / 2)"
 finding,IN-2,A,TTM,long_term_debt,,43189088,"blank, but the filing reports it: the README selection gives 4.31891e+07 (debt - short-term debt)"
 finding,IN-2,A,TTM,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-3b,A,2018,da,5329208,5781220,"Depreciation 4,329,136 + AmortizationOfIntangibleAssets 1,452,084 exceed the combined D&A (DepreciationDepletionAndAmortization 2017-12-31..2018-12-29 (10-K 0000031107-19-000011))"

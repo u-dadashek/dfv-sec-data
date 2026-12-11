@@ -3,16 +3,16 @@ meta,ticker,,ESSI
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,486232880.09411144
-meta,fingerprint_rows,,12486725639.064371
-meta,fingerprint_cols,,-2561229174.3315163
-meta,sha256,,993814a695c144dce7e0396f6afba6f73ac953610918211fe72b590cebef90b3
+meta,fingerprint,,486245360.04851848
+meta,fingerprint_rows,,12486912838.380476
+meta,fingerprint_cols,,-2560692536.5655708
+meta,sha256,,300041825d5fee33cd5e3ecbbc3781cb721aa903a10f93cf4715a04b28de187b
 meta,rows,,22
 meta,status,,R
-meta,counts,,991;63;3
+meta,counts,,992;62;3
 meta,insider_as_of,,
-meta,checked_at,,2026-12-10
-meta,run_id,,2026-12-10-1f6a3854c627
+meta,checked_at,,2026-12-11
+meta,run_id,,2026-12-11-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-12-09
 grid,5,value,2008,2009,2010,2011,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2023,2024,2025,2026,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-436537.5,490977.3333333333,A
 panel,AF48,stat_per_adj,76989.55063333087,490977.3333333333,A
 panel,AE49,stat_per_adj,,,A
 panel,AF49,stat_per_adj,,,A
-family,IN-2,,412,30,1,R
+family,IN-2,,413,29,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,4,0,A
 family,IN-3c,,0,2,0,A
@@ -399,11 +399,10 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,12480,175068,165415,9503,10014,126640.5,202590,156669,107892,32979,,58316,104689,139048,98467
-instat,assets_avg,,,,,,,A,G,G,G,G,G,G,G,G,G,,G,G,G,G
+instat,assets_avg,,,,,,,G,G,G,G,G,G,G,G,G,G,,G,G,G,G
 insrc,assets_avg,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,,Assets|,Assets|,Assets|,Assets|
 finding,IN-2,A,2011,shares_outstanding,69666781,10682239.753333332,"equals CommonStockSharesOutstanding 2011-01-31 (10-Q 0001294606-11-000141), not the README selection; the README selection gives 1.06822e+07 (CommonStockSharesOutstanding 2011-01-31 (10-K 0001294606-12-000155) x split factor 0.0255556)"
 finding,IN-2,R,2011,shares_outstanding,3931770.833,192280315.56,rescaled by 0.0204082 with no split or unit slip in the SEC filings; the README selection gives 1.9228e+08 (cover page 2012-04-27 (10-K 0001294606-12-000155) x split factor 2.76)
-finding,IN-2,A,2012,assets_avg,,12480,"blank, but the filing reports it: the README selection gives 12,480 ((Assets 2011-01-31 + Assets 2012-01-31) / 2)"
 finding,IN-2,A,2012,cfi,,-2471,"blank; only a filing after the year's own 10-K reports -2,471 (NetCashProvidedByUsedInInvestingActivities 2011-02-01..2012-01-31 (10-K 0001387131-13-001923)) (D11)"
 finding,IN-2,A,2012,pretax_income,-51917,,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic, which the README does not list for pretax_income (undocumented tag)"
 finding,IN-2,A,2012,shares_outstanding,23590625,10682239.753333332,"equals CommonStockSharesOutstanding 2012-01-31 (10-K 0001387131-13-001923), not the README selection; the README selection gives 1.06822e+07 (CommonStockSharesOutstanding 2012-01-31 (10-K 0001294606-12-000155) x split factor 0.0255556)"

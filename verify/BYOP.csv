@@ -9,10 +9,10 @@ meta,fingerprint_cols,,1250795848060.9226
 meta,sha256,,d25094fc4abda5c30f446b9c7d0fcdd7d71b81a310ace900d44c4b11971efb2b
 meta,rows,,8
 meta,status,,A
-meta,counts,,472;20;0
+meta,counts,,471;21;0
 meta,insider_as_of,,
-meta,checked_at,,2026-12-10
-meta,run_id,,2026-12-10-1f6a3854c627
+meta,checked_at,,2026-12-11
+meta,run_id,,2026-12-11-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,2011,2012,2013,2014,2015,2024,2025,TTM
@@ -95,8 +95,8 @@ gstat,33,,,,,,,,,,,,,,G,G,G,G,A,,,
 gstat,34,,,,,,,,,,,,,,,,G,G,G,,,
 gstat,35,,,,,,,,,,,,,,,,,,,,,
 gstat,36,,,,,,,,,,,,,,G,G,G,G,G,G,G,G
-gstat,37,,,,,,,,,,,,,,,,G,G,G,G,G,G
-gstat,38,,,,,,,,,,,,,,,,,,,,G,G
+gstat,37,,,,,,,,,,,,,,,,A,G,G,G,G,G
+gstat,38,,,,,,,,,,,,,,,,,,,,A,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,,,,,,,,,,G,G,G,G,A,G,G,G
 gstat,41,,,,,,,,,,,,,,,,G,G,G,G,G,G
@@ -254,7 +254,7 @@ family,CT-2,,,,,N
 family,CT-3,,16,0,0,G
 family,CT-4,,4,0,0,G
 family,CT-5,,8,0,0,G
-family,CT-6,,14,0,0,G
+family,CT-6,,13,1,0,A
 family,CT-7,,4,1,0,A
 family,SU-1,,,,,N
 family,SU-2,,27,0,0,G
@@ -418,6 +418,7 @@ finding,IN-3b,A,2014,debt,947727,1215997,"NotesPayableCurrent 268,270 is reporte
 finding,IN-3b,A,TTM,debt,112561,142720,"NotesPayableCurrent 30,159 is reported at this date but not in debt (LongTermDebt)"
 finding,IN-3f,A,2012,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayable:75649>24580:0001019687-13-001131; ConvertibleNotesPayableCurrent:68975>24580:0001019687-13-001131; NotesPayableCurrent:268270>24580:0001019687-13-001131
 finding,IN-3f,A,2013,debt,,,same-filing debt composition unresolved; total and split withheld: ConvertibleNotesPayableCurrent:278266>24456:0001019687-14-001048; NotesPayableCurrent:358770>24456:0001019687-14-001048
+finding,CT-6,A,2011,net_income,-2261479,-3178438,"four quarters vs the year: 28.85% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2024,retained_earnings,-7201406,-1331942,retained earnings change vs net income - dividends: 81.50% apart
 finding,SU-3,A,2015,shares_outstanding,3628253758,16060638214,"shares outstanding 3,628,253,758 is 0.23x the weighted count 16,060,638,214; ruling X2: both counts are the filing's own facts as filed (0001683168-17-000483)"
 finding,CP-1,A,2024,period_end,,,3288 days between fiscal years 2015-12-31 and 2024-12-31: a year is missing inside the run
