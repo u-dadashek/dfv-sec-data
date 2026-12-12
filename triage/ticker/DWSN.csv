@@ -33,7 +33,7 @@ dqc,18
 dqc,19
 dqc,20
 group,1,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),3,3,0,83,186,
-group,2,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),1,1,0,97,149,
+group,2,d88c0c3392,CP-5,basis,,quarter <date>: basis <n> the README gives <n> (<n> break(s)),1,1,0,97,148,
 group,3,be6142d4ee,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),4,4,0,100,143,
 group,4,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),4,4,0,117,128,
 group,5,65ef236598,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),4,4,0,118,127,
@@ -51,17 +51,17 @@ group,16,779a7b1765,IN-2,total_liabilities,LiabilitiesAndStockholdersEquity,"bla
 group,17,5e3aa94c79,IN-2,assets_avg,Assets,not the average of the start and end total assets,1,1,0,834,3,
 group,18,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,5,0,5,1,3734,0
 group,19,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,10,0,10,2,2810,0
-group,20,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2100,0
-group,21,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1546,0
-group,22,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,885,0
+group,20,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,2,0,2,3,2101,0
+group,21,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1547,0
+group,22,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,884,0
 group,23,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,784,0
 group,24,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,18,772,0
-group,25,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,669,0
-group,26,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",3,0,3,25,503,0
+group,25,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,668,0
+group,26,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",3,0,3,25,504,0
 group,27,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),3,0,3,28,476,
 group,28,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,37,428,
-group,29,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,338,
-group,30,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),2,0,2,51,313,
+group,29,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,337,
+group,30,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),2,0,2,50,313,
 group,31,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),3,0,3,56,289,
 group,32,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,65,246,
 group,33,4b41e5ca44,IN-3b,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,92,161,
@@ -69,6 +69,6 @@ group,34,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods 
 group,35,6edc117ee1,IN-2,ebitda,,"equals operating income + D&A, not the README selection; the README selection gives <n> (operating income + D&A)",2,0,2,110,136,
 group,36,4dcb9454d6,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,125,110,
 group,37,f7f3735727,CT-6,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,150,84,
-group,38,f3be1b0e58,CP-2,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,194,62,
-group,39,3acf20d953,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,211,53,
+group,38,f3be1b0e58,CP-2,revenue,RevenueFromContractWithCustomerIncludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,193,62,
+group,39,3acf20d953,CT-6,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,210,53,
 group,40,f1dde7d3cf,CP-3,debt,LongTermDebtAndCapitalLeaseObligationsCurrent,debt moved <n>x from the prior year,4,0,4,214,51,

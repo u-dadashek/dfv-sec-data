@@ -39,19 +39,19 @@ group,4,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ mi
 group,5,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,40,378,
 group,6,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,297,
 group,7,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,2,2,0,55,292,
-group,8,0e3a03b3f5,CT-5,eps,EarningsPerShareBasic,EPS has the opposite sign to net income to common,1,1,0,88,179,
+group,8,0e3a03b3f5,CT-5,eps,EarningsPerShareBasic,EPS has the opposite sign to net income to common,1,1,0,86,180,
 group,9,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,4,0,4,1,3734,0
 group,10,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2810,0
-group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1586,0
-group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1546,0
+group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1585,0
+group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
 group,13,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,14,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,16,829,0
 group,15,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,1,0,1,22,582,0
-group,16,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,503,0
-group,17,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,33,459,
+group,16,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,504,0
+group,17,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,33,460,
 group,18,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",3,0,3,43,361,
 group,19,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
-group,20,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),9,0,9,51,313,
+group,20,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),9,0,9,50,313,
 group,21,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),11,0,11,53,301,
 group,22,4c71b501c8,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>; ruling X2: both counts are the filing's own facts as filed (<acc>),1,0,1,61,257,
 group,23,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),10,0,10,66,235,
@@ -61,13 +61,13 @@ group,26,f471ccb2df,CP-3,debt,ShortTermBorrowings,debt moved <n>x from the prior
 group,27,123c11dc60,IN-2,short_term_investments,,"blank, while the filing reports zero (zero by rule)",1,0,1,104,140,
 group,28,92afb3f0b0,SU-1,total_assets,Assets,total_assets is not positive; ruling Z1: the filing reports <n> (<acc>),3,0,3,157,78,
 group,29,74fa8d588f,IN-2,short_term_debt,LoansPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,189,63,
-group,30,fb2de3585b,IN-2,net_income,NetIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,190,63,
-group,31,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",1,0,1,205,55,
+group,30,fb2de3585b,IN-2,net_income,NetIncomeLoss,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,195,61,
+group,31,a97ac307ea,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact>)",1,0,1,212,53,
 group,32,effb3749c6,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,299,29,
-group,33,1e72cf6125,IN-2,gross_profit,GrossProfit,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,525,10,
+group,33,1e72cf6125,IN-2,gross_profit,GrossProfit,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,526,10,
 group,34,8ffb0d76a2,IN-2,cost_of_revenue,CostOfRevenue,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,587,8,
-group,35,e4cfe711d8,IN-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,913,3,
-group,36,726477bafc,CP-4,interest_expense,,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,1327,1,
+group,35,e4cfe711d8,IN-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,912,3,
+group,36,726477bafc,CP-4,interest_expense,,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,1321,1,
 group,37
 group,38
 group,39

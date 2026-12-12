@@ -3,16 +3,16 @@ meta,ticker,,WWR
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,3551235191.887579
-meta,fingerprint_rows,,4280697961.7891269
-meta,fingerprint_cols,,134646893919.37778
-meta,sha256,,359ddb471d21bba3457230c35d4668a950bf2377ed22f2aaaef1f365e733e62b
+meta,fingerprint,,3552735191.8965158
+meta,fingerprint_rows,,4303197961.9231806
+meta,fingerprint_cols,,134701393919.87381
+meta,sha256,,58983c02e6cd8a6bcac1c306364a075b67a2bcb0396214975cd8ce442f242265
 meta,rows,,18
 meta,status,,R
-meta,counts,,924;76;6
+meta,counts,,923;77;6
 meta,insider_as_of,,
-meta,checked_at,,2026-12-11
-meta,run_id,,2026-12-11-1f6a3854c627
+meta,checked_at,,2026-12-12
+meta,run_id,,2026-12-12-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-12
 grid,5,value,,,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,TTM
@@ -23,8 +23,8 @@ grid,9,value,,,,,,,,,,,,,,,,,,,,
 grid,10,value,,,,,,,,,,,,,,,,,,,,
 grid,11,value,,,,,,,,,,,,,,,,,,,,
 grid,12,value,,,,,,,,,,,,,,,,,,,,
-grid,13,value,,,,,,-0.4860351275666666,-0.5743219875333333,-0.45192824026666667,,,,,,,,,,,,
-grid,14,value,,,,,,-0.4432397706333333,-0.5160485417666666,,,,,,,,,,,,,
+grid,13,value,,,,,,-0.48455721746666663,-0.5728440774333333,-0.45045033016666663,,,,,,,,,,,,
+grid,14,value,,,,,,-0.4417387086,-0.5145474797333334,,,,,,,,,,,,,
 grid,15,value,,,,,,,,,,,,,,,,,,,,
 grid,16,value,,,,,,,,,,,,,,,,,,,,
 grid,17,value,,,,,,,,,,,,,,,,,,,,
@@ -177,9 +177,9 @@ panel,AF11,stat,,,G
 panel,AE12,stat,,,G
 panel,AF12,stat,,,G
 panel,AE13,stat,,,G
-panel,AF13,stat,0.06316391213085387,0.5743219875333333,A
+panel,AF13,stat,0.0631639121308539,0.5728440774333333,A
 panel,AE14,stat,,,G
-panel,AF14,stat,0.05148357579823932,0.5160485417666666,A
+panel,AF14,stat,0.051483575798239395,0.5145474797333334,A
 panel,AE15,stat,,,G
 panel,AF15,stat,,,G
 panel,AE16,stat,,,G
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-20383973.57777778,51571666.666666664,A
 panel,AF48,stat_per_adj,14419277.045560904,51571666.666666664,A
 panel,AE49,stat_per_adj,-17698253.324675325,30296428.57142857,A
 panel,AF49,stat_per_adj,7909602.156333112,30296428.57142857,A
-family,IN-2,,402,60,0,A
+family,IN-2,,401,61,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -366,7 +366,7 @@ inexp,short_term_debt,,,,,0,65161,5112140,10543,0,,,,,,,,,,,,
 instat,short_term_debt,,,,,A,G,A,G,A,,,,,,,,,,,,
 insrc,short_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,long_term_debt,,,,,450000,450000,450000,3004495,4345000,,,,,,,,,,,,
-instat,long_term_debt,,,,,A,G,G,G,A,,,,,,,,,,,,
+instat,long_term_debt,,,,,A,G,A,G,A,,,,,,,,,,,,
 insrc,long_term_debt,,,,,,,,,,,,,,,,,,,,,
 inexp,debt,,,,,450000,515161,5562140,3015038,4345000,,,,,,,,,,,,
 instat,debt,,,,,G,G,A,G,G,,,,,,,,,G,G,,G
@@ -431,9 +431,10 @@ finding,IN-2,A,2012,cash,4666000,4664596,"equals CashAndCashEquivalentsAtCarryin
 finding,IN-2,A,2012,cfi,-4794044,-8530524,"equals NetCashProvidedByUsedInInvestingActivitiesContinuingOperations, which the README does not list for cfi (undocumented tag); the README selection gives -8.53052e+06 (NetCashProvidedByUsedInInvestingActivitiesContinuingOperations 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,cfo,-18600651,-14864171,"equals NetCashProvidedByUsedInOperatingActivitiesContinuingOperations 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.48642e+07 (NetCashProvidedByUsedInOperatingActivitiesContinuingOperations 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,cost_of_revenue,9012951,5276471,"equals CostOfRevenue 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives 5.27647e+06 (CostOfRevenue 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
-finding,IN-2,A,2012,debt,10562140,5562140,"a sum of reported debt balances (LongTermDebtNoncurrent + LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent), not the README composition; the README selection gives 5.56214e+06 (LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent + LongTermDebtNoncurrent)"
+finding,IN-2,A,2012,debt,11062140,5562140,"a sum of reported debt balances (LongTermDebtNoncurrent + LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent), not the README composition; the README selection gives 5.56214e+06 (LongTermDebtAndCapitalLeaseObligationsCurrent + NotesPayableCurrent + LongTermDebtNoncurrent)"
 finding,IN-2,A,2012,ebitda,-19015789,-15279309,"equals operating income + D&A, not the README selection; the README selection gives -1.52793e+07 (operating income + D&A)"
 finding,IN-2,A,2012,equity,36170000,45143377,"equals StockholdersEquity 2012-12-31 (10-K 0001052918-15-000100), not the README selection; the README selection gives 4.51434e+07 (StockholdersEquity 2012-12-31 (10-K 0001047469-13-002966))"
+finding,IN-2,A,2012,long_term_debt,950000,450000,"equals DeferredCreditsAndOtherLiabilitiesNoncurrent, which the README does not list for long_term_debt (undocumented tag); the README selection gives 450,000 (debt - short-term debt)"
 finding,IN-2,A,2012,net_income_common,-19360853,-15624373,"equals NetIncomeLossAvailableToCommonStockholdersBasic 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.56244e+07 (NetIncomeLossAvailableToCommonStockholdersBasic 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,operating_income,-19572782,-15836302,"equals OperatingIncomeLoss 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.58363e+07 (OperatingIncomeLoss 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
 finding,IN-2,A,2012,pretax_income,-19360853,-15624373,"equals IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2012-01-01..2012-12-31 (10-K/A 0001104659-13-090738), not the README selection; the README selection gives -1.56244e+07 (IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest 2012-01-01..2012-12-31 (10-K 0001047469-13-002966))"
@@ -477,7 +478,7 @@ finding,SU-2,R,2015,shares_outstanding,90443.72,,"shares_outstanding 90,444 is m
 finding,SU-2,R,2016,shares_outstanding,333347.88,,"shares_outstanding 333,348 is more than 100x away from the company median 35,279,563"
 finding,SU-3,A,2020,shares_outstanding,19171859,8799190,"shares outstanding 19,171,859 is 2.18x the weighted count 8,799,190"
 finding,CP-3,A,2011,cash,2890263,15386472,cash moved 0.188x from the prior year
-finding,CP-3,A,2012,debt,10562140,515161,debt moved 20.5x from the prior year
+finding,CP-3,A,2012,debt,11062140,515161,debt moved 21.5x from the prior year
 finding,CP-3,A,2015,cash,865000,5570000,cash moved 0.155x from the prior year
 finding,CP-3,A,2020,cash,50315000,1870000,cash moved 26.9x from the prior year
 finding,CP-3,A,2023,cash,10852000,75196000,cash moved 0.144x from the prior year

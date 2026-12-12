@@ -3,16 +3,16 @@ meta,ticker,,LITE
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,346250621150.96973
-meta,fingerprint_rows,,1896471083908.1953
-meta,fingerprint_cols,,11495978396228.895
-meta,sha256,,1f9c9364a6a6a691c6f5e86f6d4b342cb15dc20b1ce19ab0b712a4b8d0ab9bba
+meta,fingerprint,,346274821150.96973
+meta,fingerprint_rows,,1896761483908.1953
+meta,fingerprint_cols,,11496268796228.895
+meta,sha256,,b1c0493c0744f602604786e0e12a4fee01b47e648a0487d92bf19657cb43bf93
 meta,rows,,15
 meta,status,,R
-meta,counts,,1021;33;7
+meta,counts,,1021;32;8
 meta,insider_as_of,,
-meta,checked_at,,2026-12-11
-meta,run_id,,2026-12-11-1f6a3854c627
+meta,checked_at,,2026-12-12
+meta,run_id,,2026-12-12-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-03
 grid,5,value,,,,,,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -94,7 +94,7 @@ gstat,32,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,33,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,34,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,,,,G,G,G,G,G,G,G,G,G
-gstat,36,,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,36,,,,,,,,G,G,R,G,G,G,G,G,G,G,G,G,G,G
 gstat,37,,,,,,,,,,A,A,A,G,G,G,G,G,G,G,G,G
 gstat,38,,,,,,,,,,,,,,A,A,A,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
@@ -119,7 +119,7 @@ panel,C28,over_price,-8.612582781456954,,A
 panel,C30,over_price,21.84988962472406,,G
 panel,C31,over_price,12.710816777041943,,G
 panel,C34,over_ev,523500000,,A
-panel,C35,over_price,3.283333333333333,,G
+panel,C35,over_price,3.283333333333333,,R
 panel,C36,over_price,6.336644591611479,,G
 panel,C37,over_price,5.372700515084621,,G
 panel,C38,over_price,1.8738042678440028,,G
@@ -214,8 +214,8 @@ panel,AE34,stat_per_adj,203022222.2222222,523500000,A
 panel,AF34,stat_per_adj,170333215.52111998,523500000,A
 panel,AE35,stat_per_adj,241833928.57142857,339928571.4285714,A
 panel,AF35,stat_per_adj,84030141.03742585,339928571.4285714,A
-panel,AE36,stat,-7.006153846153846,92.96,G
-panel,AF36,stat,26.029333625245936,92.96,G
+panel,AE36,stat,-7.006153846153846,92.96,R
+panel,AF36,stat,26.029333625245936,92.96,R
 panel,AE37,stat_per_adj,-192821212.12121212,2485233333.3333335,A
 panel,AF37,stat_per_adj,772624406.5625689,2485233333.3333335,A
 panel,AE38,stat_per_adj,-83234693.877551,979371428.5714285,A
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-80738888.88888888,264166666.66666666,A
 panel,AF48,stat_per_adj,134647974.87540293,264166666.66666666,A
 panel,AE49,stat_per_adj,-87196428.57142857,169557142.85714287,A
 panel,AF49,stat_per_adj,47122839.75143123,169557142.85714287,A
-family,IN-2,,505,16,1,R
+family,IN-2,,506,15,1,R
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,0,3,0,A
@@ -253,7 +253,7 @@ family,CT-1,,11,3,0,A
 family,CT-2,,0,1,6,R
 family,CT-3,,35,0,0,G
 family,CT-4,,12,1,0,A
-family,CT-5,,14,0,0,G
+family,CT-5,,13,0,1,R
 family,CT-6,,39,0,0,G
 family,CT-7,,8,3,0,A
 family,SU-1,,,,,N
@@ -297,7 +297,7 @@ inexp,net_income,,,,,,,,10700000,-3400000,21000000,-102500000,248100000,-3640000
 instat,net_income,,,,,,,,G,G,A,G,G,G,G,G,G,G,G,G,G,G
 insrc,net_income,,,,,,,,NetIncomeLoss|0001628280-16-019400,NetIncomeLoss|0001564590-15-010839,NetIncomeLoss|0001633978-17-000095,NetIncomeLoss|0001633978-17-000095,NetIncomeLoss|0001633978-18-000108,NetIncomeLoss|0001633978-19-000069,NetIncomeLoss|0001633978-20-000011,NetIncomeLoss|0001628280-21-017799,NetIncomeLoss|0001628280-22-023617,NetIncomeLoss|0001628280-23-030374,NetIncomeLoss|0001628280-24-038024,NetIncomeLoss|0001628280-25-040830,NetIncomeLoss|0001628280-26-057358,NetIncomeLoss|
 inexp,net_income_common,,,,,,,6500000,10700000,-3400000,21000000,-103400000,241500000,-37900000,135500000,397300000,198900000,-131600000,-546500000,25900000,-6935100000,-6579000000
-instat,net_income_common,,,,,,,G,G,G,A,G,G,G,G,G,G,G,G,G,G,G
+instat,net_income_common,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 insrc,net_income_common,,,,,,,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-15-007281,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-15-007281,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-15-007281,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-16-019400,NetIncomeLossAvailableToCommonStockholdersBasic|0001633978-17-000095,NetIncomeLossAvailableToCommonStockholdersBasic|0001633978-18-000108,NetIncomeLossAvailableToCommonStockholdersBasic|0001633978-19-000069,NetIncomeLossAvailableToCommonStockholdersBasic|0001633978-20-000011,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-21-017799,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-22-023617,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-23-030374,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-24-038024,NetIncomeLossAvailableToCommonStockholdersBasic|0001628280-25-040830,NetIncomeLoss|0001628280-26-057358,NetIncomeLoss|
 inexp,preferred_dividends,,,,,,,,,,800000,900000,900000,300000,,,,,,,,
 instat,preferred_dividends,,,,,,,,,,G,G,G,G,,,,,,,,
@@ -405,7 +405,6 @@ finding,IN-2,A,2013,equity,,281800000,blank; only a filing after the year's own 
 finding,IN-2,A,2013,goodwill_intangibles,,0,"blank, while the filing reports zero (Goodwill)"
 finding,IN-2,R,2013,tangible_equity,,281800000,"blank, but the filing reports it: the README selection gives 2.818e+08 (equity - goodwill and intangibles)"
 finding,IN-2,A,2016,net_income,9300000,21000000,"equals NetIncomeLoss 2015-06-28..2016-07-02 (10-K 0001628280-16-019400), not the README selection; the README selection gives 2.1e+07 (NetIncomeLoss 2015-08-02..2016-07-02 (10-K 0001633978-17-000095))"
-finding,IN-2,A,2016,net_income_common,-3200000,21000000,"equals NetIncomeLossAvailableToCommonStockholdersBasic 2015-06-28..2016-07-02 (10-K 0001628280-16-019400), not the README selection; the README selection gives 2.1e+07 (NetIncomeLossAvailableToCommonStockholdersBasic 2015-08-02..2016-07-02 (10-K 0001628280-16-019400))"
 finding,IN-2,A,2017,long_term_debt,,457300000,"blank, but the filing reports it: the README selection gives 4.573e+08 (debt - short-term debt)"
 finding,IN-2,A,2017,short_term_debt,,0,"blank, while the filing reports zero (short-term debt)"
 finding,IN-2,A,2018,long_term_debt,,456700000,"blank, but the filing reports it: the README selection gives 4.567e+08 (debt - short-term debt)"
@@ -437,6 +436,7 @@ finding,CT-2,R,2017,gross_profit,318100000,324600000,gross profit vs revenue - c
 finding,CT-2,A,2018,gross_profit,432100000,435300000,gross profit vs revenue - cost: 0.74% apart
 finding,CT-2,R,2019,gross_profit,425900000,472400000,gross profit vs revenue - cost: 9.84% apart
 finding,CT-4,A,2015,cash,-3500000,-5400000,CFO + CFI + CFF vs change in cash: 35.19% apart
+finding,CT-5,R,2016,eps,-0.05,,EPS has the opposite sign to net income to common
 finding,CT-7,A,2016,retained_earnings,20200000,9300000,retained earnings change vs net income - dividends: 53.96% apart
 finding,CT-7,A,2019,retained_earnings,-37300000,-36400000,retained earnings change vs net income - dividends: 2.41% apart
 finding,CT-7,A,2023,retained_earnings,-211500000,-131600000,retained earnings change vs net income - dividends: 37.78% apart

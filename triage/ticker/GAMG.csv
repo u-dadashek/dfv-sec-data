@@ -33,31 +33,31 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,12,950,0
-group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,1,0,27,482,
+group,2,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,1,0,27,481,
 group,3,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),2,2,0,83,186,
 group,4,5380174379,IN-2,eps,EarningsPerShareBasic,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> / split factor <n>),2,2,0,117,128,
 group,5,89f4e9038f,IN-2,eps,,not the share-days count of the twelve months; the README selection gives <n> (net income to common / TTM weighted shares),1,1,0,352,21,
-group,6,d05ba9dddf,IN-2,debt,DebtCurrent,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,377,19,
-group,7,45146256b2,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,not the share-days count of the twelve months; the README selection gives <n> (<tag> share-days of four quarters to <date>),1,1,0,563,8,
+group,6,d05ba9dddf,IN-2,debt,DebtCurrent,"blank, but the filing reports it: the README selection gives <n> (<tags>)",1,1,0,376,19,
+group,7,45146256b2,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,not the share-days count of the twelve months; the README selection gives <n> (<tag> share-days of four quarters to <date>),1,1,0,535,9,
 group,8,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
 group,9,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,2,2810,0
 group,10,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2007,0
-group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1586,0
-group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1546,0
+group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1585,0
+group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1547,0
 group,13,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,3,0,3,10,1066,0
-group,14,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,885,0
+group,14,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,884,0
 group,15,e51ed821b9,CT-5,eps,EarningsPerShareBasic,missing compatible shares_basic for the selected EPS concept; identity coverage unavailable,5,0,5,21,658,0.3333
 group,16,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),3,0,3,28,476,
 group,17,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,37,428,
-group,18,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,306,
+group,18,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
 group,19,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,56,289,
-group,20,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,82,188,
+group,20,83f98d5bd4,IN-2,short_term_debt,,"blank, but the filing reports it: the README selection gives <n> (short-term debt)",1,0,1,82,189,
 group,21,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,94,160,
 group,22,4dcb9454d6,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>); <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,125,110,
 group,23,3f13c6ca9c,CP-3,debt,NotesPayable,debt moved <n>x from the prior year,1,0,1,163,76,
 group,24,165bc010ba,IN-2,preferred_stock,PreferredStockValue,"blank, while the filing reports zero (<fact>)",1,0,1,176,69,
-group,25,d5545203f6,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,225,47,
-group,26,88182c2a03,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,261,36,
+group,25,d5545203f6,IN-2,cff,NetCashProvidedByUsedInFinancingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,226,47,
+group,26,88182c2a03,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,259,37,
 group,27,6154daaa78,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,278,33,
 group,28,cebf60bc81,IN-3b,debt,NotesPayableCurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tags>)",1,0,1,319,25,
 group,29,0a68fde082,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (quarters on another basis than the row: restated after a basis break, D15)",1,0,1,349,22,

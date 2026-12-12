@@ -3,16 +3,16 @@ meta,ticker,,CFNB
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,26689942166.183277
-meta,fingerprint_rows,,115693862541.41919
-meta,fingerprint_cols,,910589230518.06335
-meta,sha256,,cd8c234276a57c00f9562171a36af310a98b1eaaee6ccc6c0154660c0951ec6f
+meta,fingerprint,,26200933666.12183
+meta,fingerprint_rows,,111781794540.92761
+meta,fingerprint_cols,,889561865015.05249
+meta,sha256,,28ce8b9aef39d58d504b7420d6c2df007be346c15dcb4cbb043f503d5fb4ee34
 meta,rows,,9
 meta,status,,A
-meta,counts,,543;11;0
+meta,counts,,542;12;0
 meta,insider_as_of,,
-meta,checked_at,,2026-12-11
-meta,run_id,,2026-12-11-1f6a3854c627
+meta,checked_at,,2026-12-12
+meta,run_id,,2026-12-12-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2017-09-27
 grid,5,value,,,,,,,,,,,,2010,2011,2012,2013,2014,2015,2016,2017,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-40278500,94038333.33333333,G
 panel,AF48,stat_per_adj,38567694.213191204,94038333.33333333,G
 panel,AE49,stat_per_adj,-35808857.14285714,41924571.428571425,G
 panel,AF49,stat_per_adj,8648926.086456025,41924571.428571425,G
-family,IN-2,,234,1,0,A
+family,IN-2,,233,2,0,A
 family,IN-3a,,,,,N
 family,IN-3b,,,,,N
 family,IN-3c,,,,,N
@@ -399,8 +399,9 @@ inexp,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 instat,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 insrc,operating_lease_noncurrent,,,,,,,,,,,,,,,,,,,,,
 inexp,assets_avg,,,,,,,,,,,,,,489008500,505293000,522537000,569226500,655312000,809625000,801880500,801880500
-instat,assets_avg,,,,,,,,,,,,,,G,A,G,G,G,G,G,G
+instat,assets_avg,,,,,,,,,,,,,,A,A,G,G,G,G,G,G
 insrc,assets_avg,,,,,,,,,,,,,,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|,Assets|
+finding,IN-2,A,2011,assets_avg,,489008500,"blank, but the filing reports it: the README selection gives 4.89008e+08 ((Assets 2010-06-30 + Assets 2011-06-30) / 2)"
 finding,IN-2,A,2012,assets_avg,,505293000,"blank, but the filing reports it: the README selection gives 5.05293e+08 ((Assets 2011-06-30 + Assets 2012-06-30) / 2)"
 finding,IN-3e,A,2010,interest_expense,4976000,21922000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 21,922,000 is reported for the period (not an expense tag the README lists)"
 finding,IN-3e,A,2011,interest_expense,3619000,22179000,"accepted by exception EX1 (raw A): cash interest paid is used while InterestIncomeExpenseNet 22,179,000 is reported for the period (not an expense tag the README lists)"

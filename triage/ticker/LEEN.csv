@@ -1,7 +1,7 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,LEEN
 meta,layout_version,1
-meta,verify_counts,953;71;14
+meta,verify_counts,949;71;14
 meta,verify_status,R
 meta,groups,41
 meta,red_groups,10
@@ -33,18 +33,18 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,2,2,0,12,950,0
-group,2,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,3,2,1,13,885,0
+group,2,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,3,2,1,13,884,0
 group,3,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,3,3,0,14,870,1
-group,4,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,1,0,27,482,
+group,4,0ff4a07785,CT-2,gross_profit,GrossProfit,gross profit vs revenue - cost: <n>% apart,1,1,0,27,481,
 group,5,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,1,0,36,434,
 group,6,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,1,1,0,40,378,
 group,7,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,1,1,0,55,292,
-group,8,324ca198a2,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),1,1,0,87,179,
-group,9,0e3a03b3f5,CT-5,eps,EarningsPerShareBasic,EPS has the opposite sign to net income to common,1,1,0,88,179,
+group,8,0e3a03b3f5,CT-5,eps,EarningsPerShareBasic,EPS has the opposite sign to net income to common,1,1,0,86,180,
+group,9,324ca198a2,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),1,1,0,88,179,
 group,10,ef8832970f,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,"blank, but the filing reports it: the README selection gives <n> (<fact/A>)",1,1,0,473,11,
 group,11,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,5,0,5,1,3734,0
-group,12,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1586,0
-group,13,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1546,0
+group,12,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",3,0,3,6,1585,0
+group,13,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1547,0
 group,14,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,15,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,829,0
 group,16,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,784,0
@@ -66,9 +66,9 @@ group,31,a4f8edfb37,CP-4,interest_expense,InterestPaid,interest_expense changes 
 group,32,436857b7a8,IN-2,long_term_debt,ConvertibleNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",4,0,4,132,102,
 group,33,92afb3f0b0,SU-1,total_assets,Assets,total_assets is not positive; ruling Z1: the filing reports <n> (<acc>),1,0,1,157,78,
 group,34,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,173,70,
-group,35,3cf51a96cd,IN-3e,interest_expense,InterestExpenseRelatedParty,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),1,0,1,193,62,
+group,35,3cf51a96cd,IN-3e,interest_expense,InterestExpenseRelatedParty,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),1,0,1,192,62,
 group,36,8571fcba78,IN-3d,debt,ShortTermBankLoansAndNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,286,31,
 group,37,5a8f1eccde,IN-2,pretax_income,GeneralAndAdministrativeExpense,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",3,0,3,420,15,
 group,38,241fa7dc86,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> / split factor <n>),1,0,1,424,15,
-group,39,6959b8d761,IN-2,eps,EarningsPerShareBasic,blank; only a filing after the year's own 10-K reports <n> (<fact> / split factor <n>) (D11),1,0,1,655,6,
+group,39,6959b8d761,IN-2,eps,EarningsPerShareBasic,blank; only a filing after the year's own 10-K reports <n> (<fact> / split factor <n>) (D11),1,0,1,654,6,
 group,40,1c5edda142,IN-2,short_term_debt,DueToRelatedPartiesCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,712,5,

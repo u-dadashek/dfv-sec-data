@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,ASII
 meta,layout_version,1
-meta,verify_counts,780;31;16
+meta,verify_counts,781;30;16
 meta,verify_status,R
-meta,groups,30
+meta,groups,29
 meta,red_groups,7
-meta,amber_groups,23
-meta,findings,47
+meta,amber_groups,22
+meta,findings,46
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -34,34 +34,34 @@ dqc,19
 dqc,20
 group,1,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,4,4,0,34,456,
 group,2,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,3,3,0,36,434,
-group,3,324ca198a2,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,87,179,
+group,3,324ca198a2,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,88,179,
 group,4,2bbae76d8c,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),2,2,0,141,92,
-group,5,de38cc52b7,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact/A> x split factor <n>),2,2,0,454,12,
+group,5,de38cc52b7,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact/A> x split factor <n>),2,2,0,455,12,
 group,6,b082d9786e,IN-2,goodwill_intangibles,Goodwill,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<tags>),1,1,0,751,4,
 group,7,92bc9c4c5e,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact/A>),2,2,0,833,3,
 group,8,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3734,0
 group,9,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2810,0
 group,10,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2007,0
 group,11,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1941,0
-group,12,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1586,0
-group,13,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1546,0
+group,12,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,6,1585,0
+group,13,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
 group,14,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,15,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,17,784,0
 group,16,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,18,772,0
-group,17,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,476,
-group,18,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
-group,19,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),3,0,3,53,301,
-group,20,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
-group,21,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,78,205,
-group,22,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",1,0,1,81,189,
-group,23,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
-group,24,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,98,147,
-group,25,92afb3f0b0,SU-1,total_assets,Assets,total_assets is not positive; ruling Z1: the filing reports <n> (<acc>),3,0,3,157,78,
-group,26,14480faa7d,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,170,72,
-group,27,165bc010ba,IN-2,preferred_stock,PreferredStockValue,"blank, while the filing reports zero (<fact>)",1,0,1,176,69,
-group,28,b30844d74e,IN-2,short_term_debt,LongTermNotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,260,36,
-group,29,bc96474ef6,IN-2,net_income,NetIncomeLoss,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact/A>)",1,0,1,1094,2,
-group,30,bf0e5a8732,IN-2,net_income_common,NetIncomeLoss,"equals net income (no common figure), not the README selection; the README selection gives <n> (<fact/A>)",1,0,1,1096,2,
+group,17,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,504,0
+group,18,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,476,
+group,19,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
+group,20,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),3,0,3,53,301,
+group,21,99284b2c56,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,four quarters vs the year: <n>% apart,1,0,1,57,285,
+group,22,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,78,205,
+group,23,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",1,0,1,81,189,
+group,24,880241a6c6,IN-2,tangible_equity,,"equals equity - goodwill and intangibles, not the README selection; the README selection gives <n> (equity - goodwill and intangibles)",1,0,1,89,174,
+group,25,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,98,147,
+group,26,92afb3f0b0,SU-1,total_assets,Assets,total_assets is not positive; ruling Z1: the filing reports <n> (<acc>),3,0,3,157,78,
+group,27,14480faa7d,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,170,72,
+group,28,165bc010ba,IN-2,preferred_stock,PreferredStockValue,"blank, while the filing reports zero (<fact>)",1,0,1,176,69,
+group,29,b30844d74e,IN-2,short_term_debt,LongTermNotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,261,36,
+group,30
 group,31
 group,32
 group,33

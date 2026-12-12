@@ -40,15 +40,15 @@ group,5,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (
 group,6,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1467,0
 group,7,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,713,0
 group,8,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,571,
-group,9,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,33,459,
+group,9,894d686404,CT-6,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,33,460,
 group,10,06fc4134b7,IN-3e,interest_expense,InterestIncomeExpenseNet,accepted by exception EX1 (raw A): cash interest paid is used while <tag> <n> is reported for the period (not an expense tag the README lists),3,0,3,41,371,
-group,11,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),5,0,5,51,313,
+group,11,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),5,0,5,50,313,
 group,12,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,266,
 group,13,b4e045ed82,IN-2,short_term_debt,LineOfCredit,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,60,261,
 group,14,a4ae1644a2,IN-2,long_term_debt,LineOfCredit,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),4,0,4,63,252,
 group,15,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,133,101,
 group,16,7f9e1698c6,IN-2,eps,EarningsPerShareBasic,derived EPS within the reported source rounding interval; compatible shares_basic; the README selection gives <n> (<fact>),2,0,2,151,82,
-group,17,88b61fbfcf,CP-4,revenue,InterestIncomeExpenseNet,revenue changes definition from a revenue total tag to bank interest + noninterest income,1,0,1,224,47,
+group,17,88b61fbfcf,CP-4,revenue,InterestIncomeExpenseNet,revenue changes definition from a revenue total tag to bank interest + noninterest income,1,0,1,225,47,
 group,18,13e62402f4,CP-4,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,revenue changes definition from bank interest + noninterest income to a revenue total tag,1,0,1,235,44,
 group,19,b56974969a,IN-2,goodwill_intangibles,IntangibleAssetsNetIncludingGoodwill,"equals <tag>, which the README does not list for goodwill_intangibles (undocumented tag)",3,0,3,258,37,
 group,20

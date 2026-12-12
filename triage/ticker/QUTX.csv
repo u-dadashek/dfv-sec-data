@@ -40,12 +40,12 @@ group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBas
 group,6,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,3,3,0,55,292,
 group,7,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,220,48,
 group,8,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3734,0
-group,9,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1546,0
+group,9,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1547,0
 group,10,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1066,0
 group,11,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,16,829,0
 group,12,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,713,0
 group,13,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,37,428,
-group,14,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,306,
+group,14,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),1,0,1,52,305,
 group,15,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),4,0,4,53,301,
 group,16,4c71b501c8,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>; ruling X2: both counts are the filing's own facts as filed (<acc>),2,0,2,61,257,
 group,17,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,65,246,
@@ -58,16 +58,16 @@ group,23,9b34506f06,CT-1,total_assets,TemporaryEquityCarryingAmountIncludingPort
 group,24,030b1d516a,IN-3d,debt,LongTermNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,131,103,
 group,25,436857b7a8,IN-2,long_term_debt,ConvertibleNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",5,0,5,132,102,
 group,26,54a4d10037,IN-3c,debt,LinesOfCreditCurrent,<tag> <n> is counted beside <tag> <n> which may already hold it,1,0,1,162,76,
-group,27,f2bc18968e,SU-3,shares_outstanding,EntityCommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,195,61,
+group,27,f2bc18968e,SU-3,shares_outstanding,EntityCommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,194,61,
 group,28,eac47d5b4b,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,"blank, while the filing reports zero (<fact>)",1,0,1,241,43,
-group,29,b30844d74e,IN-2,short_term_debt,LongTermNotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,260,36,
+group,29,b30844d74e,IN-2,short_term_debt,LongTermNotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,261,36,
 group,30,effb3749c6,IN-2,cash,CashAndCashEquivalentsAtCarryingValue,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,299,29,
 group,31,8f9bc85c41,IN-2,long_term_debt,LongTermNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,311,27,
 group,32,f4d7120afc,IN-2,short_term_debt,LineOfCredit,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (short-term debt),1,0,1,340,23,
 group,33,53f747290c,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> x split factor <n>),2,0,2,422,15,
 group,34,241fa7dc86,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact/A> / split factor <n>),1,0,1,424,15,
-group,35,a3de3df90d,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (cover page <date> (<filing/A>) x split factor <n>),1,0,1,1113,2,
-group,36,b692bd762c,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x <n> (unit repair: the <n> count)),1,0,1,1562,1,
+group,35,a3de3df90d,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (cover page <date> (<filing/A>) x split factor <n>),1,0,1,1109,2,
+group,36,b692bd762c,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x <n> (unit repair: the <n> count)),1,0,1,1549,1,
 group,37
 group,38
 group,39

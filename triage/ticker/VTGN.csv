@@ -32,20 +32,20 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,f2bc18968e,SU-3,shares_outstanding,EntityCommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,195,61,
-group,2,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,4,0,4,3,2100,0
+group,1,f2bc18968e,SU-3,shares_outstanding,EntityCommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,194,61,
+group,2,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,4,0,4,3,2101,0
 group,3,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2007,0
 group,4,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,1941,0
 group,5,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,8,1467,0
 group,6,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1066,0
 group,7,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,3,0,3,11,966,0
-group,8,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),2,0,2,20,669,0
+group,8,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),2,0,2,20,668,0
 group,9,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",1,0,1,24,543,0.2
 group,10,cc91a94d89,IN-3d,debt,FinanceLeaseLiability,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,26,486,
 group,11,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,476,
 group,12,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,37,428,
-group,13,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,2,0,2,45,355,
-group,14,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,338,
+group,13,b9253d3abc,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: within the reported EPS source rounding interval on the validated split basis,2,0,2,45,356,
+group,14,293698dd1e,IN-2,short_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (short-term debt),1,0,1,46,337,
 group,15,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,47,326,
 group,16,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),2,0,2,53,301,
 group,17,df6c59b80f,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,56,289,
@@ -63,12 +63,12 @@ group,28,c8f9618b85,SU-1,revenue,Revenues,revenue is not positive; ruling Z1: th
 group,29,61760c236a,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (cover page <date> (<filing>) x split factor <n>),1,0,1,318,26,
 group,30,eb8987c3f2,IN-3c,debt,ConvertibleNotesPayable,<tag> and <tag> carry the same <n> and both are counted,4,0,4,342,23,
 group,31,73ba2e837f,IN-2,long_term_debt,ConvertibleDebt,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",2,0,2,436,14,
-group,32,a97aa1f935,IN-2,eps,EarningsPerShareDiluted,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),2,0,2,446,13,
-group,33,dc4da81c48,IN-3b,debt,NotesPayable,"<tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,449,13,
+group,32,a97aa1f935,IN-2,eps,EarningsPerShareDiluted,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),2,0,2,447,13,
+group,33,dc4da81c48,IN-3b,debt,NotesPayable,"<tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,450,13,
 group,34,a721b944fa,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,"equals <fact>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,469,12,
-group,35,bff5c0803e,IN-2,preferred_stock,PreferredStockValue,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,590,8,
+group,35,bff5c0803e,IN-2,preferred_stock,PreferredStockValue,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,589,8,
 group,36,64bcbc79d9,IN-2,short_term_debt,ConvertibleDebt,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",4,0,4,858,3,
-group,37,418a5af83e,IN-2,long_term_debt,CapitalLeaseObligationsCurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,900,3,
+group,37,418a5af83e,IN-2,long_term_debt,CapitalLeaseObligationsCurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,901,3,
 group,38
 group,39
 group,40
