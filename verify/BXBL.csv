@@ -9,10 +9,10 @@ meta,fingerprint_cols,,-15122464636.929363
 meta,sha256,,37e763d51b8b62138e271742661c9c8192ea721b4bc269e2abdab8a2bf77fb88
 meta,rows,,3
 meta,status,,R
-meta,counts,,145;13;1
+meta,counts,,144;13;2
 meta,insider_as_of,,
-meta,checked_at,,2026-12-15
-meta,run_id,,2026-12-15-1f6a3854c627
+meta,checked_at,,2026-12-16
+meta,run_id,,2026-12-16-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-16
 grid,5,value,,,,,,,,,,,,,,,,,,2024,2025,TTM
@@ -254,7 +254,7 @@ family,CT-2,,,,,N
 family,CT-3,,5,0,0,G
 family,CT-4,,0,1,0,A
 family,CT-5,,1,0,0,G
-family,CT-6,,5,0,1,R
+family,CT-6,,4,0,2,R
 family,CT-7,,0,1,0,A
 family,SU-1,,,,,N
 family,SU-2,,5,0,0,G
@@ -411,7 +411,8 @@ finding,IN-2,A,TTM,debt,4000000,7700000,"leaves out LineOfCredit 3,700,000 that 
 finding,IN-2,A,TTM,long_term_debt,0,3700000,"LineOfCredit 3,700,000 counted on the other side; the README does not say which side it is on; the README selection gives 3.7e+06 (debt - short-term debt)"
 finding,CT-1,A,2025,total_assets,82721335,82721335,"balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 82,136,888), which the liabilities and equity leave out"
 finding,CT-4,A,2025,cash,440615,28975715,CFO + CFI + CFF vs change in cash: 98.48% apart
-finding,CT-6,R,2025,net_income,1427086,-9432289,four quarters vs the year: 115.13% apart
+finding,CT-6,R,2025,net_income,1427086,43387365,four quarters vs the year: 96.71% apart
+finding,CT-6,R,TTM,net_income,-31778897,21040757,four quarters vs the year: 166.21% apart
 finding,CT-7,A,2025,retained_earnings,418568,1427086,retained earnings change vs net income - dividends: 70.67% apart
 finding,CP-3,A,2025,cash,29022000,46285,cash moved 627x from the prior year
 finding,CP-3,A,2025,total_assets,82721335,169035,total_assets moved 489x from the prior year

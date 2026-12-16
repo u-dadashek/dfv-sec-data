@@ -33,24 +33,24 @@ dqc,18
 dqc,19
 dqc,20
 group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,12,953,0
-group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,34,455,
-group,3,68ef527552,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing>) x split factor <n>),1,1,0,980,2,
+group,2,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,34,456,
+group,3,68ef527552,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing>) x split factor <n>),1,1,0,976,2,
 group,4,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,3,0,3,1,3747,0
-group,5,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1545,0
+group,5,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,7,1546,0
 group,6,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,884,0
 group,7,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),3,0,3,29,477,
 group,8,f80bc823e5,IN-3b,da,Depreciation,"<tag> <n>, ... exceed the combined D&A (<fact>)",1,0,1,31,465,
 group,9,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",6,0,6,37,428,
 group,10,53005e497d,SU-4,period_end,,fiscal year end <n>-<n> differs from the newest (<n>-<n>),6,0,6,51,311,
-group,11,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,52,304,
+group,11,061eeb19ad,IN-3b,debt,NotesPayableCurrent,<tag> <n> is reported at this date but not in debt (<tags>),2,0,2,52,303,
 group,12,50e70bd0f8,IN-2,shares_outstanding,CommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),1,0,1,53,300,
 group,13,442499acc3,CP-1,period_end,,<n> days between fiscal years <date> and <date>: a year is missing inside the run,1,0,1,59,267,
 group,14,4c71b501c8,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>; ruling X2: both counts are the filing's own facts as filed (<acc>),1,0,1,61,258,
 group,15,1e5cee7837,IN-3d,debt,NotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,65,245,
-group,16,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",2,0,2,81,189,
+group,16,bc9acea26d,IN-2,pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic,"equals <tag>, which the README does not list for pretax_income (undocumented tag)",2,0,2,82,189,
 group,17,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",2,0,2,98,147,
 group,18,050e37093c,IN-2,short_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (short-term debt),1,0,1,103,141,
-group,19,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,105,140,
+group,19,97c04755df,CP-4,revenue,Revenues,revenue changes definition from goods and services revenue lines to a revenue total tag,1,0,1,104,140,
 group,20,6e5ee35f12,CT-2,gross_profit,GrossProfit,"gross profit vs revenue - cost: <n>% apart; ruling X3: the filer reports this gross profit itself (<acc>), with the revenue and cost of that filing; no other reported revenue or cost figure closes the gap",2,0,2,121,118,
 group,21,58b310abc4,CP-3,debt,NotesPayableCurrent,debt moved <n>x from the prior year,1,0,1,126,108,
 group,22,436857b7a8,IN-2,long_term_debt,ConvertibleNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",5,0,5,131,102,
@@ -62,13 +62,13 @@ group,27,8fe1056b59,IN-3d,debt,ConvertibleDebtNoncurrent,"<tag> at <date> is not
 group,28,91ec99b778,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,215,51,
 group,29,9ea334d44e,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact>, not the README selection; the README selection gives <n> (<fact> x split factor <n>)",2,0,2,230,46,
 group,30,1c8917e7b1,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact/A>); no <tag> fact shows whether it is inside (D13),1,0,1,294,30,
-group,31,b93a1fb300,IN-2,long_term_debt,ConvertibleDebtNoncurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,299,29,
+group,31,b93a1fb300,IN-2,long_term_debt,ConvertibleDebtNoncurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,298,29,
 group,32,eb8987c3f2,IN-3c,debt,ConvertibleNotesPayable,<tag> and <tag> carry the same <n> and both are counted,1,0,1,333,24,
 group,33,778ac0cae0,IN-2,long_term_debt,ConvertibleDebtCurrent,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,438,14,
 group,34,8c0417e70e,IN-2,debt,ConvertibleNotesPayableCurrent,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,513,10,
 group,35,6432704d02,IN-2,debt,ConvertibleDebtNoncurrent,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,557,9,
 group,36,becd0271dd,IN-2,short_term_debt,ConvertibleNotesPayableCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",2,0,2,583,8,
 group,37,14250d6000,IN-3c,debt,NotesAndLoansPayable,<tag> and <tag> carry the same <n> and both are counted,1,0,1,716,5,
-group,38,95de1bd1fb,IN-2,short_term_debt,ConvertibleDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,737,5,
-group,39,4ca10804d0,SU-1,revenue,SalesRevenueGoodsNet,revenue is not positive; ruling Z1: the filing reports <n> (<acc>),2,0,2,1030,2,
-group,40,2de6fcc609,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,"shares_diluted <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>, ...); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)",1,0,1,1153,2,
+group,38,95de1bd1fb,IN-2,short_term_debt,ConvertibleDebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,736,5,
+group,39,4ca10804d0,SU-1,revenue,SalesRevenueGoodsNet,revenue is not positive; ruling Z1: the filing reports <n> (<acc>),2,0,2,1026,2,
+group,40,2de6fcc609,SU-3,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,"shares_diluted <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>, ...); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)",1,0,1,1146,2,

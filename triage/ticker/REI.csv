@@ -32,23 +32,23 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,0e3a03b3f5,CT-5,eps,EarningsPerShareBasic,EPS has the opposite sign to net income to common,1,1,0,87,179,
+group,1,0e3a03b3f5,CT-5,eps,EarningsPerShareBasic,EPS has the opposite sign to net income to common,1,1,0,86,180,
 group,2,2bbae76d8c,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact>),1,1,0,141,92,
-group,3,a36d40ae2c,IN-2,operating_lease_noncurrent,OperatingLeaseLiability,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<tag> - current),2,2,0,355,21,
-group,4,cbfd48281b,IN-2,capex,,no reported fact or documented sum of facts equals this value,1,1,0,473,11,
+group,3,a36d40ae2c,IN-2,operating_lease_noncurrent,OperatingLeaseLiability,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<tag> - current),2,2,0,354,21,
+group,4,cbfd48281b,IN-2,capex,,no reported fact or documented sum of facts equals this value,1,1,0,474,11,
 group,5,0ff0d761fe,IN-2,debt,LongTermDebt,explicit zero debt contradicted by a supported positive debt balance on the selected filing basis,1,1,0,683,5,
-group,6,2e38b71b18,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (zero)",1,1,0,762,4,
+group,6,2e38b71b18,IN-3b,debt,LineOfCredit,"<tag> <n> is reported at this date, more than the whole debt total (zero)",1,1,0,761,4,
 group,7,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,1,0,1,1,3747,0
-group,8,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2809,0
+group,8,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2810,0
 group,9,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,5,0,5,3,2106,0
-group,10,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2011,0
-group,11,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1944,0
-group,12,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1584,0
+group,10,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,2010,0
+group,11,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",1,0,1,5,1943,0
+group,12,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1582,0
 group,13,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1468,0
 group,14,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,1075,0
 group,15,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,966,0
 group,16,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,0,1,12,953,0
-group,17,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,828,0
+group,17,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",2,0,2,16,831,0
 group,18,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),2,0,2,20,667,0
 group,19,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,29,477,
 group,20,b4e045ed82,IN-2,short_term_debt,LineOfCredit,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",3,0,3,60,258,
@@ -62,7 +62,7 @@ group,27,54a4d10037,IN-3c,debt,LinesOfCreditCurrent,<tag> <n> is counted beside 
 group,28,f90404a84d,IN-2,long_term_debt,FinanceLeaseLiability,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",6,0,6,197,58,
 group,29,9b435c4365,CP-3,debt,LineOfCredit,debt moved <n>x from the prior year,1,0,1,267,35,
 group,30,f4d7120afc,IN-2,short_term_debt,LineOfCredit,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (short-term debt),6,0,6,342,23,
-group,31,df3fc334a1,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,394,18,
+group,31,df3fc334a1,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact/A>, not the README selection; the README selection gives <n> (<fact>)",1,0,1,393,18,
 group,32
 group,33
 group,34
