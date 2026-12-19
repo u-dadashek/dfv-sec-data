@@ -1,44 +1,44 @@
-# Verifier failure triage, 2026-12-18
+# Verifier failure triage, 2026-12-19
 
-Verify run 2026-12-18 (verifier 1f6a3854c627): 5,780 tickers, 69 pass, 2,831 warn, 2,879 fail, 1 not checked.
+Verify run 2026-12-19 (verifier 1f6a3854c627): 5,773 tickers, 69 pass, 2,827 warn, 2,876 fail, 1 not checked.
 
-Against 2026-12-17: pass +3, warn +314, fail +212; 8 new group(s), 13 gone.
+Against 2026-12-18: pass +0, warn -4, fail -3; 5 new group(s), 6 gone.
 
-1,709 failure groups hold 177,725 findings (19,658 red, 158,067 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
+1,708 failure groups hold 177,529 findings (19,620 red, 157,909 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
 
 ## DQC (XBRL US Data Quality Committee rules)
 
-rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ticker: 189 filings in scope, 113 checked, 71 on a us-gaap taxonomy older than the DQC rule sets (5 run tonight, max 40 a night); 5 failed for good after 3 attempts or with no XBRL instance, 0 failed and will be retried; 24 group(s) tagged. Share = sampled tickers whose cited filing carries a DQC error on the group's element.
+rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ticker: 188 filings in scope, 114 checked, 69 on a us-gaap taxonomy older than the DQC rule sets (1 run tonight, max 40 a night); 5 failed for good after 3 attempts or with no XBRL instance, 0 failed and will be retried; 24 group(s) tagged. Share = sampled tickers whose cited filing carries a DQC error on the group's element.
 
 ## Top 25 groups
 
 | # | Group | Check | Field | Tag | Kind | Tickers | Share | Red / amber tickers | Sole red | Change | DQC |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | `7d96cc7e67` | CT-7 | retained_earnings | RetainedEarningsAccumulatedDeficit | retained earnings change vs net income - dividends: <n>% apart | 4,070 | 70.4% | 0 / 4,070 | 0 | +324 | 0/4 |
-| 2 | `eff52762be` | CT-4 | cash | CashAndCashEquivalentsAtCarryingValue | CFO + CFI + CFF vs change in cash: <n>% apart | 2,987 | 51.7% | 0 / 2,987 | 0 | +178 | 0/4 |
-| 3 | `cbe154c775` | CP-3 | cash | CashAndCashEquivalentsAtCarryingValue | cash moved <n>x from the prior year | 2,284 | 39.5% | 0 / 2,284 | 0 | +175 | 0/3 |
-| 4 | `d1ac62d0f5` | IN-2 | long_term_debt | - | blank, but the filing reports it: the README selection gives <n> (debt - short-term debt) | 2,201 | 38.1% | 0 / 2,201 | 0 | +190 | 0/4 |
-| 5 | `588332e6dd` | IN-2 | short_term_debt | - | blank, while the filing reports zero (short-term debt) | 2,129 | 36.8% | 0 / 2,129 | 0 | +185 | 0/5 |
-| 6 | `8dfbd76f10` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 1,699 | 29.4% | 0 / 1,699 | 0 | +116 | 0/2 |
-| 7 | `f14c3ff1b3` | CP-2 | net_income | NetIncomeLoss | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 1,682 | 29.1% | 0 / 1,682 | 0 | +136 | 0/3 |
-| 8 | `abcf1993f6` | IN-3d | debt | LongTermDebt | <tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date | 1,583 | 27.4% | 0 / 1,583 | 0 | +113 | 0/4 |
-| 9 | `d276205f55` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13) | 1,203 | 20.8% | 0 / 1,203 | 0 | +108 | 0/5 |
-| 10 | `2e2493c7dc` | CP-3 | total_assets | Assets | total_assets moved <n>x from the prior year | 1,189 | 20.6% | 0 / 1,189 | 0 | +112 | 0/3 |
-| 11 | `4cc536c6b5` | CT-1 | total_assets | TemporaryEquityCarryingAmountAttributableToParent | balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out | 1,048 | 18.1% | 0 / 1,048 | 0 | +179 | 0/3 |
-| 12 | `e5dd6b95be` | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 1,024 | 17.7% | 554 / 470 | 116 | +70 | 0/3 |
-| 13 | `fbcfb9639f` | CP-3 | equity | StockholdersEquity | equity moved <n>x from the prior year | 1,022 | 17.7% | 0 / 1,022 | 0 | +56 | 0/2 |
-| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 973 | 16.8% | 283 / 690 | 111 | +85 | 0/5 |
-| 15 | `9cafc83213` | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 958 | 16.6% | 633 / 325 | 167 | +81 | 1/1 |
-| 16 | `e465e8835c` | CT-6 | cfo | NetCashProvidedByUsedInOperatingActivities | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 883 | 15.3% | 0 / 883 | 0 | +52 | 0/1 |
-| 17 | `7cdc98af2b` | CP-2 | revenue | Revenues | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 858 | 14.8% | 0 / 858 | 0 | +68 | 0/2 |
-| 18 | `f5409714f8` | CT-6 | revenue | Revenues | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 836 | 14.5% | 0 / 836 | 0 | +60 | 0/3 |
-| 19 | `234c9c6c49` | CP-4 | interest_expense | InterestPaidNet | interest_expense changes definition from income-statement interest to cash interest paid | 798 | 13.8% | 0 / 798 | 0 | +81 | 0/4 |
-| 20 | `544a8fc82e` | IN-2 | long_term_debt | - | another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt) | 707 | 12.2% | 0 / 707 | 0 | +40 | 0/5 |
-| 21 | `e51ed821b9` | CT-5 | eps | EarningsPerShareBasic | missing compatible shares_basic for the selected EPS concept; identity coverage unavailable | 701 | 12.1% | 0 / 701 | 0 | +45 | 1/3 |
-| 22 | `85e2c4c83b` | CT-1 | total_assets | LiabilitiesAndStockholdersEquity | assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out | 660 | 11.4% | 0 / 660 | 0 | +109 | 1/5 |
-| 23 | `339d7b8bdf` | SU-1 | acquisitions | PaymentsToAcquireBusinessesNetOfCashAcquired | acquisitions is positive (<n>); outlays are negative | 644 | 11.1% | 0 / 644 | 0 | +62 | 0/3 |
-| 24 | `7a7afee902` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13) | 587 | 10.2% | 0 / 587 | 0 | +23 | - |
-| 25 | `e6bba5bc2d` | IN-2 | assets_avg | Assets | blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>) | 565 | 9.8% | 0 / 565 | 0 | +54 | 0/1 |
+| 1 | `7d96cc7e67` | CT-7 | retained_earnings | RetainedEarningsAccumulatedDeficit | retained earnings change vs net income - dividends: <n>% apart | 4,067 | 70.4% | 0 / 4,067 | 0 | -3 | 0/4 |
+| 2 | `eff52762be` | CT-4 | cash | CashAndCashEquivalentsAtCarryingValue | CFO + CFI + CFF vs change in cash: <n>% apart | 2,983 | 51.7% | 0 / 2,983 | 0 | -4 | 0/4 |
+| 3 | `cbe154c775` | CP-3 | cash | CashAndCashEquivalentsAtCarryingValue | cash moved <n>x from the prior year | 2,281 | 39.5% | 0 / 2,281 | 0 | -3 | 0/3 |
+| 4 | `d1ac62d0f5` | IN-2 | long_term_debt | - | blank, but the filing reports it: the README selection gives <n> (debt - short-term debt) | 2,199 | 38.1% | 0 / 2,199 | 0 | -2 | 0/4 |
+| 5 | `588332e6dd` | IN-2 | short_term_debt | - | blank, while the filing reports zero (short-term debt) | 2,127 | 36.8% | 0 / 2,127 | 0 | -2 | 0/5 |
+| 6 | `8dfbd76f10` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 1,699 | 29.4% | 0 / 1,699 | 0 | +0 | 0/2 |
+| 7 | `f14c3ff1b3` | CP-2 | net_income | NetIncomeLoss | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 1,682 | 29.1% | 0 / 1,682 | 0 | +0 | 0/3 |
+| 8 | `abcf1993f6` | IN-3d | debt | LongTermDebt | <tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date | 1,582 | 27.4% | 0 / 1,582 | 0 | -1 | 0/4 |
+| 9 | `d276205f55` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13) | 1,201 | 20.8% | 0 / 1,201 | 0 | -2 | 0/5 |
+| 10 | `2e2493c7dc` | CP-3 | total_assets | Assets | total_assets moved <n>x from the prior year | 1,186 | 20.5% | 0 / 1,186 | 0 | -3 | 0/3 |
+| 11 | `4cc536c6b5` | CT-1 | total_assets | TemporaryEquityCarryingAmountAttributableToParent | balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out | 1,046 | 18.1% | 0 / 1,046 | 0 | -2 | 0/3 |
+| 12 | `e5dd6b95be` | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 1,021 | 17.7% | 552 / 469 | 116 | -3 | 0/3 |
+| 13 | `fbcfb9639f` | CP-3 | equity | StockholdersEquity | equity moved <n>x from the prior year | 1,021 | 17.7% | 0 / 1,021 | 0 | -1 | 0/2 |
+| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 974 | 16.9% | 283 / 691 | 111 | +1 | 0/5 |
+| 15 | `9cafc83213` | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 957 | 16.6% | 633 / 324 | 167 | -1 | 1/1 |
+| 16 | `e465e8835c` | CT-6 | cfo | NetCashProvidedByUsedInOperatingActivities | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 883 | 15.3% | 0 / 883 | 0 | +0 | 0/1 |
+| 17 | `7cdc98af2b` | CP-2 | revenue | Revenues | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 857 | 14.8% | 0 / 857 | 0 | -1 | 0/2 |
+| 18 | `f5409714f8` | CT-6 | revenue | Revenues | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 835 | 14.5% | 0 / 835 | 0 | -1 | 0/3 |
+| 19 | `234c9c6c49` | CP-4 | interest_expense | InterestPaidNet | interest_expense changes definition from income-statement interest to cash interest paid | 798 | 13.8% | 0 / 798 | 0 | +0 | 0/4 |
+| 20 | `544a8fc82e` | IN-2 | long_term_debt | - | another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt) | 707 | 12.2% | 0 / 707 | 0 | +0 | 0/5 |
+| 21 | `e51ed821b9` | CT-5 | eps | EarningsPerShareBasic | missing compatible shares_basic for the selected EPS concept; identity coverage unavailable | 701 | 12.1% | 0 / 701 | 0 | +0 | 1/3 |
+| 22 | `85e2c4c83b` | CT-1 | total_assets | LiabilitiesAndStockholdersEquity | assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out | 659 | 11.4% | 0 / 659 | 0 | -1 | 1/5 |
+| 23 | `339d7b8bdf` | SU-1 | acquisitions | PaymentsToAcquireBusinessesNetOfCashAcquired | acquisitions is positive (<n>); outlays are negative | 643 | 11.1% | 0 / 643 | 0 | -1 | 0/3 |
+| 24 | `7a7afee902` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13) | 586 | 10.2% | 0 / 586 | 0 | -1 | - |
+| 25 | `e6bba5bc2d` | IN-2 | assets_avg | Assets | blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>) | 560 | 9.7% | 0 / 560 | 0 | -5 | 0/2 |
 
 ## Red groups by tickers they alone keep on fail
 
@@ -46,50 +46,40 @@ rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ti
 |---|---|---|---|---|---|---|
 | `0ff4a07785` (#31) | CT-2 | gross_profit | GrossProfit | gross profit vs revenue - cost: <n>% apart | 435 | 181 |
 | `9cafc83213` (#15) | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 633 | 167 |
-| `e5dd6b95be` (#12) | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 554 | 116 |
+| `e5dd6b95be` (#12) | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 552 | 116 |
 | `0f07380bf1` (#14) | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 283 | 111 |
 | `43192965e3` (#36) | CT-1 | total_assets | Assets | assets vs liabilities + equity (+ minority interest): <n>% apart | 319 | 89 |
-| `d88c0c3392` (#96) | CP-5 | basis | - | quarter <date>: basis <n> the README gives <n> (<n> break(s)) | 162 | 68 |
-| `0e3a03b3f5` (#80) | CT-5 | eps | EarningsPerShareBasic | EPS has the opposite sign to net income to common | 203 | 59 |
-| `915657f6a3` (#33) | SU-2 | shares_outstanding | CommonStockSharesOutstanding | shares_outstanding <n> is more than <n>x away from the company median <n> | 489 | 52 |
+| `d88c0c3392` (#96) | CP-5 | basis | - | quarter <date>: basis <n> the README gives <n> (<n> break(s)) | 158 | 68 |
+| `0e3a03b3f5` (#80) | CT-5 | eps | EarningsPerShareBasic | EPS has the opposite sign to net income to common | 202 | 59 |
+| `915657f6a3` (#33) | SU-2 | shares_outstanding | CommonStockSharesOutstanding | shares_outstanding <n> is more than <n>x away from the company median <n> | 488 | 52 |
 | `dfa49ceba1` (#89) | IN-2 | tangible_equity | - | blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles) | 187 | 23 |
-| `9d918b8a57` (#294) | IN-2 | goodwill_intangibles | Goodwill | zero, but goodwill or intangibles are reported; the README selection gives <n> (<tag>) | 32 | 20 |
+| `9d918b8a57` (#293) | IN-2 | goodwill_intangibles | Goodwill | zero, but goodwill or intangibles are reported; the README selection gives <n> (<tag>) | 32 | 20 |
 | `b00510e0ac` (#235) | IN-3b | debt | CapitalLeaseObligationsCurrent | <tag> <n> is reported at this date, more than the whole debt total (<tag>) | 47 | 19 |
 | `77b9a6473d` (#114) | CT-6 | revenue | RevenueFromContractWithCustomerExcludingAssessedTax | four quarters vs the year: <n>% apart | 40 | 17 |
-| `e7d9a11562` (#303) | IN-2 | pretax_income | - | no reported fact or documented sum of facts equals this value | 31 | 17 |
+| `e7d9a11562` (#306) | IN-2 | pretax_income | - | no reported fact or documented sum of facts equals this value | 30 | 16 |
 | `783734de72` (#181) | CT-6 | revenue | InterestIncomeExpenseNet | four quarters vs the year: <n>% apart | 18 | 16 |
 | `8e330e8c18` (#261) | CT-2 | gross_profit | Revenues | gross profit vs revenue - cost: <n>% apart | 36 | 14 |
 
-## New since 2026-12-17
+## New since 2026-12-18
 
 | Group | Check | Field | Tag | Kind | Tickers | Red tickers |
 |---|---|---|---|---|---|---|
-| `9f2b7646db` (#1216) | IN-2 | debt | SeniorNotes | explicit zero debt contradicted by a supported positive debt balance on the selected filing basis | 1 | 1 |
-| `d59516590c` (#1283) | IN-3b | debt | SecuredDebt | <tag> <n> is reported at this date, more than the whole debt total (zero) | 1 | 1 |
-| `49ad23fc0f` (#1389) | IN-2 | cff | NetCashProvidedByUsedInFinancingActivities | equals <fact/A>, not the README selection; the README selection gives <n> (<fact/A>) | 1 | 0 |
-| `9401ebb687` (#1398) | IN-2 | cost_of_revenue | CostOfGoodsAndServicesSold | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 | 0 |
-| `bc96474ef6` (#1506) | IN-2 | net_income | NetIncomeLoss | equals <fact/A>, not the README selection; the README selection gives <n> (<fact/A>) | 1 | 0 |
-| `bf0e5a8732` (#1509) | IN-2 | net_income_common | NetIncomeLoss | equals net income (no common figure), not the README selection; the README selection gives <n> (<fact/A>) | 1 | 0 |
-| `b89909d368` (#1540) | IN-2 | revenue | RevenueFromContractWithCustomerExcludingAssessedTax | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 | 0 |
-| `f387bf4ff2` (#1666) | IN-3b | debt | OtherLongTermDebt | <tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved | 1 | 0 |
+| `3704fff2fa` (#1461) | IN-2 | income_tax | IncomeTaxExpenseBenefit | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> four quarters to <date>) | 1 | 0 |
+| `bacb0e2661` (#1501) | IN-2 | net_income | NetIncomeLoss | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <date> + FY <date> - YTD <date>) | 1 | 0 |
+| `11a2fd8e09` (#1502) | IN-2 | net_income | NetIncomeLoss | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> four quarters to <date>) | 1 | 0 |
+| `29882e5a82` (#1506) | IN-2 | net_income_common | NetIncomeLoss | equals net income (no common figure), not the README selection; the README selection gives <n> (<tag> YTD <date> + FY <date> - YTD <date>) | 1 | 0 |
+| `5f573539f8` (#1650) | IN-3b | da | AmortizationOfIntangibleAssets | <tag> <n> is reported for the period but not in D&A (<tag> four quarters to <date>) | 1 | 0 |
 
-## Gone since 2026-12-17
+## Gone since 2026-12-18
 
 | Group | Check | Field | Tag | Kind | Tickers then |
 |---|---|---|---|---|---|
-| `6091653d9e` | IN-2 | revenue | Revenues | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 2 |
-| `11b98c51ce` | IN-2 | issuance | ProceedsFromIssuanceOfCommonStock | equals <fact/A>, not the README selection; the README selection gives <n> (<fact/A>) | 1 |
-| `1bb66dd53e` | IN-2 | issuance | ProceedsFromIssuanceOfCommonStock | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
-| `29882e5a82` | IN-2 | net_income_common | NetIncomeLoss | equals net income (no common figure), not the README selection; the README selection gives <n> (<tag> YTD <date> + FY <date> - YTD <date>) | 1 |
-| `3704fff2fa` | IN-2 | income_tax | IncomeTaxExpenseBenefit | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> four quarters to <date>) | 1 |
-| `5f573539f8` | IN-3b | da | AmortizationOfIntangibleAssets | <tag> <n> is reported for the period but not in D&A (<tag> four quarters to <date>) | 1 |
-| `7a1229e15d` | IN-2 | net_income | NetIncomeLoss | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
-| `a1d169c975` | IN-2 | interest_expense | InterestExpenseNonoperating | equals <tag> four quarters to <date>, not the README selection; the README selection gives <n> (<tag> four quarters to <date> [cash paid]) | 1 |
-| `a6d1967064` | IN-2 | income_tax | IncomeTaxExpenseBenefit | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
-| `bacb0e2661` | IN-2 | net_income | NetIncomeLoss | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <date> + FY <date> - YTD <date>) | 1 |
-| `bb303eaee9` | IN-2 | net_income_common | NetIncomeLoss | equals net income (no common figure), not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
-| `c117871cfe` | IN-2 | interest_expense | InterestExpenseNonoperating | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
-| `c31464feab` | IN-2 | cfo | NetCashProvidedByUsedInOperatingActivities | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
+| `3c4b65449c` | IN-2 | long_term_debt | DeferredCreditsAndOtherLiabilitiesNoncurrent | equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt) | 1 |
+| `49ad23fc0f` | IN-2 | cff | NetCashProvidedByUsedInFinancingActivities | equals <fact/A>, not the README selection; the README selection gives <n> (<fact/A>) | 1 |
+| `82b723d44e` | IN-2 | cff | NetCashProvidedByUsedInFinancingActivities | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
+| `9401ebb687` | IN-2 | cost_of_revenue | CostOfGoodsAndServicesSold | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
+| `b89909d368` | IN-2 | revenue | RevenueFromContractWithCustomerExcludingAssessedTax | equals <tag> YTD <date> + FY <date> - YTD <date>, not the README selection; the README selection gives <n> (<tag> YTD <period> x <n> / <n> (annualized from <n> new-basis quarters)) | 1 |
+| `bddb24a9a5` | IN-2 | cfo | NetCashProvidedByUsedInOperatingActivities | equals <fact/A>, not the README selection; the README selection gives <n> (<fact/A>) | 1 |
 
 ## Examples (top groups)
 
@@ -315,8 +305,8 @@ Each input = the README selection from the SEC facts. Kind: blank, but the filin
 - **CLDX** 2022 (A, 12 finding(s) in the group): published blank, expected 398694500; filing 0001104659-23-026701 (Assets via total_assets). blank, but the filing reports it: the README selection gives 3.98694e+08 ((Assets 2021-12-31 + Assets 2022-12-31) / 2)
 - **DKS** 2023 (A, 12 finding(s) in the group): published blank, expected 9016936000; filing 0001089063-23-000023 (Assets via total_assets). blank, but the filing reports it: the README selection gives 9.01694e+09 ((Assets 2022-01-29 + Assets 2023-01-28) / 2)
 - **TRUP** TTM (A, 12 finding(s) in the group): published blank, expected 900896000; filing 0001371285-26-000240 (Assets via total_assets). blank, but the filing reports it: the README selection gives 9.00896e+08 ((Assets 2025-09-30 + Assets 2026-09-30) / 2)
-- DQC: 0 of 1 checked tickers carry a matching DQC error.
+- DQC: 0 of 2 checked tickers carry a matching DQC error.
 
-Groups 26 to 1709 are in groups.csv and groups.json.
+Groups 26 to 1708 are in groups.csv and groups.json.
 
 Diagnosis: not drafted (hook `verify.triage.diagnose`); fixes stay reviewed changes at their general cause.

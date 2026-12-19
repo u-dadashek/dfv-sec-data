@@ -32,17 +32,17 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,12,1024,0
-group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,15,958,1
-group,3,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,6,6,0,33,489,
-group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,6,6,0,40,410,
+group,1,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,12,1021,0
+group,2,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,1,1,0,15,957,1
+group,3,915657f6a3,SU-2,shares_outstanding,CommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,6,6,0,33,488,
+group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,6,6,0,40,409,
 group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,6,6,0,53,322,
-group,6,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,3,3,0,54,322,
-group,7,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2987,0
-group,8,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2284,0
-group,9,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2201,0
-group,10,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,2129,0
-group,11,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1583,0
+group,6,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,3,3,0,54,321,
+group,7,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2983,0
+group,8,cbe154c775,CP-3,cash,CashAndCashEquivalentsAtCarryingValue,cash moved <n>x from the prior year,3,0,3,3,2281,0
+group,9,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",2,0,2,4,2199,0
+group,10,588332e6dd,IN-2,short_term_debt,,"blank, while the filing reports zero (short-term debt)",2,0,2,5,2127,0
+group,11,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,8,1582,0
 group,12,544a8fc82e,IN-2,long_term_debt,,another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt),1,0,1,20,707,0
 group,13,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ minority interest): <n>% apart,1,0,1,36,465,
 group,14,3aef4570c9,IN-2,short_term_debt,DebtCurrent,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,41,405,
@@ -52,12 +52,12 @@ group,17,4e5bbd1982,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBa
 group,18,4087b7e2ba,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> x split factor <n>),4,0,4,69,236,
 group,19,bb08b3e6f7,IN-2,eps,EarningsPerShareBasic,share basis differs from the SEC split chain by <n>; the README selection gives <n> (<fact> / split factor <n>),4,0,4,70,236,
 group,20,997937a04c,CP-3,cash,Cash,cash moved <n>x from the prior year,1,0,1,73,234,
-group,21,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,101,155,
-group,22,dc51f45dfb,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,103,151,
-group,23,7421d7dc49,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,185,69,
+group,21,1177e2c535,IN-3d,debt,ConvertibleNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,100,155,
+group,22,dc51f45dfb,IN-3b,debt,DebtCurrent,<tag> <n> is reported at this date but not in debt (<tag>),1,0,1,102,151,
+group,23,7421d7dc49,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,187,68,
 group,24,2a48abd785,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>, ...); no split after the earlier year with an IN-2 red on either count corroborates a break (a genuine change in the count can match a split ratio)",1,0,1,234,49,
 group,25,eac47d5b4b,IN-2,cfi,NetCashProvidedByUsedInInvestingActivities,"blank, while the filing reports zero (<fact>)",1,0,1,243,45,
-group,26,183cb6478e,CT-1,total_assets,RedeemableNoncontrollingInterestEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,310,30,
+group,26,183cb6478e,CT-1,total_assets,RedeemableNoncontrollingInterestEquityCarryingAmount,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",1,0,1,309,30,
 group,27,a335cd50ce,IN-2,capex,PaymentsToAcquirePropertyPlantAndEquipment,"blank, while the filing reports zero (<tag>)",1,0,1,334,26,
 group,28,aca294511a,IN-2,long_term_debt,ConvertibleNotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,656,7,
 group,29,8b6c8e3590,IN-2,short_term_debt,ConvertibleNotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,704,6,
