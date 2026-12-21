@@ -1,64 +1,72 @@
-# Verifier failure triage, 2026-12-20
+# Verifier failure triage, 2026-12-21
 
-Verify run 2026-12-20 (verifier 1f6a3854c627): 5,773 tickers, 69 pass, 2,827 warn, 2,876 fail, 1 not checked.
+Verify run 2026-12-21 (verifier 1f6a3854c627): 5,306 tickers, 67 pass, 2,560 warn, 2,678 fail, 1 not checked.
 
-Against 2026-12-19: pass +0, warn +0, fail +0; 0 new group(s), 0 gone.
+Against 2026-12-20: pass -2, warn -267, fail -198; 0 new group(s), 3 gone.
 
-1,708 failure groups hold 177,529 findings (19,620 red, 157,909 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
+1,705 failure groups hold 163,601 findings (18,174 red, 145,427 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
 
 ## DQC (XBRL US Data Quality Committee rules)
 
-rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ticker: 188 filings in scope, 114 checked, 69 on a us-gaap taxonomy older than the DQC rule sets (0 run tonight, max 40 a night); 5 failed for good after 3 attempts or with no XBRL instance, 0 failed and will be retried; 24 group(s) tagged. Share = sampled tickers whose cited filing carries a DQC error on the group's element.
+rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ticker: 194 filings in scope, 119 checked, 70 on a us-gaap taxonomy older than the DQC rule sets (0 run tonight, max 40 a night); 5 failed for good after 3 attempts or with no XBRL instance, 0 failed and will be retried; 24 group(s) tagged. Share = sampled tickers whose cited filing carries a DQC error on the group's element.
 
 ## Top 25 groups
 
 | # | Group | Check | Field | Tag | Kind | Tickers | Share | Red / amber tickers | Sole red | Change | DQC |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | `7d96cc7e67` | CT-7 | retained_earnings | RetainedEarningsAccumulatedDeficit | retained earnings change vs net income - dividends: <n>% apart | 4,067 | 70.4% | 0 / 4,067 | 0 | +0 | 0/4 |
-| 2 | `eff52762be` | CT-4 | cash | CashAndCashEquivalentsAtCarryingValue | CFO + CFI + CFF vs change in cash: <n>% apart | 2,983 | 51.7% | 0 / 2,983 | 0 | +0 | 0/4 |
-| 3 | `cbe154c775` | CP-3 | cash | CashAndCashEquivalentsAtCarryingValue | cash moved <n>x from the prior year | 2,281 | 39.5% | 0 / 2,281 | 0 | +0 | 0/3 |
-| 4 | `d1ac62d0f5` | IN-2 | long_term_debt | - | blank, but the filing reports it: the README selection gives <n> (debt - short-term debt) | 2,199 | 38.1% | 0 / 2,199 | 0 | +0 | 0/4 |
-| 5 | `588332e6dd` | IN-2 | short_term_debt | - | blank, while the filing reports zero (short-term debt) | 2,127 | 36.8% | 0 / 2,127 | 0 | +0 | 0/5 |
-| 6 | `8dfbd76f10` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 1,699 | 29.4% | 0 / 1,699 | 0 | +0 | 0/2 |
-| 7 | `f14c3ff1b3` | CP-2 | net_income | NetIncomeLoss | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 1,682 | 29.1% | 0 / 1,682 | 0 | +0 | 0/3 |
-| 8 | `abcf1993f6` | IN-3d | debt | LongTermDebt | <tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date | 1,582 | 27.4% | 0 / 1,582 | 0 | +0 | 0/4 |
-| 9 | `d276205f55` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13) | 1,201 | 20.8% | 0 / 1,201 | 0 | +0 | 0/5 |
-| 10 | `2e2493c7dc` | CP-3 | total_assets | Assets | total_assets moved <n>x from the prior year | 1,186 | 20.5% | 0 / 1,186 | 0 | +0 | 0/3 |
-| 11 | `4cc536c6b5` | CT-1 | total_assets | TemporaryEquityCarryingAmountAttributableToParent | balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out | 1,046 | 18.1% | 0 / 1,046 | 0 | +0 | 0/3 |
-| 12 | `e5dd6b95be` | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 1,021 | 17.7% | 552 / 469 | 116 | +0 | 0/3 |
-| 13 | `fbcfb9639f` | CP-3 | equity | StockholdersEquity | equity moved <n>x from the prior year | 1,021 | 17.7% | 0 / 1,021 | 0 | +0 | 0/2 |
-| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 974 | 16.9% | 283 / 691 | 111 | +0 | 0/5 |
-| 15 | `9cafc83213` | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 957 | 16.6% | 633 / 324 | 167 | +0 | 1/1 |
-| 16 | `e465e8835c` | CT-6 | cfo | NetCashProvidedByUsedInOperatingActivities | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 883 | 15.3% | 0 / 883 | 0 | +0 | 0/1 |
-| 17 | `7cdc98af2b` | CP-2 | revenue | Revenues | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 857 | 14.8% | 0 / 857 | 0 | +0 | 0/2 |
-| 18 | `f5409714f8` | CT-6 | revenue | Revenues | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 835 | 14.5% | 0 / 835 | 0 | +0 | 0/3 |
-| 19 | `234c9c6c49` | CP-4 | interest_expense | InterestPaidNet | interest_expense changes definition from income-statement interest to cash interest paid | 798 | 13.8% | 0 / 798 | 0 | +0 | 0/4 |
-| 20 | `544a8fc82e` | IN-2 | long_term_debt | - | another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt) | 707 | 12.2% | 0 / 707 | 0 | +0 | 0/5 |
-| 21 | `e51ed821b9` | CT-5 | eps | EarningsPerShareBasic | missing compatible shares_basic for the selected EPS concept; identity coverage unavailable | 701 | 12.1% | 0 / 701 | 0 | +0 | 1/3 |
-| 22 | `85e2c4c83b` | CT-1 | total_assets | LiabilitiesAndStockholdersEquity | assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out | 659 | 11.4% | 0 / 659 | 0 | +0 | 1/5 |
-| 23 | `339d7b8bdf` | SU-1 | acquisitions | PaymentsToAcquireBusinessesNetOfCashAcquired | acquisitions is positive (<n>); outlays are negative | 643 | 11.1% | 0 / 643 | 0 | +0 | 0/3 |
-| 24 | `7a7afee902` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13) | 586 | 10.2% | 0 / 586 | 0 | +0 | - |
-| 25 | `e6bba5bc2d` | IN-2 | assets_avg | Assets | blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>) | 560 | 9.7% | 0 / 560 | 0 | +0 | 0/2 |
+| 1 | `7d96cc7e67` | CT-7 | retained_earnings | RetainedEarningsAccumulatedDeficit | retained earnings change vs net income - dividends: <n>% apart | 3,767 | 71.0% | 0 / 3,767 | 0 | -300 | 0/4 |
+| 2 | `eff52762be` | CT-4 | cash | CashAndCashEquivalentsAtCarryingValue | CFO + CFI + CFF vs change in cash: <n>% apart | 2,816 | 53.1% | 0 / 2,816 | 0 | -167 | 0/4 |
+| 3 | `cbe154c775` | CP-3 | cash | CashAndCashEquivalentsAtCarryingValue | cash moved <n>x from the prior year | 2,119 | 39.9% | 0 / 2,119 | 0 | -162 | 0/3 |
+| 4 | `d1ac62d0f5` | IN-2 | long_term_debt | - | blank, but the filing reports it: the README selection gives <n> (debt - short-term debt) | 2,015 | 38.0% | 0 / 2,015 | 0 | -184 | 0/4 |
+| 5 | `588332e6dd` | IN-2 | short_term_debt | - | blank, while the filing reports zero (short-term debt) | 1,947 | 36.7% | 0 / 1,947 | 0 | -180 | 0/5 |
+| 6 | `8dfbd76f10` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 1,591 | 30.0% | 0 / 1,591 | 0 | -108 | 0/2 |
+| 7 | `f14c3ff1b3` | CP-2 | net_income | NetIncomeLoss | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 1,553 | 29.3% | 0 / 1,553 | 0 | -129 | 0/3 |
+| 8 | `abcf1993f6` | IN-3d | debt | LongTermDebt | <tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date | 1,472 | 27.7% | 0 / 1,472 | 0 | -110 | 0/4 |
+| 9 | `2e2493c7dc` | CP-3 | total_assets | Assets | total_assets moved <n>x from the prior year | 1,095 | 20.6% | 0 / 1,095 | 0 | -91 | 0/2 |
+| 10 | `d276205f55` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13) | 1,094 | 20.6% | 0 / 1,094 | 0 | -107 | 0/5 |
+| 11 | `fbcfb9639f` | CP-3 | equity | StockholdersEquity | equity moved <n>x from the prior year | 966 | 18.2% | 0 / 966 | 0 | -55 | 0/2 |
+| 12 | `e5dd6b95be` | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 956 | 18.0% | 502 / 454 | 102 | -65 | 0/4 |
+| 13 | `4cc536c6b5` | CT-1 | total_assets | TemporaryEquityCarryingAmountAttributableToParent | balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out | 903 | 17.0% | 0 / 903 | 0 | -143 | 0/3 |
+| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 892 | 16.8% | 270 / 622 | 109 | -82 | 0/5 |
+| 15 | `9cafc83213` | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 882 | 16.6% | 580 / 302 | 159 | -75 | 1/1 |
+| 16 | `e465e8835c` | CT-6 | cfo | NetCashProvidedByUsedInOperatingActivities | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 832 | 15.7% | 0 / 832 | 0 | -51 | 0/1 |
+| 17 | `7cdc98af2b` | CP-2 | revenue | Revenues | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 790 | 14.9% | 0 / 790 | 0 | -67 | 0/2 |
+| 18 | `f5409714f8` | CT-6 | revenue | Revenues | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 775 | 14.6% | 0 / 775 | 0 | -60 | 0/3 |
+| 19 | `234c9c6c49` | CP-4 | interest_expense | InterestPaidNet | interest_expense changes definition from income-statement interest to cash interest paid | 719 | 13.6% | 0 / 719 | 0 | -79 | 0/4 |
+| 20 | `544a8fc82e` | IN-2 | long_term_debt | - | another split of the debt total than the README export rule; the README selection gives <n> (debt - short-term debt) | 669 | 12.6% | 0 / 669 | 0 | -38 | 0/5 |
+| 21 | `e51ed821b9` | CT-5 | eps | EarningsPerShareBasic | missing compatible shares_basic for the selected EPS concept; identity coverage unavailable | 657 | 12.4% | 0 / 657 | 0 | -44 | 1/3 |
+| 22 | `339d7b8bdf` | SU-1 | acquisitions | PaymentsToAcquireBusinessesNetOfCashAcquired | acquisitions is positive (<n>); outlays are negative | 581 | 10.9% | 0 / 581 | 0 | -62 | 0/3 |
+| 23 | `85e2c4c83b` | CT-1 | total_assets | LiabilitiesAndStockholdersEquity | assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out | 568 | 10.7% | 0 / 568 | 0 | -91 | 1/5 |
+| 24 | `7a7afee902` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13) | 561 | 10.6% | 0 / 561 | 0 | -25 | - |
+| 25 | `e6bba5bc2d` | IN-2 | assets_avg | Assets | blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>) | 509 | 9.6% | 0 / 509 | 0 | -51 | 0/2 |
 
 ## Red groups by tickers they alone keep on fail
 
 | Group | Check | Field | Tag | Kind | Red tickers | Sole red |
 |---|---|---|---|---|---|---|
-| `0ff4a07785` (#31) | CT-2 | gross_profit | GrossProfit | gross profit vs revenue - cost: <n>% apart | 435 | 181 |
-| `9cafc83213` (#15) | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 633 | 167 |
-| `e5dd6b95be` (#12) | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 552 | 116 |
-| `0f07380bf1` (#14) | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 283 | 111 |
-| `43192965e3` (#36) | CT-1 | total_assets | Assets | assets vs liabilities + equity (+ minority interest): <n>% apart | 319 | 89 |
-| `d88c0c3392` (#96) | CP-5 | basis | - | quarter <date>: basis <n> the README gives <n> (<n> break(s)) | 158 | 68 |
-| `0e3a03b3f5` (#80) | CT-5 | eps | EarningsPerShareBasic | EPS has the opposite sign to net income to common | 202 | 59 |
-| `915657f6a3` (#33) | SU-2 | shares_outstanding | CommonStockSharesOutstanding | shares_outstanding <n> is more than <n>x away from the company median <n> | 488 | 52 |
-| `dfa49ceba1` (#89) | IN-2 | tangible_equity | - | blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles) | 187 | 23 |
-| `9d918b8a57` (#293) | IN-2 | goodwill_intangibles | Goodwill | zero, but goodwill or intangibles are reported; the README selection gives <n> (<tag>) | 32 | 20 |
-| `b00510e0ac` (#235) | IN-3b | debt | CapitalLeaseObligationsCurrent | <tag> <n> is reported at this date, more than the whole debt total (<tag>) | 47 | 19 |
-| `77b9a6473d` (#114) | CT-6 | revenue | RevenueFromContractWithCustomerExcludingAssessedTax | four quarters vs the year: <n>% apart | 40 | 17 |
-| `e7d9a11562` (#306) | IN-2 | pretax_income | - | no reported fact or documented sum of facts equals this value | 30 | 16 |
-| `783734de72` (#181) | CT-6 | revenue | InterestIncomeExpenseNet | four quarters vs the year: <n>% apart | 18 | 16 |
-| `8e330e8c18` (#261) | CT-2 | gross_profit | Revenues | gross profit vs revenue - cost: <n>% apart | 36 | 14 |
+| `0ff4a07785` (#27) | CT-2 | gross_profit | GrossProfit | gross profit vs revenue - cost: <n>% apart | 423 | 175 |
+| `9cafc83213` (#15) | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 580 | 159 |
+| `0f07380bf1` (#14) | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 270 | 109 |
+| `e5dd6b95be` (#12) | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 502 | 102 |
+| `43192965e3` (#36) | CT-1 | total_assets | Assets | assets vs liabilities + equity (+ minority interest): <n>% apart | 311 | 88 |
+| `d88c0c3392` (#97) | CP-5 | basis | - | quarter <date>: basis <n> the README gives <n> (<n> break(s)) | 149 | 62 |
+| `915657f6a3` (#34) | SU-2 | shares_outstanding | CommonStockSharesOutstanding | shares_outstanding <n> is more than <n>x away from the company median <n> | 456 | 52 |
+| `0e3a03b3f5` (#85) | CT-5 | eps | EarningsPerShareBasic | EPS has the opposite sign to net income to common | 183 | 50 |
+| `dfa49ceba1` (#91) | IN-2 | tangible_equity | - | blank, but the filing reports it: the README selection gives <n> (equity - goodwill and intangibles) | 169 | 20 |
+| `9d918b8a57` (#284) | IN-2 | goodwill_intangibles | Goodwill | zero, but goodwill or intangibles are reported; the README selection gives <n> (<tag>) | 31 | 19 |
+| `b00510e0ac` (#228) | IN-3b | debt | CapitalLeaseObligationsCurrent | <tag> <n> is reported at this date, more than the whole debt total (<tag>) | 45 | 18 |
+| `77b9a6473d` (#112) | CT-6 | revenue | RevenueFromContractWithCustomerExcludingAssessedTax | four quarters vs the year: <n>% apart | 37 | 16 |
+| `e7d9a11562` (#295) | IN-2 | pretax_income | - | no reported fact or documented sum of facts equals this value | 29 | 15 |
+| `8e330e8c18` (#249) | CT-2 | gross_profit | Revenues | gross profit vs revenue - cost: <n>% apart | 36 | 14 |
+| `ec7637aa93` (#99) | SU-3 | shares_diluted | WeightedAverageNumberOfDilutedSharesOutstanding | diluted <n> vs basic <n>: not the same split basis | 147 | 13 |
+
+## Gone since 2026-12-20
+
+| Group | Check | Field | Tag | Kind | Tickers then |
+|---|---|---|---|---|---|
+| `9f2b7646db` | IN-2 | debt | SeniorNotes | explicit zero debt contradicted by a supported positive debt balance on the selected filing basis | 1 |
+| `d59516590c` | IN-3b | debt | SecuredDebt | <tag> <n> is reported at this date, more than the whole debt total (zero) | 1 |
+| `f387bf4ff2` | IN-3b | debt | OtherLongTermDebt | <tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved | 1 |
 
 ## Examples (top groups)
 
@@ -94,8 +102,8 @@ Outlier jumps. Kind: cash moved <n>x from the prior year
 Each input = the README selection from the SEC facts. Kind: blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)
 
 - **AFG** TTM (A, 18 finding(s) in the group): published blank, expected 1821000000; filing 0001042046-26-000033 (LongTermDebt via debt). blank, but the filing reports it: the README selection gives 1.821e+09 (debt - short-term debt)
-- **AFGB** TTM (A, 18 finding(s) in the group): published blank, expected 1821000000; filing 0001042046-26-000033 (LongTermDebt via debt). blank, but the filing reports it: the README selection gives 1.821e+09 (debt - short-term debt)
-- **AFGC** TTM (A, 18 finding(s) in the group): published blank, expected 1821000000; filing 0001042046-26-000033 (LongTermDebt via debt). blank, but the filing reports it: the README selection gives 1.821e+09 (debt - short-term debt)
+- **AGO** TTM (A, 18 finding(s) in the group): published blank, expected 1707000000; filing 0001273813-26-000086 (LongTermDebt via debt). blank, but the filing reports it: the README selection gives 1.707e+09 (debt - short-term debt)
+- **BRT** TTM (A, 18 finding(s) in the group): published blank, expected 516747000; filing 0000014846-26-000048 (LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities via debt). blank, but the filing reports it: the README selection gives 5.16747e+08 (debt - short-term debt)
 - DQC: 0 of 4 checked tickers carry a matching DQC error.
 
 ### 5. IN-2 short_term_debt  `588332e6dd`
@@ -103,8 +111,8 @@ Each input = the README selection from the SEC facts. Kind: blank, but the filin
 Each input = the README selection from the SEC facts. Kind: blank, while the filing reports zero (short-term debt)
 
 - **AFG** TTM (A, 18 finding(s) in the group): published blank, expected 0; filing 0001042046-26-000033 (LongTermDebt via debt). blank, while the filing reports zero (short-term debt)
-- **AFGB** TTM (A, 18 finding(s) in the group): published blank, expected 0; filing 0001042046-26-000033 (LongTermDebt via debt). blank, while the filing reports zero (short-term debt)
-- **AFGC** TTM (A, 18 finding(s) in the group): published blank, expected 0; filing 0001042046-26-000033 (LongTermDebt via debt). blank, while the filing reports zero (short-term debt)
+- **AGO** TTM (A, 18 finding(s) in the group): published blank, expected 0; filing 0001273813-26-000086 (LongTermDebt via debt). blank, while the filing reports zero (short-term debt)
+- **BRT** TTM (A, 18 finding(s) in the group): published blank, expected 0; filing 0000014846-26-000048 (LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities via debt). blank, while the filing reports zero (short-term debt)
 - DQC: 0 of 5 checked tickers carry a matching DQC error.
 
 ### 6. CT-6 net_income NetIncomeLoss `8dfbd76f10`
@@ -134,7 +142,16 @@ A debt balance the next 10-K no longer reports. Kind: <tag> at <date> is not rep
 - **CCI** 2024 (A, 14 finding(s) in the group): published 24081000000, expected blank; filing 0001051470-25-000089 (LongTermDebt). LongTermDebt at 2024-12-31 is not reported again by the next 10-K (filed 2026-02-23), whose comparative balance sheet re-reports 64 other balances at that date
 - DQC: 0 of 4 checked tickers carry a matching DQC error.
 
-### 9. IN-3b da AmortizationOfIntangibleAssets `d276205f55`
+### 9. CP-3 total_assets Assets `2e2493c7dc`
+
+Outlier jumps. Kind: total_assets moved <n>x from the prior year
+
+- **BHLL** 2022 (A, 6 finding(s) in the group): published 32929892, expected 4071796; filing 0001493152-23-012475 (Assets). total_assets moved 8.09x from the prior year
+- **NUTX** 2022 (A, 6 finding(s) in the group): published 431751985, expected 85733528; filing 0001558370-23-002713 (Assets). total_assets moved 5.04x from the prior year
+- **BSAI** 2025 (A, 5 finding(s) in the group): published 2668200, expected 531; filing 0001493152-26-014362 (Assets). total_assets moved 5.02e+03x from the prior year
+- DQC: 0 of 2 checked tickers carry a matching DQC error.
+
+### 10. IN-3b da AmortizationOfIntangibleAssets `d276205f55`
 
 A component reported but left out of the total. Kind: accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13)
 
@@ -143,23 +160,14 @@ A component reported but left out of the total. Kind: accepted by exception EX4 
 - **GPC** 2025 (A, 19 finding(s) in the group): published 538023000, expected blank; filing 0000040987-26-000003 (DepreciationDepletionAndAmortization). accepted by exception EX4 (raw A): AmortizationOfIntangibleAssets 152,431,000 is reported beside a combined D&A (DepreciationDepletionAndAmortization 2025-01-01..2025-12-31 (10-K 0000040987-26-000003)); no Depreciation fact shows whether it is inside (D13)
 - DQC: 0 of 5 checked tickers carry a matching DQC error.
 
-### 10. CP-3 total_assets Assets `2e2493c7dc`
+### 11. CP-3 equity StockholdersEquity `fbcfb9639f`
 
-Outlier jumps. Kind: total_assets moved <n>x from the prior year
+Outlier jumps. Kind: equity moved <n>x from the prior year
 
-- **BHLL** 2022 (A, 6 finding(s) in the group): published 32929892, expected 4071796; filing 0001493152-23-012475 (Assets). total_assets moved 8.09x from the prior year
-- **NUTX** 2022 (A, 6 finding(s) in the group): published 431751985, expected 85733528; filing 0001558370-23-002713 (Assets). total_assets moved 5.04x from the prior year
-- **BSAI** 2025 (A, 5 finding(s) in the group): published 2668200, expected 531; filing 0001493152-26-014362 (Assets). total_assets moved 5.02e+03x from the prior year
-- DQC: 0 of 3 checked tickers carry a matching DQC error.
-
-### 11. CT-1 total_assets TemporaryEquityCarryingAmountAttributableToParent `4cc536c6b5`
-
-Assets = liabilities + equity. Kind: balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out
-
-- **CMRF** 2025 (A, 12 finding(s) in the group): published 5095097000, expected 5095097000; filing 0001498547-26-000013 (Assets). balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 160,488,000), which the liabilities and equity leave out
-- **KBSR** 2022 (A, 12 finding(s) in the group): published 2258987000, expected 2258987000; filing 0001482430-23-000016 (Assets). balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 32,681,000), which the liabilities and equity leave out
-- **NCRRP** TTM (A, 12 finding(s) in the group): published 3773000000, expected 3773000000; filing 0000070866-26-000039 (Assets). balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 207,000,000), which the liabilities and equity leave out
-- DQC: 0 of 3 checked tickers carry a matching DQC error.
+- **CLRB** 2020 (A, 7 finding(s) in the group): published 54794529, expected 9059409; filing 0001104659-21-030445 (StockholdersEquity). equity moved 6.05x from the prior year
+- **BATL** 2024 (A, 5 finding(s) in the group): published 4120000, expected 68021000; filing 0001558370-25-004183 (StockholdersEquity). equity moved 0.0606x from the prior year
+- **CHRN** 2026 (A, 5 finding(s) in the group): published 180025000, expected 9027000; filing 0001628280-26-058018 (StockholdersEquity). equity moved 19.9x from the prior year
+- DQC: 0 of 2 checked tickers carry a matching DQC error.
 
 ### 12. SU-3 shares_outstanding CommonStockSharesOutstanding `e5dd6b95be`
 
@@ -168,16 +176,16 @@ Share counts on one split basis (basic vs diluted, outstanding vs weighted). Kin
 - **HEI** 2025 (R, 15 finding(s) in the group): published 55143000, expected 139048000; filing 0000046619-26-000016 (CommonStockSharesOutstanding). shares outstanding 55,143,000 is 0.40x the weighted count 139,048,000
 - **HEI-A** 2025 (R, 15 finding(s) in the group): published 55143000, expected 139048000; filing 0000046619-26-000016 (CommonStockSharesOutstanding). shares outstanding 55,143,000 is 0.40x the weighted count 139,048,000
 - **CLIR** 2020 (R, 10 finding(s) in the group): published 2670726.1, expected 277711.9; filing 0001104659-21-044241 (CommonStockSharesOutstanding). shares outstanding 2,670,726 is 9.62x the weighted count 277,712
+- DQC: 0 of 4 checked tickers carry a matching DQC error.
+
+### 13. CT-1 total_assets TemporaryEquityCarryingAmountAttributableToParent `4cc536c6b5`
+
+Assets = liabilities + equity. Kind: balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out
+
+- **CMRF** 2025 (A, 12 finding(s) in the group): published 5095097000, expected 5095097000; filing 0001498547-26-000013 (Assets). balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 160,488,000), which the liabilities and equity leave out
+- **KBSR** 2022 (A, 12 finding(s) in the group): published 2258987000, expected 2258987000; filing 0001482430-23-000016 (Assets). balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 32,681,000), which the liabilities and equity leave out
+- **NCRRP** TTM (A, 12 finding(s) in the group): published 3773000000, expected 3773000000; filing 0000070866-26-000039 (Assets). balances only with redeemable or temporary equity (TemporaryEquityCarryingAmountAttributableToParent 207,000,000), which the liabilities and equity leave out
 - DQC: 0 of 3 checked tickers carry a matching DQC error.
-
-### 13. CP-3 equity StockholdersEquity `fbcfb9639f`
-
-Outlier jumps. Kind: equity moved <n>x from the prior year
-
-- **CLRB** 2020 (A, 7 finding(s) in the group): published 54794529, expected 9059409; filing 0001104659-21-030445 (StockholdersEquity). equity moved 6.05x from the prior year
-- **BATL** 2024 (A, 5 finding(s) in the group): published 4120000, expected 68021000; filing 0001558370-25-004183 (StockholdersEquity). equity moved 0.0606x from the prior year
-- **CHRN** 2026 (A, 5 finding(s) in the group): published 180025000, expected 9027000; filing 0001628280-26-058018 (StockholdersEquity). equity moved 19.9x from the prior year
-- DQC: 0 of 2 checked tickers carry a matching DQC error.
 
 ### 14. CT-6 net_income NetIncomeLoss `0f07380bf1`
 
@@ -251,16 +259,7 @@ EPS vs net income / shares. Kind: missing compatible shares_basic for the select
 - **SEIC** 2025 (A, 18 finding(s) in the group): published 5.76, expected blank; filing 0000350894-26-000013 (EarningsPerShareBasic). missing compatible shares_basic for the selected EPS concept; identity coverage unavailable
 - DQC: 1 of 3 checked tickers carry a matching DQC error (DQC.US.0227).
 
-### 22. CT-1 total_assets LiabilitiesAndStockholdersEquity `85e2c4c83b`
-
-Assets = liabilities + equity. Kind: assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out
-
-- **BXP** TTM (A, 19 finding(s) in the group): published 25173869000, expected 22599291000; filing 0001037540-26-000034 (Assets). assets vs liabilities + equity (+ minority interest): 10.23% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001037540-26-000034) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 2,574,578,000 between them is redeemable or temporary equity the identity leaves out
-- **AMG** TTM (A, 18 finding(s) in the group): published 9605600000, expected 8702800000; filing 0001628280-26-072209 (Assets). assets vs liabilities + equity (+ minority interest): 9.40% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001628280-26-072209) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 902,800,000 between them is redeemable or temporary equity the identity leaves out
-- **MGR** TTM (A, 18 finding(s) in the group): published 9605600000, expected 8702800000; filing 0001628280-26-072209 (Assets). assets vs liabilities + equity (+ minority interest): 9.40% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001628280-26-072209) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 902,800,000 between them is redeemable or temporary equity the identity leaves out
-- DQC: 1 of 5 checked tickers carry a matching DQC error (DQC.US.0167).
-
-### 23. SU-1 acquisitions PaymentsToAcquireBusinessesNetOfCashAcquired `339d7b8bdf`
+### 22. SU-1 acquisitions PaymentsToAcquireBusinessesNetOfCashAcquired `339d7b8bdf`
 
 Signs. Kind: acquisitions is positive (<n>); outlays are negative
 
@@ -268,6 +267,15 @@ Signs. Kind: acquisitions is positive (<n>); outlays are negative
 - **UCB** 2025 (A, 8 finding(s) in the group): published 41246000, expected blank; filing 0000857855-26-000008 (PaymentsToAcquireBusinessesNetOfCashAcquired). acquisitions is positive (41,246,000); outlays are negative
 - **CBU** TTM (A, 6 finding(s) in the group): published 443988000, expected blank; filing no accession recorded (PaymentsToAcquireBusinessesNetOfCashAcquired). acquisitions is positive (443,988,000); outlays are negative
 - DQC: 0 of 3 checked tickers carry a matching DQC error.
+
+### 23. CT-1 total_assets LiabilitiesAndStockholdersEquity `85e2c4c83b`
+
+Assets = liabilities + equity. Kind: assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out
+
+- **BXP** TTM (A, 19 finding(s) in the group): published 25173869000, expected 22599291000; filing 0001037540-26-000034 (Assets). assets vs liabilities + equity (+ minority interest): 10.23% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001037540-26-000034) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 2,574,578,000 between them is redeemable or temporary equity the identity leaves out
+- **AMG** TTM (A, 18 finding(s) in the group): published 9605600000, expected 8702800000; filing 0001628280-26-072209 (Assets). assets vs liabilities + equity (+ minority interest): 9.40% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001628280-26-072209) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 902,800,000 between them is redeemable or temporary equity the identity leaves out
+- **SLG** TTM (A, 18 finding(s) in the group): published 11758750000, expected 10933540000; filing 0001628280-26-029075 (Assets). assets vs liabilities + equity (+ minority interest): 7.02% apart; ruling M1: assets, liabilities and equity are the filing's own facts (0001628280-26-029075) and the filing balances (LiabilitiesAndStockholdersEquity = assets); the 825,210,000 between them is redeemable or temporary equity the identity leaves out
+- DQC: 1 of 5 checked tickers carry a matching DQC error (DQC.US.0167).
 
 ### 24. IN-3b da AmortizationOfIntangibleAssets `7a7afee902`
 
@@ -286,6 +294,6 @@ Each input = the README selection from the SEC facts. Kind: blank, but the filin
 - **TRUP** TTM (A, 12 finding(s) in the group): published blank, expected 900896000; filing 0001371285-26-000240 (Assets via total_assets). blank, but the filing reports it: the README selection gives 9.00896e+08 ((Assets 2025-09-30 + Assets 2026-09-30) / 2)
 - DQC: 0 of 2 checked tickers carry a matching DQC error.
 
-Groups 26 to 1708 are in groups.csv and groups.json.
+Groups 26 to 1705 are in groups.csv and groups.json.
 
 Diagnosis: not drafted (hook `verify.triage.diagnose`); fixes stay reviewed changes at their general cause.
