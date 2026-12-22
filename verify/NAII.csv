@@ -9,10 +9,10 @@ meta,fingerprint_cols,,450909507724.06519
 meta,sha256,,0d51c1d392defdce2603e9ac60c5c6a733d0ae6a7758b2d9c396f24a9ba55d10
 meta,rows,,17
 meta,status,,A
-meta,counts,,1264;14;0
-meta,insider_as_of,,2026-12-21
-meta,checked_at,,2026-12-21
-meta,run_id,,2026-12-21-1f6a3854c627
+meta,counts,,1263;15;0
+meta,insider_as_of,,2026-12-22
+meta,checked_at,,2026-12-22
+meta,run_id,,2026-12-22-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-13
 grid,5,value,,,,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -75,7 +75,7 @@ gstat,13,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A
 gstat,14,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A
 gstat,15,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,16,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,17,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
+gstat,17,,,,,,,G,A,A,A,G,G,G,G,G,G,G,G,G,G,G
 gstat,18,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,19,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,20,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
@@ -95,8 +95,8 @@ gstat,33,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,34,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,35,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
 gstat,36,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,37,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
-gstat,38,,,,,,,,,,,G,G,G,G,G,G,G,G,G,G,G
+gstat,37,,,,,,,G,A,A,A,G,G,G,G,G,G,G,G,G,G,G
+gstat,38,,,,,,,,,,,A,A,A,A,G,G,G,G,G,G,G
 gstat,39,,,,,,,,,,,,,,,,,,,,,
 gstat,40,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
 gstat,41,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
@@ -184,8 +184,8 @@ panel,AE15,stat,0.16460852194714287,0.21159648100000003,G
 panel,AF15,stat,0.04496358054023145,0.21159648100000003,G
 panel,AE16,stat,0.06713725526738096,0.10530067068,G
 panel,AF16,stat,0.04547260180885076,0.10530067068,G
-panel,AE17,stat,0.02438792912215368,0.09703539978247903,G
-panel,AF17,stat,0.04364718978692965,0.09703539978247903,G
+panel,AE17,stat,0.02438792912215368,0.09703539978247903,A
+panel,AF17,stat,0.04364718978692965,0.09703539978247903,A
 panel,AE18,stat,0.05313418378313772,0.08590288824681579,G
 panel,AF18,stat,0.024231216132084225,0.08590288824681579,G
 panel,AE19,stat,0.0032541065307994223,0.07510808815775598,G
@@ -254,7 +254,7 @@ family,CT-2,,17,0,0,G
 family,CT-3,,48,0,0,G
 family,CT-4,,15,0,0,G
 family,CT-5,,17,0,0,G
-family,CT-6,,45,0,0,G
+family,CT-6,,44,1,0,A
 family,CT-7,,14,1,0,A
 family,SU-1,,,,,N
 family,SU-2,,68,0,0,G
@@ -414,4 +414,5 @@ finding,IN-3d,A,2016,debt,0,,"LongTermDebt at 2016-06-30 is not reported again b
 finding,IN-3d,A,2017,debt,0,,"LongTermDebt at 2017-06-30 is not reported again by the next 10-K (filed 2018-09-19), whose comparative balance sheet re-reports 69 other balances at that date"
 finding,IN-3d,A,2018,debt,0,,"LongTermDebt at 2018-06-30 is not reported again by the next 10-K (filed 2019-09-24), whose comparative balance sheet re-reports 66 other balances at that date"
 finding,IN-3d,A,2019,debt,0,,"LongTermDebt at 2019-06-30 is not reported again by the next 10-K (filed 2020-09-21), whose comparative balance sheet re-reports 78 other balances at that date"
+finding,CT-6,A,2014,net_income,1994000,2276000,"four quarters vs the year: 12.39% apart (an older year: quarters may be as first filed, the year restated)"
 finding,CT-7,A,2020,retained_earnings,-1199000,-1645000,retained earnings change vs net income - dividends: 27.11% apart
