@@ -1,12 +1,12 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,MDXR
 meta,layout_version,1
-meta,verify_counts,182;0;0
-meta,verify_status,G
-meta,groups,0
+meta,verify_counts,184;3;0
+meta,verify_status,A
+meta,groups,3
 meta,red_groups,0
-meta,amber_groups,0
-meta,findings,0
+meta,amber_groups,3
+meta,findings,3
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
 meta,dqc_filings,0
@@ -32,9 +32,9 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1
-group,2
-group,3
+group,1,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,1,0,1,13,892,0
+group,2,9bb2a05fd8,IN-2,long_term_debt,NotesPayable,<tag> <n> counted on the other side; the README does not say which side it is on; the README selection gives <n> (debt - short-term debt),1,0,1,28,481,
+group,3,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,37,433,
 group,4
 group,5
 group,6

@@ -38,23 +38,23 @@ group,3,43192965e3,CT-1,total_assets,Assets,assets vs liabilities + equity (+ mi
 group,4,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the company median <n>,2,2,0,39,381,
 group,5,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,54,300,
 group,6,6ed82916d4,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact> x split factor <n>),2,2,0,83,188,
-group,7,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,219,48,
-group,8,52a9a28d2e,CT-5,eps,EarningsPerShareDiluted,EPS vs net income to common / weighted shares: <n>% apart,2,1,1,279,32,
-group,9,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3752,0
+group,7,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,1,1,0,218,48,
+group,8,52a9a28d2e,CT-5,eps,EarningsPerShareDiluted,EPS vs net income to common / weighted shares: <n>% apart,2,1,1,280,32,
+group,9,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,7,0,7,1,3755,0
 group,10,eff52762be,CT-4,cash,CashAndCashEquivalentsAtCarryingValue,CFO + CFI + CFF vs change in cash: <n>% apart,1,0,1,2,2811,0
-group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",5,0,5,6,1591,0
-group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1545,0
+group,11,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",5,0,5,6,1589,0
+group,12,f14c3ff1b3,CP-2,net_income,NetIncomeLoss,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",3,0,3,7,1546,0
 group,13,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),2,0,2,9,1096,0
 group,14,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,1083,0
-group,15,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,2,0,2,13,889,0
+group,15,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,2,0,2,13,892,0
 group,16,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",5,0,5,16,828,0
 group,17,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",2,0,2,17,791,0
 group,18,f5409714f8,CT-6,revenue,Revenues,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",4,0,4,18,776,0
 group,19,234c9c6c49,CP-4,interest_expense,InterestPaidNet,interest_expense changes definition from income-statement interest to cash interest paid,1,0,1,19,717,0
-group,20,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,2,0,2,22,582,0
-group,21,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,23,559,
-group,22,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",2,0,2,24,558,0.2
-group,23,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,512,0
+group,20,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired,acquisitions is positive (<n>); outlays are negative,2,0,2,22,585,0
+group,21,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",2,0,2,23,558,0.2
+group,22,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),1,0,1,24,558,
+group,23,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",2,0,2,25,511,0
 group,24,d3034e3fd1,IN-3d,debt,ShortTermBorrowings,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,32,462,
 group,25,e5d253cb8a,IN-2,debt,LongTermDebt,"a sum of reported debt balances (<tags>), not the README composition; the README selection gives <n> (<tag>)",4,0,4,44,360,
 group,26,487253f2fd,IN-2,short_term_debt,,"follows the published debt total, which is not the README selection (short-term debt)",4,0,4,48,325,
@@ -69,6 +69,6 @@ group,34,eee0e82bb1,IN-2,equity,StockholdersEquity,"equals <fact>, not the READM
 group,35,92afb3f0b0,SU-1,total_assets,Assets,total_assets is not positive; ruling Z1: the filing reports <n> (<acc>),1,0,1,158,78,
 group,36,694fa3814c,IN-3c,debt,LongTermDebt,<tag> and <tag> carry the same <n> and both are counted,3,0,3,172,71,
 group,37,7421d7dc49,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,181,67,
-group,38,cc6104e9a1,IN-2,eps,,share basis differs from the SEC split chain by <n>; the README selection gives <n> (net income to common / weighted shares),2,0,2,217,49,
+group,38,cc6104e9a1,IN-2,eps,,share basis differs from the SEC split chain by <n>; the README selection gives <n> (net income to common / weighted shares),2,0,2,216,49,
 group,39,cd8d2676a1,CT-5,eps,EarningsPerShareDiluted,missing compatible shares_diluted for the selected EPS concept; identity coverage unavailable,3,0,3,303,28,
 group,40,61760c236a,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,share basis differs from the SEC split chain by <n>; the README selection gives <n> (cover page <date> (<filing>) x split factor <n>),1,0,1,313,27,
