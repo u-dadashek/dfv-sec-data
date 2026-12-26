@@ -1,10 +1,10 @@
 # Verifier failure triage, 2026-12-26
 
-Verify run 2026-12-26 (verifier 1f6a3854c627): 5,333 tickers, 67 pass, 2,588 warn, 2,677 fail, 1 not checked.
+Verify run 2026-12-26 (verifier 1f6a3854c627): 5,333 tickers, 67 pass, 2,589 warn, 2,676 fail, 1 not checked.
 
-Against 2026-12-25: pass +0, warn +2, fail -2; 3 new group(s), 7 gone.
+Against 2026-12-25: pass +0, warn +3, fail -3; 3 new group(s), 7 gone.
 
-1,711 failure groups hold 164,061 findings (18,349 red, 145,712 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
+1,711 failure groups hold 164,058 findings (18,348 red, 145,710 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
 
 ## DQC (XBRL US Data Quality Committee rules)
 
@@ -27,7 +27,7 @@ rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ti
 | 11 | `fbcfb9639f` | CP-3 | equity | StockholdersEquity | equity moved <n>x from the prior year | 968 | 18.2% | 0 / 968 | 0 | +0 | 0/2 |
 | 12 | `e5dd6b95be` | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 962 | 18.0% | 505 / 457 | 103 | +0 | 0/4 |
 | 13 | `4cc536c6b5` | CT-1 | total_assets | TemporaryEquityCarryingAmountAttributableToParent | balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out | 912 | 17.1% | 0 / 912 | 0 | +0 | 0/3 |
-| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 895 | 16.8% | 270 / 625 | 107 | +0 | 0/5 |
+| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 893 | 16.7% | 269 / 624 | 106 | -2 | 0/5 |
 | 15 | `9cafc83213` | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 887 | 16.6% | 584 / 303 | 160 | +1 | 1/1 |
 | 16 | `e465e8835c` | CT-6 | cfo | NetCashProvidedByUsedInOperatingActivities | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 829 | 15.5% | 0 / 829 | 0 | +0 | 0/1 |
 | 17 | `7cdc98af2b` | CP-2 | revenue | Revenues | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 793 | 14.9% | 0 / 793 | 0 | +0 | 0/2 |
@@ -46,7 +46,7 @@ rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ti
 |---|---|---|---|---|---|---|
 | `0ff4a07785` (#28) | CT-2 | gross_profit | GrossProfit | gross profit vs revenue - cost: <n>% apart | 422 | 174 |
 | `9cafc83213` (#15) | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 584 | 160 |
-| `0f07380bf1` (#14) | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 270 | 107 |
+| `0f07380bf1` (#14) | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 269 | 106 |
 | `e5dd6b95be` (#12) | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 505 | 103 |
 | `43192965e3` (#36) | CT-1 | total_assets | Assets | assets vs liabilities + equity (+ minority interest): <n>% apart | 308 | 84 |
 | `d88c0c3392` (#95) | CP-5 | basis | - | quarter <date>: basis <n> the README gives <n> (<n> break(s)) | 154 | 62 |

@@ -5,13 +5,13 @@ meta,previous,2026-12-25
 meta,verifier_commit,1f6a3854c627
 meta,tickers,5333
 meta,pass,67
-meta,warn,2588
-meta,fail,2677
+meta,warn,2589
+meta,fail,2676
 meta,not_checked,1
 meta,groups,1711
-meta,findings,164061
-meta,red_findings,18349
-meta,amber_findings,145712
+meta,findings,164058
+meta,red_findings,18348
+meta,amber_findings,145710
 meta,new_groups,3
 meta,gone_groups,7
 meta,dqc_summary,"rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ticker: 194 filings in scope, 119 checked, 70 on a us-gaap taxonomy older than the DQC rule sets (0 run tonight, max 40 a night); 5 failed for good after 3 attempts or with no XBRL instance, 0 failed and will be retried; 24 group(s) tagged. Share = sampled tickers whose cited filing carries a DQC error on the group's element."
@@ -28,7 +28,7 @@ top,10,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception 
 top,11,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,968,0,968,0,0.181511,0,2,0,0
 top,12,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,962,505,457,103,0.180386,0,4,0,0
 top,13,4cc536c6b5,CT-1,total_assets,TemporaryEquityCarryingAmountAttributableToParent,"balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out",912,0,912,0,0.171011,0,3,0,0
-top,14,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,895,270,625,107,0.167823,0,5,0,0
+top,14,0f07380bf1,CT-6,net_income,NetIncomeLoss,four quarters vs the year: <n>% apart,893,269,624,106,0.167448,-2,5,0,0
 top,15,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,887,584,303,160,0.166323,1,1,1,1
 top,16,e465e8835c,CT-6,cfo,NetCashProvidedByUsedInOperatingActivities,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",829,0,829,0,0.155447,0,1,0,0
 top,17,7cdc98af2b,CP-2,revenue,Revenues,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",793,0,793,0,0.148697,0,2,0,0
@@ -40,7 +40,7 @@ top,22,339d7b8bdf,SU-1,acquisitions,PaymentsToAcquireBusinessesNetOfCashAcquired
 top,23,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",575,0,575,0,0.107819,0,5,1,0.2
 top,24,7a7afee902,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<tag> YTD <date> + FY <date> - YTD <date>); no <tag> fact shows whether it is inside (D13),557,0,557,0,0.104444,0,0,0,
 top,25,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",511,0,511,0,0.095818,-9,2,0,0
-trend,1,2026-12-26,1f6a3854c627,5333,67,2588,2677,1711,3,7,18349
+trend,1,2026-12-26,1f6a3854c627,5333,67,2589,2676,1711,3,7,18348
 trend,2,2026-12-25,1f6a3854c627,5333,67,2586,2679,1715,9,6,18407
 trend,3,2026-12-24,1f6a3854c627,5301,67,2566,2667,1712,11,10,18343
 trend,4,2026-12-23,1f6a3854c627,5282,67,2545,2669,1711,1,2,18317
