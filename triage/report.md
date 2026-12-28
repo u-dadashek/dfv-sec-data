@@ -1,10 +1,10 @@
-# Verifier failure triage, 2026-12-27
+# Verifier failure triage, 2026-12-28
 
-Verify run 2026-12-27 (verifier 1f6a3854c627): 5,333 tickers, 67 pass, 2,588 warn, 2,677 fail, 1 not checked.
+Verify run 2026-12-28 (verifier 1f6a3854c627): 5,335 tickers, 67 pass, 2,590 warn, 2,677 fail, 1 not checked.
 
-Against 2026-12-26: pass +0, warn -1, fail +1; 0 new group(s), 0 gone.
+Against 2026-12-27: pass +0, warn +2, fail +0; 0 new group(s), 0 gone.
 
-1,711 failure groups hold 164,061 findings (18,349 red, 145,712 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
+1,711 failure groups hold 164,130 findings (18,382 red, 145,748 amber). A group is one fingerprint: check, field, SEC tag and kind of difference (the detail with amounts, dates and accessions taken out). Ranked by tickers touched, then red tickers. "Sole red" counts tickers whose every red finding is in that group: fixing that one cause takes them off fail.
 
 ## DQC (XBRL US Data Quality Committee rules)
 
@@ -14,21 +14,21 @@ rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ti
 
 | # | Group | Check | Field | Tag | Kind | Tickers | Share | Red / amber tickers | Sole red | Change | DQC |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | `7d96cc7e67` | CT-7 | retained_earnings | RetainedEarningsAccumulatedDeficit | retained earnings change vs net income - dividends: <n>% apart | 3,773 | 70.7% | 0 / 3,773 | 0 | +0 | 0/4 |
+| 1 | `7d96cc7e67` | CT-7 | retained_earnings | RetainedEarningsAccumulatedDeficit | retained earnings change vs net income - dividends: <n>% apart | 3,774 | 70.7% | 0 / 3,774 | 0 | +1 | 0/4 |
 | 2 | `eff52762be` | CT-4 | cash | CashAndCashEquivalentsAtCarryingValue | CFO + CFI + CFF vs change in cash: <n>% apart | 2,817 | 52.8% | 0 / 2,817 | 0 | +0 | 0/4 |
-| 3 | `cbe154c775` | CP-3 | cash | CashAndCashEquivalentsAtCarryingValue | cash moved <n>x from the prior year | 2,118 | 39.7% | 0 / 2,118 | 0 | +0 | 0/3 |
-| 4 | `d1ac62d0f5` | IN-2 | long_term_debt | - | blank, but the filing reports it: the README selection gives <n> (debt - short-term debt) | 2,014 | 37.8% | 0 / 2,014 | 0 | +0 | 0/4 |
-| 5 | `588332e6dd` | IN-2 | short_term_debt | - | blank, while the filing reports zero (short-term debt) | 1,947 | 36.5% | 0 / 1,947 | 0 | +0 | 0/5 |
-| 6 | `8dfbd76f10` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 1,591 | 29.8% | 0 / 1,591 | 0 | +0 | 0/2 |
+| 3 | `cbe154c775` | CP-3 | cash | CashAndCashEquivalentsAtCarryingValue | cash moved <n>x from the prior year | 2,119 | 39.7% | 0 / 2,119 | 0 | +1 | 0/3 |
+| 4 | `d1ac62d0f5` | IN-2 | long_term_debt | - | blank, but the filing reports it: the README selection gives <n> (debt - short-term debt) | 2,015 | 37.8% | 0 / 2,015 | 0 | +1 | 0/4 |
+| 5 | `588332e6dd` | IN-2 | short_term_debt | - | blank, while the filing reports zero (short-term debt) | 1,948 | 36.5% | 0 / 1,948 | 0 | +1 | 0/5 |
+| 6 | `8dfbd76f10` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 1,592 | 29.8% | 0 / 1,592 | 0 | +1 | 0/2 |
 | 7 | `f14c3ff1b3` | CP-2 | net_income | NetIncomeLoss | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 1,554 | 29.1% | 0 / 1,554 | 0 | +0 | 0/3 |
-| 8 | `abcf1993f6` | IN-3d | debt | LongTermDebt | <tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date | 1,471 | 27.6% | 0 / 1,471 | 0 | +0 | 0/4 |
-| 9 | `2e2493c7dc` | CP-3 | total_assets | Assets | total_assets moved <n>x from the prior year | 1,097 | 20.6% | 0 / 1,097 | 0 | +0 | 0/2 |
+| 8 | `abcf1993f6` | IN-3d | debt | LongTermDebt | <tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date | 1,472 | 27.6% | 0 / 1,472 | 0 | +1 | 0/4 |
+| 9 | `2e2493c7dc` | CP-3 | total_assets | Assets | total_assets moved <n>x from the prior year | 1,098 | 20.6% | 0 / 1,098 | 0 | +1 | 0/2 |
 | 10 | `d276205f55` | IN-3b | da | AmortizationOfIntangibleAssets | accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13) | 1,095 | 20.5% | 0 / 1,095 | 0 | +0 | 0/5 |
-| 11 | `fbcfb9639f` | CP-3 | equity | StockholdersEquity | equity moved <n>x from the prior year | 968 | 18.2% | 0 / 968 | 0 | +0 | 0/2 |
-| 12 | `e5dd6b95be` | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 962 | 18.0% | 505 / 457 | 103 | +0 | 0/4 |
-| 13 | `4cc536c6b5` | CT-1 | total_assets | TemporaryEquityCarryingAmountAttributableToParent | balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out | 912 | 17.1% | 0 / 912 | 0 | +0 | 0/3 |
-| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 895 | 16.8% | 270 / 625 | 107 | +2 | 0/5 |
-| 15 | `9cafc83213` | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 887 | 16.6% | 584 / 303 | 160 | +0 | 1/1 |
+| 11 | `fbcfb9639f` | CP-3 | equity | StockholdersEquity | equity moved <n>x from the prior year | 969 | 18.2% | 0 / 969 | 0 | +1 | 0/2 |
+| 12 | `e5dd6b95be` | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 963 | 18.1% | 506 / 457 | 103 | +1 | 0/4 |
+| 13 | `4cc536c6b5` | CT-1 | total_assets | TemporaryEquityCarryingAmountAttributableToParent | balances only with redeemable or temporary equity (<tag> <n>), which the liabilities and equity leave out | 913 | 17.1% | 0 / 913 | 0 | +1 | 0/3 |
+| 14 | `0f07380bf1` | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 894 | 16.8% | 269 / 625 | 106 | -1 | 0/5 |
+| 15 | `9cafc83213` | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 888 | 16.6% | 585 / 303 | 160 | +1 | 1/1 |
 | 16 | `e465e8835c` | CT-6 | cfo | NetCashProvidedByUsedInOperatingActivities | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 829 | 15.5% | 0 / 829 | 0 | +0 | 0/1 |
 | 17 | `7cdc98af2b` | CP-2 | revenue | Revenues | restated: <tag> first filed <n> (<date>), latest <n> (<date>) | 793 | 14.9% | 0 / 793 | 0 | +0 | 0/2 |
 | 18 | `f5409714f8` | CT-6 | revenue | Revenues | four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated) | 777 | 14.6% | 0 / 777 | 0 | +0 | 0/3 |
@@ -45,9 +45,9 @@ rule set dqc-us-V31; top 25 groups, up to 5 tickers each, up to 2 filings per ti
 | Group | Check | Field | Tag | Kind | Red tickers | Sole red |
 |---|---|---|---|---|---|---|
 | `0ff4a07785` (#28) | CT-2 | gross_profit | GrossProfit | gross profit vs revenue - cost: <n>% apart | 422 | 174 |
-| `9cafc83213` (#15) | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 584 | 160 |
-| `0f07380bf1` (#14) | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 270 | 107 |
-| `e5dd6b95be` (#12) | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 505 | 103 |
+| `9cafc83213` (#15) | CT-5 | eps | EarningsPerShareBasic | EPS vs net income to common / weighted shares: <n>% apart | 585 | 160 |
+| `0f07380bf1` (#14) | CT-6 | net_income | NetIncomeLoss | four quarters vs the year: <n>% apart | 269 | 106 |
+| `e5dd6b95be` (#12) | SU-3 | shares_outstanding | CommonStockSharesOutstanding | shares outstanding <n> is <n>x the weighted count <n> | 506 | 103 |
 | `43192965e3` (#36) | CT-1 | total_assets | Assets | assets vs liabilities + equity (+ minority interest): <n>% apart | 308 | 84 |
 | `d88c0c3392` (#95) | CP-5 | basis | - | quarter <date>: basis <n> the README gives <n> (<n> break(s)) | 154 | 62 |
 | `0e3a03b3f5` (#84) | CT-5 | eps | EarningsPerShareBasic | EPS has the opposite sign to net income to common | 187 | 53 |
