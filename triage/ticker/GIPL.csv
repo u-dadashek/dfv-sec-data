@@ -1,11 +1,11 @@
 section,key,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
 meta,ticker,GIPL
 meta,layout_version,1
-meta,verify_counts,357;3;1
-meta,verify_status,R
+meta,verify_counts,441;4;0
+meta,verify_status,A
 meta,groups,3
-meta,red_groups,1
-meta,amber_groups,2
+meta,red_groups,0
+meta,amber_groups,3
 meta,findings,4
 meta,dqc_status,not sampled (no filing of this ticker is in the DQC scope yet)
 meta,dqc_ruleset,dqc-us-V31
@@ -32,9 +32,9 @@ dqc,17
 dqc,18
 dqc,19
 dqc,20
-group,1,422e780561,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,"blank, but the filing reports it: the README selection gives <n> (<tag> share-days: YTD <date> + FY <date> - YTD <date>)",1,1,0,1244,1,
-group,2,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1594,0
-group,3,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,78,208,
+group,1,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n>% apart (an older year: quarters may be as first filed, the year restated)",1,0,1,6,1589,0
+group,2,0cc627f2a0,CT-4,cash,Cash,CFO + CFI + CFF vs change in cash: <n>% apart,2,0,2,78,207,
+group,3,81dec43b74,CP-4,interest_expense,InterestExpenseNonoperating,interest_expense changes definition from cash interest paid to income-statement interest,1,0,1,176,70,
 group,4
 group,5
 group,6
