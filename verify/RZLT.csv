@@ -3,16 +3,16 @@ meta,ticker,,RZLT
 meta,layout_version,,5
 meta,verifier_commit,,1f6a3854c627
 meta,history_layout,,full
-meta,fingerprint,,7290984744.6718216
-meta,fingerprint_rows,,78145993902.91037
-meta,fingerprint_cols,,159704942827.2009
-meta,sha256,,e0e44ffbec12eae9c48d7b1dd7b257a56a729905f082e23848f7ba74943dc3c2
+meta,fingerprint,,7290942944.6718216
+meta,fingerprint_rows,,78145325102.91037
+meta,fingerprint_cols,,159703187227.2009
+meta,sha256,,cf557c59c19fd4909e05ed2a24146514fd43b17f6c449d76edbc4f80c2f37637
 meta,rows,,18
 meta,status,,R
-meta,counts,,1009;40;8
-meta,insider_as_of,,2027-01-01
-meta,checked_at,,2027-01-01
-meta,run_id,,2027-01-01-1f6a3854c627
+meta,counts,,1008;41;8
+meta,insider_as_of,,2027-01-02
+meta,checked_at,,2027-01-02
+meta,run_id,,2027-01-02-1f6a3854c627
 meta,coverage,,complete
 meta,sec_as_of,,2026-11-05
 grid,5,value,,,2011,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,TTM
@@ -242,7 +242,7 @@ panel,AE48,stat_per_adj,-19272789.944444444,79410000,A
 panel,AF48,stat_per_adj,24613328.657844182,79410000,A
 panel,AE49,stat_per_adj,-9388318.333333334,15457839.57142857,A
 panel,AF49,stat_per_adj,4300373.944384152,15457839.57142857,A
-family,IN-2,,460,13,4,R
+family,IN-2,,459,14,4,R
 family,IN-3a,,,,,N
 family,IN-3b,,0,0,1,R
 family,IN-3c,,,,,N
@@ -330,7 +330,7 @@ inexp,buybacks,,,,,,,,,,,,,,,,,,-3000,,,
 instat,buybacks,,,,,,,,,,,,,,,,,,G,,,
 insrc,buybacks,,,,,,,,,,,,,,,,,,PaymentsForRepurchaseOfCommonStock|0001558370-24-012901,,,
 inexp,issuance,,,,41800,,52300,,,,,,4500000,0,24050000,0,,,,,,
-instat,issuance,,,,G,,G,,,,,,G,G,G,G,,,,,,
+instat,issuance,,,,G,,A,,,,,,G,G,G,G,,,,,,
 insrc,issuance,,,,ProceedsFromIssuanceOfCommonStock|0001144204-12-060810,,ProceedsFromIssuanceOfCommonStock|0001144204-12-060810,,,,,,ProceedsFromIssuanceOfCommonStock|0001144204-19-043983,ProceedsFromIssuanceOfCommonStock|0001144204-19-043983,ProceedsFromIssuanceOfCommonStock|0001104659-20-114497,ProceedsFromIssuanceOfCommonStock|0001104659-21-115980,,,,,,
 inexp,ebitda,,,,,,,-6106586,-5164730,-10563757,-14200036,-19209878,-27668206,-25895000,-20503000,-22881000,-41830000,-55960000,-70387000,-79863000,-82935000,-82503000
 instat,ebitda,,,,,,,G,G,G,G,G,G,G,G,G,G,G,G,G,G,G
@@ -405,6 +405,7 @@ finding,IN-2,R,2011,eps,-0.0006523069947,-0.006000000000000001,no reported fact 
 finding,IN-2,R,2011,shares_outstanding,1081821912,117613333.33333333,no reported fact or documented sum of facts equals this value; the README selection gives 1.17613e+08 (CommonStockSharesOutstanding 2011-12-31 (10-K 0001144204-13-050267) x split factor 3.33333)
 finding,IN-2,R,2011,shares_outstanding,117613333.3,76720000,no reported fact or documented sum of facts equals this value; the README selection gives 7.672e+07 (CommonStockSharesOutstanding 2011-06-30 (10-K/A 0001144204-12-060810) x split factor 20)
 finding,IN-2,A,2012,cfo,-40398,-45168,"equals NetCashProvidedByUsedInOperatingActivities 2011-07-01..2012-06-30 (10-K/A 0001144204-12-060810), not the README selection; the README selection gives -45,168 (NetCashProvidedByUsedInOperatingActivities 2011-07-26..2012-06-30 (10-K/A 0001144204-12-060810))"
+finding,IN-2,A,2012,issuance,10500,52300,"equals ProceedsFromIssuanceOfCommonStock 2011-07-01..2012-06-30 (10-K/A 0001144204-12-060810), not the README selection; the README selection gives 52,300 (ProceedsFromIssuanceOfCommonStock 2011-07-26..2012-06-30 (10-K/A 0001144204-12-060810))"
 finding,IN-2,A,2012,long_term_debt,,2138188,"blank, but the filing reports it: the README selection gives 2.13819e+06 (debt - short-term debt)"
 finding,IN-2,A,2012,net_income,-49287,-91214,"equals NetIncomeLoss 2011-07-01..2012-06-30 (10-K/A 0001144204-12-060810), not the README selection; the README selection gives -91,214 (NetIncomeLoss 2011-07-26..2012-06-30 (10-K/A 0001144204-12-060810))"
 finding,IN-2,A,2012,net_income_common,-49287,-91214,"equals net income (no common figure), not the README selection; the README selection gives -91,214 (NetIncomeLoss 2011-07-26..2012-06-30 (10-K/A 0001144204-12-060810))"

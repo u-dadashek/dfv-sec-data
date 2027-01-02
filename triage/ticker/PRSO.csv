@@ -38,8 +38,8 @@ group,3,97e320b0a9,SU-2,shares,,shares <n> is more than <n>x away from the compa
 group,4,711358fb5c,SU-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,shares_basic <n> is more than <n>x away from the company median <n>,2,2,0,52,294,
 group,5,770841bba2,SU-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,shares_diluted <n> is more than <n>x away from the company median <n>,2,2,0,55,285,
 group,6,324ca198a2,IN-2,shares_outstanding,CommonStockSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),1,1,0,86,170,
-group,7,8b2a6bde13,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,111,128,
-group,8,c00a8432fb,IN-2,eps,EarningsPerShareBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> / split factor <n>),2,2,0,112,128,
+group,7,8b2a6bde13,IN-2,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,110,128,
+group,8,c00a8432fb,IN-2,eps,EarningsPerShareBasic,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> / split factor <n>),2,2,0,111,128,
 group,9,f171c76522,IN-2,shares_diluted,WeightedAverageNumberOfDilutedSharesOutstanding,no reported fact or documented sum of facts equals this value; the README selection gives <n> (<fact> x split factor <n>),2,2,0,117,123,
 group,10,4b1003d21a,IN-2,eps,,no reported fact or documented sum of facts equals this value; the README selection gives <n> (net income to common / weighted shares),1,1,0,170,69,
 group,11,cb6f5664a2,IN-2,ebitda,,"blank, but the filing reports it: the README selection gives <n> (operating income + D&A)",1,1,0,251,37,
@@ -54,8 +54,8 @@ group,19,abcf1993f6,IN-3d,debt,LongTermDebt,"<tag> at <date> is not reported aga
 group,20,d276205f55,IN-3b,da,AmortizationOfIntangibleAssets,accepted by exception EX4 (raw A): <tag> <n> is reported beside a combined D&A (<fact>); no <tag> fact shows whether it is inside (D13),6,0,6,9,1065,0
 group,21,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,1,0,1,10,987,0
 group,22,fbcfb9639f,CP-3,equity,StockholdersEquity,equity moved <n>x from the prior year,1,0,1,11,925,0
-group,23,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,3,0,3,14,821,0.5
-group,24,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",5,0,5,25,480,0
+group,23,9cafc83213,CT-5,eps,EarningsPerShareBasic,EPS vs net income to common / weighted shares: <n>% apart,3,0,3,14,820,0.5
+group,24,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",5,0,5,25,481,0
 group,25,3c31e3b490,CP-2,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,"restated: <tag> first filed <n> (<date>), latest <n> (<date>)",1,0,1,35,428,
 group,26,18e63f7fcc,CP-5,basis_break,,"basis break(s): <date> <acc> first period <date> (recast, <period> <n> > <n>)",1,0,1,48,315,
 group,27,684f7c1a79,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from depreciation + amortization (summed) to a combined D&A tag,1,0,1,61,249,
@@ -64,10 +64,10 @@ group,29,554b6d4564,IN-2,issuance,ProceedsFromIssuanceOfCommonStock,blank; only 
 group,30,652538b7ea,CP-4,da,DepreciationDepletionAndAmortization,da changes definition from a combined D&A tag to depreciation + amortization (summed),1,0,1,132,99,
 group,31,030b1d516a,IN-3d,debt,LongTermNotesPayable,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,135,97,
 group,32,9ea334d44e,IN-2,shares_outstanding,CommonStockSharesOutstanding,"equals <fact>, not the README selection; the README selection gives <n> (<fact> x split factor <n>)",1,0,1,236,43,
-group,33,c2ce29c4bc,IN-2,cff,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,1042,2,
-group,34,9d734649a1,IN-2,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,1048,2,
-group,35,33efa861d0,IN-2,cfi,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,1374,1,
-group,36,ac526d3009,IN-2,da,DepreciationDepletionAndAmortization,blank; only a filing after the year's own 10-K reports <n> (<tag> + <fact>) (D11),1,0,1,1392,1,
+group,33,c2ce29c4bc,IN-2,cff,NetCashProvidedByUsedInFinancingActivitiesContinuingOperations,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,1038,2,
+group,34,9d734649a1,IN-2,cfo,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,1044,2,
+group,35,33efa861d0,IN-2,cfi,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations,blank; only a filing after the year's own 10-K reports <n> (<fact>) (D11),1,0,1,1367,1,
+group,36,ac526d3009,IN-2,da,DepreciationDepletionAndAmortization,blank; only a filing after the year's own 10-K reports <n> (<tag> + <fact>) (D11),1,0,1,1383,1,
 group,37
 group,38
 group,39

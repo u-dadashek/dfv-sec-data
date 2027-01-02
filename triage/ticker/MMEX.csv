@@ -44,7 +44,7 @@ group,9,5bafe7298e,IN-2,eps,,rescaled by <n> with no split or unit slip in the S
 group,10,f2bc18968e,SU-3,shares_outstanding,EntityCommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,1,1,0,189,61,
 group,11,659b4d5356,SU-2,shares_outstanding,EntityCommonStockSharesOutstanding,shares_outstanding <n> is more than <n>x away from the company median <n>,2,2,0,225,45,
 group,12,a1172f1960,IN-2,shares_outstanding,CommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (<fact/A> x split factor <n>),1,1,0,392,16,
-group,13,7238a417cc,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing>) x split factor <n>),2,2,0,408,15,
+group,13,7238a417cc,IN-2,shares_outstanding,EntityCommonStockSharesOutstanding,rescaled by <n> with no split or unit slip in the SEC filings; the README selection gives <n> (cover page <date> (<filing>) x split factor <n>),2,2,0,409,15,
 group,14,a9beff864f,SU-3,shares_basic,WeightedAverageNumberOfSharesOutstandingBasic,"shares_basic <n> against FY<y>'s <n> (<n>x): a product of the filer's splits (<n>, ...), so the split adjustment breaks between the two years",1,1,0,493,10,
 group,15,7d96cc7e67,CT-7,retained_earnings,RetainedEarningsAccumulatedDeficit,retained earnings change vs net income - dividends: <n>% apart,2,0,2,1,3532,0
 group,16,d1ac62d0f5,IN-2,long_term_debt,,"blank, but the filing reports it: the README selection gives <n> (debt - short-term debt)",1,0,1,4,1906,0
@@ -53,7 +53,7 @@ group,18,8dfbd76f10,CT-6,net_income,NetIncomeLoss,"four quarters vs the year: <n
 group,19,2e2493c7dc,CP-3,total_assets,Assets,total_assets moved <n>x from the prior year,2,0,2,10,987,0
 group,20,e5dd6b95be,SU-3,shares_outstanding,CommonStockSharesOutstanding,shares outstanding <n> is <n>x the weighted count <n>,3,0,3,12,871,0
 group,21,85e2c4c83b,CT-1,total_assets,LiabilitiesAndStockholdersEquity,"assets vs liabilities + equity (+ minority interest): <n>% apart; ruling M1: assets, liabilities and equity are the filing's own facts (<acc>) and the filing balances (<tag> = assets); the <n> between them is redeemable or temporary equity the identity leaves out",4,0,4,24,515,0.2
-group,22,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,480,0
+group,22,e6bba5bc2d,IN-2,assets_avg,Assets,"blank, but the filing reports it: the README selection gives <n> ((<tag> <date> + <tag> <date>) / <n>)",1,0,1,25,481,0
 group,23,b07e768e12,CP-3,debt,LongTermDebt,debt moved <n>x from the prior year,1,0,1,28,465,
 group,24,f985448c59,IN-2,short_term_debt,NotesPayable,"equals <tag>, which the README does not list for short_term_debt (undocumented tag); the README selection gives <n> (short-term debt)",1,0,1,37,413,
 group,25,ef559da8e0,IN-3d,debt,LongTermDebtNoncurrent,"<tag> at <date> is not reported again by the next 10-K (filed <date>), whose comparative balance sheet re-reports <n> other balances at that date",1,0,1,43,352,
@@ -68,7 +68,7 @@ group,33,36e3053401,IN-3d,debt,LoansPayableCurrent,"<tag> at <date> is not repor
 group,34,3f13c6ca9c,CP-3,debt,NotesPayable,debt moved <n>x from the prior year,1,0,1,168,70,
 group,35,7421d7dc49,IN-3f,debt,ConvertibleNotesPayableCurrent,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,3,0,3,175,67,
 group,36,8a95c94b8e,IN-2,debt,NotesPayable,leaves out <tag> <n> that the README total includes; the README selection gives <n> (<tags>),1,0,1,179,66,
-group,37,3194993c11,IN-3b,debt,LongTermDebtNoncurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,305,27,
+group,37,3194993c11,IN-3b,debt,LongTermDebtNoncurrent,"<tag> <n> is reported at this date, more than the whole debt total (<tag>); later-only evidence, incompatible with the selected debt vintage; completeness unresolved",1,0,1,306,27,
 group,38,805235758a,CP-3,debt,ConvertibleNotesPayable,debt moved <n>x from the prior year,1,0,1,355,20,
-group,39,95d9df77c1,IN-3f,debt,NotesPayable,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,403,16,
+group,39,95d9df77c1,IN-3f,debt,NotesPayable,same-filing debt composition unresolved; total and split withheld: <tag>:<n>><n>:<acc>,1,0,1,404,16,
 group,40,a570073c06,IN-2,long_term_debt,ConvertibleLongTermNotesPayable,"equals <tag>, which the README does not list for long_term_debt (undocumented tag); the README selection gives <n> (debt - short-term debt)",1,0,1,506,10,
